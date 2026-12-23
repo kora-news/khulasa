@@ -13,7 +13,8 @@
     pollMs: 30000,
     keySubs: 'khulasa.subs.v2',
     keyCustom: 'khulasa.custom.v2',
-    keyCache: 'khulasa.cache.v2'
+    keyCache: 'khulasa.cache.v2',
+    keyCrypto: 'khulasa.key.v1'
   };
 
   const state = {
@@ -28,7 +29,9 @@
     lastOkAt: 0,
     activePost: null,
     view: 'feed',
-    booted: false
+    booted: false,
+    locked: false,
+    key: null
   };
 
   const $ = (id) => document.getElementById(id);
@@ -40,6 +43,51 @@
       if (!res.ok) throw new Error('HTTP ' + res.status);
       return await res.json();
     }
+  };
+
+  /* ================= encryption (protected feed) ================= */
+  const b64ToBuf = (b64) => {
+    const bin = atob(b64);
+    const buf = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) buf[i] = bin.charCodeAt(i);
+    return buf;
+  };
+  const bufToB64 = (buf) => {
+    const bytes = new Uint8Array(buf);
+    let bin = '';
+    for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return btoa(bin);
+  };
+
+  const Crypto = {
+    available() {
+      return !!(window.crypto && window.crypto.subtle && window.crypto.subtle.importKey);
+    },
+    async derive(pass, saltB64, iterations) {
+      const baseKey = await crypto.subtle.importKey('raw', new TextEncoder().encode(pass), 'PBKDF2', false, ['deriveKey']);
+      return crypto.subtle.deriveKey(
+        { name: 'PBKDF2', salt: b64ToBuf(saltB64), iterations: iterations, hash: 'SHA-256' },
+        baseKey, { name: 'AES-GCM', length: 256 }, true, ['decrypt']
+      );
+    },
+    async decrypt(payload, key) {
+      const plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64ToBuf(payload.iv) }, key, b64ToBuf(payload.ct));
+      return JSON.parse(new TextDecoder().decode(plain));
+    },
+    async saveKey(key, saltB64, iterations) {
+      try {
+        const jwk = await crypto.subtle.exportKey('jwk', key);
+        store.set(CONFIG.keyCrypto, { salt: saltB64, iter: iterations, jwk });
+      } catch (e) {}
+    },
+    async loadKey(saltB64, iterations) {
+      const saved = store.get(CONFIG.keyCrypto, null);
+      if (!saved || saved.salt !== saltB64) return null;
+      try {
+        return await crypto.subtle.importKey('jwk', saved.jwk, { name: 'AES-GCM', length: 256 }, true, ['decrypt']);
+      } catch (e) { return null; }
+    },
+    forgetKey() { try { localStorage.removeItem(CONFIG.keyCrypto); } catch (e) {} }
   };
 
   /* ================= storage ================= */
@@ -567,7 +615,23 @@
     const started = Date.now();
     try {
       const raw = await SOURCE.load();
-      const feed = normalize(raw);
+      let plain = raw;
+      if (raw && raw.enc) {
+        if (!state.key) {
+          state.key = await Crypto.loadKey(raw.salt, raw.iter || 150000);
+        }
+        if (!state.key) {
+          state.locked = true;
+          showLock(true);
+          state.fetching = false;
+          setBusy(false);
+          return;
+        }
+        plain = await Crypto.decrypt(raw, state.key);
+        state.locked = false;
+        showLock(false);
+      }
+      const feed = normalize(plain);
       const firstPaint = !state.booted;
       applyFeed(feed, { initial: firstPaint && opts.initial !== false });
       state.lastOkAt = Date.now();
@@ -621,6 +685,50 @@
     }, { passive: true });
   }
 
+  /* ================= lock screen ================= */
+  function showLock(on) {
+    const el = $('lockScreen');
+    if (!el) return;
+    el.hidden = !on;
+    document.body.classList.toggle('locked', !!on);
+  }
+
+  async function unlock() {
+    const input = $('lockPass');
+    const err = $('lockError');
+    const btn = $('lockBtn');
+    const pass = (input.value || '').trim();
+    if (!pass) { input.focus(); return; }
+    err.hidden = true;
+    btn.disabled = true;
+    btn.textContent = 'بفتح…';
+    try {
+      const raw = await SOURCE.load();
+      if (!raw || !raw.enc) throw new Error('feed');
+      const iterations = raw.iter || 150000;
+      const key = await Crypto.derive(pass, raw.salt, iterations);
+      await Crypto.decrypt(raw, key);
+      state.key = key;
+      state.locked = false;
+      await Crypto.saveKey(key, raw.salt, iterations);
+      input.value = '';
+      showLock(false);
+      await refresh({ initial: false });
+      if (state.locked) throw new Error('wrong');
+    } catch (e) {
+      state.key = null;
+      Crypto.forgetKey();
+      state.locked = true;
+      showLock(true);
+      err.hidden = false;
+      err.textContent = 'كلمة السر غلط — جرّب تاني';
+      input.select();
+    } finally {
+      btn.disabled = false;
+      btn.textContent = 'افتح';
+    }
+  }
+
   /* ================= boot ================= */
   function bind() {
     $('refreshBtn').addEventListener('click', () => refresh({ manual: true }));
@@ -628,6 +736,11 @@
     $('tabPages').addEventListener('click', () => setView('pages'));
     $('postBack').addEventListener('click', () => closePost(false));
     $('addBtn').addEventListener('click', addPage);
+    const lockBtn = $('lockBtn');
+    if (lockBtn) {
+      lockBtn.addEventListener('click', unlock);
+      $('lockPass').addEventListener('keydown', (e) => { if (e.key === 'Enter') unlock(); });
+    }
     $('addInput').addEventListener('keydown', (e) => { if (e.key === 'Enter') addPage(); });
 
     window.addEventListener('popstate', () => {

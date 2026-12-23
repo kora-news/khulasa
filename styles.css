@@ -215,3 +215,26 @@ button{font-family:inherit}
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
 }
+
+/* ---------- lock screen ---------- */
+.lock-screen{
+  position:fixed;inset:0;z-index:80;background:var(--bg);display:flex;align-items:center;justify-content:center;
+  padding:28px;max-width:520px;margin:0 auto;
+}
+.lock-screen[hidden]{display:none}
+body.locked .view,body.locked .tabbar{filter:blur(6px);pointer-events:none}
+.lock-card{width:100%;max-width:340px;text-align:center}
+.lock-mark{
+  width:64px;height:64px;border-radius:20px;background:var(--card);border:1px solid var(--line);
+  display:grid;place-items:center;margin:0 auto 18px;color:var(--blue-2);
+}
+.lock-card h2{margin:0 0 8px;font-size:21px;font-weight:700}
+.lock-card p{margin:0 0 20px;color:var(--muted);font-size:13px;line-height:1.7}
+.lock-card input{
+  width:100%;height:52px;border-radius:14px;border:1px solid var(--line);background:var(--card);
+  color:var(--text);font-family:inherit;font-size:15px;padding:0 16px;text-align:right;outline:none;margin-bottom:12px;
+}
+.lock-card input:focus{border-color:var(--blue)}
+.lock-error{color:var(--red)!important;font-size:12.5px!important;margin:12px 0 0!important}
+.lock-error[hidden]{display:none}
+.lock-card .btn-primary{height:52px;font-size:15.5px}

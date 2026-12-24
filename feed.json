@@ -1,7 +1,7 @@
 {
  "demo": false,
- "updated_at": "2026-12-24T06:38:07.642Z",
- "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، ESPN FC). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
+ "updated_at": "2026-12-24T06:47:49.385Z",
+ "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
    "id": "goal",
@@ -48,18 +48,28 @@
    "suggested": false
   },
   {
-   "id": "espn",
-   "name": "ESPN FC",
-   "slug": "espn",
-   "label": "ESPN",
-   "color": "#0E7490",
-   "url": "https://www.espn.com/soccer/",
+   "id": "fourfourtwo",
+   "name": "FourFourTwo",
+   "slug": "fourfourtwo",
+   "label": "442",
+   "color": "#0F766E",
+   "url": "https://www.fourfourtwo.com/",
    "avatar": null,
    "followers": null,
    "suggested": false
   }
  ],
  "posts": [
+  {
+   "id": "goal-vnujxl",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "PSG boss Enrique hails 'role model' Mourinho and would 'love to face' Real. Paris Saint-Germain head coach Luis Enrique has praised Real Madrid boss Jose Mourinho as a \"role model\" and admitted he would \"love to face\" him in this season's Champions League. Although the two managers have never met on the touchline, the Spaniard…",
+   "image": "https://assets.goal.com/images/v3/getty-2310016118/crop/MM5DEMZSGY5DCMZQHA5G433XMU5DAORRGIYQ====/GettyImages-2310016118.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/psg-luis-enrique-hails-jose-mourinho-real-madrid-champions-league/blt58772dcbdff6341b",
+   "time": "2026-12-24T06:45:08.212Z"
+  },
   {
    "id": "goal-1pdq91d",
    "page_id": "goal",
@@ -151,16 +161,6 @@
    "time": "2026-12-23T23:33:36.316Z"
   },
   {
-   "id": "goal-93qa3r",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "New referees' committee and urgent investigation: Zamalek issue five fiery demands to the FA. Zamalek have escalated their protest against the refereeing system in Egyptian football, calling on the Egyptian Football Association to reshape the main referees' committee and open an urgent investigation into its performance. They…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087368975/crop/MM5DEOBQGA5DCNJXGU5G433XMU5DAORSGYZQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / JNA Press",
-   "url": "https://www.goal.com/en/news/new-referees-committee-and-urgent-investigation-zamalek-issue-five-fiery-demands-to-the-fa/blt0d2dedfa24bf06b7",
-   "time": "2026-12-23T22:58:41.670Z"
-  },
-  {
    "id": "skysports-1g6diw3",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -241,6 +241,16 @@
    "time": "2026-12-23T17:10:31.000Z"
   },
   {
+   "id": "fourfourtwo-10nn9uf",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "'It was plain to see Manchester City were going to take over from Manchester United. We gave them a proper game in the FA Cup final' Tony Pulis recalls his biggest 'what if' moment in management.",
+   "image": "https://cdn.mos.cms.futurecdn.net/YTh4M23oFzDzmGpxhNCwRB-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/player/it-was-plain-to-see-manchester-city-were-going-to-take-over-from-manchester-united-we-gave-them-a-proper-game-in-the-fa-cup-final-tony-pulis-recalls-his-biggest-what-if-moment-in-management",
+   "time": "2026-12-23T17:00:00.000Z"
+  },
+  {
    "id": "bbc-kqwnuu",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -291,6 +301,16 @@
    "time": "2026-12-23T14:00:00.000Z"
   },
   {
+   "id": "fourfourtwo-upg5uy",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "“They said 'If you want to play, we will organise a passport'. I still have a Slovakian one!” Former Chelsea and Manchester United star Nemanja Matic reveals how UEFA stopped him switching countries.",
+   "image": "https://cdn.mos.cms.futurecdn.net/ocvTARX9hzuf4eLFqEUAU9-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/player/they-said-if-you-want-to-play-we-will-organise-a-passport-i-still-have-a-slovakian-one-former-chelsea-and-manchester-united-star-nemanja-matic-reveals-how-uefa-stopped-him-switching-countries",
+   "time": "2026-12-23T13:00:00.000Z"
+  },
+  {
    "id": "skysports-58tzmx",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -299,6 +319,16 @@
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "time": "2026-12-23T12:00:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-1b5gyvy",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "\"PSG’s now-iconic colour palette of blue, white, red, white, blue came about after their fashion designer president saw a Ford Mustang that had a band on its bonnet\" Paris St-Germain 1990-91 – The Shirt's A Bit Special #5.",
+   "image": "https://cdn.mos.cms.futurecdn.net/b2YiwsY4KcuYY2W9FHtZSB-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/products-kit/psgs-now-iconic-colour-palette-of-blue-white-red-white-blue-came-about-after-their-fashion-designer-president-saw-a-ford-mustang-that-had-a-band-on-its-bonnet-paris-st-germain-home-1990-91-the-shirts-a-bit-special-5",
+   "time": "2026-12-23T11:00:00.000Z"
   },
   {
    "id": "skysports-3cmw83",
@@ -341,6 +371,26 @@
    "time": "2026-12-23T10:00:00.000Z"
   },
   {
+   "id": "fourfourtwo-1v3236p",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "“It’s like putting Real Madrid into the Albanian third division” How football video games lost their soul.",
+   "image": "https://cdn.mos.cms.futurecdn.net/8UdZzkGtE6ZXT6bsWhcMKS-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/products-kit/its-like-putting-real-madrid-into-the-albanian-third-division-how-football-video-games-lost-their-soul",
+   "time": "2026-12-23T09:36:24.000Z"
+  },
+  {
+   "id": "fourfourtwo-s52f71",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Danny Mills explains how Charlton’s 1998 play-off final transformed his career.",
+   "image": "https://cdn.mos.cms.futurecdn.net/mH6Pv9FYWAMM93tzoeKLtK-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/that-famous-1998-play-off-final-was-a-real-sliding-doors-moment-danny-mills-on-charlton-leeds-and-the-road-to-the-top",
+   "time": "2026-12-23T09:00:00.000Z"
+  },
+  {
    "id": "fabrizioromano-1ob6hez",
    "page_id": "fabrizioromano",
    "page_name": "Fabrizio Romano",
@@ -349,6 +399,46 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/man-united-rejected-by-striker-arsenal",
    "time": "2026-12-23T07:10:15.000Z"
+  },
+  {
+   "id": "fourfourtwo-1s43k2l",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "'It’s nice for people to say that he's copying me, but filming that advert was out of my comfort zone' Tony Pulis applauds Mikel Arteta for Arsenal set-piece mastery and reveals the truth behind Uber Eats stardom.",
+   "image": "https://cdn.mos.cms.futurecdn.net/kQPemyqUdeBPBnLPA4XWTi-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/coaches-managers/its-nice-for-people-to-say-that-hes-copying-me-but-filming-that-advert-was-out-of-my-comfort-zone-tony-pulis-applauds-mikel-arteta-for-arsenal-set-piece-mastery-and-reveals-the-truth-behind-uber-eats-stardom",
+   "time": "2026-12-22T17:00:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-1c65qax",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "How to watch Inter Milan vs Lazio: Free Streams.",
+   "image": "https://cdn.mos.cms.futurecdn.net/qazzNmWh8HWJy9Map5bLuB-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-inter-milan-vs-lazio-supercoppa-italiana-2026",
+   "time": "2026-12-22T17:00:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-1o2bvul",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "“I invited my family and friends to watch me on Boxing Day, then Dick Advocaat subbed me in the first half. I felt humiliated” Former Rangers star reveals his big Ibrox regret.",
+   "image": "https://cdn.mos.cms.futurecdn.net/kxHSxLxjcVzbWWPJ5CMBMo-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/player/i-invited-my-family-and-friends-to-watch-me-on-boxing-day-then-dick-advocaat-subbed-me-in-the-first-half-i-felt-humiliated-former-rangers-star-reveals-his-big-ibrox-regret",
+   "time": "2026-12-22T13:00:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-yoej5a",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "\"Novelty is often a motivating factor when it comes to buying the shirt of another team with whom we may not have an allegiance\" Loch Ness FC Home 2020-21 – The Shirt's A Bit Special #4.",
+   "image": "https://cdn.mos.cms.futurecdn.net/8mnQWx7YNNXuMrmfs2Ab6N-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/products-kit/novelty-is-often-a-motivating-factor-when-it-comes-to-buying-the-shirt-of-another-team-with-whom-we-may-not-have-an-allegiance-loch-ness-fc-home-2020-21-the-shirts-a-bit-special-4",
+   "time": "2026-12-22T11:00:00.000Z"
   },
   {
    "id": "fabrizioromano-11nvioz",
@@ -369,36 +459,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/one-flank-two-solutions-how-arsenal",
    "time": "2026-12-21T13:20:42.000Z"
-  },
-  {
-   "id": "fabrizioromano-1gmy1ul",
-   "page_id": "fabrizioromano",
-   "page_name": "Fabrizio Romano",
-   "text": "🚨 EXCL: Arsenal and Man City face intense battle for attacking full-back worth €50m. Premier League rivals to target the same full-back in 2027..",
-   "image": "https://substackcdn.com/image/fetch/$s_!CkE7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc931b7e8-1af6-4db1-8e20-56e1448973b9_1495x900.jpeg",
-   "credit": "",
-   "url": "https://thedailybriefing.io/p/excl-arsenal-and-man-city-face-intense",
-   "time": "2026-12-21T08:55:40.000Z"
-  },
-  {
-   "id": "fabrizioromano-1eyv69p",
-   "page_id": "fabrizioromano",
-   "page_name": "Fabrizio Romano",
-   "text": "🚨 Liverpool target Real Madrid attacker, Chelsea making €100m move, Arsenal agree personal terms with winger, Man United’s January transfer budget & more. Plus Premier League Round-up and all the other latest updates.",
-   "image": "https://substackcdn.com/image/fetch/$s_!Sviz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7baf58e5-bc1b-4eb8-bbab-cea18c31aa38_1100x660.jpeg",
-   "credit": "",
-   "url": "https://thedailybriefing.io/p/liverpool-target-real-madrid-attacker",
-   "time": "2026-12-21T07:31:16.000Z"
-  },
-  {
-   "id": "fabrizioromano-cl7rk0",
-   "page_id": "fabrizioromano",
-   "page_name": "Fabrizio Romano",
-   "text": "🚨 Arsenal and Chelsea eye winger, Man United consider Serie A defender, Major Liverpool exit in January, Tottenham close in on striker sale & more. Plus Premier League Round-up and other latest transfer rumours.",
-   "image": "https://substackcdn.com/image/fetch/$s_!HML4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F683542fe-8214-45a9-b27d-2e65418ba6e6_1175x660.jpeg",
-   "credit": "",
-   "url": "https://thedailybriefing.io/p/arsenal-and-chelsea-eye-winger-man",
-   "time": "2026-12-20T08:53:57.000Z"
   }
  ]
 }

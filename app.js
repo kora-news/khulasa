@@ -11,7 +11,7 @@
   const CONFIG = {
     feedUrl: 'feed.json',
     pollMs: 30000,
-    keySubs: 'khulasa.subs.v2',
+    keySubs: 'khulasa.subs.v3',
     keyCustom: 'khulasa.custom.v2',
     keyCache: 'khulasa.cache.v2',
     keyCrypto: 'khulasa.key.v1'
@@ -233,6 +233,9 @@
       const saved = store.get(CONFIG.keySubs, null);
       if (Array.isArray(saved)) saved.forEach((id) => state.subs.add(String(id)));
       else feed.pages.filter((p) => !p.suggested).forEach((p) => state.subs.add(p.id));
+      Array.from(state.subs).forEach((id) => {
+        if (!feed.pages.some((p) => p.id === id) && !state.custom.some((c) => c.id === id)) state.subs.delete(id);
+      });
       state.subsLoaded = true;
       persistSubs();
     }
@@ -788,3 +791,4 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
 })();
+

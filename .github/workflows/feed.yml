@@ -1,0 +1,38 @@
+name: تحديث الفيد
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: feed-update
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Build feed.json
+        run: node scripts/update-feed.mjs feed.json
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- feed.json; then
+            echo "no change"
+            exit 0
+          fi
+          git config user.name "khulasa-feed-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add feed.json
+          git commit -m "تحديث الفيد"
+          git push

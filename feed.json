@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-24T21:17:44.155Z",
+ "updated_at": "2026-12-24T22:18:53.232Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,46 @@
  ],
  "posts": [
   {
+   "id": "goal-av7bd2",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Photo: Haaland sparks debate with cryptic message and six physios. The Premier League does not stop over the Christmas period. On the contrary, it is when an intense run of fixtures gets under way.",
+   "image": "https://assets.goal.com/images/v3/getty-2310985493/crop/MM5DCOJVGI5DCMBZHA5G433XMU5DEMZXHIZDEOI=/GettyImages-2310985493.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/photo-haaland-sparks-debate-with-cryptic-message-and-six-physios/blt4382c2e6e2689eab",
+   "time": "2026-12-24T22:02:43.967Z"
+  },
+  {
+   "id": "goal-13mye6q",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Tomasson takes Norwich helm during Clement cancer battle. Norwich City have turned to Jon Dahl Tomasson to lead the club for the remainder of the Championship campaign following the devastating news of Philippe Clement's cancer diagnosis. The former Blackburn Rovers boss arrives at Carrow Road with a remit to maintain the…",
+   "image": "https://assets.goal.com/images/v3/getty-2240309658/crop/MM5DGOJVGI5DEMRSGM5G433XMU5DSMZTHIZDIMI=/GettyImages-2240309658.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/jon-dahl-tomasson-norwich-city-philippe-clement/bltd62b60978ddc76e6",
+   "time": "2026-12-24T21:56:09.751Z"
+  },
+  {
+   "id": "goal-5f1cj7",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Madrid alternative: Inter battle Manchester United for Al-Nassr's rock. Inter have moved early to strengthen their defence in the winter transfer window, with coach Cristian Chivu keen to add players who give the team more solidity and physical strength.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1083373756/crop/MM5DGNRYGA5DEMBXGA5G433XMU5DONBVHIYTCMY=/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Sebastian Frej",
+   "url": "https://www.goal.com/en/news/madrid-alternative-inter-battle-manchester-united-for-al-nassr-s-rock/bltd2a9453eb76ef160",
+   "time": "2026-12-24T21:35:50.738Z"
+  },
+  {
+   "id": "goal-17ta8fq",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "The Egyptian way: breakthrough in Hidaoui's Barcelona deal. Moroccan Ilyass Hidaoui's move to Barcelona has begun to show signs of a fresh breakthrough after the Mohammed VI Academy showed greater flexibility over its financial demands. The development recalls the complex negotiations that preceded Egyptian Hamza Abdelkarim's…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1083406239/crop/MM5DGOJSGA5DEMRQGU5G433XMU5DIMB2GI4Q====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Joan Gosa",
+   "url": "https://www.goal.com/en/news/the-egyptian-way-breakthrough-in-hidaoui-s-barcelona-deal/bltb9d15feb91b5d672",
+   "time": "2026-12-24T21:25:05.490Z"
+  },
+  {
    "id": "goal-1t6ik1f",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -109,46 +149,6 @@
    "credit": "الصورة: IMAGO / Middle East Images",
    "url": "https://www.goal.com/en/news/video-al-ahly-turn-down-pyramids-gift-as-winning-run-ends-with-incomplete-remontada/blt544b80d7cdb6d22e",
    "time": "2026-12-24T20:07:37.597Z"
-  },
-  {
-   "id": "goal-3gbw58",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Roma target Man Utd outcast Dorgu. Manchester United wideman Patrick Dorgu could be set for a swift return to Serie A as Roma prepare a January move for the Denmark international. The versatile 22-year-old has struggled for consistency and fitness since joining the Red Devils nearly two years ago.",
-   "image": "https://assets.goal.com/images/v3/getty-2309731346/crop/MM5DGNBYHA5DCOJWGI5G433XMU5DIMZRHIZDIOA=/GettyImages-2309731346.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/patrick-dorgu-roma-manchester-united-january-transfer/bltea85d6426942edb2",
-   "time": "2026-12-24T19:54:58.025Z"
-  },
-  {
-   "id": "goal-jur9n3",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Al-Nassr player surprises Ronaldo: trophies matter more than the 1,000th goal (video). Al-Nassr full-back Nawaf Boushal has surprised his team-mate and captain, Portuguese star Cristiano Ronaldo, by insisting that winning trophies with the club matters more than Ronaldo reaching the 1,000th goal of his career.",
-   "image": "https://assets.goal.com/images/v3/getty-2310614010/crop/MM5DIMRVHE5DEMZZGY5G433XMU5DAORSGIZA====/GettyImages-2310614010.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/al-nassr-player-surprises-ronaldo-trophies-matter-more-than-the-1-000th-goal-video/blt50e9a8e0fe8ab14d",
-   "time": "2026-12-24T19:54:13.710Z"
-  },
-  {
-   "id": "goal-1p9hjev",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Trabzonspor coach: Salah played injured, and here's what happened with Richarlison. Trabzonspor coach Thomas Reis insisted that the most important thing for his side was to win and reach the next round of the Turkish Cup, after they beat Sebat Spor 4-1 in the competition.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087290825/crop/MM5DENJZGI5DCNBVHA5G433XMU5DAORUHE======/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Aleksandar Djorovic",
-   "url": "https://www.goal.com/en/news/trabzonspor-coach-salah-played-injured-and-here-s-what-happened-with-richarlison/blt4f1ee3205c051be4",
-   "time": "2026-12-24T19:51:08.705Z"
-  },
-  {
-   "id": "goal-1iwsgv1",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Raphinha reveals his new dream and rejects Messi comparison: 'What he did isn't normal'. Barcelona captain Raphinha has said that winning the Champions League is his biggest dream for 2027. The Brazilian also stressed his firm determination to win every other trophy with the Catalan club.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087429872/crop/MM5DIMZSGA5DENBTGA5G433XMU5DAORSGI2Q====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / AFLOSPORT",
-   "url": "https://www.goal.com/en/news/raphinha-reveals-his-new-dream-and-rejects-messi-comparison-what-he-did-isn-t-normal/blt5f892f5c439e03b6",
-   "time": "2026-12-24T19:37:04.069Z"
   },
   {
    "id": "bbc-1f3e8et",

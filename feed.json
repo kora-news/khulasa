@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-24T19:45:55.532Z",
+ "updated_at": "2026-12-24T20:07:51.377Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -60,6 +60,36 @@
   }
  ],
  "posts": [
+  {
+   "id": "goal-3gbw58",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Roma target Man Utd outcast Dorgu. Manchester United wideman Patrick Dorgu could be set for a swift return to Serie A as Roma prepare a January move for the Denmark international. The versatile 22-year-old has struggled for consistency and fitness since joining the Red Devils nearly two years ago.",
+   "image": "https://assets.goal.com/images/v3/getty-2309731346/crop/MM5DGNBYHA5DCOJWGI5G433XMU5DIMZRHIZDIOA=/GettyImages-2309731346.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/patrick-dorgu-roma-manchester-united-january-transfer/bltea85d6426942edb2",
+   "time": "2026-12-24T19:54:58.025Z"
+  },
+  {
+   "id": "goal-jur9n3",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Al-Nassr player surprises Ronaldo: trophies matter more than the 1,000th goal (video). Al-Nassr full-back Nawaf Boushal has surprised his team-mate and captain, Portuguese star Cristiano Ronaldo, by insisting that winning trophies with the club matters more than Ronaldo reaching the 1,000th goal of his career.",
+   "image": "https://assets.goal.com/images/v3/getty-2310614010/crop/MM5DIMRVHE5DEMZZGY5G433XMU5DAORSGIZA====/GettyImages-2310614010.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/al-nassr-player-surprises-ronaldo-trophies-matter-more-than-the-1-000th-goal-video/blt50e9a8e0fe8ab14d",
+   "time": "2026-12-24T19:54:13.710Z"
+  },
+  {
+   "id": "goal-150jhlc",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Reis admits Trabzonspor's mistakes and reveals talks with Richarlison after four-goal cup win. Trabzonspor coach Thomas Reis insisted the most important thing for his side was to win and reach the next round of the Turkish Cup after their 4-1 victory over Sebat Spor in the competition.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087290825/crop/MM5DENJZGI5DCNBVHA5G433XMU5DAORUHE======/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Aleksandar Djorovic",
+   "url": "https://www.goal.com/en/news/reis-admits-trabzonspor-s-mistakes-and-reveals-talks-with-richarlison-after-four-goal-cup-win/blt4f1ee3205c051be4",
+   "time": "2026-12-24T19:51:08.705Z"
+  },
   {
    "id": "goal-1iwsgv1",
    "page_id": "goal",
@@ -129,36 +159,6 @@
    "credit": "الصورة: Getty Images",
    "url": "https://www.goal.com/en/news/flick-in-candid-interview-i-won-t-forget-barcelona-s-gesture-and-this-is-my-choice-between-la-liga-and-the-champions-league/bltcd47ad5a498bd789",
    "time": "2026-12-24T18:40:52.957Z"
-  },
-  {
-   "id": "goal-1f2fvcq",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Closing in on Messi's throne: Ronaldo topples Barcelona legends and threatens Egypt duo with Saudi Super Cup win. Real Madrid legend Cristiano Ronaldo has overtaken some of the great names of arch-rivals Barcelona after leading his current club Al-Nassr to the 2026 Saudi Super Cup title.",
-   "image": "https://assets.goal.com/images/v3/getty-2310618617/crop/MM5DIOBVHA5DENZTGM5G433XMU5DAORSGUZQ====/GettyImages-2310618617.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/closing-in-on-messi-s-throne-ronaldo-topples-barcelona-legends-and-threatens-egypt-duo-with-saudi-super-cup-win/blt1728483a5d04d4ab",
-   "time": "2026-12-24T18:36:41.933Z"
-  },
-  {
-   "id": "goal-1qd39n8",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Wirtz credits Klopp for Liverpool resurgence. Florian Wirtz has opened up about the pivotal role Jurgen Klopp has played in his recent resurgence at Anfield. Despite Klopp no longer patrolling the touchline in the Premier League, his influence remains a driving force behind the German international's stellar form for the Reds.",
-   "image": "https://assets.goal.com/images/v3/getty-2304980487/crop/MM5DEOBWGQ5DCNRRGE5G433XMU5DINRQHI2TE===/GettyImages-2304980487.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/florian-wirtz-jurgen-klopp-liverpool-return-to-form/bltd6799b8f2c351718",
-   "time": "2026-12-24T18:16:00.333Z"
-  },
-  {
-   "id": "goal-xg33si",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"He has become a devotee\": Super Cup's final moments give Ronaldo a special place at Al-Nassr. Al-Nassr fans have celebrated their Portuguese star Cristiano Ronaldo, not only for winning the Saudi Super Cup but also for the passion and devotion he showed during the match.",
-   "image": "https://assets.goal.com/images/v3/getty-2310618441/crop/MM5DIOJXG45DEOBQGA5G433XMU5DAORSGU4Q====/GettyImages-2310618441.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/he-has-become-a-devotee-super-cup-s-final-moments-give-ronaldo-a-special-place-at-al-nassr/bltf2152af0ae5c0399",
-   "time": "2026-12-24T18:10:34.070Z"
   },
   {
    "id": "fourfourtwo-1378730",

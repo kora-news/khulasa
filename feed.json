@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-24T18:44:35.153Z",
+ "updated_at": "2026-12-24T19:45:55.532Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,66 @@
  ],
  "posts": [
   {
+   "id": "goal-1iwsgv1",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Raphinha reveals his new dream and rejects Messi comparison: \"What he did isn't normal\". Barcelona captain Raphinha has said that winning the Champions League is his biggest dream for 2027, while stressing his firm determination to win every other trophy with the Catalan club.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087429872/crop/MM5DIMZSGA5DENBTGA5G433XMU5DAORSGI2Q====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / AFLOSPORT",
+   "url": "https://www.goal.com/en/news/raphinha-reveals-his-new-dream-and-rejects-messi-comparison-what-he-did-isn-t-normal/blt5f892f5c439e03b6",
+   "time": "2026-12-24T19:45:05.043Z"
+  },
+  {
+   "id": "goal-18yynow",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Inzaghi's new discovery: Louay Al-Obaidi claims December star honour in the Jawwy Elite League. Tunisian Louay Al-Obaidi, striker for Al-Hilal's Under-21 side, has claimed the Player of the Month award for this December in the Jawwy Elite League (the Saudi Under-21 league).",
+   "image": "https://assets.goal.com/images/v3/blt99f76f555d572a88/crop/MM5DEMBUHA5DCMJVGI5G433XMU5DAORRGA3Q====/%D9%84%D8%A4%D9%8A%20%D8%A7%D9%84%D8%B9%D8%A8%D9%8A%D8%AF%D9%8A%20%D9%84%D8%A7%D8%B9%D8%A8%20%D9%81%D8%B1%D9%8A%D9%82%20%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84%20%D8%AA%D8%AD%D8%AA%2021%20%D8%B9%D8%A7%D9%85%D9%8B%D8%A7.jfif",
+   "credit": "الصورة: Al Hilal's X official account",
+   "url": "https://www.goal.com/en/news/inzaghi-s-new-discovery-louay-al-obaidi-claims-december-star-honour-in-the-jawwy-elite-league/blt61413f5725abf32e",
+   "time": "2026-12-24T19:29:16.581Z"
+  },
+  {
+   "id": "goal-1jfmrck",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Endrick refuses to give in to Mourinho as near-impossible Milan move heats up. Brazilian Endrick has no intention of giving up on leaving Real Madrid. Although he has accepted that a move to Milan has become almost impossible, he remains determined to depart and is holding on to hope until the last day of the transfer window.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087425551/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3A====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / AgenciaLOF",
+   "url": "https://www.goal.com/en/news/endrick-refuses-to-give-in-to-mourinho-as-near-impossible-milan-move-heats-up/blt04d50ad1b77c4d38",
+   "time": "2026-12-24T19:12:00.725Z"
+  },
+  {
+   "id": "bbc-1f3e8et",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Arsenal back in for Vinicius Jr - Friday's gossip. Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/92f1/live/05619670-ffae-11f1-b462-6bbda1ac84cb.png",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o",
+   "time": "2026-12-24T18:59:18.000Z"
+  },
+  {
+   "id": "goal-1uzp07n",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Mateta injury blow for Palace. Crystal Palace have been rocked by the news that star forward Jean-Philippe Mateta is set for a significant spell on the sidelines. The French striker, who has been instrumental in the club's recent resurgence, will miss the crucial festive period following a fresh injury setback.",
+   "image": "https://assets.goal.com/images/v3/getty-2310837626/crop/MM5DEOJZGI5DCNRYGM5G433XMU5DGNRYHIYTOOA=/GettyImages-2310837626.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/crystal-palace-jean-philippe-mateta-injury-arsenal-clash/blt23bb6ef764621318",
+   "time": "2026-12-24T18:56:08.902Z"
+  },
+  {
+   "id": "goal-m3353w",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Best La Liga signings: AI sides with Barcelona over Real Madrid. Success in the transfer market is never guaranteed. A big fee does not necessarily bring success or the performances that were expected.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1085083678/crop/MM5DGOBVGY5DEMJWHE5G433XMU5DKOBYHIZDQ===/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / AFLOSPORT",
+   "url": "https://www.goal.com/en/news/best-la-liga-signings-ai-sides-with-barcelona-over-real-madrid/blt78e2cf664479feab",
+   "time": "2026-12-24T18:53:48.015Z"
+  },
+  {
    "id": "goal-1lw3kcx",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -99,56 +159,6 @@
    "credit": "الصورة: Getty Images Sport",
    "url": "https://www.goal.com/en/news/he-has-become-a-devotee-super-cup-s-final-moments-give-ronaldo-a-special-place-at-al-nassr/bltf2152af0ae5c0399",
    "time": "2026-12-24T18:10:34.070Z"
-  },
-  {
-   "id": "goal-1y81urt",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Official statement: Al Ahly give first reaction after domestic Super Cup regulations. Al Ahly on Thursday responded to the invitation they received to take part in the Egyptian Super Cup for the 2025-2026 season, after the Egyptian Football Association approved the regulations governing the competition and set the semi-final…",
-   "image": "https://assets.goal.com/images/v3/bltb30f719227ace506/crop/MM5DCMRTGI5DMOJTHJXG653FHIYTMNZ2GY2DQ===/01.jpg",
-   "credit": "الصورة: الحساب الرسمي للنادي الأهلي",
-   "url": "https://www.goal.com/en/news/official-statement-al-ahly-give-first-reaction-after-domestic-super-cup-regulations/blt9d9d48239143a7e3",
-   "time": "2026-12-24T18:00:48.447Z"
-  },
-  {
-   "id": "goal-alvo9y",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Video: Salah's absence fails to stop Trabzonspor as emphatic four-goal win seals cup progress. Trabzonspor claimed a resounding 4-1 win over Sebat Gençlikspor on Thursday evening at the Akyazı Stadium in the fifth round of the Turkish Cup, booking their place in the last 16.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087452223/crop/MM5DINZUGI5DENRWG45G433XMU5DAORSGQ3Q====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Anadolu Agency",
-   "url": "https://www.goal.com/en/news/video-salah-s-absence-fails-to-stop-trabzonspor-as-emphatic-four-goal-win-seals-cup-progress/bltfe530bda3c5e0337",
-   "time": "2026-12-24T17:59:50.441Z"
-  },
-  {
-   "id": "goal-2jhc49",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Loan or nightmare? Real Madrid dim the shine of a Moroccan talent. Young Moroccan Rayan Zinebi joined Real Madrid on loan last summer after catching the eye at Granada.",
-   "image": "https://assets.goal.com/images/v3/getty-2309810749/crop/MM5DCMZZGI5DOOBTHJXG653FHI4TQMR2GEYTOMI=/GettyImages-2309810749.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/loan-or-nightmare-real-madrid-dim-the-shine-of-a-moroccan-talent/blt0f52393edaf44578",
-   "time": "2026-12-24T17:54:11.613Z"
-  },
-  {
-   "id": "goal-xa0bri",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Watched by a Spanish giant, Yasser Zabiri closes in on a major step up. Moroccan striker Yasser Zabiri has emerged as one of the leading options for Atletico Madrid as they look to fix their serious goalscoring problem, having caught the eye of Argentine coach Diego Simeone this season.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087328394/crop/MM5DIMRVGY5DEMZZGQ5G433XMU5DCNR2GA======/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Pressinphoto",
-   "url": "https://www.goal.com/en/news/watched-by-a-spanish-giant-yasser-zabiri-closes-in-on-a-major-step-up/bltc3f14666cbcf0189",
-   "time": "2026-12-24T17:47:24.336Z"
-  },
-  {
-   "id": "goal-kykf8b",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Bonucci offered Lecce job. Lecce have identified Italy assistant coach Leonardo Bonucci as the primary candidate to lead the club following the departure of Eusebio Di Francesco. The former legendary centre-back is weighing up the opportunity to step into his first senior management role during a difficult period for the…",
-   "image": "https://assets.goal.com/images/v3/getty-2291590705/crop/MM5DGMRQGA5DCOBQGA5G433XMU5DGOJWHI4DI===/GettyImages-2291590705.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/leonardo-bonucci-lecce-head-coach-job/blt114ce44f311a57ef",
-   "time": "2026-12-24T17:43:49.018Z"
   },
   {
    "id": "fourfourtwo-1378730",
@@ -289,16 +299,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo",
    "time": "2026-12-24T12:01:03.000Z"
-  },
-  {
-   "id": "bbc-1kwc0z9",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Norwich appoint Tomasson head coach in Clement's absence. Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2844/live/9df73ed0-ff7c-11f1-8061-f1fe7bbd3e63.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do",
-   "time": "2026-12-24T12:00:35.000Z"
   },
   {
    "id": "skysports-17j25vr",

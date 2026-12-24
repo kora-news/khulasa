@@ -76,6 +76,83 @@ function imgFrom(block) {
     if (/type="image|medium="image/i.test(m[0]) || /\.(jpe?g|png|webp)(\?|$)/i.test(m[1])) cands.push(m[1]);
   }
   for (const m of block.matchAll(/<enclosure[^>]*url="([^"]+)"[^>]*>/gi)) {
+/* خُلاصة — builder الفيد
+   بيجيب أحدث بوستات/أخبار المصادر، بينضّفها، ويكتب feed.json بنفس شكل التطبيق:
+   { updated_at, demo, pages:[...], posts:[{id,page_id,page_name,text,image,credit,url,time}] }
+   من غير أي مكتبات خارجية — Node 20+ (fetch مدمج).
+*/
+
+const HOUR = 3600 * 1000;
+const MAX_POSTS = 40;
+const MAX_PER_SOURCE = 9;
+const MAX_AGE_H = 96;
+const TEXT_MAX = 330;
+
+const SOURCES = [
+  {
+    id: 'goal', name: 'GOAL', label: 'GOAL', color: '#1D4ED8',
+    url: 'https://www.goal.com/en/news', kind: 'goal'
+  },
+  {
+    id: 'fabrizioromano', name: 'Fabrizio Romano', label: 'FR', color: '#1E40AF',
+    url: 'https://thedailybriefing.io/', kind: 'rss',
+    feed: 'https://thedailybriefing.io/feed'
+  },
+  {
+    id: 'skysports', name: 'Sky Sports Football', label: 'SKY', color: '#B91C1C',
+    url: 'https://www.skysports.com/football', kind: 'rss',
+    feed: 'https://www.skysports.com/rss/11095'
+  },
+  {
+    id: 'bbc', name: 'BBC Sport Football', label: 'BBC', color: '#B45309',
+    url: 'https://www.bbc.com/sport/football', kind: 'rss',
+    feed: 'https://feeds.bbci.co.uk/sport/football/rss.xml'
+  },
+  {
+    id: 'espn', name: 'ESPN FC', label: 'ESPN', color: '#0E7490',
+    url: 'https://www.espn.com/soccer/', kind: 'rss',
+    feed: 'https://www.espn.com/espn/rss/soccer/news'
+  }
+];
+
+const UA = 'Mozilla/5.0 (compatible; KhulasaFeed/1.0; +https://kora-news.github.io/khulasa/)';
+
+/* ---------- helpers ---------- */
+const ents = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
+function decode(s) {
+  return String(s || '')
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(parseInt(d, 10)))
+    .replace(/&([a-z]+);/gi, (m, n) => (ents[n.toLowerCase()] ?? m));
+}
+function stripHtml(s) {
+  return decode(String(s || '')
+    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<[^>]+>/g, ' '))
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+function clip(s, max = TEXT_MAX) {
+  s = String(s || '').trim();
+  if (s.length <= max) return s;
+  const cut = s.slice(0, max);
+  const sp = cut.lastIndexOf(' ');
+  return (sp > max * 0.6 ? cut.slice(0, sp) : cut).replace(/[,;:\-\s]+$/, '') + '…';
+}
+function tag(block, name) {
+  const re = new RegExp('<' + name + '(?:\\s[^>]*)?>([\\s\\S]*?)</' + name + '>', 'i');
+  const m = block.match(re);
+  if (!m) return '';
+  return decode(m[1].replace(/^<!\[CDATA\[/, '').replace(/\]\]>$/, '')).trim();
+}
+function imgFrom(block) {
+  const cands = [];
+  for (const m of block.matchAll(/<media:thumbnail[^>]*url="([^"]+)"/gi)) cands.push(m[1]);
+  for (const m of block.matchAll(/<media:content[^>]*url="([^"]+)"[^>]*>/gi)) {
+    if (/type="image|medium="image/i.test(m[0]) || /\.(jpe?g|png|webp)(\?|$)/i.test(m[1])) cands.push(m[1]);
+  }
+  for (const m of block.matchAll(/<enclosure[^>]*url="([^"]+)"[^>]*>/gi)) {
     if (/type="image/i.test(m[0]) || /\.(jpe?g|png|webp)(\?|$)/i.test(m[1])) cands.push(m[1]);
   }
   const desc = tag(block, 'description') || tag(block, 'content:encoded');
@@ -225,7 +302,19 @@ async function main() {
   };
 
   const out = process.argv[2] || 'feed.json';
-  const { writeFileSync } = await import('node:fs');
+  const { writeFileSync, readFileSync, existsSync } = await import('node:fs');
+  let prev = null;
+  if (existsSync(out)) {
+    try { prev = JSON.parse(readFileSync(out, 'utf8')); } catch { prev = null; }
+  }
+  const same = prev
+    && JSON.stringify(prev.posts) === JSON.stringify(finalPosts)
+    && JSON.stringify(prev.pages) === JSON.stringify(pages);
+  if (same) {
+    console.log(report.join(' | '));
+    console.log('unchanged: no new posts, feed.json left as is');
+    return;
+  }
   writeFileSync(out, JSON.stringify(feed, null, 1) + '\n', 'utf8');
   console.log(report.join(' | '));
   console.log('posts:', finalPosts.length, '->', out);

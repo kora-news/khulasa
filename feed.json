@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-24T13:43:10.150Z",
+ "updated_at": "2026-12-24T14:23:15.640Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,106 @@
  ],
  "posts": [
   {
+   "id": "goal-1d9xpyv",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "From Mourinho's executioner to his pupil: inconsistent Vinicius ends a year full of drama. Brazilian forward Vinicius Junior went through a year of ups and downs in 2026, leaving his future at Real Madrid in doubt in the second half of the current season.",
+   "image": "https://assets.goal.com/images/v3/blt16218458ea10366f/crop/MM5DCMZTG45DONJSHJXG653FHIZDAORQ/mourinho_vinicius_new_kit.png",
+   "credit": "الصورة: AI - Claude",
+   "url": "https://www.goal.com/en/news/from-mourinho-s-executioner-to-his-pupil-inconsistent-vinicius-ends-a-year-full-of-drama/blta818ff2b350a5ca0",
+   "time": "2026-12-24T14:21:04.223Z"
+  },
+  {
+   "id": "goal-1575lct",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Al-Nassr president drops surprise on Joao Felix and ignites Barcelona battle!. Portuguese star Joao Felix's future at Al-Nassr is no longer just a file left on hold behind the scenes at the club. Al-Nassr president Ahmed Al-Sultan has made comments that clearly hint at an imminent announcement of important developments over…",
+   "image": "https://assets.goal.com/images/v3/getty-2310607947/crop/MM5DIMRVHE5DEMZZGY5G433XMU5DAORSGIZA====/GettyImages-2310607947.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/al-nassr-president-drops-surprise-on-joao-felix-and-ignites-barcelona-battle/bltb6a3766a1fd3fc91",
+   "time": "2026-12-24T14:19:52.288Z"
+  },
+  {
+   "id": "goal-dlmpf7",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "The opportunity is there: Germany star now available to Arsenal. Arsenal have received a boost in their pursuit of a Premier League forward, who has been linked with a move to the London club in recent weeks.",
+   "image": "https://assets.goal.com/images/v3/getty-2310915241/crop/MM5DIMBWGI5DEMRYGU5G433XMU5DAORUGI======/GettyImages-2310915241.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/the-opportunity-is-there-germany-star-now-available-to-arsenal/bltfac71297c342fb97",
+   "time": "2026-12-24T14:10:33.649Z"
+  },
+  {
+   "id": "goal-1qm2usg",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Video: Flick ends his year with a moving message to Barcelona fans, in Catalan and with his grandson. Barcelona head coach Hansi Flick has sent a moving festive message to the club's supporters.",
+   "image": "https://assets.goal.com/images/v3/getty-2308440066/crop/MM5DEMZSGA5DCMZQGU5G433XMU5DKNRTHI4TC===/GettyImages-2308440066.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/video-flick-ends-his-year-with-a-moving-message-to-barcelona-fans-in-catalan-and-with-his-grandson/blt810af37e5bf7dab7",
+   "time": "2026-12-24T14:08:26.887Z"
+  },
+  {
+   "id": "goal-k0xni8",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Liverpool drop five places: what would the Premier League table look like without VAR errors?. A hypothetical version of the 2026-27 Premier League table, with the impact of VAR-related refereeing errors removed, shows notable changes in the positions of several clubs. Liverpool head the list, as they would have dropped five…",
+   "image": "https://assets.goal.com/images/v3/getty-2310834930/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2310834930.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/liverpool-drop-five-places-what-would-the-premier-league-table-look-like-without-var-errors/bltd2e34f63659e1642",
+   "time": "2026-12-24T14:00:14.657Z"
+  },
+  {
+   "id": "goal-1jlsiym",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Can anyone stop Messi winning MLS MVP awards? GOAT still ‘elite’. Lionel Messi has enhanced his legacy in MLS by winning a third successive MVP award, having already become the first man to go back-to-back on that front, with the obvious question now being: Will the Inter Miami superstar capture that prize on an annual basis…",
+   "image": "https://assets.goal.com/images/v3/blt62e621b1bce563b1/GOAL%20-%20Blank%20WEB%20-%20Facebook%20-%202026-12-21T132013.691.png",
+   "credit": "الصورة: Getty",
+   "url": "https://www.goal.com/en/news/anyone-stop-lionel-messi-winning-mvp-awards-mls-jermain-defoe-inter-miami-goat-elite/blt6326cdd34ce1d5df",
+   "time": "2026-12-24T14:00:01.375Z"
+  },
+  {
+   "id": "bbc-a9xiii",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Sutton's predictions v Everything Everything drummer Michael Spearman. BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3a63/live/d7dc3750-fd5f-11f1-b462-6bbda1ac84cb.png",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo",
+   "time": "2026-12-24T13:56:24.000Z"
+  },
+  {
+   "id": "goal-cfh9ob",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Premier League 2026: Arsenal reclaim the English throne as a historic era ends. The curtain has come down on the 2025-26 Premier League season, which delivered one of the most thrilling and unpredictable finishes in memory. English football saw a major shift in the balance of power, from Arsenal's return to the top after a…",
+   "image": "https://assets.goal.com/images/v3/blt978dfe806c2ff69e/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2278040872%20(1).jpg",
+   "credit": "الصورة: (C)Getty Images",
+   "url": "https://www.goal.com/en/news/premier-league-2026-arsenal-reclaim-the-english-throne-as-a-historic-era-ends/blt3efb9d77558832e8",
+   "time": "2026-12-24T13:55:59.324Z"
+  },
+  {
+   "id": "bbc-1dyfyap",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Southampton have done enough talking - Scienza. Leo Scienza believes that Southampton have \"done enough talking\" and must knuckle down if they are to turn around their poor away form.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b3b0/live/b80abf60-ff98-11f1-9dfe-497ae87e6995.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqx228j43021o",
+   "time": "2026-12-24T13:49:45.000Z"
+  },
+  {
+   "id": "goal-16m19m7",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "'This is the only way!' - Maresca sends blunt Arsenal warning to City stars. Enzo Maresca has issued a clear warning to his Manchester City squad, insisting that only a prolonged winning streak will keep their Premier League title hopes alive. As the Etihad giants prepare for a high-stakes Boxing Day trip to Newcastle, the…",
+   "image": "https://assets.goal.com/images/v3/getty-2308019114/crop/MM5DENBYGA5DCMZZGU5G433XMU5DENJWHIZTQ===/GettyImages-2308019114.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/enzo-maresca-arsenal-manchester-city-premier-league-newcastle/bltbbd98545b70da5b7",
+   "time": "2026-12-24T13:49:42.313Z"
+  },
+  {
    "id": "goal-1rng1ay",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -81,16 +181,6 @@
    "time": "2026-12-24T13:30:00.000Z"
   },
   {
-   "id": "goal-18wonhn",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Guard of honour sparks debate before Al-Nassr derby: will Al-Hilal honour the Super Cup champions?. One of the most exciting fixtures of the Saudi season is fast approaching, but the eagerly awaited meeting between Al-Hilal and Al-Nassr could feature an exceptional scene before kick-off. This time it has nothing to do with the…",
-   "image": "https://assets.goal.com/images/v3/getty-2310618773/crop/MM5DIOJXG45DEOBQGA5G433XMU5DAORSGU4Q====/GettyImages-2310618773.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/guard-of-honour-sparks-debate-before-al-nassr-derby-will-al-hilal-honour-the-super-cup-champions/blt7e755a93c0191dd1",
-   "time": "2026-12-24T13:20:38.104Z"
-  },
-  {
    "id": "bbc-14wuh2g",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -101,24 +191,14 @@
    "time": "2026-12-24T13:10:57.000Z"
   },
   {
-   "id": "goal-13f7o05",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Al Ahly, Wydad and Raja: wave of Arab condolences after death of Morocco's FUS Rabat player. The grief over the death of Moroccan player Hilal El Ferdaoussi has spread beyond Morocco's borders, with Arab clubs and sporting bodies quick to offer their condolences and sympathy to the family of the FUS Rabat player, who died on…",
-   "image": "https://assets.goal.com/images/v3/blt5c94589ae14f854e/crop/MM5DCNZQG45DSNRQHJXG653FHIYTANZ2GA======/5001743987953569272.jpg",
+   "id": "skysports-ywf6ao",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Spurs latest: Richarlison exit makes it four years in a row top scorer leaves.",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557",
    "credit": "",
-   "url": "https://www.goal.com/en/news/al-ahly-wydad-and-raja-wave-of-arab-condolences-after-death-of-morocco-s-fus-rabat-player/blt056548882ed3743a",
-   "time": "2026-12-24T13:01:54.853Z"
-  },
-  {
-   "id": "goal-13xlb13",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Over 50% success: what did Barcelona's loanees deliver in the first half of the season?. 2026 is drawing to a close, and for many players competitive action is over until next year, with the exception of the Premier League and its Boxing Day tradition.",
-   "image": "https://assets.goal.com/images/v3/getty-2310739686/crop/MM5DGNJVGI5DCOJZHA5G433XMU5DAORRHA2Q====/GettyImages-2310739686.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/over-50-success-what-did-barcelona-s-loanees-deliver-in-the-first-half-of-the-season/blt126da66d62fbae33",
-   "time": "2026-12-24T13:01:38.287Z"
+   "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2026-12-24T13:00:00.000Z"
   },
   {
    "id": "fourfourtwo-1i4zt9f",
@@ -139,66 +219,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o",
    "time": "2026-12-24T12:59:24.000Z"
-  },
-  {
-   "id": "goal-7xlviw",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "More mockery for Sane, but could things turn around at Galatasaray?. Leroy Sane has struggled to find his form at Galatasaray this season and was recently mocked online after a wayward shot. But a forthcoming meeting could signal a turnaround.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087455863/crop/MM5DINRQHA5DENJZGI5G433XMU5DAORSGQYA====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Seskim Photo TR",
-   "url": "https://www.goal.com/en/news/turnaround-on-the-cards-reported-meeting-between-galatasaray-chief-and-leroy-sane-revealed/blt31895b14c58b66b3",
-   "time": "2026-12-24T12:54:47.362Z"
-  },
-  {
-   "id": "goal-1dvwun9",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "A ray of light in the darkness: golden duo rescue Al-Nassr from their worst crisis of the season. Al-Nassr's Saudi Super Cup triumph was not just another trophy for the club's cabinet. It carried a different kind of success story, starring two young players who went from enforced options to influential figures in the plans of…",
-   "image": "https://assets.goal.com/images/v3/getty-2310618441/crop/MM5DIOJXG45DEOBQGA5G433XMU5DAORSGU4Q====/GettyImages-2310618441.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/a-ray-of-light-in-the-darkness-golden-duo-rescue-al-nassr-from-their-worst-crisis-of-the-season/blt76a825faca2d9601",
-   "time": "2026-12-24T12:44:48.585Z"
-  },
-  {
-   "id": "skysports-13g36lm",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "EFL latest: Tomasson appointed Norwich City boss until end of season.",
-   "image": "https://e1.365dm.com/22/12/1920x1080/skysports-jon-dahl-tomasson_5988540.jpg?20221206170249",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-   "time": "2026-12-24T12:38:00.000Z"
-  },
-  {
-   "id": "goal-2nslcq",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Official: Trabzonspor reach agreement with Salah-backed target. Turkish club Trabzonspor announced on Thursday that they had reached an agreement with English side Tottenham Hotspur and Brazilian player Richarlison over the striker's move to the club.",
-   "image": "https://assets.goal.com/images/v3/getty-2306481008/crop/MM5DKMBQGA5DEOBRGM5G433XMU5DAORSGYYA====/GettyImages-2306481008.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/official-trabzonspor-reach-agreement-with-salah-backed-target/blt099c4296af8738af",
-   "time": "2026-12-24T12:31:14.748Z"
-  },
-  {
-   "id": "goal-1rf56o7",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Barcelona make official move to beat Al-Nassr to 'the Vampire'. Barcelona have made an official move to win the race for a standout talent from Africa, with several clubs in competition for his signature, most notably Saudi side Al-Nassr and Newcastle.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1081371118/crop/MM5DINRWHA5DENRSGY5G433XMU5DAORYGQ======/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ZUMA Press Wire",
-   "url": "https://www.goal.com/en/news/city-and-newcastle-in-the-picture-barcelona-make-official-move-to-beat-al-nassr-to-the-vampire/blta42e67cc1b9d9de1",
-   "time": "2026-12-24T12:30:48.735Z"
-  },
-  {
-   "id": "goal-1r88gxi",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Spurs forward Richarlison completes €12m transfer to Trabzonspor. Richarlison is officially bringing his turbulent spell at Tottenham Hotspur to an end after a permanent transfer was agreed with Turkish side Trabzonspor. The Brazilian international, who has been frozen out of the first-team picture in north London, will head to…",
-   "image": "https://assets.goal.com/images/v3/getty-2300067425/crop/MM5DIOJWGY5DENZZGM5G433XMU5DAORSGU4A====/GettyImages-2300067425.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/richarlison-tottenham-12m-transfer-trabzonspor/blt818255d5271e1f26",
-   "time": "2026-12-24T12:30:34.997Z"
   },
   {
    "id": "skysports-58tzmx",
@@ -231,16 +251,6 @@
    "time": "2026-12-24T12:00:35.000Z"
   },
   {
-   "id": "skysports-jubfpf",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Who was 2026's biggest sporting superstar?. From Luke Littler to Alexia Putellas, we take a look at the biggest sporting superstars of 2026.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-eoy-2026-eoy-end-of-year_7428548.jpg?20261218175723",
-   "credit": "",
-   "url": "https://www.skysports.com/football/story-telling/11095/13625408/luke-littler-rory-mcilroy-alexia-putellas-harry-kane-the-sporting-superstars-of-2026",
-   "time": "2026-12-24T12:00:00.000Z"
-  },
-  {
    "id": "skysports-17j25vr",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -248,6 +258,16 @@
    "image": "https://e1.365dm.com/26/08/1920x1080/skysports-richarlison-spurs_7311774.jpg?20260801123906",
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "time": "2026-12-24T12:00:00.000Z"
+  },
+  {
+   "id": "skysports-jubfpf",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Who was 2026's biggest sporting superstar?. From Luke Littler to Alexia Putellas, we take a look at the biggest sporting superstars of 2026.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-eoy-2026-eoy-end-of-year_7428548.jpg?20261218175723",
+   "credit": "",
+   "url": "https://www.skysports.com/football/story-telling/11095/13625408/luke-littler-rory-mcilroy-alexia-putellas-harry-kane-the-sporting-superstars-of-2026",
    "time": "2026-12-24T12:00:00.000Z"
   },
   {
@@ -311,13 +331,13 @@
    "time": "2026-12-24T09:31:00.000Z"
   },
   {
-   "id": "skysports-1abz3jk",
+   "id": "skysports-1y846sm",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Is it time for Donnarumma to be replaced as Man City No 1?. Gianluigi Donnarumma is under pressure as Manchester City's goalkeeper. The mistakes just keep on coming.",
-   "image": "https://e0.365dm.com/26/09/1920x1080/skysports-gianluigi-donnarumma_7351973.jpg?20260915093227",
+   "text": "Do Arsenal have a midfield dilemma?. Arsenal are back to winning ways but a dilemma still remains. Who is the best player to sit next to Declan Rice and Martin Odegaard in midfield?",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-arsenal-midifeld_7440449.jpg?20261223105217",
    "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes",
+   "url": "https://www.skysports.com/football/news/11095/13627017/arsenal-have-a-midfield-dilemma-so-who-should-play-alongside-declan-rice-and-martin-odegaard-in-the-middle",
    "time": "2026-12-24T09:00:00.000Z"
   },
   {
@@ -339,26 +359,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/ckr55m4r3rd4o",
    "time": "2026-12-24T08:57:43.000Z"
-  },
-  {
-   "id": "bbc-j75dmd",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "EFL preview: Boro going up? McClaren going down?. BBC Sport picks five key talking points from the EFL for Boxing Day.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d341/live/1813cff0-feea-11f1-857b-116d6e26972c.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o",
-   "time": "2026-12-24T08:26:09.000Z"
-  },
-  {
-   "id": "bbc-1lnx7le",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Podcast: Previewing the festive fixtures. Can Rangers stay top? Plus Celtic's midfield dilemma and Edinburgh derby pressure.",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvv4bw.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sounds/play/p0pvv45v",
-   "time": "2026-12-24T08:00:00.000Z"
   },
   {
    "id": "fabrizioromano-7bc4ew",

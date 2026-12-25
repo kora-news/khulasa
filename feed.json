@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-25T20:15:50.330Z",
+ "updated_at": "2026-12-25T21:17:07.881Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,14 +61,84 @@
  ],
  "posts": [
   {
-   "id": "goal-1qx1jh7",
+   "id": "goal-kgovmu",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Postecoglou gets his way: Al Nassr move to tie down three stars. The Al Nassr board have made contract extensions for three players a top priority for the coming period, after the trio's impressive performances for the first team turned them into important options in the plans of Australian coach Ange Postecoglou.",
+   "text": "Evra jokingly asks Riquelme for six-month deal at Boca Juniors. Patrice Evra has jokingly asked Boca Juniors president Juan Roman Riquelme to sign him for six months, promising to give up fernet and cumbia if he gets the call. The former Manchester United defender posted the tongue-in-cheek message on Instagram from Dubai…",
+   "image": "https://assets.goal.com/images/v3/getty-2308499285/crop/MM5DENRXGI5DCNJQGM5G433XMU5DGNJVHIZTOOI=/GettyImages-2308499285.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/roman-call-me-six-months-former-man-utd-star-patrice-evra-boca-juniors-shirt-playful-pitch-riquelme/bltdafeca078ae29cce",
+   "time": "2026-12-25T21:06:47.235Z"
+  },
+  {
+   "id": "goal-1d8rhnz",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "€100 million fuels battle between Real Madrid and the Premier League for Nico Paz. Como star Nico Paz stands at a decisive crossroads in his career after becoming the most valuable player in Serie A and attracting interest from Real Madrid and Premier League clubs.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087369924/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / AFLOSPORT",
+   "url": "https://www.goal.com/en/news/eur100-million-fuels-battle-between-real-madrid-and-the-premier-league-for-nico-paz/blt0ef888aff00f4925",
+   "time": "2026-12-25T21:03:31.134Z"
+  },
+  {
+   "id": "goal-i8o50y",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Bonucci turns down first coaching test to stay with Italy. Leonardo Bonucci has turned down an offer to take charge of Lecce until the end of the season, choosing instead to continue his work as part of Italy's coaching staff, despite the club's interest in securing his services in a bid to save the side from relegation.",
+   "image": "https://assets.goal.com/images/v3/getty-2291590705/crop/MM5DGMRQGA5DCOBQGA5G433XMU5DGOJWHI4DI===/GettyImages-2291590705.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/bonucci-turns-down-first-coaching-test-to-stay-with-italy/blt4a9cd3458b754810",
+   "time": "2026-12-25T20:46:09.019Z"
+  },
+  {
+   "id": "goal-14w1knn",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Debate settled: did João Félix wear a referee's shirt after Super Cup triumph?. The past few hours have seen widespread debate after Al-Nassr were crowned Saudi Super Cup champions at the expense of their traditional rivals Al-Ahli, all because of their Portuguese star João Félix.",
+   "image": "https://assets.goal.com/images/v3/getty-2310207404/crop/MM5DINBVGI5DENJQGQ5G433XMU5DAORSGMZA====/GettyImages-2310207404.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/debate-settled-did-joao-felix-wear-a-referee-s-shirt-after-super-cup-triumph/blt01c02449a270a69e",
+   "time": "2026-12-25T20:44:12.586Z"
+  },
+  {
+   "id": "goal-c3ap7b",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Haaland shows off GTA VI-style Christmas portrait from girlfriend Isabel. Erling Haaland has shown off an unusual Christmas present from his girlfriend, Isabel Haugseng Johansen: a portrait of the couple drawn in the style of the blockbuster video game GTA VI. The Manchester City striker shared the picture on social media on…",
+   "image": "https://assets.goal.com/images/v3/getty-2310985486/crop/MM5DENZTGU5DCNJTHA5G433XMU5DAORSHA======/GettyImages-2310985486.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/erling-haaland-vice-city-man-city-star-gta-vi-christmas-portrait-girlfriend-isabel/blt8fb0d960d320690f",
+   "time": "2026-12-25T20:32:25.367Z"
+  },
+  {
+   "id": "goal-trvjjr",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Vinicius makes his stance on Brazilian clubs clear. Real Madrid star Vinicius Junior has reaffirmed his strong bond with Flamengo, insisting he has no intention of playing for any other club in Brazil given his special relationship with the side where his professional career began.",
+   "image": "https://assets.goal.com/images/v3/getty-2310990360/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DCNZUHIZTGOI=/GettyImages-2310990360.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/vinicius-makes-his-stance-on-brazilian-clubs-clear/blt7260d1578a2361a1",
+   "time": "2026-12-25T20:19:06.807Z"
+  },
+  {
+   "id": "goal-smlyc7",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Postecoglou makes his voice heard: Al-Nassr move to tie down three stars. Al-Nassr's management have put contract extensions for three players at the top of their priorities for the coming period, after the trio's impressive performances for the first team turned them into important options in the plans of Australian coach Ange…",
    "image": "https://assets.goal.com/images/v3/getty-2300657271/crop/MM5DINBWGQ5DENJRGE5G433XMU5DAORUGY2A====/GettyImages-2300657271.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/postecoglou-gets-his-way-al-nassr-move-to-tie-down-three-stars/bltc05968e19b271db4",
-   "time": "2026-12-25T20:04:39.498Z"
+   "url": "https://www.goal.com/en/news/postecoglou-makes-his-voice-heard-al-nassr-move-to-tie-down-three-stars/bltc05968e19b271db4",
+   "time": "2026-12-25T20:15:16.330Z"
+  },
+  {
+   "id": "goal-105sivg",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Kenneth Taylor reveals bizarre massage-table incident with Gennaro Gattuso.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087496583/crop/MM5DKMBQGA5DEOBRGM5G433XMU5DAORSGYYA====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Action Plus",
+   "url": "https://www.goal.com/en/news/kenneth-taylor-reveals-bizarre-massage-table-incident-with-gennaro-gattuso/blt498069103aee3449",
+   "time": "2026-12-25T20:07:39.219Z"
   },
   {
    "id": "goal-1r19o12",
@@ -79,76 +149,6 @@
    "credit": "الصورة: Getty Images Sport",
    "url": "https://www.goal.com/en/news/ex-juventus-defender-merih-demiral-explains-fenerbahce-loan-upset-al-ahli-fans/bltf879059f35bd61ad",
    "time": "2026-12-25T20:03:36.836Z"
-  },
-  {
-   "id": "goal-5joqok",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Won't retire: Saudi journalist drops bombshell over Ronaldo's Al-Nassr future. A Saudi journalist has dropped a bombshell about the future of Al-Nassr captain Cristiano Ronaldo at the club after the end of the current season.",
-   "image": "https://assets.goal.com/images/v3/getty-2310613546/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2310613546.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/won-t-retire-saudi-journalist-drops-bombshell-over-ronaldo-s-al-nassr-future/blt23ebf9f7808e0696",
-   "time": "2026-12-25T20:01:31.364Z"
-  },
-  {
-   "id": "goal-18qfgab",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Christmas statistics spell danger for Manchester United: can they escape relegation?. Manchester United are enduring a disastrous season, having dropped to the bottom of the Premier League table after 16 rounds. United's situation looks even bleaker in light of the historical record: 22 of the 30 teams who occupied one of the…",
-   "image": "https://assets.goal.com/images/v3/getty-2310885120/crop/MM5DGNRQGA5DEMBSGU5G433XMU5DGNJWHI3TCOI=/GettyImages-2310885120.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/christmas-statistics-spell-danger-for-manchester-united-can-they-escape-relegation/blt3d708e86eb1e86ba",
-   "time": "2026-12-25T19:44:37.733Z"
-  },
-  {
-   "id": "goal-19omcvc",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Ferran Torres shuts down the rumours: 'I have no regrets about leaving Barcelona'. Contrary to reports circulating in the Spanish press recently, Ferran Torres insists he is happy and fully settled at Paris Saint-Germain, denying claims that he is disappointed or has underperformed since joining the Parisian club this summer.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087329676/crop/MM5DINBTGI5DENBZGM5G433XMU5DGORYGU======/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / IPA Sport",
-   "url": "https://www.goal.com/en/news/ferran-torres-shuts-down-the-rumours-i-have-no-regrets-about-leaving-barcelona/blt5ac452a00b892960",
-   "time": "2026-12-25T19:42:29.596Z"
-  },
-  {
-   "id": "goal-1cnbp46",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Video: Former player says Al-Nassr are the most popular club in Kuwait, Al-Hilal backed by \"a small group\". Former Kuwait international Faraj Lahib has insisted that Al-Nassr have the biggest fanbase in Kuwait, compared with their neighbours and traditional rivals Al-Hilal, whose support he described as \"a small group\".",
-   "image": "https://assets.goal.com/images/v3/getty-2310602490/crop/MM5DIMZVGI5DENBUHA5G433XMU5DAORSGI3Q====/GettyImages-2310602490.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/video-former-player-says-al-nassr-are-the-most-popular-club-in-kuwait-al-hilal-backed-by-a-small-group/blt09210aa57d54a0b3",
-   "time": "2026-12-25T19:35:00.879Z"
-  },
-  {
-   "id": "goal-kb1b4",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Bonucci rejects Lecce job to stay as Mancini's Italy assistant. Leonardo Bonucci has reportedly turned down the chance to become head coach of Serie A strugglers Lecce, choosing instead to stay on as Roberto Mancini's assistant with the Italy national team. The former Juventus defender was offered the role until the end of the…",
-   "image": "https://assets.goal.com/images/v3/getty-2303876662/crop/MM5DKMBQGY5DEOBRGY5G433XMU5DAORQ/GettyImages-2303876662.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/former-juventus-star-leonardo-bonucci-reportedly-turns-down-lecce-head-coach-job-stay-roberto-mancini-italy-assistant/blta95530cc71313437",
-   "time": "2026-12-25T19:25:05.649Z"
-  },
-  {
-   "id": "goal-1d643kl",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Salah turns fitness coach at Trabzonspor: who is the victim?. \"Do you even know where the gym is? Turn left and you'll find it there.\" With that light-hearted line, Egyptian star Mohamed Salah cornered his Nigerian team-mate Chibuike Nwaiwu in a clip posted by Turkish club Trabzonspor on YouTube, which drew a wide reaction from…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087452108/crop/MM5DIOBWGQ5DENZTGY5G433XMU5DEORSGY3Q====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Anadolu Agency",
-   "url": "https://www.goal.com/en/news/salah-turns-fitness-coach-at-trabzonspor-who-is-the-victim/blt9073578eae60035d",
-   "time": "2026-12-25T19:05:02.479Z"
-  },
-  {
-   "id": "goal-1gcaqgs",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Ballon d'Or 2027: the top 10 contenders at the halfway point.",
-   "image": "https://assets.goal.com/images/v3/blt8ed74a6412fa17d3/Ballon-d-Or-kanshebbers-1920x1080.jpg",
-   "credit": "",
-   "url": "https://www.goal.com/en/news/ballon-d-or-2027-the-top-10-contenders-at-the-halfway-point/blt8259467ff653395f",
-   "time": "2026-12-25T19:01:14.363Z"
   },
   {
    "id": "fourfourtwo-1hxg9kr",

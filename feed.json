@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-25T10:03:17.487Z",
+ "updated_at": "2026-12-25T11:04:33.704Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,116 @@
  ],
  "posts": [
   {
+   "id": "fourfourtwo-23x3bs",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "\"Templates are not necessarily a bad thing for the football kit industry\" The story behind Christiania Home 2016 and the Hummel template – The Shirt's A Bit Special #7.",
+   "image": "https://cdn.mos.cms.futurecdn.net/christiania-home-2016-17-p35cpFfWq76bQBEDUtYVaN-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/products-kit/templates-are-not-necessarily-a-bad-thing-for-the-football-kit-industry-christiania-home-shirt-2016-the-shirts-a-bit-special-1",
+   "time": "2026-12-25T11:00:00.000Z"
+  },
+  {
+   "id": "goal-1qr7dfi",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Pochettino demands immediate impact at United. Mauricio Pochettino has ruled out slow-burn signings as Manchester United battle near the bottom of the Premier League. Speaking to Sky Sports, the head coach blamed early setbacks for leaving zero margin for long-term experiments.",
+   "image": "https://assets.goal.com/images/v3/getty-1955854496/crop/MM5DEMBQGA5DCMJSGU5G433XMU5DAORZHA======/GettyImages-1955854496.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/mauricio-pochettino-manchester-united-immediate-contributors/bltbe7866a5d6fee74e",
+   "time": "2026-12-25T10:57:40.684Z"
+  },
+  {
+   "id": "goal-f9h1o2",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Arteta issues brutal reality check to Lewis-Skelly & Mosquera over Arsenal roles. Mikel Arteta has delivered a blunt assessment of the competition for places at Arsenal, insisting that the exclusion of highly-rated youngsters is simply a \"reality of the job\" at a top club. The Gunners boss shows no signs of softening his…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1080908949/crop/MM5DGNBYHA5DCOJWGI5G433XMU5DIORWGI======/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Mark Pain",
+   "url": "https://www.goal.com/en/news/mikel-arteta-myles-lewis-skelly-cristhian-mosquera-arsenal/blt2b7eb6d8c1294d4d",
+   "time": "2026-12-25T10:48:57.272Z"
+  },
+  {
+   "id": "goal-kqpfjc",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Real Madrid open door to sensational January move for Vinícius Júnior.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087425095/crop/MM5DIMRSGY5DEMZXG45G433XMU5DAORSGIYA====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ZUMA Press Wire",
+   "url": "https://www.goal.com/en/news/real-madrid-open-door-to-sensational-january-move-for-vinicius-junior/bltbaee3196b9bc6b3b",
+   "time": "2026-12-25T10:26:34.456Z"
+  },
+  {
+   "id": "goal-1n4pz0t",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Bayern CEO Dreesen dreams of 100,000-seat Allianz Arena expansion. Bayern Munich CEO Jan-Christian Dreesen has revealed his dream of expanding the Allianz Arena to a 100,000-seat venue, though he concedes the project \"doesn't make sense\" financially. Speaking about the club's iconic home, the chief executive outlined the severe…",
+   "image": "https://assets.goal.com/images/v3/getty-2308446483/crop/MM5DIOJXGY5DENZZHE5G433XMU5DEORRHAYQ====/GettyImages-2308446483.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/bayern-munich-ceo-jan-christian-dreesen-allianz-arena-expansion/blt9479fd39a72cd62a",
+   "time": "2026-12-25T10:25:08.115Z"
+  },
+  {
+   "id": "goal-7iv979",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Arteta on Saka's DNA and dressing-room edge. Even on Christmas Day, Mikel Arteta framed Arsenal's identity around loyalty, standards and edge. Unpacking a Bukayo Saka keyring and a legends calendar on Sky Sports, he underlined what keeps the squad grounded.",
+   "image": "https://assets.goal.com/images/v3/getty-2278005607/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2278005607.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/mikel-arteta-bukayo-saka-dna-arsenal-legends/blt5b59255c60c7a347",
+   "time": "2026-12-25T10:23:55.375Z"
+  },
+  {
+   "id": "goal-1rz8jnr",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Barcelona await financial boost from Yamal's former team-mate. Barcelona are monitoring possible moves during the winter transfer window, not only because of the chance to strengthen their squad, but also for the exceptional revenue that some deals involving their former youth-team players could generate.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1050843996/crop/MM5DGMRQGA5DCOBQGA5G433XMU5DONZRHI4TK===/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Photo Players Images",
+   "url": "https://www.goal.com/en/news/barcelona-await-financial-boost-from-yamal-s-former-team-mate/blta73bb1ae1aac26b4",
+   "time": "2026-12-25T10:22:21.039Z"
+  },
+  {
+   "id": "goal-1mewklo",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Firas Al-Buraikan the uncrowned champion, Salem Al-Dawsari \"a man who lost his shadow\" in 2026. 2026 was not the same year for every star of Saudi football. Firas Al-Buraikan enjoyed one of the most dazzling spells of his career, collecting trophies and leaving his mark on the big occasions. Salem Al-Dawsari, by contrast, faced…",
+   "image": "https://assets.goal.com/images/v3/getty-1244984459/crop/MM5DCNRQGA5DSMBQHJXG653FHI3DQNR2GEYDK===/GettyImages-1244984459.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/firas-al-buraikan-the-uncrowned-champion-salem-al-dawsari-a-man-who-lost-his-shadow-in-2026/blt1bfb40f44d02bbe7",
+   "time": "2026-12-25T10:10:14.001Z"
+  },
+  {
+   "id": "goal-1jk3m1j",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Endrick refuses to back down! Real starlet still pushing for January exit. Brazilian sensation Endrick is reportedly refusing to give up on a January departure from Real Madrid, despite facing significant hurdles in orchestrating a mid-season move. The young forward is eager for more regular playing time after finding himself…",
+   "image": "https://assets.goal.com/images/v3/getty-2306369089/crop/MM5DINJUGQ5DENJVGY5G433XMU5DEMRXHIZQ====/GettyImages-2306369089.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/endrick-real-madrid-january-exit-ac-milan-80m/blta12069b9c7644024",
+   "time": "2026-12-25T10:07:28.502Z"
+  },
+  {
+   "id": "skysports-1m3oypn",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Aston Villa latest: Buendia pens new Villa deal.",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2026-12-25T10:03:00.000Z"
+  },
+  {
+   "id": "goal-1liilg1",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Ngumoha hails Trey Nyoni's Liverpool breakthrough. Liverpool winger Rio Ngumoha has spoken warmly about his close bond with fellow teenager Trey Nyoni as both push for senior minutes at Anfield. Speaking on Pro:Direct Soccer's Pavement to Pitch, Ngumoha highlighted their shared path through the club's ranks and Nyoni's growing…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1069759760/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORU/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Propaganda Photo",
+   "url": "https://www.goal.com/en/news/rio-ngumoha-trey-nyoni-liverpool-breakthrough/blt71a781cf92ad965e",
+   "time": "2026-12-25T10:02:11.308Z"
+  },
+  {
    "id": "fourfourtwo-1h27v6w",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -69,16 +179,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/those-three-or-four-seconds-were-the-best-feeling-edwin-van-der-sar-on-his-decisive-2008-champions-league-final-save",
    "time": "2026-12-25T10:00:00.000Z"
-  },
-  {
-   "id": "goal-xr87n",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Ngumoha backs himself for future Ballon d'Or. Liverpool teenager Rio Ngumoha is refusing to dial down his ambitions after a whirlwind rise for club and country. Speaking on Pro:Direct Soccer's Pavement to Pitch, the winger laid out his case for future silverware and individual glory.",
-   "image": "https://assets.goal.com/images/v3/getty-2308369733/crop/MM5DIOJYGM5DEOBQGM5G433XMU5DAORSGYYA====/GettyImages-2308369733.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/rio-ngumoha-ballon-dor-liverpool-ambition/blt1be4c257a96cce1a",
-   "time": "2026-12-25T09:46:40.607Z"
   },
   {
    "id": "skysports-gi68gu",
@@ -91,26 +191,6 @@
    "time": "2026-12-25T09:45:00.000Z"
   },
   {
-   "id": "goal-1e0cujj",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Premier League destruction: English warning over Haaland's potential Barcelona move. The future of Norwegian striker Erling Haaland has become the subject of widespread debate as Manchester City appeal against the charges they face over alleged breaches of financial rules.",
-   "image": "https://assets.goal.com/images/v3/getty-2310985487/crop/MM5DEOBQGA5DCNJXGU5G433XMU5DCMZUGY5DINY=/GettyImages-2310985487.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/premier-league-destruction-english-warning-over-haaland-s-potential-barcelona-move/blt30834b31c5445e56",
-   "time": "2026-12-25T09:43:16.447Z"
-  },
-  {
-   "id": "goal-l7j9um",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Timber twins trade banter before Palace vs Arsenal. Jurrien and Quinten Timber have turned up the volume ahead of Crystal Palace's clash with Arsenal, even with injuries keeping both off the pitch. Speaking to Sky Sports, the Dutch twins mixed family warmth with sharp Premier League bragging rights.",
-   "image": "https://assets.goal.com/images/v3/getty-2304235599/crop/MM5DGMBYHA5DCNZTG45G433XMU5DQMRXHIYTGOJZ/GettyImages-2304235599.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/jurrien-quinten-timber-crystal-palace-arsenal-banter/blt9522a59f6aff47e7",
-   "time": "2026-12-25T09:41:15.165Z"
-  },
-  {
    "id": "fabrizioromano-182m9kf",
    "page_id": "fabrizioromano",
    "page_name": "Fabrizio Romano",
@@ -119,76 +199,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/arsenal-eye-la-liga-defender-manchester",
    "time": "2026-12-25T09:40:46.000Z"
-  },
-  {
-   "id": "goal-1nrhcz7",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Eric Garcia: I fulfilled my childhood dream in 2026, and the captaincy is a gift from my team-mates. Eric Garcia brought 2026 to a close with unforgettable achievements, having become indispensable to Hansi Flick and one of Barcelona's captains. He also won La Liga and the Spanish Super Cup with the Catalan club, and the World…",
-   "image": "https://assets.goal.com/images/v3/getty-2300143686/crop/MM5DIOJYGQ5DEOBQGQ5G433XMU5DAORSG4ZQ====/GettyImages-2300143686.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/eric-garcia-i-fulfilled-my-childhood-dream-in-2026-and-the-captaincy-is-a-gift-from-my-team-mates/blt70f861d66a78f1ed",
-   "time": "2026-12-25T09:38:37.566Z"
-  },
-  {
-   "id": "goal-t47r0i",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Good news for Al-Nassr fans: Postecoglou closes in on his January transfer window dream. Just days after celebrating their Saudi Super Cup triumph, Al-Nassr fans have received positive news that could pave the way for a new chapter at the club. The board are close to overcoming one of the biggest obstacles that hampered their…",
-   "image": "https://assets.goal.com/images/v3/getty-2307601002/crop/MM5DKMBQGM5DEOBRGQ5G433XMU5DAORSGYYQ====/GettyImages-2307601002.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/good-news-for-al-nassr-fans-postecoglou-closes-in-on-his-january-transfer-window-dream/bltdf151334d0369d91",
-   "time": "2026-12-25T09:37:33.566Z"
-  },
-  {
-   "id": "skysports-1jbgqjw",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Sunderland latest: Le Bris talks up Hume's influence.",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-sunderland-club-blog_7326707.jpg?20260820165538",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2026-12-25T09:28:00.000Z"
-  },
-  {
-   "id": "goal-6o59uy",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Raphinha reveals the Barca teammate who surprised him most. Barcelona captain Raphinha has opened up on the internal dynamics of Hansi Flick’s squad, identifying one particular midfielder as the player who has caught him off guard during their stellar campaign. While the Catalan giants have been defined by their youth-led…",
-   "image": "https://assets.goal.com/images/v3/getty-2303377131/crop/MM5DIOJYHA5DEOBQGY5G433XMU5DAORSGA2Q====/GettyImages-2303377131.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/raphinha-barcelona-blaugrana-hansi-flick-la-masia/bltf2c17bf297b455ab",
-   "time": "2026-12-25T09:27:53.204Z"
-  },
-  {
-   "id": "goal-1wq7v58",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Pochettino puts trust first at United. Before tearing up tactical boards, Mauricio Pochettino is trying to rebuild human foundations at Manchester United. His Sky Sports exchange underlined how emotion, honesty and transparency shape his leadership.",
-   "image": "https://assets.goal.com/images/v3/getty-2308664032/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORQ/GettyImages-2308664032.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/mauricio-pochettino-manchester-united-trust-honesty/bltfee059fc29ad86f6",
-   "time": "2026-12-25T09:07:32.781Z"
-  },
-  {
-   "id": "goal-1ud1sb3",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Arsenal plan January recall for Nwaneri after Dortmund struggles. Arsenal are preparing to cut short Ethan Nwaneri's season-long loan at Borussia Dortmund following a difficult start to life in the Bundesliga for the teenage sensation. The 19-year-old has struggled to establish himself as a regular starter at the…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087093606/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / HMB-Media",
-   "url": "https://www.goal.com/en/news/arsenal-recall-ethan-nwaneri-borussia-dortmund-loan/blt18405d6b62e4dc51",
-   "time": "2026-12-25T09:03:53.905Z"
-  },
-  {
-   "id": "goal-wj5r0g",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Arteta on Arsenal title euphoria and penalty pain. Mikel Arteta has laid bare the emotional extremes of Arsenal's 2026 campaign in a festive chat with Sky Sports. Celebrating a first Premier League crown in 22 years sits right beside the sting of a Champions League shootout defeat.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1078154894/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Nicolo Campo",
-   "url": "https://www.goal.com/en/news/mikel-arteta-arsenal-title-champions-league-penalties/blt6daabfdbfbbf4781",
-   "time": "2026-12-25T09:00:24.346Z"
   },
   {
    "id": "fabrizioromano-nvo2rh",
@@ -449,16 +459,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/player/it-was-plain-to-see-manchester-city-were-going-to-take-over-from-manchester-united-we-gave-them-a-proper-game-in-the-fa-cup-final-tony-pulis-recalls-his-biggest-what-if-moment-in-management",
    "time": "2026-12-23T17:00:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-upg5uy",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "“They said 'If you want to play, we will organise a passport'. I still have a Slovakian one!” Former Chelsea and Manchester United star Nemanja Matic reveals how UEFA stopped him switching countries.",
-   "image": "https://cdn.mos.cms.futurecdn.net/ocvTARX9hzuf4eLFqEUAU9-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/person/player/they-said-if-you-want-to-play-we-will-organise-a-passport-i-still-have-a-slovakian-one-former-chelsea-and-manchester-united-star-nemanja-matic-reveals-how-uefa-stopped-him-switching-countries",
-   "time": "2026-12-23T13:00:00.000Z"
   }
  ]
 }

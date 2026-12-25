@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-25T06:08:52.360Z",
+ "updated_at": "2026-12-25T06:59:30.508Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -60,6 +60,36 @@
   }
  ],
  "posts": [
+  {
+   "id": "goal-wok19z",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Everton blow! Sporting snub €45m Suarez bid as Moyes clears air with Barry. Everton have reportedly seen a €45m offer for Colombian striker Luis Suarez turned down by Sporting as they hunt for winter reinforcements. Meanwhile, manager David Moyes has held private talks to mend fences with Thierno Barry following a heated…",
+   "image": "https://assets.goal.com/images/v3/getty-2310532330/crop/MM5DEMRZGE5DCMRYHE5G433XMU5DAORRGE4Q====/GettyImages-2310532330.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/everton-transfer-blow-sporting-reject-luis-suarez-bid-moyes-barry/blt27b98459f20b890f",
+   "time": "2026-12-25T06:45:05.232Z"
+  },
+  {
+   "id": "goal-1la1ep9",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Rafael Leao sues father Frank for €2m in shock legal battle. Galatasaray forward Rafael Leao has reportedly filed a €2 million lawsuit against his own father, Frank Leao, and a former agent after money allegedly went missing. Breaking his silence on the shock family dispute, the Portugal international's dad insists he has…",
+   "image": "https://assets.goal.com/images/v3/getty-2295082198/crop/MM5DEOBTGI5DCNJZGM5G433XMU5DAORUGIYQ====/GettyImages-2295082198.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/rafael-leao-sues-father-frank-leao-galatasaray-legal-battle/blt7aadd314564bb1ab",
+   "time": "2026-12-25T06:30:07.378Z"
+  },
+  {
+   "id": "goal-hftx0t",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Dubai link-up! Injured Yamal hails 'incredibly good' Bounou after training. Injured Barcelona winger Lamine Yamal has branded Morocco goalkeeper Yassine Bounou \"incredibly good\" after the pair trained together in Dubai. Currently nursing a right hamstring problem, the 19-year-old Spain international is using his winter break in…",
+   "image": "https://assets.goal.com/images/v3/getty-2311579755/crop/MM5DEOJRGI5DCNRTHA5G433XMU5DIORYGEYA====/GettyImages-2311579755.jpg",
+   "credit": "الصورة: Getty Images Entertainment",
+   "url": "https://www.goal.com/en/news/dubai-link-up-barcelona-lamine-yamal-hails-yassine-bounou/blt1a4ab0e172033668",
+   "time": "2026-12-25T06:10:04.610Z"
+  },
   {
    "id": "goal-b54418",
    "page_id": "goal",
@@ -129,36 +159,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo",
    "time": "2026-12-24T23:02:45.000Z"
-  },
-  {
-   "id": "goal-viwhgq",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "João Félix sparks controversy in referee's shirt after Al-Nassr's Saudi Super Cup triumph. Al-Nassr's Portuguese forward João Félix sparked widespread debate on social media after he appeared wearing a referee's shirt during his team's celebrations of their Saudi Super Cup triumph on Wednesday.",
-   "image": "https://assets.goal.com/images/v3/getty-2310181878/crop/MM5DINJSHA5DENJUG45G433XMU5DCNZ2GA======/GettyImages-2310181878.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/joao-felix-sparks-controversy-in-referee-s-shirt-after-al-nassr-s-saudi-super-cup-triumph/blt9f5462070531331a",
-   "time": "2026-12-24T22:38:25.263Z"
-  },
-  {
-   "id": "goal-d0j6e3",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Al-Hilal duo on top: the five best talents in the Jawy Elite League in December. Al-Hilal were the best side in the Jawy Elite League (the Saudi Under-21 league) during the current month of December, after climbing to the top of the table, a position that had eluded them since the start of the season.",
-   "image": "https://assets.goal.com/images/v3/blt8eef4e19a8c423b5/crop/MM5DCMRQGA5DMNZVHJXG653FHIYDUMJUGM======/%D9%81%D8%B1%D9%8A%D9%82%20%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84%20%D8%AA%D8%AD%D8%AA%2021%20%D8%B9%D8%A7%D9%85%D9%8B%D8%A7.jfif",
-   "credit": "الصورة: Al Hilal's X official account",
-   "url": "https://www.goal.com/en/news/al-hilal-duo-on-top-the-five-best-talents-in-the-jawy-elite-league-in-december/blt763c76714ec62ef2",
-   "time": "2026-12-24T22:33:36.846Z"
-  },
-  {
-   "id": "goal-nrmros",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "German prediction: Olise to join Real Madrid within two years. Real Madrid were unable to complete the signing of Bayern Munich star Michael Olise last summer, despite the exceptional level the Frenchman showed at the 2026 World Cup.",
-   "image": "https://assets.goal.com/images/v3/getty-2310593283/crop/MM5DENJZGI5DCNBVHA5G433XMU5DIMBSHIZTEMI=/GettyImages-2310593283.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/german-prediction-olise-to-join-real-madrid-within-two-years/blt5461d8d717de2163",
-   "time": "2026-12-24T22:28:20.044Z"
   },
   {
    "id": "bbc-1f3e8et",

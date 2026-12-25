@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-24T23:20:14.330Z",
+ "updated_at": "2026-12-25T00:13:43.776Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -60,6 +60,36 @@
   }
  ],
  "posts": [
+  {
+   "id": "goal-1rzan5u",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "From the top of Asia to Super Cup misery: the month that ruined Al-Ahli's year and cost them history. There is no doubt that 2026 was an exceptional year for Al-Ahli. It was the year they sat on the throne of Asia, and the very same year their dominance was shattered and their history shaken in the worst possible way.",
+   "image": "https://assets.goal.com/images/v3/blt4c799f11bc56d65b/Pusic.png",
+   "credit": "الصورة: Kooora.com",
+   "url": "https://www.goal.com/en/news/from-the-top-of-asia-to-super-cup-misery-the-month-that-ruined-al-ahli-s-year-and-cost-them-history/bltbd9ccf693f9f6d01",
+   "time": "2026-12-24T23:57:41.108Z"
+  },
+  {
+   "id": "goal-18e6ypw",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Barcelona plan happy decision in Madrid ahead of the Clasico. Barcelona are planning to open their third store in the Spanish capital, Madrid, before the La Liga Clasico, which is scheduled for 8 or 9 May at the Bernabeu as part of matchday 35.",
+   "image": "https://assets.goal.com/images/v3/getty-2147989097/crop/MM5DEOJRGI5DCNRTHA5G433XMU5DKMBWHIYA====/GettyImages-2147989097.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/barcelona-plan-happy-decision-in-madrid-ahead-of-the-clasico/blt1efbaa7130398fa9",
+   "time": "2026-12-24T23:49:39.062Z"
+  },
+  {
+   "id": "goal-1w5c9z9",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Raphinha's flood of goals threatens Neymar and Rivaldo's throne at Barcelona. Barcelona star Raphinha is enjoying an exceptional Christmas break as he lives through the most successful spell of his career, with many currently regarding him as the best out-and-out forward in the world.",
+   "image": "https://assets.goal.com/images/v3/getty-2310005453/crop/MM5DENBQGA5DCMZVGA5G433XMU5DEMRSHIZDCMY=/GettyImages-2310005453.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/raphinha-s-flood-of-goals-threatens-neymar-and-rivaldo-s-throne-at-barcelona/blt4a8da48cfe24dd82",
+   "time": "2026-12-24T23:30:37.155Z"
+  },
   {
    "id": "bbc-v6ff35",
    "page_id": "bbc",
@@ -129,36 +159,6 @@
    "credit": "الصورة: IMAGO / Sebastian Frej",
    "url": "https://www.goal.com/en/news/madrid-alternative-inter-battle-manchester-united-for-al-nassr-s-rock/bltd2a9453eb76ef160",
    "time": "2026-12-24T21:35:50.738Z"
-  },
-  {
-   "id": "goal-17ta8fq",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "The Egyptian way: breakthrough in Hidaoui's Barcelona deal. Moroccan Ilyass Hidaoui's move to Barcelona has begun to show signs of a fresh breakthrough after the Mohammed VI Academy showed greater flexibility over its financial demands. The development recalls the complex negotiations that preceded Egyptian Hamza Abdelkarim's…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1083406239/crop/MM5DGOJSGA5DEMRQGU5G433XMU5DIMB2GI4Q====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Joan Gosa",
-   "url": "https://www.goal.com/en/news/the-egyptian-way-breakthrough-in-hidaoui-s-barcelona-deal/bltb9d15feb91b5d672",
-   "time": "2026-12-24T21:25:05.490Z"
-  },
-  {
-   "id": "goal-1t6ik1f",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Raphinha chasing Messi goal record. Barcelona captain Raphinha has enjoyed a sensational transformation under Hansi Flick, evolving into one of Europe's most clinical finishers since moving into a central role. The Brazilian attacker has set his sights on an ambitious goal-scoring target for 2027 and believes that reaching…",
-   "image": "https://assets.goal.com/images/v3/getty-2309996540/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DOOBRHI2DS===/GettyImages-2309996540.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/raphinha-lionel-messi-50-goal-la-liga-record-barcelona/blte8ad7f62ad95c0f0",
-   "time": "2026-12-24T21:03:06.206Z"
-  },
-  {
-   "id": "goal-dq5z7l",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Rafael Leao sues his father in shocking family dispute over €2 million. Galatasaray and Portugal star Rafael Leao has filed a lawsuit against his father, Frank Leao, seeking €2 million in compensation. The father revealed the shocking family dispute, insisting that his son is being badly advised and that he faces the case with…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1085476216/crop/MM5DIMBTGI5DEMRWHA5G433XMU5DAORSGEYA====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Anadolu Agency",
-   "url": "https://www.goal.com/en/news/rafael-leao-sues-his-father-in-shocking-family-dispute-over-eur2-million/blt766057769d5d818c",
-   "time": "2026-12-24T21:01:22.307Z"
   },
   {
    "id": "bbc-1f3e8et",

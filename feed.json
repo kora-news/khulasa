@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-25T12:05:50.372Z",
+ "updated_at": "2026-12-25T13:07:13.478Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,76 @@
  ],
  "posts": [
   {
+   "id": "fourfourtwo-167d3r7",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "“I got off the coach and was told I couldn't play. I went to my hotel room and rang my agent. I was absolutely stunned” Rob Holding lifts the lid on the day he learned Arsenal wanted to sign him.",
+   "image": "https://cdn.mos.cms.futurecdn.net/PgPf4wEeU8XWhrWmmi6Yv4-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/coaches-managers/i-got-off-the-coach-and-was-told-i-couldnt-play-i-went-to-my-hotel-room-and-rang-my-agent-i-was-absolutely-stunned-rob-holding-lifts-the-lid-on-the-day-he-learned-arsenal-wanted-to-sign-him",
+   "time": "2026-12-25T13:00:00.000Z"
+  },
+  {
+   "id": "goal-ytztn9",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Semenyo on Iraola gamble, left foot and socials. Antoine Semenyo never expected to make his name out wide when he joined Bournemouth as backup to Dominic Solanke. Speaking on The Inside Scoop, the Manchester City forward revealed how Andoni Iraola unlocked his game, why he dribbles better with his left foot, and why he shuts…",
+   "image": "https://assets.goal.com/images/v3/getty-2299180987/crop/MM5DGNRRGY5DEMBTGQ5G433XMU5DAORQ/GettyImages-2299180987.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/antoine-semenyo-bournemouth-wing-switch-left-foot-social-media/bltbc2a2c22fb8dbdf4",
+   "time": "2026-12-25T12:56:57.491Z"
+  },
+  {
+   "id": "goal-17f3b6z",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Brazilian offer threatens Barcelona's move for 'The Vampire'. Palmeiras have entered the race to sign Senegal striker Ibrahima Dione, adding a new rival to the list of clubs keen on the player, who was one of the standout discoveries of the recent Under-17 World Cup in Qatar.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1082245952/crop/MM5DENZTHA5DCNJUGA5G433XMU5DAORRGQZA====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Joan Gosa",
+   "url": "https://www.goal.com/en/news/brazilian-offer-threatens-barcelona-s-move-for-the-vampire/blt13a1c8ed8ed7267d",
+   "time": "2026-12-25T12:44:57.676Z"
+  },
+  {
+   "id": "goal-1xp3l9b",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Who will win the race? Serie A giants battle Barcelona for a defensive gem. Barcelona are continuing their moves in Europe's talent market as they look to strengthen their defence for the future, with Twente's Dutch defender Ruud Nijstad among their top targets.",
+   "image": "https://assets.goal.com/images/v3/getty-2303114154/crop/MM5DGMRQGA5DCOBQGA5G433XMU5DONRWHI2TE===/GettyImages-2303114154.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/who-will-win-the-race-serie-a-giants-battle-barcelona-for-a-defensive-gem/blt1427eef8c9fe7768",
+   "time": "2026-12-25T12:22:46.108Z"
+  },
+  {
+   "id": "goal-kysadu",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Major Italian club posts almost €100m loss and fears severe sanctions.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1086382696/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORSGEYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / NurPhoto",
+   "url": "https://www.goal.com/en/news/major-italian-club-posts-almost-eur100m-loss-and-fears-severe-sanctions/blt89da7420cab75010",
+   "time": "2026-12-25T12:16:51.146Z"
+  },
+  {
+   "id": "goal-bgrzzt",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Will the deal happen? Barcelona consider January move for Arsenal defender. Barcelona are considering the possibility of signing one of Arsenal's prominent defenders during the January transfer window.",
+   "image": "https://assets.goal.com/images/v3/getty-2292878396/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DINBVHIYA====/GettyImages-2292878396.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/will-the-deal-happen-barcelona-consider-january-move-for-arsenal-defender/blt657d21dacbafbfdd",
+   "time": "2026-12-25T12:05:27.578Z"
+  },
+  {
+   "id": "bbc-267t3n",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "66 goals in 10 games - the most remarkable day in English football history?. If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo",
+   "time": "2026-12-25T12:02:24.000Z"
+  },
+  {
    "id": "fourfourtwo-17gw0ge",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -81,24 +151,14 @@
    "time": "2026-12-25T11:57:40.139Z"
   },
   {
-   "id": "goal-193ifwk",
+   "id": "goal-1iyzpp2",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "From Jesus's goal rush to Postecoglou's gold: how have Al-Nassr changed over 24 matches?. Al-Nassr's triumph in the 2026 Saudi Super Cup, sealed with a 3-1 win over Al-Ahli in the final at the Jaber Al-Ahmad International Stadium in Kuwait, has opened the door to comparisons between Australian coach Ange Postecoglou and his…",
+   "text": "From Jesus's goal glut to Postecoglou's silverware: how have Al-Nassr changed over 24 matches?. Al-Nassr's triumph in the 2026 Saudi Super Cup, sealed with a 3-1 win over Al-Ahli in the final at the Jaber Al-Ahmad International Stadium in Kuwait, has opened the door to comparisons between Australian coach Ange Postecoglou and…",
    "image": "https://assets.goal.com/images/v3/getty-2307622708/crop/MM5DGMZSGQ5DCOBXGA5G433XMU5DAORRG4ZQ====/GettyImages-2307622708.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/from-jesus-s-goal-rush-to-postecoglou-s-gold-how-have-al-nassr-changed-over-24-matches/blt74f5d569c35e2637",
-   "time": "2026-12-25T11:51:46.714Z"
-  },
-  {
-   "id": "goal-1e7vqoo",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Bayern face fierce criticism over Africa trip despite millions on offer. Bayern Munich's upcoming trip to Kenya during the winter break has sparked a wave of criticism in Germany.",
-   "image": "https://assets.goal.com/images/v3/getty-2310577847/crop/MM5DEOJZGI5DCNRYGM5G433XMU5DCMZSHI2DIOA=/GettyImages-2310577847.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/bayern-face-fierce-criticism-over-africa-trip-despite-millions-on-offer/bltbbbc50332f5a6919",
-   "time": "2026-12-25T11:40:15.565Z"
+   "url": "https://www.goal.com/en/news/from-jesus-s-goal-glut-to-postecoglou-s-silverware-how-have-al-nassr-changed-over-24-matches/blt74f5d569c35e2637",
+   "time": "2026-12-25T11:43:51.802Z"
   },
   {
    "id": "goal-yh52j9",
@@ -121,26 +181,6 @@
    "time": "2026-12-25T11:27:07.393Z"
   },
   {
-   "id": "goal-ctzhbg",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Ivan Perisic makes surprise request to train with club other than PSV.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1086990888/crop/MM5DGOBZHE5DEMJZGM5G433XMU5DAORQ/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ANP",
-   "url": "https://www.goal.com/en/news/ivan-perisic-makes-surprise-request-to-train-with-club-other-than-psv/bltef3126856deb4e6a",
-   "time": "2026-12-25T11:24:52.665Z"
-  },
-  {
-   "id": "goal-uupvvs",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Hincapie on leaving home and Arsenal move. Piero Hincapie has reflected on the early sacrifices behind his rise from beach football in Ecuador to North London. Speaking at a dinner hosted by Arsenal, the defender recalled his family's reaction when the Gunners came calling.",
-   "image": "https://assets.goal.com/images/v3/getty-2278005728/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2278005728.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/piero-hincapie-arsenal-transfer-ecuador-sacrifices/blt93894f6e04c5a9c7",
-   "time": "2026-12-25T11:06:59.679Z"
-  },
-  {
    "id": "fourfourtwo-23x3bs",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -149,26 +189,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/products-kit/templates-are-not-necessarily-a-bad-thing-for-the-football-kit-industry-christiania-home-shirt-2016-the-shirts-a-bit-special-1",
    "time": "2026-12-25T11:00:00.000Z"
-  },
-  {
-   "id": "goal-1qr7dfi",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Pochettino demands immediate impact at United. Mauricio Pochettino has ruled out slow-burn signings as Manchester United battle near the bottom of the Premier League. Speaking to Sky Sports, the head coach blamed early setbacks for leaving zero margin for long-term experiments.",
-   "image": "https://assets.goal.com/images/v3/getty-1955854496/crop/MM5DEMBQGA5DCMJSGU5G433XMU5DAORZHA======/GettyImages-1955854496.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/mauricio-pochettino-manchester-united-immediate-contributors/bltbe7866a5d6fee74e",
-   "time": "2026-12-25T10:57:40.684Z"
-  },
-  {
-   "id": "goal-f9h1o2",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Arteta issues brutal reality check to Lewis-Skelly & Mosquera over Arsenal roles. Mikel Arteta has delivered a blunt assessment of the competition for places at Arsenal, insisting that the exclusion of highly-rated youngsters is simply a \"reality of the job\" at a top club. The Gunners boss shows no signs of softening his…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1080908949/crop/MM5DGNBYHA5DCOJWGI5G433XMU5DIORWGI======/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Mark Pain",
-   "url": "https://www.goal.com/en/news/mikel-arteta-myles-lewis-skelly-cristhian-mosquera-arsenal/blt2b7eb6d8c1294d4d",
-   "time": "2026-12-25T10:48:57.272Z"
   },
   {
    "id": "skysports-1m3oypn",
@@ -351,16 +371,6 @@
    "time": "2026-12-24T13:00:00.000Z"
   },
   {
-   "id": "bbc-aprk3b",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Barry to remain with England as Ipswich move off. Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d2a0/live/0fb5d940-ff92-11f1-9dfe-497ae87e6995.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o",
-   "time": "2026-12-24T12:59:24.000Z"
-  },
-  {
    "id": "skysports-58tzmx",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -439,16 +449,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/former-liverpool-star-to-man-united",
    "time": "2026-12-24T07:41:36.000Z"
-  },
-  {
-   "id": "fourfourtwo-1dwiunr",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Five things you didn’t know about the Boxing Day 1963 scores.",
-   "image": "https://cdn.mos.cms.futurecdn.net/sZ7JHoKYh2FAjAvgz5yvjk-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/five-things-you-didnt-know-about-the-famous-boxing-day-1963-results",
-   "time": "2026-12-24T07:00:00.000Z"
   },
   {
    "id": "fabrizioromano-2qsag3",

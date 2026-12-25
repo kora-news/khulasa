@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-25T16:41:27.394Z",
+ "updated_at": "2026-12-25T17:42:51.733Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,86 @@
  ],
  "posts": [
   {
+   "id": "goal-1vqjyad",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Two conditions drive up the cost of JJ Gabriel for Real Madrid. JJ Gabriel's move to Real Madrid will not be as cheap as the Spanish club had initially hoped, after Manchester United succeeded in imposing two significant financial conditions on Los Blancos in exchange for the departure of one of the brightest emerging talents…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1082806649/crop/MM5DIOBSGM5DENZRGM5G433XMU5DAORTG42A====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Crystal Pix",
+   "url": "https://www.goal.com/en/news/two-conditions-drive-up-the-cost-of-jj-gabriel-for-real-madrid/blt27553540d0882ff2",
+   "time": "2026-12-25T17:17:14.250Z"
+  },
+  {
+   "id": "goal-ioz8n9",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Akanji reveals tears over Euro 2024 penalty miss against England. Manuel Akanji has admitted he cried after missing Switzerland's first penalty in their Euro 2024 shootout defeat by England, saying he felt he had let the entire country down. The former Manchester City defender, now at Inter, also opened up on his son's tears…",
+   "image": "https://assets.goal.com/images/v3/getty-2160917847/crop/MM5DGMBSGE5DCNRZHE5G433XMU5DAORZGM======/GettyImages-2160917847.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/feeling-let-whole-nation-down-ex-man-city-star-manuel-akanji-cried-euro-2024-penalty-miss-england/blt362750452d68b979",
+   "time": "2026-12-25T17:11:28.936Z"
+  },
+  {
+   "id": "fourfourtwo-1hxg9kr",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "“I would love to have stayed at Manchester United, I had a five-year contract but wasn’t getting the opportunities I wanted. I made the right decision” Diego Forlan reveals why he walked away from Old Trafford.",
+   "image": "https://cdn.mos.cms.futurecdn.net/vJTDkfiyg5PPmtKyerbHki-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/player/i-would-love-to-have-stayed-at-manchester-united-i-had-a-five-year-contract-but-wasnt-getting-the-opportunities-i-wanted-i-made-the-right-decision-diego-forlan-reveals-why-he-walked-away-from-old-trafford",
+   "time": "2026-12-25T17:00:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-cfdd9u",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "How to watch Boxing Day Football 2026: The 7 matches you can't miss.",
+   "image": "https://cdn.mos.cms.futurecdn.net/J757SNu9rpXaM4GGPS2AC8-1920-80.png",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-boxing-day-football-2026-the-7-matches-you-cant-miss",
+   "time": "2026-12-25T17:00:00.000Z"
+  },
+  {
+   "id": "goal-1y376xn",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Feyenoord fans give surprising verdict on Pascal Jansen appointment.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1038879879/crop/MM5DGNJTGY5DCOJYHE5G433XMU5DAORQ/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ANP",
+   "url": "https://www.goal.com/en/news/feyenoord-fans-give-surprising-verdict-on-pascal-jansen-appointment/blt180544afc18bb517",
+   "time": "2026-12-25T16:59:08.350Z"
+  },
+  {
+   "id": "goal-ifc1nv",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Al-Ahli sacrifice a foreign player for the fans, with a shock decision on Bosic. Saudi club Al-Ahli have decided to sacrifice one of their foreign players for the sake of their supporters, while also taking a shock decision on Dutchman Marino Bosic, the first-team head coach.",
+   "image": "https://assets.goal.com/images/v3/getty-2308337008/crop/MM5DEOJSHA5DCNRUG45G433XMU5DAORSG4ZQ====/GettyImages-2308337008.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/al-ahli-sacrifice-a-foreign-player-for-the-fans-with-a-shock-decision-on-bosic/blt48a8f6e630e92285",
+   "time": "2026-12-25T16:57:53.110Z"
+  },
+  {
+   "id": "goal-lgf29m",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Inter president exposes team's flaw and explains why the club are holding on to Calhanoglu. Inter president Giuseppe Marotta has spoken about a number of issues surrounding the club, chief among them the future of Turkish midfielder Hakan Calhanoglu. He confirmed the club want him to stay, despite questions over his ability to…",
+   "image": "https://assets.goal.com/images/v3/getty-2301901579/crop/MM5DGMBYHA5DCNZTG45G433XMU5DKMJUHIYTAOI=/GettyImages-2301901579.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/inter-president-exposes-team-s-flaw-and-explains-why-the-club-are-holding-on-to-calhanoglu/blt14954317d7752807",
+   "time": "2026-12-25T16:42:59.759Z"
+  },
+  {
+   "id": "skysports-ugopoe",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining. The top stories and transfer rumours from Saturday's newspapers...",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk",
+   "time": "2026-12-25T16:35:00.000Z"
+  },
+  {
    "id": "goal-1ftpdaj",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -69,16 +149,6 @@
    "credit": "الصورة: Getty Images Sport",
    "url": "https://www.goal.com/en/news/surprise-as-al-nassr-reject-al-hilal-guard-of-honour-after-saudi-super-cup-win/blt31ca01ff0136372b",
    "time": "2026-12-25T16:27:33.895Z"
-  },
-  {
-   "id": "goal-19xnmzx",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Hamza Abdelkarim chooses his next destination but awaits Flick's word to leave Barcelona. Young Barcelona striker Hamza Abdelkarim has already settled on his next destination, but he is waiting for the green light from the Catalan club's hierarchy and head coach Hansi Flick before leaving on loan in the winter transfer window.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1085197457/crop/MM5DGOBZGI5DEMJYHE5G433XMU5DAORSGAZA====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Ball Raw Images",
-   "url": "https://www.goal.com/en/news/hamza-abdelkarim-chooses-his-next-destination-but-awaits-flick-s-word-to-leave-barcelona/blt186d86c51f200433",
-   "time": "2026-12-25T16:21:48.958Z"
   },
   {
    "id": "goal-iwedby",
@@ -101,54 +171,14 @@
    "time": "2026-12-25T16:15:31.289Z"
   },
   {
-   "id": "goal-192jywh",
+   "id": "goal-3k85il",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Totti reveals why Luis Enrique's Roma spell failed. Spanish coach Luis Enrique is currently one of the best coaches in the world, thanks to the outstanding results he is achieving with Paris Saint-Germain. He led the French side to the first Champions League title in their history in the 2024-25 season, before successfully…",
-   "image": "https://assets.goal.com/images/v3/getty-140647310/crop/MM5DENJXGY5DCNBUHE5G433XMU5DGMRYHIYTS===/GettyImages-140647310.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/totti-reveals-why-luis-enrique-s-roma-spell-failed/blt3d57643be16061ac",
-   "time": "2026-12-25T16:01:09.703Z"
-  },
-  {
-   "id": "goal-1fl6yd3",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Flick puts Champions League first for 2027. Hansi Flick has set his sights on European glory as Barcelona close out a remarkable year under his watch. The German head coach paired personal grief with fierce ambition for 2027.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1082435033/crop/MM5DIOBQGY5DENZQGM5G433XMU5DAORTHA2Q====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / AgenciaLOF",
-   "url": "https://www.goal.com/en/news/hansi-flick-barcelona-champions-league-2027-wish/blta9932e0c583681f1",
-   "time": "2026-12-25T16:00:16.968Z"
-  },
-  {
-   "id": "goal-1h5ux35",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Not Endrick: Real Madrid block their player's move to Serie A. Roma have suffered a major blow in their bid to sign Real Madrid full-back Álvaro Carreras during the winter transfer window.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1084538589/crop/MM5DENJRGI5DCNBRGM5G433XMU5DKNJRHI3TI===/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Italy Photo Press",
-   "url": "https://www.goal.com/en/news/not-endrick-real-madrid-block-their-player-s-move-to-serie-a/blt0de59ac48af73935",
-   "time": "2026-12-25T15:54:14.075Z"
-  },
-  {
-   "id": "goal-x33i1h",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Hazard on sitting at the table with Messi and Cristiano: Yes, to serve them food and drinks. Eden Hazard, the former Chelsea and Real Madrid star, has reignited the debate over his true potential and his standing among football's greats after insisting that, at the peak of his powers in the Premier League, he felt he was on…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1074138625/crop/MM5DCOJRG45DCMBXHA5G433XMU5DAORVGM4A====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / AgenciaLOF",
-   "url": "https://www.goal.com/en/news/hazard-on-sitting-at-the-table-with-messi-and-cristiano-yes-to-serve-them-food-and-drinks/blt7786c54735df176e",
-   "time": "2026-12-25T15:48:41.862Z"
-  },
-  {
-   "id": "goal-1ve70zj",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "The year the curtain fell: Messi bids Argentina farewell with a celebration, Ronaldo leaves Portugal after a battle. For almost two decades, Lionel Messi's name has been bound up with that of his eternal rival Cristiano Ronaldo. Yet hardly anyone expected the two great names to be linked even at the moment of international…",
-   "image": "https://assets.goal.com/images/v3/getty-2280392691/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2280392691.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/the-year-the-curtain-fell-messi-bids-argentina-farewell-with-a-celebration-ronaldo-leaves-portugal-after-a-battle/blt2fab81f5cb9448b5",
-   "time": "2026-12-25T15:47:34.578Z"
+   "text": "Hamza Abdelkarim picks his next destination but awaits Flick's word to leave Barcelona. Barcelona's young striker Hamza Abdelkarim has already settled on his next destination, but he is waiting for the green light from the Catalan club's board and head coach Hansi Flick before leaving on loan during the winter transfer window.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1085197457/crop/MM5DGOBZGI5DEMJYHE5G433XMU5DAORSGAZA====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Ball Raw Images",
+   "url": "https://www.goal.com/en/news/hamza-abdelkarim-picks-his-next-destination-but-awaits-flick-s-word-to-leave-barcelona/blt186d86c51f200433",
+   "time": "2026-12-25T16:14:06.386Z"
   },
   {
    "id": "fourfourtwo-167d3r7",
@@ -209,16 +239,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/those-three-or-four-seconds-were-the-best-feeling-edwin-van-der-sar-on-his-decisive-2008-champions-league-final-save",
    "time": "2026-12-25T10:00:00.000Z"
-  },
-  {
-   "id": "skysports-gi68gu",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Newcastle latest: Jaissle says Toon must stop Haaland on Boxing Day.",
-   "image": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2026-12-25T09:45:00.000Z"
   },
   {
    "id": "fabrizioromano-182m9kf",
@@ -411,16 +431,6 @@
    "time": "2026-12-24T11:00:00.000Z"
   },
   {
-   "id": "fourfourtwo-jk2n8b",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Buy, Hold, Sell - or AVOID: FPL expert reveals festive transfers cheat sheet ahead of Christmas fixtures.",
-   "image": "https://cdn.mos.cms.futurecdn.net/xch6oxMkJENtb4SvM2HGKW-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/buy-hold-sell-or-avoid-fpl-expert-reveals-festive-transfers-cheat-sheet-ahead-of-christmas-fixtures",
-   "time": "2026-12-24T10:56:41.000Z"
-  },
-  {
    "id": "skysports-1ti08jm",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -429,16 +439,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
    "time": "2026-12-24T10:30:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-1ioah51",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Bubista reveals why Cape Verde believed they could shock Argentina.",
-   "image": "https://cdn.mos.cms.futurecdn.net/QR4X3vxh5qCgrM4yJrdeTJ-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/person/when-you-play-against-the-best-teams-in-the-world-it-can-feel-as-if-youre-trying-to-swim-across-the-atlantic-ocean-bubista-on-cape-verdes-argentina-epic",
-   "time": "2026-12-24T09:00:00.000Z"
   },
   {
    "id": "fabrizioromano-7bc4ew",

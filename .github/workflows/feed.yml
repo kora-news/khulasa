@@ -25,6 +25,16 @@ jobs:
       - name: Build feed.json
         run: node scripts/update-feed.mjs feed.json
 
+      - name: Guard against an empty feed
+        run: |
+          n=$(jq '.posts | length' feed.json)
+          echo "posts=$n"
+          if [ "$n" -lt 10 ]; then
+            echo "feed came back with fewer than 10 posts - keeping the previous file"
+            git checkout -- feed.json
+            exit 1
+          fi
+
       - name: Commit if changed
         run: |
           if git diff --quiet -- feed.json; then

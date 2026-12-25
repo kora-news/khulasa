@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-25T13:07:13.478Z",
+ "updated_at": "2026-12-25T13:42:26.110Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,56 @@
  ],
  "posts": [
   {
+   "id": "goal-15g6vvx",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Raphinha eyes 30-plus goals and Messi-free perspective. Barcelona captain Raphinha has mapped out an ambitious 2027 after hitting top form at age 30. Speaking to Mundo Deportivo, the forward chased more than 30 league goals while shutting down comparisons with Lionel Messi.",
+   "image": "https://assets.goal.com/images/v3/getty-2309996823/crop/MM5DIOJRHE5DENZWG45G433XMU5DAORSGU3A====/GettyImages-2309996823.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/raphinha-barcelona-captain-la-liga-goals-messi/blt54fe9d665646dcac",
+   "time": "2026-12-25T13:35:21.444Z"
+  },
+  {
+   "id": "goal-n4gwfb",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "De la Fuente: beating France tops Spain's wish list for 2027. Spain head coach Luis de la Fuente made a point of sending a message to the millions of Spaniards who backed him throughout 2026.",
+   "image": "https://assets.goal.com/images/v3/getty-2305260347/crop/MM5DINZYGQ5DENRZGE5G433XMU5DCNBWHI2DG===/GettyImages-2305260347.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/de-la-fuente-beating-france-tops-spain-s-wish-list-for-2027/blt483e58a8b6e20012",
+   "time": "2026-12-25T13:17:01.303Z"
+  },
+  {
+   "id": "goal-14ya9uy",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Napoli and Como eye eight-cap Netherlands international as January move to Italy beckons.",
+   "image": "https://assets.goal.com/images/v3/blt9f05f77dd3c7e616/crop/MM5DGNJUGM5DCOJZGM5G433XMU5DAORRHA2Q====/imago1049699652h.jpg",
+   "credit": "",
+   "url": "https://www.goal.com/en/news/napoli-and-como-eye-eight-cap-netherlands-international-as-january-move-to-italy-beckons/bltae4fad8f2e2aa38e",
+   "time": "2026-12-25T13:16:16.841Z"
+  },
+  {
+   "id": "goal-15s7abh",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "A Clasico in Dubai: boxing bout puts Yamal alongside Real Madrid star. In a scene that brought the two rivals together, far from their battles on the pitch, Barcelona star Lamine Yamal and Real Madrid winger Yan Diomande stole the spotlight while in Dubai for the winter break.",
+   "image": "https://assets.goal.com/images/v3/getty-2301553564/crop/MM5DEOBRGY5DCNJYGQ5G433XMU5DCMRWGM5DCNBT/GettyImages-2301553564.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/a-clasico-in-dubai-boxing-bout-puts-yamal-alongside-real-madrid-star/blt3132e6e726175f6c",
+   "time": "2026-12-25T13:14:13.003Z"
+  },
+  {
+   "id": "goal-1xgo9vt",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Bombshell: inside Al-Ittihad's decision to pass on Riyad Mahrez. Saudi media personality Adnan Jastaniah has dropped a major bombshell, revealing that Al-Ittihad turned down the chance to sign Algerian Riyad Mahrez despite the player being offered to the club's board after his departure from Saudi side Al-Ahli. The move has…",
+   "image": "https://assets.goal.com/images/v3/getty-2273133716/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DQNJSHIYTSOA=/GettyImages-2273133716.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/bombshell-inside-al-ittihad-s-decision-to-pass-on-riyad-mahrez/blt2acb1d1b98c29188",
+   "time": "2026-12-25T13:07:35.748Z"
+  },
+  {
    "id": "fourfourtwo-167d3r7",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -111,16 +161,6 @@
    "time": "2026-12-25T12:16:51.146Z"
   },
   {
-   "id": "goal-bgrzzt",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Will the deal happen? Barcelona consider January move for Arsenal defender. Barcelona are considering the possibility of signing one of Arsenal's prominent defenders during the January transfer window.",
-   "image": "https://assets.goal.com/images/v3/getty-2292878396/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DINBVHIYA====/GettyImages-2292878396.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/will-the-deal-happen-barcelona-consider-january-move-for-arsenal-defender/blt657d21dacbafbfdd",
-   "time": "2026-12-25T12:05:27.578Z"
-  },
-  {
    "id": "bbc-267t3n",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -139,46 +179,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/player/ranked-the-100-best-players-in-the-world-2026",
    "time": "2026-12-25T12:00:00.000Z"
-  },
-  {
-   "id": "goal-n0bl6v",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"We've only got beer!\" When Bender discovered the reality of amateur football. Sven Bender put his body on the line for Borussia Dortmund for eight years as a player, then returned to help as an assistant coach during a crisis. Now Jürgen Klopp's assistant at the DFB, he speaks exclusively about beer during his amateur football…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1060032508/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORSGEYA====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / kolbert-press",
-   "url": "https://www.goal.com/en/originals/you-have-to-bring-your-own-water-we-ve-only-got-beer-when-sven-bender-discovered-the-reality-of-amateur-football/bltdf08f42e07dde216",
-   "time": "2026-12-25T11:57:40.139Z"
-  },
-  {
-   "id": "goal-1iyzpp2",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "From Jesus's goal glut to Postecoglou's silverware: how have Al-Nassr changed over 24 matches?. Al-Nassr's triumph in the 2026 Saudi Super Cup, sealed with a 3-1 win over Al-Ahli in the final at the Jaber Al-Ahmad International Stadium in Kuwait, has opened the door to comparisons between Australian coach Ange Postecoglou and…",
-   "image": "https://assets.goal.com/images/v3/getty-2307622708/crop/MM5DGMZSGQ5DCOBXGA5G433XMU5DAORRG4ZQ====/GettyImages-2307622708.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/from-jesus-s-goal-glut-to-postecoglou-s-silverware-how-have-al-nassr-changed-over-24-matches/blt74f5d569c35e2637",
-   "time": "2026-12-25T11:43:51.802Z"
-  },
-  {
-   "id": "goal-yh52j9",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "End of an era? Man Utd prepared to release Shaw. Manchester United are bracing for a transformative January transfer window as the club battles the legitimate threat of relegation from the Premier League. Amidst the chaos at Old Trafford, long-serving defender Luke Shaw appears to be nearing the exit door as part of a wider…",
-   "image": "https://assets.goal.com/images/v3/getty-2308669856/crop/MM5DGMRYGQ5DCOBUG45G433XMU5DAORRG44Q====/GettyImages-2308669856.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/manchester-united-luke-shaw-ineos/blt99899102f8d255c3",
-   "time": "2026-12-25T11:31:44.257Z"
-  },
-  {
-   "id": "goal-1rmd6mm",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Everton lead Premier League chase for £17m Fares Ghedjemis. Everton are reportedly leading the Premier League chase to sign £17m-rated Frosinone winger Fares Ghedjemis as the January transfer window approaches. However, Ligue 1 giants AS Monaco currently hold the advantage for the 24-year-old Algerian, having already come close…",
-   "image": "https://assets.goal.com/images/v3/getty-2310591745/crop/MM5DGNJTGY5DCOJYHE5G433XMU5DAORQ/GettyImages-2310591745.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/everton-lead-premier-league-chase-frosinone-fares-ghedjemis-monaco/bltcbd835a947270b6a",
-   "time": "2026-12-25T11:27:07.393Z"
   },
   {
    "id": "fourfourtwo-23x3bs",

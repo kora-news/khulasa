@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-25T11:04:33.704Z",
+ "updated_at": "2026-12-25T12:05:50.372Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,86 @@
  ],
  "posts": [
   {
+   "id": "fourfourtwo-17gw0ge",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Ranked! The 100 best players in the world, 2026.",
+   "image": "https://cdn.mos.cms.futurecdn.net/kEtU4ykWHJBaQnVENefMC7-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/player/ranked-the-100-best-players-in-the-world-2026",
+   "time": "2026-12-25T12:00:00.000Z"
+  },
+  {
+   "id": "goal-n0bl6v",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"We've only got beer!\" When Bender discovered the reality of amateur football. Sven Bender put his body on the line for Borussia Dortmund for eight years as a player, then returned to help as an assistant coach during a crisis. Now Jürgen Klopp's assistant at the DFB, he speaks exclusively about beer during his amateur football…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1060032508/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORSGEYA====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / kolbert-press",
+   "url": "https://www.goal.com/en/originals/you-have-to-bring-your-own-water-we-ve-only-got-beer-when-sven-bender-discovered-the-reality-of-amateur-football/bltdf08f42e07dde216",
+   "time": "2026-12-25T11:57:40.139Z"
+  },
+  {
+   "id": "goal-193ifwk",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "From Jesus's goal rush to Postecoglou's gold: how have Al-Nassr changed over 24 matches?. Al-Nassr's triumph in the 2026 Saudi Super Cup, sealed with a 3-1 win over Al-Ahli in the final at the Jaber Al-Ahmad International Stadium in Kuwait, has opened the door to comparisons between Australian coach Ange Postecoglou and his…",
+   "image": "https://assets.goal.com/images/v3/getty-2307622708/crop/MM5DGMZSGQ5DCOBXGA5G433XMU5DAORRG4ZQ====/GettyImages-2307622708.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/from-jesus-s-goal-rush-to-postecoglou-s-gold-how-have-al-nassr-changed-over-24-matches/blt74f5d569c35e2637",
+   "time": "2026-12-25T11:51:46.714Z"
+  },
+  {
+   "id": "goal-1e7vqoo",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Bayern face fierce criticism over Africa trip despite millions on offer. Bayern Munich's upcoming trip to Kenya during the winter break has sparked a wave of criticism in Germany.",
+   "image": "https://assets.goal.com/images/v3/getty-2310577847/crop/MM5DEOJZGI5DCNRYGM5G433XMU5DCMZSHI2DIOA=/GettyImages-2310577847.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/bayern-face-fierce-criticism-over-africa-trip-despite-millions-on-offer/bltbbbc50332f5a6919",
+   "time": "2026-12-25T11:40:15.565Z"
+  },
+  {
+   "id": "goal-yh52j9",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "End of an era? Man Utd prepared to release Shaw. Manchester United are bracing for a transformative January transfer window as the club battles the legitimate threat of relegation from the Premier League. Amidst the chaos at Old Trafford, long-serving defender Luke Shaw appears to be nearing the exit door as part of a wider…",
+   "image": "https://assets.goal.com/images/v3/getty-2308669856/crop/MM5DGMRYGQ5DCOBUG45G433XMU5DAORRG44Q====/GettyImages-2308669856.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/manchester-united-luke-shaw-ineos/blt99899102f8d255c3",
+   "time": "2026-12-25T11:31:44.257Z"
+  },
+  {
+   "id": "goal-1rmd6mm",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Everton lead Premier League chase for £17m Fares Ghedjemis. Everton are reportedly leading the Premier League chase to sign £17m-rated Frosinone winger Fares Ghedjemis as the January transfer window approaches. However, Ligue 1 giants AS Monaco currently hold the advantage for the 24-year-old Algerian, having already come close…",
+   "image": "https://assets.goal.com/images/v3/getty-2310591745/crop/MM5DGNJTGY5DCOJYHE5G433XMU5DAORQ/GettyImages-2310591745.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/everton-lead-premier-league-chase-frosinone-fares-ghedjemis-monaco/bltcbd835a947270b6a",
+   "time": "2026-12-25T11:27:07.393Z"
+  },
+  {
+   "id": "goal-ctzhbg",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Ivan Perisic makes surprise request to train with club other than PSV.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1086990888/crop/MM5DGOBZHE5DEMJZGM5G433XMU5DAORQ/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ANP",
+   "url": "https://www.goal.com/en/news/ivan-perisic-makes-surprise-request-to-train-with-club-other-than-psv/bltef3126856deb4e6a",
+   "time": "2026-12-25T11:24:52.665Z"
+  },
+  {
+   "id": "goal-uupvvs",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Hincapie on leaving home and Arsenal move. Piero Hincapie has reflected on the early sacrifices behind his rise from beach football in Ecuador to North London. Speaking at a dinner hosted by Arsenal, the defender recalled his family's reaction when the Gunners came calling.",
+   "image": "https://assets.goal.com/images/v3/getty-2278005728/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2278005728.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/piero-hincapie-arsenal-transfer-ecuador-sacrifices/blt93894f6e04c5a9c7",
+   "time": "2026-12-25T11:06:59.679Z"
+  },
+  {
    "id": "fourfourtwo-23x3bs",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -91,66 +171,6 @@
    "time": "2026-12-25T10:48:57.272Z"
   },
   {
-   "id": "goal-kqpfjc",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Real Madrid open door to sensational January move for Vinícius Júnior.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087425095/crop/MM5DIMRSGY5DEMZXG45G433XMU5DAORSGIYA====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ZUMA Press Wire",
-   "url": "https://www.goal.com/en/news/real-madrid-open-door-to-sensational-january-move-for-vinicius-junior/bltbaee3196b9bc6b3b",
-   "time": "2026-12-25T10:26:34.456Z"
-  },
-  {
-   "id": "goal-1n4pz0t",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Bayern CEO Dreesen dreams of 100,000-seat Allianz Arena expansion. Bayern Munich CEO Jan-Christian Dreesen has revealed his dream of expanding the Allianz Arena to a 100,000-seat venue, though he concedes the project \"doesn't make sense\" financially. Speaking about the club's iconic home, the chief executive outlined the severe…",
-   "image": "https://assets.goal.com/images/v3/getty-2308446483/crop/MM5DIOJXGY5DENZZHE5G433XMU5DEORRHAYQ====/GettyImages-2308446483.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/bayern-munich-ceo-jan-christian-dreesen-allianz-arena-expansion/blt9479fd39a72cd62a",
-   "time": "2026-12-25T10:25:08.115Z"
-  },
-  {
-   "id": "goal-7iv979",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Arteta on Saka's DNA and dressing-room edge. Even on Christmas Day, Mikel Arteta framed Arsenal's identity around loyalty, standards and edge. Unpacking a Bukayo Saka keyring and a legends calendar on Sky Sports, he underlined what keeps the squad grounded.",
-   "image": "https://assets.goal.com/images/v3/getty-2278005607/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2278005607.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/mikel-arteta-bukayo-saka-dna-arsenal-legends/blt5b59255c60c7a347",
-   "time": "2026-12-25T10:23:55.375Z"
-  },
-  {
-   "id": "goal-1rz8jnr",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Barcelona await financial boost from Yamal's former team-mate. Barcelona are monitoring possible moves during the winter transfer window, not only because of the chance to strengthen their squad, but also for the exceptional revenue that some deals involving their former youth-team players could generate.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1050843996/crop/MM5DGMRQGA5DCOBQGA5G433XMU5DONZRHI4TK===/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Photo Players Images",
-   "url": "https://www.goal.com/en/news/barcelona-await-financial-boost-from-yamal-s-former-team-mate/blta73bb1ae1aac26b4",
-   "time": "2026-12-25T10:22:21.039Z"
-  },
-  {
-   "id": "goal-1mewklo",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Firas Al-Buraikan the uncrowned champion, Salem Al-Dawsari \"a man who lost his shadow\" in 2026. 2026 was not the same year for every star of Saudi football. Firas Al-Buraikan enjoyed one of the most dazzling spells of his career, collecting trophies and leaving his mark on the big occasions. Salem Al-Dawsari, by contrast, faced…",
-   "image": "https://assets.goal.com/images/v3/getty-1244984459/crop/MM5DCNRQGA5DSMBQHJXG653FHI3DQNR2GEYDK===/GettyImages-1244984459.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/firas-al-buraikan-the-uncrowned-champion-salem-al-dawsari-a-man-who-lost-his-shadow-in-2026/blt1bfb40f44d02bbe7",
-   "time": "2026-12-25T10:10:14.001Z"
-  },
-  {
-   "id": "goal-1jk3m1j",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Endrick refuses to back down! Real starlet still pushing for January exit. Brazilian sensation Endrick is reportedly refusing to give up on a January departure from Real Madrid, despite facing significant hurdles in orchestrating a mid-season move. The young forward is eager for more regular playing time after finding himself…",
-   "image": "https://assets.goal.com/images/v3/getty-2306369089/crop/MM5DINJUGQ5DENJVGY5G433XMU5DEMRXHIZQ====/GettyImages-2306369089.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/endrick-real-madrid-january-exit-ac-milan-80m/blta12069b9c7644024",
-   "time": "2026-12-25T10:07:28.502Z"
-  },
-  {
    "id": "skysports-1m3oypn",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -159,16 +179,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "time": "2026-12-25T10:03:00.000Z"
-  },
-  {
-   "id": "goal-1liilg1",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Ngumoha hails Trey Nyoni's Liverpool breakthrough. Liverpool winger Rio Ngumoha has spoken warmly about his close bond with fellow teenager Trey Nyoni as both push for senior minutes at Anfield. Speaking on Pro:Direct Soccer's Pavement to Pitch, Ngumoha highlighted their shared path through the club's ranks and Nyoni's growing…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1069759760/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORU/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Propaganda Photo",
-   "url": "https://www.goal.com/en/news/rio-ngumoha-trey-nyoni-liverpool-breakthrough/blt71a781cf92ad965e",
-   "time": "2026-12-25T10:02:11.308Z"
   },
   {
    "id": "fourfourtwo-1h27v6w",
@@ -449,16 +459,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/are-football-sponsorships-becoming",
    "time": "2026-12-23T17:10:31.000Z"
-  },
-  {
-   "id": "fourfourtwo-10nn9uf",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "'It was plain to see Manchester City were going to take over from Manchester United. We gave them a proper game in the FA Cup final' Tony Pulis recalls his biggest 'what if' moment in management.",
-   "image": "https://cdn.mos.cms.futurecdn.net/YTh4M23oFzDzmGpxhNCwRB-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/person/player/it-was-plain-to-see-manchester-city-were-going-to-take-over-from-manchester-united-we-gave-them-a-proper-game-in-the-fa-cup-final-tony-pulis-recalls-his-biggest-what-if-moment-in-management",
-   "time": "2026-12-23T17:00:00.000Z"
   }
  ]
 }

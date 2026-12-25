@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-25T19:28:41.634Z",
+ "updated_at": "2026-12-25T20:15:50.330Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,66 @@
  ],
  "posts": [
   {
+   "id": "goal-1qx1jh7",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Postecoglou gets his way: Al Nassr move to tie down three stars. The Al Nassr board have made contract extensions for three players a top priority for the coming period, after the trio's impressive performances for the first team turned them into important options in the plans of Australian coach Ange Postecoglou.",
+   "image": "https://assets.goal.com/images/v3/getty-2300657271/crop/MM5DINBWGQ5DENJRGE5G433XMU5DAORUGY2A====/GettyImages-2300657271.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/postecoglou-gets-his-way-al-nassr-move-to-tie-down-three-stars/bltc05968e19b271db4",
+   "time": "2026-12-25T20:04:39.498Z"
+  },
+  {
+   "id": "goal-1r19o12",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Demiral says Al-Ahli fans would be 'angry' over Fenerbahce loan. Merih Demiral has explained why a loan move to Fenerbahce would not go down well at Al-Ahli, insisting the Saudi Pro League side's supporters see him as one of their own. The Turkey international was asked about a possible one-year loan spell at the club whose…",
+   "image": "https://assets.goal.com/images/v3/getty-2309957400/crop/MM5DINZVGY5DENRXGU5G433XMU5DAORSGQ4A====/GettyImages-2309957400.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/ex-juventus-defender-merih-demiral-explains-fenerbahce-loan-upset-al-ahli-fans/bltf879059f35bd61ad",
+   "time": "2026-12-25T20:03:36.836Z"
+  },
+  {
+   "id": "goal-5joqok",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Won't retire: Saudi journalist drops bombshell over Ronaldo's Al-Nassr future. A Saudi journalist has dropped a bombshell about the future of Al-Nassr captain Cristiano Ronaldo at the club after the end of the current season.",
+   "image": "https://assets.goal.com/images/v3/getty-2310613546/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2310613546.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/won-t-retire-saudi-journalist-drops-bombshell-over-ronaldo-s-al-nassr-future/blt23ebf9f7808e0696",
+   "time": "2026-12-25T20:01:31.364Z"
+  },
+  {
+   "id": "goal-18qfgab",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Christmas statistics spell danger for Manchester United: can they escape relegation?. Manchester United are enduring a disastrous season, having dropped to the bottom of the Premier League table after 16 rounds. United's situation looks even bleaker in light of the historical record: 22 of the 30 teams who occupied one of the…",
+   "image": "https://assets.goal.com/images/v3/getty-2310885120/crop/MM5DGNRQGA5DEMBSGU5G433XMU5DGNJWHI3TCOI=/GettyImages-2310885120.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/christmas-statistics-spell-danger-for-manchester-united-can-they-escape-relegation/blt3d708e86eb1e86ba",
+   "time": "2026-12-25T19:44:37.733Z"
+  },
+  {
+   "id": "goal-19omcvc",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Ferran Torres shuts down the rumours: 'I have no regrets about leaving Barcelona'. Contrary to reports circulating in the Spanish press recently, Ferran Torres insists he is happy and fully settled at Paris Saint-Germain, denying claims that he is disappointed or has underperformed since joining the Parisian club this summer.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087329676/crop/MM5DINBTGI5DENBZGM5G433XMU5DGORYGU======/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / IPA Sport",
+   "url": "https://www.goal.com/en/news/ferran-torres-shuts-down-the-rumours-i-have-no-regrets-about-leaving-barcelona/blt5ac452a00b892960",
+   "time": "2026-12-25T19:42:29.596Z"
+  },
+  {
+   "id": "goal-1cnbp46",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Video: Former player says Al-Nassr are the most popular club in Kuwait, Al-Hilal backed by \"a small group\". Former Kuwait international Faraj Lahib has insisted that Al-Nassr have the biggest fanbase in Kuwait, compared with their neighbours and traditional rivals Al-Hilal, whose support he described as \"a small group\".",
+   "image": "https://assets.goal.com/images/v3/getty-2310602490/crop/MM5DIMZVGI5DENBUHA5G433XMU5DAORSGI3Q====/GettyImages-2310602490.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/video-former-player-says-al-nassr-are-the-most-popular-club-in-kuwait-al-hilal-backed-by-a-small-group/blt09210aa57d54a0b3",
+   "time": "2026-12-25T19:35:00.879Z"
+  },
+  {
    "id": "goal-kb1b4",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -89,66 +149,6 @@
    "credit": "",
    "url": "https://www.goal.com/en/news/ballon-d-or-2027-the-top-10-contenders-at-the-halfway-point/blt8259467ff653395f",
    "time": "2026-12-25T19:01:14.363Z"
-  },
-  {
-   "id": "goal-1acjw6t",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Ter Stegen gives Barcelona a fresh headache. Barcelona face the risk of the Marc-André ter Stegen saga resurfacing in the upcoming summer transfer window, after the Catalan club believed that the German goalkeeper's loan to Ajax had settled his future for the time being.",
-   "image": "https://assets.goal.com/images/v3/getty-2310543827/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORSGM4A====/GettyImages-2310543827.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/ter-stegen-gives-barcelona-a-fresh-headache/blt8d58d155d7d2e1de",
-   "time": "2026-12-25T18:56:40.481Z"
-  },
-  {
-   "id": "goal-gvejxq",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Video: Essam El-Hadary features in Al-Nassr's Saudi Super Cup celebrations. Egyptian Essam El-Hadary, the former Al Ahly and Egypt goalkeeper, featured in remarkable fashion in Al-Nassr's celebrations after they won the Saudi Super Cup at the expense of traditional rivals Al-Ahli.",
-   "image": "https://assets.goal.com/images/v3/getty-2279106992/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGYZQ====/GettyImages-2279106992.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/video-essam-el-hadary-features-in-al-nassr-s-saudi-super-cup-celebrations/blt07aec6fa9d1973c3",
-   "time": "2026-12-25T18:56:24.603Z"
-  },
-  {
-   "id": "goal-zywwbf",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Farke says suspended Leeds captain Ethan Ampadu is 'not replaceable'. Daniel Farke has admitted Ethan Ampadu is \"not replaceable\", with the Leeds captain suspended for Saturday's Boxing Day trip to Aston Villa after a run of 34 Premier League games in which he played every minute. The Whites boss believes his side must be ready…",
-   "image": "https://assets.goal.com/images/v3/getty-2310707512/crop/MM5DINJRGU5DENJUGA5G433XMU5DAORSGM2Q====/GettyImages-2310707512.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/ethan-ampadu-not-replaceable-daniel-farke-suspended-leeds-captain-same-category-harry-kane-aston-villa-clash/blt00b991bd3ee71ab2",
-   "time": "2026-12-25T18:40:29.099Z"
-  },
-  {
-   "id": "goal-t9ybgd",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Cristiano Junior leads the way as Postecoglou calls up 'squad of youngsters' before Asian clash. Al-Nassr coach Ange Postecoglou has called up 10 youth-team players for the group training session scheduled for Saturday afternoon at the \"Dar Al-Nassr\" centre. The Australian is preparing his side to face UAE outfit Al-Wasl next…",
-   "image": "https://assets.goal.com/images/v3/getty-2213986513/crop/MM5DIMBZGY5DEMZQGQ5G433XMU5DAORQ/GettyImages-2213986513.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/cristiano-junior-leads-the-way-as-postecoglou-calls-up-squad-of-youngsters-before-asian-clash/bltd8bd26b039489f3d",
-   "time": "2026-12-25T18:36:23.590Z"
-  },
-  {
-   "id": "goal-5j4bxi",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Pascal Jansen holds immediate talks with dream candidate at Feyenoord.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1037826466/crop/MM5DIMJTGQ5DEMZSGU5G433XMU5DAORSGE2Q====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ANP",
-   "url": "https://www.goal.com/en/news/pascal-jansen-holds-immediate-talks-with-dream-candidate-at-feyenoord/blt0e5b4f81e464cb55",
-   "time": "2026-12-25T18:20:28.861Z"
-  },
-  {
-   "id": "goal-128hwml",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Bernardo Silva's numbers make their case despite Mourinho's reservations. Bernardo Silva joined Real Madrid on a free transfer last summer after his contract with Manchester City expired. The club are counting on the Portuguese star's experience and ability after a spell full of brilliance and huge physical effort with the…",
-   "image": "https://assets.goal.com/images/v3/getty-2309810846/crop/MM5DEOBQGA5DCNJXGU5G433XMU5DIOJQHIYTEMQ=/GettyImages-2309810846.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/bernardo-silva-s-numbers-make-their-case-despite-mourinho-s-reservations/blt1d80d03623b8afd0",
-   "time": "2026-12-25T18:19:14.251Z"
   },
   {
    "id": "fourfourtwo-1hxg9kr",

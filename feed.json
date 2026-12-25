@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-25T00:13:43.776Z",
+ "updated_at": "2026-12-25T05:27:42.556Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -60,6 +60,16 @@
   }
  ],
  "posts": [
+  {
+   "id": "goal-10o6nzr",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Pochettino demands 'warriors' in January to handle Man Utd pressure. Manchester United head coach Mauricio Pochettino has laid out his January transfer demands, insisting the club must sign battle-hardened \"warriors\" ready to thrive under Old Trafford's intense spotlight. Sitting bottom of the Premier League on Christmas Day…",
+   "image": "https://assets.goal.com/images/v3/getty-2310191959/crop/MM5DEMBUHA5DCMJVGI5G433XMU5DCOJZHI2DK===/GettyImages-2310191959.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/man-utd-mauricio-pochettino-january-transfer-demands-warriors/blt3d2c42ca69698bac",
+   "time": "2026-12-25T05:10:07.759Z"
+  },
   {
    "id": "goal-1rzan5u",
    "page_id": "goal",
@@ -149,16 +159,6 @@
    "credit": "الصورة: Getty Images Sport",
    "url": "https://www.goal.com/en/news/jon-dahl-tomasson-norwich-city-philippe-clement/bltd62b60978ddc76e6",
    "time": "2026-12-24T21:56:09.751Z"
-  },
-  {
-   "id": "goal-5f1cj7",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Madrid alternative: Inter battle Manchester United for Al-Nassr's rock. Inter have moved early to strengthen their defence in the winter transfer window, with coach Cristian Chivu keen to add players who give the team more solidity and physical strength.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1083373756/crop/MM5DGNRYGA5DEMBXGA5G433XMU5DONBVHIYTCMY=/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Sebastian Frej",
-   "url": "https://www.goal.com/en/news/madrid-alternative-inter-battle-manchester-united-for-al-nassr-s-rock/bltd2a9453eb76ef160",
-   "time": "2026-12-24T21:35:50.738Z"
   },
   {
    "id": "bbc-1f3e8et",

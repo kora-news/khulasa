@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-25T05:27:42.556Z",
+ "updated_at": "2026-12-25T06:08:52.360Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -60,6 +60,26 @@
   }
  ],
  "posts": [
+  {
+   "id": "goal-b54418",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Newcastle boss Jaissle shuts down Sven Botman January exit talk. Newcastle United manager Matthias Jaissle has firmly ruled out a January exit for Sven Botman after the Dutch defender voiced frustration over his limited minutes at St James' Park. Having signed a long-term extension earlier this year, the 26-year-old has…",
+   "image": "https://assets.goal.com/images/v3/getty-2310686768/crop/MM5DENBTGI5DCMZWHA5G433XMU5DCNBQGI5DCMRR/GettyImages-2310686768.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/sven-botman-going-nowhere-january-newcastle-matthias-jaissle/bltc1d061160ae8ba06",
+   "time": "2026-12-25T05:50:12.338Z"
+  },
+  {
+   "id": "goal-ttonll",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Richarlison bids emotional farewell to Spurs before Trabzonspor move. Richarlison has penned an emotional farewell to Tottenham Hotspur supporters after his January move to Turkish side Trabzonspor was officially confirmed on Thursday. The 29-year-old Brazilian striker departs north London after four eventful years to join…",
+   "image": "https://assets.goal.com/images/v3/getty-2300067419/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2300067419.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/richarlison-emotional-farewell-tottenham-mohamed-salah-trabzonspor/bltec56ddcf3701d603",
+   "time": "2026-12-25T05:30:10.215Z"
+  },
   {
    "id": "goal-10o6nzr",
    "page_id": "goal",
@@ -139,26 +159,6 @@
    "credit": "الصورة: Getty Images Sport",
    "url": "https://www.goal.com/en/news/german-prediction-olise-to-join-real-madrid-within-two-years/blt5461d8d717de2163",
    "time": "2026-12-24T22:28:20.044Z"
-  },
-  {
-   "id": "goal-av7bd2",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Photo: Haaland sparks debate with cryptic message and six physios. The Premier League does not stop over the Christmas period. On the contrary, it is when an intense run of fixtures gets under way.",
-   "image": "https://assets.goal.com/images/v3/getty-2310985493/crop/MM5DCOJVGI5DCMBZHA5G433XMU5DEMZXHIZDEOI=/GettyImages-2310985493.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/photo-haaland-sparks-debate-with-cryptic-message-and-six-physios/blt4382c2e6e2689eab",
-   "time": "2026-12-24T22:02:43.967Z"
-  },
-  {
-   "id": "goal-13mye6q",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Tomasson takes Norwich helm during Clement cancer battle. Norwich City have turned to Jon Dahl Tomasson to lead the club for the remainder of the Championship campaign following the devastating news of Philippe Clement's cancer diagnosis. The former Blackburn Rovers boss arrives at Carrow Road with a remit to maintain the…",
-   "image": "https://assets.goal.com/images/v3/getty-2240309658/crop/MM5DGOJVGI5DEMRSGM5G433XMU5DSMZTHIZDIMI=/GettyImages-2240309658.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/jon-dahl-tomasson-norwich-city-philippe-clement/bltd62b60978ddc76e6",
-   "time": "2026-12-24T21:56:09.751Z"
   },
   {
    "id": "bbc-1f3e8et",

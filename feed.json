@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-26T23:19:28.453Z",
+ "updated_at": "2026-12-26T23:55:27.554Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -68,7 +68,7 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ruben-dias-gianluigi-donnarumma_7442200.jpg?20261226214858",
    "credit": "",
    "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
-   "time": "2026-12-26T23:19:29.146Z"
+   "time": "2026-12-26T23:55:28.168Z"
   },
   {
    "id": "skysports-jgdab1",
@@ -78,7 +78,57 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-hull-liverpool_7442075.jpg?20261226185513",
    "credit": "",
    "url": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
-   "time": "2026-12-26T23:19:29.146Z"
+   "time": "2026-12-26T23:55:28.168Z"
+  },
+  {
+   "id": "bbc-161lsjs",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Another 'huge mistake' - even Maresca says Donnarumma may need rest. Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c483/live/55225190-0184-11f2-857b-116d6e26972c.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o",
+   "time": "2026-12-26T23:41:23.000Z"
+  },
+  {
+   "id": "goal-1dkvs5h",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Haaland draws level with Mbappe in 2026 race as Raphinha sits top. Norwegian star Erling Haaland continued his prolific scoring form, leading Manchester City to a valuable 2-1 win away at Newcastle United at St James' Park on Saturday, in the 17th round of the Premier League.",
+   "image": "https://assets.goal.com/images/v3/getty-2311828097/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3A====/GettyImages-2311828097.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/haaland-draws-level-with-mbappe-in-2026-race-as-raphinha-sits-top/bltfa199d3d0d3623a9",
+   "time": "2026-12-26T23:37:46.666Z"
+  },
+  {
+   "id": "goal-cu2jvy",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "New challenge awaits Mourinho's golden signing in 2027. Marc Cucurella has put an end to the instability Real Madrid suffered for many years at left-back, establishing himself as a key figure in Jose Mourinho's plans.",
+   "image": "https://assets.goal.com/images/v3/getty-2307898722/crop/MM5DCNBSGQ5DQMBRHJXG653FHIZDKOB2GE2DS===/GettyImages-2307898722.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/new-challenge-awaits-mourinho-s-golden-signing-in-2027/blt61f4b0ec0b7c4442",
+   "time": "2026-12-26T23:28:27.803Z"
+  },
+  {
+   "id": "goal-1tdk5b5",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Dias consoling Donnarumma infuriates Man United legend: he deserved a real rollicking. Manchester City's Portuguese defender Ruben Dias raised eyebrows after making a point of consoling and celebrating with team-mate Gianluigi Donnarumma, following the Italian goalkeeper's costly error against Newcastle United during the teams'…",
+   "image": "https://assets.goal.com/images/v3/getty-2311821893/crop/MM5DGNBXGI5DCOJVGM5G433XMU5DOORQ/GettyImages-2311821893.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/dias-consoling-donnarumma-infuriates-man-united-legend-he-deserved-a-real-rollicking/blt010791d8545659cc",
+   "time": "2026-12-26T23:25:29.667Z"
+  },
+  {
+   "id": "goal-1ksxe8d",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Hasn't led a team in 12 years: who is Inzaghi's replacement at Al-Hilal?. Al-Hilal have revealed the coach who will lead the team on an interim basis in the coming period in place of Italian coach Simone Inzaghi.",
+   "image": "https://assets.goal.com/images/v3/getty-1252776820/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-1252776820.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/hasn-t-led-a-team-in-12-years-who-is-inzaghi-s-replacement-at-al-hilal/blt0698e147660513c3",
+   "time": "2026-12-26T23:24:26.526Z"
   },
   {
    "id": "goal-tw7vww",
@@ -221,34 +271,14 @@
    "time": "2026-12-26T22:36:05.081Z"
   },
   {
-   "id": "goal-1xoj4y5",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Barcelona star admits: I would never have believed what happened in 2026. Barcelona star Xavi Espart is preparing to say goodbye to 2026, the year that took him into the first team after coach Hansi Flick decided to put his faith in him and give him the chance to prove what he can do.",
-   "image": "https://assets.goal.com/images/v3/getty-2300670509/crop/MM5DGNBXGI5DCOJVGM5G433XMU5DSNBVHIYTCNQ=/GettyImages-2300670509.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/barcelona-star-admits-i-would-never-have-believed-what-happened-in-2026/blt689fe7a5905b6b01",
-   "time": "2026-12-26T22:30:04.783Z"
-  },
-  {
    "id": "skysports-1mma3ip",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
    "text": "Donnarumma might 'need a rest' after latest error, admits Maresca. Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out of the team to \"give him some rest\".",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-donnarumma-man-city_7442218.jpg?20261226224616",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-donnarumma-man-city_7442218.jpg?20261226232713",
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
    "time": "2026-12-26T22:24:00.000Z"
-  },
-  {
-   "id": "goal-1peuehp",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Unbeaten signal: City lay down their own law against Newcastle. Manchester City repeated a habit against Newcastle that has given them a significant edge in the Premier League, after finishing the first half in front. The value of the win lay not just in collecting three points but in extending a record that shows how hard it…",
-   "image": "https://assets.goal.com/images/v3/getty-2311827682/crop/MM5DIOJVGY5DENZYHA5G433XMU5DAORSHEYQ====/GettyImages-2311827682.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/unbeaten-signal-city-lay-down-their-own-law-against-newcastle/blt943cee7c3b7a3d37",
-   "time": "2026-12-26T22:21:33.789Z"
   },
   {
    "id": "skysports-bumr3n",
@@ -271,36 +301,6 @@
    "time": "2026-12-26T22:15:00.000Z"
   },
   {
-   "id": "goal-1vpwkkq",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Man City player ratings: Haaland and Doku overshadow Donnarumma's howler. Manchester City secured a vital 2-1 victory over Newcastle United thanks to first-half strikes from Erling Haaland and Jeremy Doku. Despite Jacob Murphy's equaliser following a costly Gianluigi Donnarumma error, the champions showed tactical resilience to…",
-   "image": "https://assets.goal.com/images/v3/getty-2311827683/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORUGE======/GettyImages-2311827683.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/-manchester-city-player-ratings-newcastle-united-erling-haaland-jeremy-doku-donnarumma-/bltf541037009be6c7e",
-   "time": "2026-12-26T22:10:23.000Z"
-  },
-  {
-   "id": "goal-1dccm5h",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Marmoush hits new low as Tottenham boss delivers sharp criticism. Omar Marmoush was left out of Tottenham Hotspur's squad for their 1-0 win over AFC Bournemouth. Manager Roberto De Zerbi then criticised the former Eintracht Frankfurt player's fitness.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087211519/crop/MM5DGOJWG45DEMRTGE5G433XMU5DAORSGA3Q====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Sports Press Photo",
-   "url": "https://www.goal.com/en/news/not-good-enough-yet-tottenham-boss-roberto-de-zerbi-criticises-omar-marmoush-after-leaving-him-out-of-squad-for-bournemouth-game/blt03a00352be57881d",
-   "time": "2026-12-26T22:09:31.114Z"
-  },
-  {
-   "id": "bbc-y1ru27",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings. How Newcastle and Man City players rated following their Premier League match.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/20c2/live/b04ad9c0-017a-11f2-83aa-1be806eb3ef7.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo",
-   "time": "2026-12-26T22:00:02.000Z"
-  },
-  {
    "id": "skysports-dcxa5n",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -321,16 +321,6 @@
    "time": "2026-12-26T20:54:01.000Z"
   },
   {
-   "id": "skysports-1e3xx05",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "'What is THAT?!' - Donnarumma throws straight to Murphy for Newcastle goal. Gianluigi Donnarumma throws straight to Jacob Murphy for Newcastle goal.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-donnarumma-city_7442176.jpg?20261226205414",
-   "credit": "",
-   "url": "https://www.skysports.com/watch/video/13627732/gianluigi-donnarumma-throws-straight-to-jacob-murphy-for-newcastle-goal",
-   "time": "2026-12-26T20:48:00.000Z"
-  },
-  {
    "id": "skysports-1izr95",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -339,6 +329,16 @@
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
    "time": "2026-12-26T20:35:00.000Z"
+  },
+  {
+   "id": "skysports-28xna0",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Redknapp analyses Hull's controversial equaliser after Gomez told to leave pitch. Jamie Redknapp analyses Hull's controversial equaliser after Liverpool's Joe Gomez told to leave pitch.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-football_7442188.jpg?20261226210617",
+   "credit": "",
+   "url": "https://www.skysports.com/watch/video/13627720/jamie-redknapp-analyses-hulls-controversial-equaliser-after-joe-gomez-told-to-leave-pitch",
+   "time": "2026-12-26T19:49:00.000Z"
   },
   {
    "id": "fourfourtwo-5b87tl",

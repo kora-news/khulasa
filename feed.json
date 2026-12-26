@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-26T22:17:59.348Z",
+ "updated_at": "2026-12-26T23:19:28.453Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -68,7 +68,7 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ruben-dias-gianluigi-donnarumma_7442200.jpg?20261226214858",
    "credit": "",
    "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
-   "time": "2026-12-26T22:17:59.768Z"
+   "time": "2026-12-26T23:19:29.146Z"
   },
   {
    "id": "skysports-jgdab1",
@@ -78,117 +78,227 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-hull-liverpool_7442075.jpg?20261226185513",
    "credit": "",
    "url": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
-   "time": "2026-12-26T22:17:59.768Z"
+   "time": "2026-12-26T23:19:29.146Z"
   },
   {
-   "id": "goal-11mbigk",
+   "id": "goal-tw7vww",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "The blow Real Madrid fear: Barcelona lay the groundwork for blockbuster Haaland deal. The outlines of one of the biggest potential deals in European football have begun to take shape early, with quiet moves behind the scenes at Barcelona aimed at seizing an opportunity that could put them in a direct battle with Real Madrid to…",
-   "image": "https://assets.goal.com/images/v3/getty-2310789514/crop/MM5DIOJQG45DENZWGA5G433XMU5DAORYGM======/GettyImages-2310789514.jpg",
+   "text": "Spanish lifeline for Real Madrid star as Mourinho holds the final say on his exit. Thiago Pitarch's future at Real Madrid has taken a new turn after he emerged on Racing Santander's radar, in a move that could give the young midfielder the chance to get more playing time in the second half of the season.",
+   "image": "https://assets.goal.com/images/v3/getty-2310898798/crop/MM5DINBSGM5DENBYHA5G433XMU5DAORTGE4A====/GettyImages-2310898798.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/the-blow-real-madrid-fear-barcelona-lay-the-groundwork-for-blockbuster-haaland-deal/bltde0ea783cbe5178e",
-   "time": "2026-12-26T22:06:02.218Z"
+   "url": "https://www.goal.com/en/news/spanish-lifeline-for-real-madrid-star-as-mourinho-holds-the-final-say-on-his-exit/blt516de62d320dd977",
+   "time": "2026-12-26T23:11:53.302Z"
   },
   {
-   "id": "goal-thxuu0",
+   "id": "goal-1tdenqh",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Video: Doku leaves his mark against Newcastle with special milestone. Belgium's Jeremy Doku reached a new personal milestone in a Manchester City shirt against Newcastle United on Saturday evening, in the 17th round of Premier League fixtures.",
-   "image": "https://assets.goal.com/images/v3/getty-2311821615/crop/MM5DENJUGQ5DCNBTGE5G433XMU5DINJWHIYA====/GettyImages-2311821615.jpg",
+   "text": "Is enough enough? Maresca threatens Donnarumma. Gianluigi Donnarumma's error against Newcastle United has once again raised questions about the Manchester City goalkeeper's form. The Italian almost cost his side the points in the Premier League's Matchweek 17 \"Boxing Day\" clash, which ended in a 2-1 win for his team on Saturday…",
+   "image": "https://assets.goal.com/images/v3/getty-2311822204/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3A====/GettyImages-2311822204.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/video-doku-leaves-his-mark-against-newcastle-with-special-milestone/blt77b82d1fee0f6bd2",
-   "time": "2026-12-26T22:00:57.756Z"
+   "url": "https://www.goal.com/en/news/is-enough-enough-maresca-threatens-donnarumma/blt205394a2734e6fca",
+   "time": "2026-12-26T23:06:46.826Z"
   },
   {
-   "id": "goal-rz96aj",
+   "id": "bbc-yj6t6e",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "'You have to think to change something' - Maresca on Donnarumma error. Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in the Premier League.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6e10/live/64a95500-017f-11f2-83aa-1be806eb3ef7.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o",
+   "time": "2026-12-26T23:02:03.000Z"
+  },
+  {
+   "id": "goal-u4yrcf",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Al Ahly stun Al-Taawoun with official statement: no talks over Imam Ashour and loan rejected. Egyptian club Al Ahly have stunned Saudi side Al-Taawoun after announcing their complete rejection of the idea of letting midfielder Imam Ashour leave on loan during the upcoming winter transfer window.",
-   "image": "https://assets.goal.com/images/v3/getty-2296608617/crop/MM5DGMRQGQ5DCOBQGI5G433XMU5DAORRGY3Q====/GettyImages-2296608617.jpg",
+   "text": "Shrewd deal: Real Madrid stand to make millions from former player. Fran García has made notable gains since leaving Real Madrid for Real Betis, with his market value rising by 20% thanks to the impressive performances he has been producing under coach Manuel Pellegrini.",
+   "image": "https://assets.goal.com/images/v3/getty-2299696233/crop/MM5DENBRGY5DCMZVHE5G433XMU5DCNZRHIZTA===/GettyImages-2299696233.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/shrewd-deal-real-madrid-stand-to-make-millions-from-former-player/bltadc6fff3cc7ac215",
+   "time": "2026-12-26T22:53:40.203Z"
+  },
+  {
+   "id": "goal-12un3i1",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "'we need to give him a rest' - Maresca loses patience with error-prone Donnarumma. Enzo Maresca has admitted that Gianluigi Donnarumma may need to be removed from the firing line after his latest high-profile blunder nearly cost Manchester City at St James' Park. The Italian goalkeeper handed Newcastle United a way back into…",
+   "image": "https://assets.goal.com/images/v3/getty-2311822415/crop/MM5DENJZGI5DCNBVHA5G433XMU5DIMBYHI2TIMY=/GettyImages-2311822415.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/-enzo-maresca-manchester-city-boss-gianluigi-donnarumma-silly-mistakes-italian-goalkeeper-/blt5a1f3d2c80913cc0",
+   "time": "2026-12-26T22:48:17.000Z"
+  },
+  {
+   "id": "skysports-1mrzl6j",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Man City latest: Donnarumma deserves more respect, says Redknapp.",
+   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2026-12-26T22:42:00.000Z"
+  },
+  {
+   "id": "bbc-drz9jg",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Doku spares Donnarumma's blushes as Man City beat Newcastle. Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d26c/live/1a770e20-0178-11f2-b462-6bbda1ac84cb.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo",
+   "time": "2026-12-26T22:37:47.000Z"
+  },
+  {
+   "id": "bbc-12hxxai",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Contentious Hull equaliser earns draw with Liverpool. Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0fc1/live/fa23fb90-016a-11f2-857b-116d6e26972c.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo",
+   "time": "2026-12-26T22:37:30.000Z"
+  },
+  {
+   "id": "bbc-19ffk8f",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Early Maddison strike gives Spurs narrow win over Bournemouth. James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across all competitions.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ac2d/live/20566ba0-0151-11f2-857b-116d6e26972c.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o",
+   "time": "2026-12-26T22:37:25.000Z"
+  },
+  {
+   "id": "bbc-xayzir",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Ipswich end four-match losing streak with goalless draw against Brentford. Ipswich Town begin life after Gary O'Neil by ending a run of four straight defeats in the Premier League, with a 0-0 draw against Brentford at home in caretaker head coach Sone Aluko's first game at the helm.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/700c/live/6139aa80-014f-11f2-857b-116d6e26972c.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro",
+   "time": "2026-12-26T22:37:20.000Z"
+  },
+  {
+   "id": "bbc-13z7y4l",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Hinshelwood stars as Brighton dominate struggling Fulham. Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4859/live/69cdd280-014e-11f2-83aa-1be806eb3ef7.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo",
+   "time": "2026-12-26T22:37:14.000Z"
+  },
+  {
+   "id": "bbc-rfzzkw",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Sunderland win at Everton as pressure mounts on Moyes. Sunderland earn a 2-0 away win over Everton to move four points clear of the relegation zone, as David Moyes' side suffer a third successive defeat in the Premier League.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/152a/live/db65d420-014d-11f2-83aa-1be806eb3ef7.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo",
+   "time": "2026-12-26T22:37:09.000Z"
+  },
+  {
+   "id": "bbc-rvlsau",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Gruev howler condemns Leeds to defeat at Villa. Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/09f8/live/2d25a310-0141-11f2-857b-116d6e26972c.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno",
+   "time": "2026-12-26T22:37:06.000Z"
+  },
+  {
+   "id": "goal-137hk5u",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Held captive in London: Arsenal tighten grip on Barcelona target and complicate his exit. Barcelona are still looking for ways to strengthen their defence, as they need to sign a defender capable of giving the team stability for years to come. However, one of the options to emerge recently appears to be beyond the reach of the…",
+   "image": "https://assets.goal.com/images/v3/getty-2299796976/crop/MM5DGNJRGM5DCOJXGY5G433XMU5DAORRHAZQ====/GettyImages-2299796976.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/held-captive-in-london-arsenal-tighten-grip-on-barcelona-target-and-complicate-his-exit/blt62239c55758a89da",
+   "time": "2026-12-26T22:36:05.081Z"
+  },
+  {
+   "id": "goal-1xoj4y5",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Barcelona star admits: I would never have believed what happened in 2026. Barcelona star Xavi Espart is preparing to say goodbye to 2026, the year that took him into the first team after coach Hansi Flick decided to put his faith in him and give him the chance to prove what he can do.",
+   "image": "https://assets.goal.com/images/v3/getty-2300670509/crop/MM5DGNBXGI5DCOJVGM5G433XMU5DSNBVHIYTCNQ=/GettyImages-2300670509.jpg",
    "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/al-ahly-stun-al-taawoun-with-official-statement-no-talks-over-imam-ashour-and-loan-rejected/blta24582afa28a5d98",
-   "time": "2026-12-26T22:00:08.659Z"
+   "url": "https://www.goal.com/en/news/barcelona-star-admits-i-would-never-have-believed-what-happened-in-2026/blt689fe7a5905b6b01",
+   "time": "2026-12-26T22:30:04.783Z"
+  },
+  {
+   "id": "skysports-1mma3ip",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Donnarumma might 'need a rest' after latest error, admits Maresca. Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out of the team to \"give him some rest\".",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-donnarumma-man-city_7442218.jpg?20261226224616",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
+   "time": "2026-12-26T22:24:00.000Z"
+  },
+  {
+   "id": "goal-1peuehp",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Unbeaten signal: City lay down their own law against Newcastle. Manchester City repeated a habit against Newcastle that has given them a significant edge in the Premier League, after finishing the first half in front. The value of the win lay not just in collecting three points but in extending a record that shows how hard it…",
+   "image": "https://assets.goal.com/images/v3/getty-2311827682/crop/MM5DIOJVGY5DENZYHA5G433XMU5DAORSHEYQ====/GettyImages-2311827682.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/unbeaten-signal-city-lay-down-their-own-law-against-newcastle/blt943cee7c3b7a3d37",
+   "time": "2026-12-26T22:21:33.789Z"
+  },
+  {
+   "id": "skysports-bumr3n",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle. Highlights from the Premier League match between Newcastle and Manchester City.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-newcastle-manchester-city_7442203.jpg?20261226221257",
+   "credit": "",
+   "url": "https://www.skysports.com/watch/video/13627748/newcastle-1-2-manchester-city-premier-league-highlights",
+   "time": "2026-12-26T22:15:00.000Z"
+  },
+  {
+   "id": "skysports-1jljpha",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Papers: Alexander-Arnold to reject PL return. The top stories and transfer rumours from Sunday's newspapers...",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13627744/trent-alexander-arnold-is-set-to-reject-a-premier-league-return-to-fight-for-real-madrid-place-paper-talk",
+   "time": "2026-12-26T22:15:00.000Z"
+  },
+  {
+   "id": "goal-1vpwkkq",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Man City player ratings: Haaland and Doku overshadow Donnarumma's howler. Manchester City secured a vital 2-1 victory over Newcastle United thanks to first-half strikes from Erling Haaland and Jeremy Doku. Despite Jacob Murphy's equaliser following a costly Gianluigi Donnarumma error, the champions showed tactical resilience to…",
+   "image": "https://assets.goal.com/images/v3/getty-2311827683/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORUGE======/GettyImages-2311827683.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/-manchester-city-player-ratings-newcastle-united-erling-haaland-jeremy-doku-donnarumma-/bltf541037009be6c7e",
+   "time": "2026-12-26T22:10:23.000Z"
+  },
+  {
+   "id": "goal-1dccm5h",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Marmoush hits new low as Tottenham boss delivers sharp criticism. Omar Marmoush was left out of Tottenham Hotspur's squad for their 1-0 win over AFC Bournemouth. Manager Roberto De Zerbi then criticised the former Eintracht Frankfurt player's fitness.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087211519/crop/MM5DGOJWG45DEMRTGE5G433XMU5DAORSGA3Q====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Sports Press Photo",
+   "url": "https://www.goal.com/en/news/not-good-enough-yet-tottenham-boss-roberto-de-zerbi-criticises-omar-marmoush-after-leaving-him-out-of-squad-for-bournemouth-game/blt03a00352be57881d",
+   "time": "2026-12-26T22:09:31.114Z"
   },
   {
    "id": "bbc-y1ru27",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
    "text": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings. How Newcastle and Man City players rated following their Premier League match.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0fcd/live/699a5180-0171-11f2-b118-b398feeac5c9.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/20c2/live/b04ad9c0-017a-11f2-83aa-1be806eb3ef7.jpg",
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo",
    "time": "2026-12-26T22:00:02.000Z"
-  },
-  {
-   "id": "goal-13oolxg",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Photo: Real Madrid star reignites debate over Olise. Real Madrid's French star Eduardo Camavinga has reignited the debate over a possible move to Los Blancos for his compatriot Michael Olise.",
-   "image": "https://assets.goal.com/images/v3/getty-2310593076/crop/MM5DGNBYHA5DCOJWGI5G433XMU5DQNBWHIYTEOI=/GettyImages-2310593076.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/photo-real-madrid-star-reignites-debate-over-olise/blt568dcdab34df06d4",
-   "time": "2026-12-26T21:58:13.992Z"
-  },
-  {
-   "id": "goal-cznbzv",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Five seconds that caused disaster: refereeing call sparks Iraola fury and ignites Liverpool's night. The draw alone was not what angered Liverpool after their meeting with Hull City. A controversial refereeing incident became the focus of widespread protests after a goal was scored against them while one of their defenders was…",
-   "image": "https://assets.goal.com/images/v3/getty-2311813376/crop/MM5DENJSHA5DCNBSGI5G433XMU5DENR2GA======/GettyImages-2311813376.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/five-seconds-that-caused-disaster-refereeing-call-sparks-iraola-fury-and-ignites-liverpool-s-night/bltf596f57bee549791",
-   "time": "2026-12-26T21:47:58.894Z"
-  },
-  {
-   "id": "goal-1ukl6hz",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Coach's sharp criticism marks new low for Marmoush. Omar Marmoush has hit his lowest point yet, with his coach delivering harsh criticism.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087217429/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORQ/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / News Images",
-   "url": "https://www.goal.com/en/news/squad-omission-and-sharp-criticism-from-coach-former-bundesliga-star-omar-marmoush-hits-lowest-point-yet/blt03a00352be57881d",
-   "time": "2026-12-26T21:47:31.424Z"
-  },
-  {
-   "id": "goal-yjl8kv",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Al-Nassr leave out all but two foreign players for Asian clash with Al-Wasl. Al-Nassr head coach Ange Postecoglou, the Australian, has decided to do without his foreign players, with the exception of just two, for the clash with Emirati side Al-Wasl in the AFC Champions League Elite.",
-   "image": "https://assets.goal.com/images/v3/getty-2310618773/crop/MM5DIOJXG45DEOBQGA5G433XMU5DAORSGU4Q====/GettyImages-2310618773.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/al-nassr-leave-out-all-but-two-foreign-players-for-asian-clash-with-al-wasl/blt007443df978a92d1",
-   "time": "2026-12-26T21:42:29.801Z"
-  },
-  {
-   "id": "goal-1x2ao0u",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Rooney warns Moyes faces Everton scrap. Everton legend Wayne Rooney has sent a stark warning to the club's hierarchy, insisting that David Moyes will be dragged into a harrowing relegation scrap if the squad is not reinforced in January. The Toffees are currently reeling from a dismal run of form that has seen them go seven…",
-   "image": "https://assets.goal.com/images/v3/getty-2303360433/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DQNRUHI4TC===/GettyImages-2303360433.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/wayne-rooney-sounds-the-alarm-everton-legend-warns-david-moyes-faces-a-relegation-battle-unless-club-finally-addresses-squad-problems-in-january/bltc0bf33b91391c2b6",
-   "time": "2026-12-26T21:23:10.000Z"
-  },
-  {
-   "id": "bbc-67shal",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal. Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo",
-   "time": "2026-12-26T21:16:32.000Z"
-  },
-  {
-   "id": "goal-2dz4lt",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Inzaghi holds the key: crazy scenario could take Simeone to Saudi Arabia. Big changes to Europe's coaching landscape are on the horizon next summer, with Al Hilal coach Simone Inzaghi on the radar of three major clubs: Napoli, Juventus and Atlético Madrid.",
-   "image": "https://assets.goal.com/images/v3/getty-2308588098/crop/MM5DGMRRGY5DCOBQHE5G433XMU5DINRWHIYTK===/GettyImages-2308588098.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/inzaghi-holds-the-key-crazy-scenario-could-take-simeone-to-saudi-arabia/blt74e52dc86a3dcf6d",
-   "time": "2026-12-26T21:15:34.776Z"
   },
   {
    "id": "skysports-dcxa5n",
@@ -221,16 +331,6 @@
    "time": "2026-12-26T20:48:00.000Z"
   },
   {
-   "id": "bbc-1d5vcsk",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Hull assistant head coach Holden 'surprised' ref blew whistle in Gomez incident. Hull City's Assistant Head-Coach Dean Holden says he understand why Liverpool are unhappy with the referee's decision to force Joe Gomez off the pitch for a minute after being fouled, which led to Hull scoring their equaliser against ten men in the…",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9352/live/e74f3410-016c-11f2-857b-116d6e26972c.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o",
-   "time": "2026-12-26T20:47:53.000Z"
-  },
-  {
    "id": "skysports-1izr95",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -239,106 +339,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
    "time": "2026-12-26T20:35:00.000Z"
-  },
-  {
-   "id": "bbc-1a96qc2",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Wide open title race & Ramsey decision - Aaron McLean's EFL takeaways. BBC Final Score pundit Aaron McLean looks at Saturday's talking points in the EFL, including Aaron Ramsey's future at Oxford United.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/86f8/live/785fef60-801f-11f0-ab3e-bd52082cd0ae.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c5evvgmkw97zo",
-   "time": "2026-12-26T20:32:11.000Z"
-  },
-  {
-   "id": "bbc-qeknpl",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "The referee 'panicked' - Iraola critical over Hull equaliser. Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defender was fouled - with Hull then equalising as the visitors were down to 10 men.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/edc9/live/55218280-0169-11f2-857b-116d6e26972c.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo",
-   "time": "2026-12-26T20:22:07.000Z"
-  },
-  {
-   "id": "bbc-11gmy4e",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Man Utd and Barcelona eye Mateta - Sunday's gossip. Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/962b/live/175bb7a0-0168-11f2-a655-b7e2774b9899.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo",
-   "time": "2026-12-26T20:21:21.000Z"
-  },
-  {
-   "id": "bbc-o08x2",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Gomez unsure why he was asked to leave pitch. Joe Gomez says he was confused as to why told to leave the pitch after play was stopped over an injury concern, which resulted in Liverpool being without him when Hull scored their equalising goal.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/da73/live/983b9e90-0167-11f2-857b-116d6e26972c.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo",
-   "time": "2026-12-26T20:19:36.000Z"
-  },
-  {
-   "id": "skysports-28xna0",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Redknapp analyses Hull's controversial equaliser after Gomez told to leave pitch. Jamie Redknapp analyses Hull's controversial equaliser after Liverpool's Joe Gomez told to leave pitch.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-football_7442188.jpg?20261226210617",
-   "credit": "",
-   "url": "https://www.skysports.com/watch/video/13627720/jamie-redknapp-analyses-hulls-controversial-equaliser-after-joe-gomez-told-to-leave-pitch",
-   "time": "2026-12-26T19:49:00.000Z"
-  },
-  {
-   "id": "skysports-rpnm90",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Contentious Hull equaliser sees Liverpool draw. Highlights of the Premier League match between Hull and Liverpool.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-hull-liverpool_7442119.jpg?20261226193147",
-   "credit": "",
-   "url": "https://www.skysports.com/watch/video/13627714/hull-1-1-liverpool-premier-league-highlights",
-   "time": "2026-12-26T19:36:00.000Z"
-  },
-  {
-   "id": "bbc-x8th77",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool. How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dd11/live/547b7f80-015e-11f2-bc13-2bdd798e3731.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo",
-   "time": "2026-12-26T19:34:43.000Z"
-  },
-  {
-   "id": "bbc-8d6u9a",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Rotherham apologise after music played as fan treated. Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a069/live/4c21fa10-0160-11f2-84f4-0511ec828f92.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo",
-   "time": "2026-12-26T19:27:08.000Z"
-  },
-  {
-   "id": "skysports-cmet93",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Worst goal conceded in 2026? Cambridge United's comedy of ERRORS!. Cambridge United conceded a goal at Notts County which included the keeper firing a clearance into back of a striker and then an incredible air-kick own goal.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-notts-county-cambridge_7442122.jpg?20261226193330",
-   "credit": "",
-   "url": "https://www.skysports.com/watch/video/13627709/notts-county-vs-cambridge-a-comedy-of-errors-leads-to-a-bizarre-goal",
-   "time": "2026-12-26T19:26:00.000Z"
-  },
-  {
-   "id": "skysports-pa5k29",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Ruthless Rangers move four clear in Scottish Premiership title race. Ruthless Rangers scored four goals at Kilmarnock to extend their Scottish Premiership lead to four points with the next Old Firm game in sight.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-rangers-minsu-kim_7442130.jpg?20261226194104",
-   "credit": "",
-   "url": "https://www.skysports.com/football/kilmarnock-vs-rangers/report/558451",
-   "time": "2026-12-26T19:25:00.000Z"
   },
   {
    "id": "fourfourtwo-5b87tl",

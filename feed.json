@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-26T16:36:05.114Z",
+ "updated_at": "2026-12-26T17:42:23.200Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -68,17 +68,217 @@
    "image": "https://e0.365dm.com/26/12/1920x1080/skysports-ilia-gruev-leeds-united_7441676.jpg?20261226130545",
    "credit": "",
    "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/report/559604",
-   "time": "2026-12-26T16:36:05.887Z"
+   "time": "2026-12-26T17:42:23.713Z"
   },
   {
-   "id": "goal-yxbpwd",
+   "id": "goal-mwjn1c",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Pochettino tells Man Utd stars what they need to hear. Mauricio Pochettino has issued a firm directive to his Manchester United squad, demanding they tune out mounting transfer speculation to focus entirely on the club’s desperate fight for Premier League survival. The Argentine manager has opened a 24-hour communication line…",
-   "image": "https://assets.goal.com/images/v3/getty-2309754249/crop/MM5DENZWGY5DCNJVGY5G433XMU5DAORVG4ZQ====/GettyImages-2309754249.jpg",
+   "text": "Illness to blame? Wirtz not in Liverpool's Boxing Day starting XI. Florian Wirtz will not be available to Liverpool from the start against Hull City on Boxing Day.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087087116/crop/MM5DIOJSGM5DENZWHE5G433XMU5DAORSGU3A====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Propaganda Photo",
+   "url": "https://www.goal.com/en/news/why-is-florian-wirtz-not-starting-for-liverpool-on-boxing-day/blt5556fa7cce4a498f",
+   "time": "2026-12-26T17:38:56.744Z"
+  },
+  {
+   "id": "bbc-p19mfq",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Everton need to find way out of run we're in - Moyes. David Moyes reacts to his side suffering a third-straight defeat in the Premier League, as Everton are beaten 2-0 by Sunderland at the Hill Dickinson Stadium.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/96f6/live/2d7253c0-0152-11f2-857b-116d6e26972c.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o",
+   "time": "2026-12-26T17:37:58.000Z"
+  },
+  {
+   "id": "goal-127035r",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "From Vinicius's camp to Arsenal: the behind-the-scenes contacts that never reached Real Madrid. Speculation is growing over Vinicius Junior's future at Real Madrid, given the changes to the Brazilian's standing in the squad this season and the emergence of new names competing for his place in the starting line-up.",
+   "image": "https://assets.goal.com/images/v3/getty-2310990281/crop/MM5DGMZYHE5DCOJQGY5G433XMU5DAORRG43A====/GettyImages-2310990281.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/my-office-is-open-24-7-mauricio-pochettino-tells-manchester-united-stars-to-ignore-transfer-rumours-and-focus-on-premier-league-survival/blt61f465cc245704e1",
-   "time": "2026-12-26T16:35:26.055Z"
+   "url": "https://www.goal.com/en/news/from-vinicius-s-camp-to-arsenal-the-behind-the-scenes-contacts-that-never-reached-real-madrid/blt0553f7cd735c7499",
+   "time": "2026-12-26T17:33:32.502Z"
+  },
+  {
+   "id": "goal-6uq1jc",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Video: Adriano features as Al-Ittihad begin celebrating their historic centenary. Saudi club Al-Ittihad enlisted Brazilian Adriano, the former Inter star, at the start of their celebrations marking the club's 100th year since its founding.",
+   "image": "https://assets.goal.com/images/v3/getty-2217152275/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2217152275.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/video-adriano-features-as-al-ittihad-begin-celebrating-their-historic-centenary/blt81467d4403e151a0",
+   "time": "2026-12-26T17:30:23.939Z"
+  },
+  {
+   "id": "goal-10ic56y",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Endrick sends another message to Milan with red-and-black hearts for his wife. The Brazilian continues to show he wants to join Milan with another social media clue.",
+   "image": "https://assets.goal.com/images/v3/blt88dae7b18822f6a6/cm%20endrick%20grafica%202026%2027.jpeg",
+   "credit": "الصورة: Calciomercato",
+   "url": "https://www.goal.com/en/news/endrick-sends-another-message-to-milan-red-and-black-hearts-for-his-wife-two-days-before-transfer-window-opens/blt7ec053b9c92b08c9",
+   "time": "2026-12-26T17:30:05.197Z"
+  },
+  {
+   "id": "goal-1icsqnf",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Tottenham vs Bournemouth: Tactical analysis of Spurs' win as Maddison finds the pockets. James Maddison's early strike proved decisive as Tottenham Hotspur navigated a complex tactical battle against Bournemouth. Roberto De Zerbi’s build-up patterns narrowly overcame Marco Rose’s high-intensity defensive structure in a game of…",
+   "image": "https://assets.goal.com/images/v3/getty-2311790911/crop/MM5DGMZXHE5DCOJQGE5G433XMU5DAORRHEYQ====/GettyImages-2311790911.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/tottenham-vs-bournemouth-tactics-board-roberto-de-zerbi-james-maddison/blt5637a2fecb5f5e01",
+   "time": "2026-12-26T17:23:27.634Z"
+  },
+  {
+   "id": "goal-4jfckc",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"Terrifying\" January tests Barcelona's depth: 10 La Masia talents await their chance under Flick. La Masia continue to supply Barcelona with young talent. Several academy players, including Espart, Abdelkarim, Farinas and Campos, have recently been promoted to the first team, and attention is now turning to another group of…",
+   "image": "https://assets.goal.com/images/v3/getty-482910435/crop/MM5DIMBZGU5DEMZQGM5G433XMU5DAORRHAYQ====/GettyImages-482910435.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/terrifying-january-tests-barcelona-s-depth-10-la-masia-talents-await-their-chance-under-flick/bltb66332cd3e4a5932",
+   "time": "2026-12-26T17:22:39.170Z"
+  },
+  {
+   "id": "skysports-gxpegn",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Maddison strike earns Spurs win over Bournemouth. FREE TO WATCH: Highlights from Spurs’ match against Bournemouth in the Premier League.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-spurs-bournemouth_7441887.jpg?20261226170713",
+   "credit": "",
+   "url": "https://www.skysports.com/watch/video/13627572/spurs-1-0-bournemouth-premier-league-highlights",
+   "time": "2026-12-26T17:15:00.000Z"
+  },
+  {
+   "id": "skysports-1gw0tbo",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Leeds concede calamitous own goal as Villa cruise to Boxing Day win. FREE TO WATCH: Highlights from Aston Villa’s match against Leeds in the Premier League.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-villa-leeds_7441766.jpg?20261226144152",
+   "credit": "",
+   "url": "https://www.skysports.com/watch/video/13627514/aston-villa-2-0-leeds-premier-league-highlights",
+   "time": "2026-12-26T17:15:00.000Z"
+  },
+  {
+   "id": "goal-5ojg7u",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Official: Lecce appoint new manager Antonio Calabro. After days of deliberation, prolonged by Leonardo Bonucci's unexpected refusal yesterday, Lecce have finally chosen a successor to Eusebio Di Francesco.",
+   "image": "https://assets.goal.com/images/v3/getty-879035898/crop/MM5DIMJWGQ5DEMZUGI5G433XMU5DAORSGEZA====/GettyImages-879035898.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/official-lecce-appoint-antonio-calabro-after-leonardo-bonucci-turns-them-down-who-he-is-and-how-his-teams-play/bltad3a3732c6cf06f0",
+   "time": "2026-12-26T17:10:47.000Z"
+  },
+  {
+   "id": "skysports-68yjw8",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Celtic need late Donovan strike to deny Motherwell. Colby Donovan came off the bench to strike late on to rescue a point for Celtic against Motherwell, but the lacklustre 1-1 home draw still handed the initiative in the Scottish Premiership title race to Rangers.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-scottish-premiership_7441874.jpg?20261226165941",
+   "credit": "",
+   "url": "https://www.skysports.com/football/celtic-vs-motherwell/report/558447",
+   "time": "2026-12-26T17:08:00.000Z"
+  },
+  {
+   "id": "goal-1n698mv",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "A decision without details: Al Ahly surprise throws Egyptian Super Cup plans into disarray. In a decision that settled the debate over their involvement in a domestic competition, Al Ahly have announced their final position on the Egyptian Super Cup. The club have put an end to speculation about their participation in the…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087437653/crop/MM5DINJWHA5DENJXGA5G433XMU5DAORVGQZQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Middle East Images",
+   "url": "https://www.goal.com/en/news/a-decision-without-details-al-ahly-surprise-throws-egyptian-super-cup-plans-into-disarray/bltb0dfa06ed603d423",
+   "time": "2026-12-26T17:06:09.254Z"
+  },
+  {
+   "id": "skysports-1ar7xi8",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Ipswich show signs of life in draw with Brentford. Ipswich showed signs of life under interim boss Sone Aluko and were unfortunate not to take maximum points in a 0-0 draw with Brentford.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-brentford_7441782.jpg?20261226150634",
+   "credit": "",
+   "url": "https://www.skysports.com/football/ipswich-town-vs-brentford/report/559610",
+   "time": "2026-12-26T17:05:00.000Z"
+  },
+  {
+   "id": "goal-glc3ir",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Liverpool dealt double Boxing Day blow!. Liverpool’s festive schedule has been complicated by a double injury setback involving key attacking personnel. Both Bradley Barcola and Cody Gakpo have been omitted from the matchday squad for the Boxing Day encounter against Hull City at the MKM Stadium.",
+   "image": "https://assets.goal.com/images/v3/getty-2310834341/crop/MM5DEMBUHA5DCMJVGI5G433XMU5DIMZTHI3DIMA=/GettyImages-2310834341.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/liverpool-boxing-day-blow-bradley-barcola-cody-gakpo-hull-city-clash-andoni-iraola-headache-/blt4f6f8bda5f513e8d",
+   "time": "2026-12-26T17:04:04.000Z"
+  },
+  {
+   "id": "skysports-14qa4qf",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Everton continue to slide after worrying Sunderland defeat. Everton were booed off after losing 2-0 to Sunderland and extending their miserable winless run in the league to seven games.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-jordan-pickford-everton_7441842.jpg?20261226162454",
+   "credit": "",
+   "url": "https://www.skysports.com/football/everton-vs-sunderland/report/559607",
+   "time": "2026-12-26T17:02:00.000Z"
+  },
+  {
+   "id": "skysports-1gj83m4",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Fulham thrashed by Brighton as fans turn on Arbeloa. Fulham were booed off at Craven Cottage as a 4-0 thrashing by Brighton intensified the pressure on head coach Alvaro Arbeloa.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-yasin-ayari-brighton_7441871.jpg?20261226165436",
+   "credit": "",
+   "url": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/report/559608",
+   "time": "2026-12-26T17:00:00.000Z"
+  },
+  {
+   "id": "skysports-1rv5cyd",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "West Ham denied Boxing Day win by Norwich. A half-deserted London Stadium saw West Ham and Norwich fight out a 1-1 draw which did little to advance either side's pursuit of automatic promotion.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-efl-championship_7441791.jpg?20261226151552",
+   "credit": "",
+   "url": "https://www.skysports.com/football/west-ham-united-vs-norwich-city/report/560772",
+   "time": "2026-12-26T17:00:00.000Z"
+  },
+  {
+   "id": "skysports-1p2scyl",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Watford battle back to hold Pompey in eight-goal epic. Iker Bravo saved a point for relegation-threatened Watford as they fought back from 3-0 and 4-2 down against Portsmouth to claim a 4-4 draw.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-efl-championship_7441903.jpg?20261226171219",
+   "credit": "",
+   "url": "https://www.skysports.com/football/portsmouth-vs-watford/report/560767",
+   "time": "2026-12-26T17:00:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-5b87tl",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Watch Newcastle United vs Manchester City: Free streams.",
+   "image": "https://cdn.mos.cms.futurecdn.net/rQmYYuXpyTcHqTDB2ncPwN-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-newcastle-united-vs-manchester-city-premier-league-2026-27-free",
+   "time": "2026-12-26T17:00:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-nsdht2",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Igor Thiago opens up on his tough upbringing.",
+   "image": "https://cdn.mos.cms.futurecdn.net/ZCxo3Qw3bXE8BxJ7yiEBHK-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/player/there-were-days-when-we-didnt-have-breakfast-or-lunch-we-had-to-go-to-relatives-houses-to-see-whether-we-could-get-something-to-eat-crime-was-a-huge-problem-and-during-my-adolescence-there-were-many-opportunities-to-get-involved-in-it-igor-thiago-on-his-tough-upbringing",
+   "time": "2026-12-26T17:00:00.000Z"
+  },
+  {
+   "id": "bbc-1nfb2cy",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Garnacho wants to leave Villa in January - Emery. Aston Villa boss Unai Emery says Alejandro Garnacho wants to leave the club in the January transfer window.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0df1/live/760ac920-014b-11f2-b31d-41f86b6a9378.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo",
+   "time": "2026-12-26T16:51:39.000Z"
   },
   {
    "id": "bbc-12c9ac1",
@@ -91,56 +291,6 @@
    "time": "2026-12-26T16:28:27.000Z"
   },
   {
-   "id": "goal-1539tey",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Scamacca offered to Milan: what we know. Milan are not ignoring Gonçalo Ramos's struggles. Alongside their well-known interest in Real Madrid's Endrick, they are considering adding another option up front as an alternative to the Portuguese forward.",
-   "image": "https://assets.goal.com/images/v3/bltdd9705b924cef588/cm%20grafica%20scamacca%20atalanta%202026%2027.jpeg",
-   "credit": "الصورة: Calciomercato",
-   "url": "https://www.goal.com/en/news/milan-offered-gianluca-scamacca-as-goncalo-ramos-backup-what-it-means-for-endrick-atalanta-s-valuation-and-the-camarda-decision/bltd3ac5b14fed7b0cf",
-   "time": "2026-12-26T16:24:03.038Z"
-  },
-  {
-   "id": "goal-68cn79",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Asencio sends a decisive message to Real Madrid star: \"Listen to Mourinho\". Behind the calm Real Madrid are trying to maintain during a difficult stage of the season, situations are emerging that reflect the scale of the challenges facing the team, from injuries hitting the squad to stars looking to rediscover their spark and…",
-   "image": "https://assets.goal.com/images/v3/getty-2265236389/crop/MM5DINJQGA5DENJTGE5G433XMU5DAORSGM2A====/GettyImages-2265236389.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/asencio-sends-a-decisive-message-to-real-madrid-star-listen-to-mourinho/bltf41e7f8d21714e48",
-   "time": "2026-12-26T16:20:57.240Z"
-  },
-  {
-   "id": "goal-1sqwzyw",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Fresh green light edges Barcelona star closer to the Premier League. The future of Barcelona full-back Alejandro Balde is approaching a decisive turning point, with his playing time falling under coach Hansi Flick and his desire to leave during the January transfer window growing.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087036309/crop/MM5DCOBUGA5DCMBTGU5G433XMU5DSNZRHIYTQ===/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ZUMA Press Wire",
-   "url": "https://www.goal.com/en/news/fresh-green-light-edges-barcelona-star-closer-to-the-premier-league/blt273442c939a779d0",
-   "time": "2026-12-26T16:19:34.046Z"
-  },
-  {
-   "id": "goal-17ep6o1",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Back after 50 days: doubts surround Al-Ittihad star ahead of Al-Taawoun clash. Doubts surround an Al-Ittihad star ahead of the eagerly awaited Saudi Pro League match against Al-Taawoun.",
-   "image": "https://assets.goal.com/images/v3/getty-2293692737/crop/MM5DIOJSG45DENZXGE5G433XMU5DAORSGU3Q====/GettyImages-2293692737.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/back-after-50-days-doubts-surround-al-ittihad-star-ahead-of-al-taawoun-clash/blt7874b53f20638b52",
-   "time": "2026-12-26T16:03:05.557Z"
-  },
-  {
-   "id": "goal-qlcqif",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"A player who cannot be sold\": Laporta hit by a rejection he didn't expect. Barcelona's moves to strengthen their attack during the summer transfer window were more than fleeting attempts in the market. They involved direct contact over one of the standout strikers in European football, before the effort came to a halt in the…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1086426125/crop/MM5DIOJYGU5DEOBQGQ5G433XMU5DAORSGU4Q====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ZUMA Press Wire",
-   "url": "https://www.goal.com/en/news/a-player-who-cannot-be-sold-laporta-hit-by-a-rejection-he-didn-t-expect/bltd38a8d528a4ef5d6",
-   "time": "2026-12-26T15:56:53.462Z"
-  },
-  {
    "id": "bbc-1dwbeu1",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -151,86 +301,6 @@
    "time": "2026-12-26T15:56:53.000Z"
   },
   {
-   "id": "skysports-fhuoed",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Van Dijk, Gakpo and Barcola missing for depleted Liverpool at Hull LIVE!.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-hull_7439120.jpg?20261221092304",
-   "credit": "",
-   "url": "https://www.skysports.com/football/hull-city-vs-liverpool/live/559609",
-   "time": "2026-12-26T15:55:00.000Z"
-  },
-  {
-   "id": "goal-2fhenu",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Could Politano and Beukema also leave Napoli? Latest transfer news. Napoli will be among the most active clubs in this winter transfer window. President De Laurentiis has given Allegri and Manna a free hand to identify players who are no longer part of the project and can be sold as early as January.",
-   "image": "https://assets.goal.com/images/v3/getty-2310392475/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2310392475.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/napoli-besiktas-push-for-politano-two-offers-for-beukema-latest-on-andre-thorsvedt-cambiaghi-and-zirkzee/blt8d61e9648ec42a32",
-   "time": "2026-12-26T15:45:04.853Z"
-  },
-  {
-   "id": "goal-1iigdw3",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Another setback: What next for Klopp's former favourite?. Harvey Elliott reportedly wants to end his loan at Valencia early. But his contract lacks a key clause, and Liverpool apparently have no interest in bringing the 23-year-old back.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1083093723/crop/MM5DGMJWG45DCNZYGE5G433XMU5DAORRGY2Q====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Pressinphoto",
-   "url": "https://www.goal.com/en/news/early-exit-former-juergen-klopp-favourite-at-liverpool-struggling-at-valencia-too/bltae901841a753fdc1",
-   "time": "2026-12-26T15:44:17.056Z"
-  },
-  {
-   "id": "goal-gut90f",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Pascal Jansen's agent reveals first assistant coach at Feyenoord.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1038544359/crop/MM5DINBZGY5DENJSHE5G433XMU5DIORXGY======/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Pro Shots",
-   "url": "https://www.goal.com/en/news/pascal-jansen-s-agent-reveals-first-assistant-coach-at-feyenoord/blt11cb1c07b32327f9",
-   "time": "2026-12-26T15:42:47.742Z"
-  },
-  {
-   "id": "skysports-1m3oypn",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Aston Villa latest: Emery confirms Garnacho wants to leave.",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2026-12-26T15:34:00.000Z"
-  },
-  {
-   "id": "skysports-1o731i6",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Man Utd latest: Martinez could be back to face Sunderland, says Pochettino.",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2026-12-26T14:55:00.000Z"
-  },
-  {
-   "id": "skysports-3ga7no",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Brereton Diaz heads Sheff Utd past Boro. Middlesbrough saw their four-match unbeaten run come to an end as they were beaten 1-0 by Sheffield United.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-sheffield-united_7441670.jpg?20261226125831",
-   "credit": "",
-   "url": "https://www.skysports.com/football/sheffield-united-vs-middlesbrough/report/560770",
-   "time": "2026-12-26T14:30:00.000Z"
-  },
-  {
-   "id": "skysports-1uunfno",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Late Burnley error gifts Bolton victory on Boxing Day. Ryan Hardie scored a 79th-minute winner as Steven Schumacher celebrated his 100th game in charge of Bolton with three points from a 2-1 Sky Bet Championship derby success over Burnley.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-bolton-burnley_7441710.jpg?20261226135053",
-   "credit": "",
-   "url": "https://www.skysports.com/football/bolton-wanderers-vs-burnley/report/560763",
-   "time": "2026-12-26T14:30:00.000Z"
-  },
-  {
    "id": "fourfourtwo-mzdsbu",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -239,36 +309,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/competition/watch-hull-city-vs-liverpool-premier-league-2026-27-free",
    "time": "2026-12-26T14:30:00.000Z"
-  },
-  {
-   "id": "skysports-1m55wpy",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "'We're working on it' - Pochettino gives Man Utd January transfer plans update. Ahead of Manchester United's Premier League clash against Nottingham Forest, Mauricio Pochettino gives an update on the club's plans for the January transfer window.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-man-utd-mauricio-pochettino_7441765.jpg?20261226143953",
-   "credit": "",
-   "url": "https://www.skysports.com/watch/video/13627503/mauricio-pochettino-gives-manchester-united-january-transfer-plans-update-we-are-working-on-it",
-   "time": "2026-12-26T14:18:00.000Z"
-  },
-  {
-   "id": "skysports-1qnweu8",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Celtic pushing for opener after VAR rules out Yang strike vs Motherwell LIVE!.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-scottish-premierhip_7441803.jpg?20261226153334",
-   "credit": "",
-   "url": "https://www.skysports.com/football/celtic-vs-motherwell/live/558447",
-   "time": "2026-12-26T13:45:00.000Z"
-  },
-  {
-   "id": "skysports-1k496gv",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Sunderland lead at Everton as home side booed LIVE!.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-sunderland_7441815.jpg?20261226155128",
-   "credit": "",
-   "url": "https://www.skysports.com/football/everton-vs-sunderland/live/559607",
-   "time": "2026-12-26T13:29:00.000Z"
   },
   {
    "id": "bbc-2a39oi",
@@ -351,26 +391,6 @@
    "time": "2026-12-26T11:00:00.000Z"
   },
   {
-   "id": "fourfourtwo-e1ih72",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Bubista on achieving his World Cup dream with Cape Verde.",
-   "image": "https://cdn.mos.cms.futurecdn.net/QR4X3vxh5qCgrM4yJrdeTJ-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/person/player/i-captained-cape-verde-for-11-years-before-leading-us-into-our-first-ever-world-cup-everything-i-told-my-childhood-friends-came-true-bubista-on-achieving-his-world-cup-dream",
-   "time": "2026-12-26T10:00:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-190am1q",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Watch Aston Villa vs Leeds United for FREE: Live streams.",
-   "image": "https://cdn.mos.cms.futurecdn.net/LFjx9Rq5M7E8fAuYN5Kygh-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/watch-aston-villa-vs-leeds-united-premier-league-2026-27-free",
-   "time": "2026-12-26T09:30:00.000Z"
-  },
-  {
    "id": "bbc-7qme4t",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -379,16 +399,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cv6223n5d8lyo",
    "time": "2026-12-26T08:39:41.000Z"
-  },
-  {
-   "id": "bbc-wqz12c",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "How to follow the Premier League on the BBC this weekend. Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/90d4/live/5ecb1430-fe1d-11f1-857b-116d6e26972c.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do",
-   "time": "2026-12-26T08:39:06.000Z"
   },
   {
    "id": "bbc-fuqe70",
@@ -419,16 +429,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/man-united-eye-celtic-star-arsenal",
    "time": "2026-12-26T08:26:40.000Z"
-  },
-  {
-   "id": "bbc-1yuz9j8",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "The reasons behind Liverpool's curious running stats. Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no",
-   "time": "2026-12-26T06:25:23.000Z"
   },
   {
    "id": "fabrizioromano-182m9kf",

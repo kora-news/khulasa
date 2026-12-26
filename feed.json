@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-26T18:43:40.678Z",
+ "updated_at": "2026-12-26T19:44:55.732Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,16 @@
  ],
  "posts": [
   {
+   "id": "skysports-jgdab1",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Hull extend unbeaten home run with controversial equaliser against Liverpool. Hull extended their unbeaten home record in the Premier League this season following a controversial 1-1 draw with Liverpool.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-hull-liverpool_7442075.jpg?20261226185513",
+   "credit": "",
+   "url": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
+   "time": "2026-12-26T19:44:56.394Z"
+  },
+  {
    "id": "skysports-qqvmdu",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -68,37 +78,147 @@
    "image": "https://e0.365dm.com/26/12/1920x1080/skysports-ilia-gruev-leeds-united_7441676.jpg?20261226130545",
    "credit": "",
    "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/report/559604",
-   "time": "2026-12-26T18:43:41.529Z"
+   "time": "2026-12-26T19:44:56.394Z"
   },
   {
-   "id": "goal-1ujjckx",
+   "id": "goal-z855kn",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Pochettino calls on Espanyol miracle to save United from relegation. Manchester United manager Mauricio Pochettino has told his players not to listen to transfer rumours, stressing that his office is open 24 hours a day, seven days a week, to any player worried about his future.",
-   "image": "https://assets.goal.com/images/v3/getty-2310172858/crop/MM5DEMJSHA5DCMJZG45G433XMU5DCNJQHIZDINA=/GettyImages-2310172858.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/pochettino-calls-on-espanyol-miracle-to-save-united-from-relegation/blt53f752bec0e57fdb",
-   "time": "2026-12-26T18:40:56.135Z"
-  },
-  {
-   "id": "goal-1kqu078",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "From Zamalek and Al Ahly to Al-Hilal: why have the big clubs turned their backs on the Super Cup?. The Super Cup no longer seems to hold the interest of the big clubs, particularly in the Arab world. Egypt's Al Ahly have become the latest to boycott the competition, following Saudi side Al-Hilal last season.",
-   "image": "https://assets.goal.com/images/v3/getty-2310618540/crop/MM5DGOBVHE5DEMJXGE5G433XMU5DAORSGAYQ====/GettyImages-2310618540.jpg",
+   "text": "Liverpool drop more points as they slip up at Hull City. Liverpool dropped points again as they were held to a 1-1 draw away at Hull City on Saturday evening in the 17th round of the Premier League.",
+   "image": "https://assets.goal.com/images/v3/getty-2311809766/crop/MM5DENBUHA5DCMZXG45G433XMU5DAORVHA4A====/GettyImages-2311809766.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/from-zamalek-and-al-ahly-to-al-hilal-why-have-the-big-clubs-turned-their-backs-on-the-super-cup/bltc17be1ae13e217f0",
-   "time": "2026-12-26T18:40:27.926Z"
+   "url": "https://www.goal.com/en/news/liverpool-drop-more-points-as-they-slip-up-at-hull-city/blt7fdc351e7799f25d",
+   "time": "2026-12-26T19:44:25.997Z"
   },
   {
-   "id": "goal-f5ghm5",
+   "id": "goal-1s9io0u",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "European giants consider Marcus Rashford: initial contact already made.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087445867/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Every Second Media",
-   "url": "https://www.goal.com/en/news/european-giants-consider-marcus-rashford-initial-contact-already-made/blt5fcc170f0ded4dcf",
-   "time": "2026-12-26T18:39:00.673Z"
+   "text": "Bayern Munich reportedly enquire about England international. Bayern Munich have reportedly enquired about Manchester United's Marcus Rashford as they look to strengthen their attack.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087306212/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORSGA4Q====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Jan Huebner",
+   "url": "https://www.goal.com/en/news/new-attacking-options-bayern-munich-reportedly-enquire-about-england-international/bltbee6c07e97dd83f8",
+   "time": "2026-12-26T19:40:34.714Z"
+  },
+  {
+   "id": "bbc-x8th77",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool. How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dd11/live/547b7f80-015e-11f2-bc13-2bdd798e3731.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo",
+   "time": "2026-12-26T19:34:43.000Z"
+  },
+  {
+   "id": "goal-1m63ws2",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Morocco in the firing line of Spanish comments: Madrid raise the stakes over the 2030 World Cup final. The battle to host the biggest matches of the 2030 World Cup has taken a new turn as the decision on which stadiums will stage the tournament draws closer, with competition growing to host the final, the most important event…",
+   "image": "https://assets.goal.com/images/v3/getty-2303675083/crop/MM5DKMBQGA5DEOBRGM5G433XMU5DAORSGYYA====/GettyImages-2303675083.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/morocco-in-the-firing-line-of-spanish-comments-madrid-raise-the-stakes-over-the-2030-world-cup-final/blt55a208d505d759c0",
+   "time": "2026-12-26T19:31:13.946Z"
+  },
+  {
+   "id": "goal-19ln8tb",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "More than Al Ahly are asking: Al-Taawoun prepare staggering new loan offer for Emam Ashour. Saudi press reports have revealed a staggering new offer that Al-Taawoun are preparing in a bid to sign Emam Ashour, midfielder of Egyptian club Al Ahly, on loan in the upcoming winter transfer window.",
+   "image": "https://assets.goal.com/images/v3/getty-2310306593/crop/MM5DINBQGM5DENBXG45G433XMU5DAORVGIZQ====/GettyImages-2310306593.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/more-than-al-ahly-are-asking-al-taawoun-prepare-staggering-new-loan-offer-for-emam-ashour/blte6fe95010e24e740",
+   "time": "2026-12-26T19:29:54.126Z"
+  },
+  {
+   "id": "goal-1vloxcp",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Bayern eye shock move for Man Utd star. Bayern Munich are exploring the possibility of a stunning January move for Manchester United forward Marcus Rashford as they look to solve a growing injury crisis in attack. The Bundesliga giants have reached out with initial enquiries for the England international, who has recently…",
+   "image": "https://assets.goal.com/images/v3/getty-2295628787/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3Q====/GettyImages-2295628787.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/bayern-munich-manchester-united-star-german-marcus-rashford-january-transfer-window/bltb5bdee5f2e3ee8c0",
+   "time": "2026-12-26T19:27:55.625Z"
+  },
+  {
+   "id": "skysports-dcxa5n",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Liverpool latest: Carra slams law that aided Hull equaliser.",
+   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2026-12-26T19:25:00.000Z"
+  },
+  {
+   "id": "goal-3ctjkt",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Verdict reached on Bounou's availability for Al-Nassr derby. Al-Hilal fans are waiting on the status of Moroccan goalkeeper Yassine Bounou after a substitution raised questions about his condition during the recent match against Al-Riyadh, which he left in the second half.",
+   "image": "https://assets.goal.com/images/v3/getty-2307459066/crop/MM5DIMZZGI5DENBXGE5G433XMU5DAORSGI4Q====/GettyImages-2307459066.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/verdict-reached-on-bounou-s-availability-for-al-nassr-derby/blt3885abdee31c7f58",
+   "time": "2026-12-26T19:24:03.923Z"
+  },
+  {
+   "id": "bbc-noi1y8",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Rooney says Moyes criticism is unfair, but can he survive latest slump?. Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/39fe/live/c712c580-0159-11f2-bc13-2bdd798e3731.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo",
+   "time": "2026-12-26T19:22:15.000Z"
+  },
+  {
+   "id": "goal-1mythl7",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Deco's man: Barcelona refuse to give up on promising deal. Barcelona are continuing their efforts to secure the future of their defence, with Twente defender Ruud Nijstad in their plans for next season despite their attempt to sign him stalling last summer.",
+   "image": "https://assets.goal.com/images/v3/getty-2214592278/crop/MM5DEOJUGQ5DCNRVGY5G433XMU5DSMJWHI3DKMQ=/GettyImages-2214592278.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/deco-s-man-barcelona-refuse-to-give-up-on-promising-deal/blt7609a04050242d9f",
+   "time": "2026-12-26T19:17:53.504Z"
+  },
+  {
+   "id": "goal-4f6byy",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "From Jesus to Jaissle: the traitors' well drags Al-Ahli down and shocks Ronaldo in 2026!. The upheaval in Saudi football in 2026 was not limited to match results and title races. It reached into the coaches' dressing rooms and decided the fate of major sporting projects, as the year saw prominent names leave clubs with whom…",
+   "image": "https://assets.goal.com/images/v3/getty-2253794657/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DKNBSHIYA====/GettyImages-2253794657.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/from-jesus-to-jaissle-the-traitors-well-drags-al-ahli-down-and-shocks-ronaldo-in-2026/blt070c12e07a431700",
+   "time": "2026-12-26T19:15:15.249Z"
+  },
+  {
+   "id": "goal-19e9yib",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "After Endrick saga, Milan ask Real Madrid for another star and get a firm answer. Injuries have shaped winter transfer window plans after one of Italian football's giants found themselves forced to look for a new defender. A heavy blow has disrupted their defensive plans and threatened their stability in the second half of the…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1086927644/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / SOPA Images",
+   "url": "https://www.goal.com/en/news/after-endrick-saga-milan-ask-real-madrid-for-another-star-and-get-a-firm-answer/bltf25851d758498dfe",
+   "time": "2026-12-26T19:13:36.738Z"
+  },
+  {
+   "id": "bbc-1dwbeu1",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Pochettino wants Man Utd players to ignore transfer rumours. Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/515c/live/efb40b50-0142-11f2-a84a-8b8cbb0ee789.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o",
+   "time": "2026-12-26T18:55:02.000Z"
+  },
+  {
+   "id": "skysports-10okp2g",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Gomez off pitch as Egan hits home Hull equaliser vs Liverpool. Egan hits home Hull equaliser vs Liverpool",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-hull-egan_7442070.jpg?20261226185231",
+   "credit": "",
+   "url": "https://www.skysports.com/watch/video/13627695/egan-hits-home-hull-equaliser-vs-liverpool",
+   "time": "2026-12-26T18:54:00.000Z"
   },
   {
    "id": "bbc-2a39oi",
@@ -111,46 +231,6 @@
    "time": "2026-12-26T18:33:34.000Z"
   },
   {
-   "id": "goal-mwjn1c",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Wirtz on the bench for Liverpool on Boxing Day. Florian Wirtz will not be available to Liverpool from the start against Hull City on Boxing Day.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087087116/crop/MM5DIOJSGM5DENZWHE5G433XMU5DAORSGU3A====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Propaganda Photo",
-   "url": "https://www.goal.com/en/news/why-is-florian-wirtz-not-starting-for-liverpool-on-boxing-day/blt5556fa7cce4a498f",
-   "time": "2026-12-26T18:29:00.000Z"
-  },
-  {
-   "id": "goal-nech3g",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Ahead of the decisive phase: Yamal's stunning numbers in his second leap at Barcelona. Between missing out on the 2026 Ballon d'Or at the ceremony held in late October and picking up an injury against Atletico Madrid at the Spotify Camp Nou in early December, Lamine Yamal played six matches and was directly involved in at least…",
-   "image": "https://assets.goal.com/images/v3/getty-2311571462/crop/MM5DGOBYGM5DEMJYGQ5G433XMU5DAORSGAZA====/GettyImages-2311571462.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/ahead-of-the-decisive-phase-yamal-s-stunning-numbers-in-his-second-leap-at-barcelona/blte87d9bc25a8a686d",
-   "time": "2026-12-26T18:26:51.124Z"
-  },
-  {
-   "id": "goal-9y2w05",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Milan make replacing Gila top priority: Amorim favours Tiago Gabriel, priced at 2.00 for January move.",
-   "image": "https://assets.goal.com/images/v3/blt183d3f2e009e5631/GOAL%20-%20Blank%20WEB%20-%20Facebook%20(22).jpg",
-   "credit": "الصورة: Getty",
-   "url": "https://www.goal.com/en/news/milan-make-replacing-gila-top-priority-amorim-favours-tiago-gabriel-priced-at-2-00-for-january-move/blte869803ae0d648bb",
-   "time": "2026-12-26T18:24:39.304Z"
-  },
-  {
-   "id": "goal-i3ukf5",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Benzema the key: Laurent Blanc reveals the inside story of his Al-Ittihad move and whether he has any regrets. French coach Laurent Blanc has revealed new details of his time at Saudi club Al-Ittihad, describing what happened behind the scenes before he took charge in the summer of 2024 and the decisive role his compatriot…",
-   "image": "https://assets.goal.com/images/v3/getty-2168308064/crop/MM5DINBRGU5DENBYGM5G433XMU5DAORSGMYA====/GettyImages-2168308064.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/benzema-the-key-laurent-blanc-reveals-the-inside-story-of-his-move-to-al-ittihad-and-whether-he-has-any-regrets/bltdbb9a18d7100a586",
-   "time": "2026-12-26T18:23:34.516Z"
-  },
-  {
    "id": "skysports-99ubll",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -159,16 +239,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13627527/spurs-boss-roberto-de-zerbi-says-omar-marmoush-has-not-delivered-at-required-level-with-attacking-issues-in-focus",
    "time": "2026-12-26T18:23:00.000Z"
-  },
-  {
-   "id": "goal-vakjal",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Up against three stars: Messi nominated for prestigious award he has never won. Argentine star Lionel Messi is set to compete for a major individual award in football, one he has never won in a career filled with every possible achievement.",
-   "image": "https://assets.goal.com/images/v3/getty-2310251393/crop/MM5DGMJSGU5DCNZVHA5G433XMU5DAORRGYZQ====/GettyImages-2310251393.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/up-against-three-stars-messi-nominated-for-prestigious-award-he-has-never-won/blt36b4c2a6a86f812a",
-   "time": "2026-12-26T18:15:13.061Z"
   },
   {
    "id": "bbc-r6mphr",
@@ -181,20 +251,10 @@
    "time": "2026-12-26T18:08:37.000Z"
   },
   {
-   "id": "goal-77rxm0",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Sack fears grow for Arbeloa after shocking admission following 4-0 Brighton defeat: \"I no longer recognise my team\". The pressure on Alvaro Arbeloa has reached unprecedented levels after his side suffered a heavy defeat that laid bare the scale of the crisis they are going through. It has put the Spanish coach's future back in…",
-   "image": "https://assets.goal.com/images/v3/getty-2311803389/crop/MM5DIMBUGA5DEMRXGM5G433XMU5DAORSGE3A====/GettyImages-2311803389.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/sack-fears-grow-for-arbeloa-after-shocking-admission-following-4-0-brighton-defeat-i-no-longer-recognise-my-team/blta9ed05a0fa08a145",
-   "time": "2026-12-26T18:08:17.328Z"
-  },
-  {
    "id": "skysports-1t0t0gn",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "'That's not my team, that's not my players' says Arbeloa as fans call for sack. A defiant Alvaro Arbeloa said he had not seen his players or his team in Fulham's 4-0 defeat to Brighton, which ended with fans calling for his head after watching their side's winless run stretch to 10 games.",
+   "text": "'That's not my team, that's not my players' says Arbeloa as fans call for sack. A defiant Alvaro Arbeloa said he had not seen his players or his team in Fulham's 4-0 defeat to Brighton, which ended with fans calling for his head.",
    "image": "https://e0.365dm.com/26/12/1920x1080/skysports-alvaro-arbeloa-fulham_7442046.jpg?20261226182956",
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
@@ -204,21 +264,11 @@
    "id": "skysports-c8akue",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Newcastle vs Man City team news LIVE!.",
+   "text": "Burn fit for Newcastle to face Man City, who keep Donnarumma in goal LIVE!.",
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-newcastle_7439118.jpg?20261221092203",
    "credit": "",
    "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/live/559612",
    "time": "2026-12-26T18:05:00.000Z"
-  },
-  {
-   "id": "skysports-17j25vr",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Transfer Centre LIVE! 'Bayern Munich weighing up January move for Rashford'.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-football-marcus-rashford_7432352.jpg?20261213184920",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "time": "2026-12-26T18:00:00.000Z"
   },
   {
    "id": "skysports-1rxyf0v",
@@ -249,26 +299,6 @@
    "credit": "",
    "url": "https://www.skysports.com/watch/video/13627572/spurs-1-0-bournemouth-premier-league-highlights",
    "time": "2026-12-26T17:15:00.000Z"
-  },
-  {
-   "id": "skysports-1gw0tbo",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Leeds concede calamitous own goal as Villa cruise to Boxing Day win. FREE TO WATCH: Highlights from Aston Villa’s match against Leeds in the Premier League.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-villa-leeds_7441766.jpg?20261226144152",
-   "credit": "",
-   "url": "https://www.skysports.com/watch/video/13627514/aston-villa-2-0-leeds-premier-league-highlights",
-   "time": "2026-12-26T17:15:00.000Z"
-  },
-  {
-   "id": "skysports-68yjw8",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Celtic need late Donovan strike to deny Motherwell. Colby Donovan came off the bench to strike late on to rescue a point for Celtic against Motherwell, but the lacklustre 1-1 home draw still handed the initiative in the Scottish Premiership title race to Rangers.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-scottish-premiership_7441874.jpg?20261226165941",
-   "credit": "",
-   "url": "https://www.skysports.com/football/celtic-vs-motherwell/report/558447",
-   "time": "2026-12-26T17:08:00.000Z"
   },
   {
    "id": "fourfourtwo-5b87tl",
@@ -309,16 +339,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo",
    "time": "2026-12-26T16:28:27.000Z"
-  },
-  {
-   "id": "bbc-1dwbeu1",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Pochettino wants Man Utd players to ignore transfer rumours. Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/515c/live/efb40b50-0142-11f2-a84a-8b8cbb0ee789.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o",
-   "time": "2026-12-26T15:56:53.000Z"
   },
   {
    "id": "fourfourtwo-mzdsbu",
@@ -371,16 +391,6 @@
    "time": "2026-12-26T12:00:00.000Z"
   },
   {
-   "id": "fourfourtwo-ofq473",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Watch Fulham vs Brighton: Live Streams and TV Channels.",
-   "image": "https://cdn.mos.cms.futurecdn.net/cjmz4HnuRr6u39RjdsPh4k-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/watch-fulham-vs-brighton-premier-league-2026-27-free",
-   "time": "2026-12-26T12:00:00.000Z"
-  },
-  {
    "id": "fourfourtwo-139z5dp",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -388,6 +398,16 @@
    "image": "https://cdn.mos.cms.futurecdn.net/Ar2TBAH5Gn6ipPhiFfFvU8-1920-80.jpg",
    "credit": "",
    "url": "https://www.fourfourtwo.com/competition/watch-ipswich-town-vs-brentford-premier-league-2026-27-free",
+   "time": "2026-12-26T12:00:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-ofq473",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Watch Fulham vs Brighton: Live Streams and TV Channels.",
+   "image": "https://cdn.mos.cms.futurecdn.net/cjmz4HnuRr6u39RjdsPh4k-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-fulham-vs-brighton-premier-league-2026-27-free",
    "time": "2026-12-26T12:00:00.000Z"
   },
   {
@@ -399,26 +419,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/products-kit/william-morris-legacy-has-rarely-looked-as-beautiful-or-had-more-of-a-wider-impact-than-on-the-sublimated-polyester-of-the-non-league-football-team-hailing-from-his-birthplace-walthamstow-away-2023-25-the-shirts-a-bit-special-8",
    "time": "2026-12-26T11:00:00.000Z"
-  },
-  {
-   "id": "bbc-7qme4t",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Celtic keen on Gannon-Doak loan return - gossip. Celtic keen on temporary deal for Scotland winger and expected to bid for France-based midfielder...",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5258/live/14e04e70-0107-11f2-857b-116d6e26972c.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cv6223n5d8lyo",
-   "time": "2026-12-26T08:39:41.000Z"
-  },
-  {
-   "id": "bbc-fuqe70",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Why Donnarumma is struggling - and what Man City should do. Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9131/live/c410aea0-ff20-11f1-884f-bfae41121104.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo",
-   "time": "2026-12-26T08:28:00.000Z"
   },
   {
    "id": "fabrizioromano-1g90dp1",

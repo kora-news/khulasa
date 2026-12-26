@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-26T07:29:34.188Z",
+ "updated_at": "2026-12-26T08:30:55.584Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,116 @@
  ],
  "posts": [
   {
+   "id": "bbc-fuqe70",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Why Donnarumma is struggling - and what Man City should do. Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9131/live/c410aea0-ff20-11f1-884f-bfae41121104.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo",
+   "time": "2026-12-26T08:28:00.000Z"
+  },
+  {
+   "id": "bbc-8ayrq7",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "'Now it looks a bit spicy' - Hart on keepers, tears and trophies. Joe Hart has seen and done it all, winning trophies in England and Scotland and representing his country at major tournaments. He tells Kelly Somers about his highs and lows.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/27d5/live/0762f7f0-f95c-11f1-b36e-f5b06db2f034.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmdx1w7r5p7wo",
+   "time": "2026-12-26T08:27:40.000Z"
+  },
+  {
+   "id": "fabrizioromano-1g90dp1",
+   "page_id": "fabrizioromano",
+   "page_name": "Fabrizio Romano",
+   "text": "🚨 Man United eye Celtic star, Arsenal target’s price reduced to £84m, surprise Real Madrid update, Chelsea star can leave for £75m, & more. The latest transfer headlines all in one place for you...",
+   "image": "https://substackcdn.com/image/fetch/$s_!OyJG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F65f888d1-baab-457a-b229-0edff2f3c885_1200x799.jpeg",
+   "credit": "",
+   "url": "https://thedailybriefing.io/p/man-united-eye-celtic-star-arsenal",
+   "time": "2026-12-26T08:26:40.000Z"
+  },
+  {
+   "id": "goal-z99p1o",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "The man who drove three historic clubs to ruin. Gerard Lopez has built a reputation over the past few years that nobody would want. The scale of the clubs' decline linked to him is alarming.",
+   "image": "https://assets.goal.com/images/v3/getty-1241755067/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/GettyImages-1241755067.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/originals/the-man-who-drove-three-historic-clubs-to-ruin/bltc385fb19ebd5b414",
+   "time": "2026-12-26T08:22:54.600Z"
+  },
+  {
+   "id": "goal-1idtqsd",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Rodri breaks down No.6 leadership and midfield maturity. Rodri has dissected the mental demands of anchoring elite sides, arguing that deep-lying playmakers compensate for lost pace with sharper reading of the game. His reflections arrive in a joint feature with Patri Guijarro that charts how culture shapes captaincy.",
+   "image": "https://assets.goal.com/images/v3/getty-2297855164/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORQ/GettyImages-2297855164.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/rodri-barcelona-midfield-leadership-age-world-cup/blta1db3b16054efad0",
+   "time": "2026-12-26T08:21:44.756Z"
+  },
+  {
+   "id": "goal-fzkfp7",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "From Mbappe's renewal to a Vinicius replacement: Real Madrid face four thorny issues. Real Madrid are preparing for a decisive few months for their first team, with several issues awaiting resolution. These range from renewing their stars' contracts to deciding Vinicius Junior's future, and the possibility of a marquee signing…",
+   "image": "https://assets.goal.com/images/v3/getty-2309200684/crop/MM5DIMZYGQ5DENBWGY5G433XMU5DAORQ/GettyImages-2309200684.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/from-mbappe-s-renewal-to-a-vinicius-replacement-real-madrid-face-four-thorny-issues/blt6eb9c1a45eef361c",
+   "time": "2026-12-26T08:11:30.775Z"
+  },
+  {
+   "id": "goal-1q44kmq",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Dramatic shift in Vinicius situation: Arsenal and Paris Saint-Germain prepare stunning blow for Real Madrid. The mood around Vinicius Junior at Real Madrid is no longer what it once was. The Brazilian star, once one of the most untouchable figures in Los Blancos' line-up, now finds himself facing a different reality that raises…",
+   "image": "https://assets.goal.com/images/v3/getty-2310990373/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DIMBXHIYA====/GettyImages-2310990373.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/dramatic-shift-in-vinicius-situation-arsenal-and-paris-saint-germain-prepare-stunning-blow-for-real-madrid/blte30fae6d912b94e5",
+   "time": "2026-12-26T08:08:19.327Z"
+  },
+  {
+   "id": "skysports-92qvnc",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Lampard offers Alonso backing ahead of Chelsea reunion. Frank Lampard has given his backing to Chelsea manager Xabi Alonso as the Coventry boss prepares to face his former club.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-xabi-alonso-frank-lampard_7440774.jpg?20261223221138",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future",
+   "time": "2026-12-26T08:00:00.000Z"
+  },
+  {
+   "id": "goal-1gsziiv",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "La Liga changes the equation: home ground no longer belongs to the hosts as visitors have their say. Playing at home in front of their own supporters no longer gives hosts their usual advantage in La Liga. Figures from the 2026-2027 season reveal a clear fall in the rate of home wins and a rise in away victories, making the…",
+   "image": "https://assets.goal.com/images/v3/getty-2301981721/crop/MM5DEMZWHA5DCMZTGI5G433XMU5DKNJ2GUZA====/GettyImages-2301981721.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/la-liga-changes-the-equation-home-ground-no-longer-belongs-to-the-hosts-as-visitors-have-their-say/blt551f97ba6a4ff15a",
+   "time": "2026-12-26T07:58:33.242Z"
+  },
+  {
+   "id": "goal-jn6jtd",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Yoro hails Pochettino unity during United injury recovery. Injured Manchester United centre-back Leny Yoro has offered a glimpse behind the scenes under Mauricio Pochettino at Carrington. Despite a frustrating end to 2026, the France defender insists the new head coach is building vital togetherness across the entire squad.",
+   "image": "https://assets.goal.com/images/v3/getty-2307759154/crop/MM5DGMRZGY5DCOBVGQ5G433XMU5DCORV/GettyImages-2307759154.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/leny-yoro-mauricio-pochettino-manchester-united-unity-injury/blta9b1350f06a78dec",
+   "time": "2026-12-26T07:36:14.128Z"
+  },
+  {
+   "id": "goal-1g6p4v2",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Will he come back stronger? Injury maze traps Moroccan gem at Real Madrid. Rachad Fettal is going through a difficult spell at Real Madrid Castilla. Repeated injuries have become a major obstacle to recovering his form and have kept him from playing regularly, while he is still trying to rebuild his self-confidence and…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1064726856/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Mijanphoto",
+   "url": "https://www.goal.com/en/news/will-he-come-back-stronger-injury-maze-traps-moroccan-gem-at-real-madrid/blt98b96edf6b8f821f",
+   "time": "2026-12-26T07:33:38.731Z"
+  },
+  {
    "id": "goal-pz867e",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -79,36 +189,6 @@
    "credit": "الصورة: Getty Images Sport",
    "url": "https://www.goal.com/en/news/thierry-henry-praises-anfield-liverpool-steven-gerrard/blt009ac5ccb1212e38",
    "time": "2026-12-26T07:12:10.555Z"
-  },
-  {
-   "id": "goal-1gohj9t",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Como soften stance on Baturina exit. Como have softened their stance on selling Martin Baturina this January, handing Manchester United a boost in their search for Bruno Fernandes' long-term successor. However, the Italian club's steep asking price and interest from Chelsea and Bayern Munich could complicate a winter deal.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1084849051/crop/MM5DIOBTGI5DENZRHA5G433XMU5DEORQ/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / BSR Agency",
-   "url": "https://www.goal.com/en/news/martin-baturina-bruno-fernandes-manchester-united-como/blt029fe7b7fb49aa85",
-   "time": "2026-12-26T07:01:23.524Z"
-  },
-  {
-   "id": "goal-ihgbu1",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "RANKED: Top 20 signings of the Premier League season so far. A number of summer signings have made strong starts to their careers at their new clubs through the first half of the campaign",
-   "image": "https://assets.goal.com/images/v3/blt4b5cc2b773c71c9f/EPL%20Signings%20of%20the%20Season.jpg",
-   "credit": "الصورة: Getty/GOAL",
-   "url": "https://www.goal.com/en/originals/top-20-signings-2026-27-premier-league-season-so-far-ranked/blt7e5b3efbcb024c55",
-   "time": "2026-12-26T07:00:00.000Z"
-  },
-  {
-   "id": "goal-qv7h1m",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "What's next for Haaland? City hero destined for new challenge in 2027. The Norwegian superstar is still banging in goals for fun at the Etihad Stadium, but there is no longer any meaning to his Premier League exploits in the blue half of Manchester",
-   "image": "https://assets.goal.com/images/v3/blt6aec20b842dd6ec7/What%20next%20for%20Haaland_.jpg",
-   "credit": "الصورة: Getty/GOAL",
-   "url": "https://www.goal.com/en/originals/what-next-erling-haaland-man-city-new-challenge-2027/blt563142a7866e440f",
-   "time": "2026-12-26T07:00:00.000Z"
   },
   {
    "id": "fourfourtwo-1equloq",
@@ -141,46 +221,6 @@
    "time": "2026-12-26T06:07:10.000Z"
   },
   {
-   "id": "goal-167sz06",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Former Premier League star: United players don't realise how much trouble they're in, and these are the people most worried about relegation. Troy Deeney, the former Watford star turned pundit, believes Manchester United's players still do not grasp how serious the team's situation is, despite sitting bottom of the Premier…",
-   "image": "https://assets.goal.com/images/v3/bltfb77f1e90ae32969/manchester%20united%20(5).jpg",
-   "credit": "",
-   "url": "https://www.goal.com/en/news/former-premier-league-star-united-players-don-t-realise-how-much-trouble-they-re-in-and-these-are-the-people-most-worried-about-relegation/bltf2e49b2927369937",
-   "time": "2026-12-26T01:41:43.949Z"
-  },
-  {
-   "id": "goal-19cmvv7",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Shobeir: Emam Ashour wants Saudi move, Al Ahly must be flexible with Bencharki. Egyptian media personality Ahmed Shobeir has stated that his compatriot Emam Ashour, the Al Ahly midfielder, wants to join Saudi side Al-Taawoun, while the Al Ahly board have yet to make a final decision on his future.",
-   "image": "https://assets.goal.com/images/v3/getty-2310306658/crop/MM5DIMBVGQ5DEMRYGA5G433XMU5DAORUHAYQ====/GettyImages-2310306658.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/shobeir-emam-ashour-wants-saudi-move-al-ahly-must-be-flexible-with-bencharki/blt2c3dbdd759d39f91",
-   "time": "2026-12-26T01:05:20.002Z"
-  },
-  {
-   "id": "goal-1xj3bv",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Lovren defends Salah after backlash over family Christmas photo. Dejan Lovren has jumped to the defence of Mohamed Salah after the Trabzonspor forward faced criticism on social media over his annual Christmas photo with his family. The former Liverpool defender, who won the Champions League alongside the Egyptian, insisted the…",
-   "image": "https://assets.goal.com/images/v3/getty-1187386119/crop/MM5DGMJTGY5DCNZWGQ5G433XMU5DOOBRHIYTKNQ=/GettyImages-1187386119.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/dejan-lovren-defends-former-liverpool-team-mate-mohamed-salah-christmas-photo-backlash/blte34b8441c1831906",
-   "time": "2026-12-25T23:06:09.391Z"
-  },
-  {
-   "id": "goal-po8yfr",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "'Ajax to lose star player after just one season'.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087288860/crop/MM5DIMBYGA5DEMRZGU5G433XMU5DAORRGA4TA===/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / DeFodi Images",
-   "url": "https://www.goal.com/en/news/ajax-to-lose-star-player-after-just-one-season/bltf909efab8b2ba06e",
-   "time": "2026-12-25T23:03:14.010Z"
-  },
-  {
    "id": "fourfourtwo-1hxg9kr",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -199,16 +239,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/competition/watch-boxing-day-football-2026-the-7-matches-you-cant-miss",
    "time": "2026-12-25T17:00:00.000Z"
-  },
-  {
-   "id": "skysports-ugopoe",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining. The top stories and transfer rumours from Saturday's newspapers...",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk",
-   "time": "2026-12-25T16:35:00.000Z"
   },
   {
    "id": "fourfourtwo-167d3r7",
@@ -291,16 +321,6 @@
    "time": "2026-12-25T08:28:38.000Z"
   },
   {
-   "id": "skysports-ercd3o",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "The stories that defined sport in 2026. England's World Cup shortcomings, Rory McIlroy's back-to-back Masters titles and Luke Littler's history-making season were among the defining moments of a remarkable sporting year. Here, Sky Sports looks back at some of the biggest stories that shaped sport in 2026...",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-end-of-year_7428551.jpg?20261209093138",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
-   "time": "2026-12-25T08:00:00.000Z"
-  },
-  {
    "id": "bbc-v6ff35",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -351,26 +371,6 @@
    "time": "2026-12-24T16:25:39.000Z"
   },
   {
-   "id": "bbc-1qdvkhk",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report. Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/065c/live/2a22ab00-feca-11f1-83aa-1be806eb3ef7.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero",
-   "time": "2026-12-24T15:38:55.000Z"
-  },
-  {
-   "id": "bbc-dcudz4",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "The big Boxing Day Scottish Premiership questions. The key talking points as 10 Scottish Premiership teams feature on Boxing Day, including top two Rangers and Celtic.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1d24/live/2abde510-ff84-11f1-b462-6bbda1ac84cb.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo",
-   "time": "2026-12-24T15:35:15.000Z"
-  },
-  {
    "id": "skysports-1o731i6",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -379,6 +379,16 @@
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "time": "2026-12-24T15:30:00.000Z"
+  },
+  {
+   "id": "skysports-414em7",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Ipswich latest: Why did Tractor Boys' Barry pursuit fall down?.",
+   "image": "https://e0.365dm.com/26/06/1920x1080/skysports-ipswich-news-club_7270599.jpg?20260611095123",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "time": "2026-12-24T14:20:00.000Z"
   },
   {
    "id": "skysports-1pnd0lg",
@@ -411,16 +421,6 @@
    "time": "2026-12-24T12:20:00.000Z"
   },
   {
-   "id": "skysports-17j25vr",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor.",
-   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-richarlison-spurs_7311774.jpg?20260801123906",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "time": "2026-12-24T12:00:00.000Z"
-  },
-  {
    "id": "skysports-187d3p7",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -441,6 +441,16 @@
    "time": "2026-12-24T10:30:00.000Z"
   },
   {
+   "id": "skysports-i5w92q",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "How will promotion race unfold over Christmas? - Championship Catch-up.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-efl-championship_7440423.jpg?20261223101116",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13627031/how-will-promotion-race-unfold-over-christmas-championship-catch-up",
+   "time": "2026-12-24T10:00:00.000Z"
+  },
+  {
    "id": "fabrizioromano-7bc4ew",
    "page_id": "fabrizioromano",
    "page_name": "Fabrizio Romano",
@@ -449,16 +459,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/former-liverpool-star-to-man-united",
    "time": "2026-12-24T07:41:36.000Z"
-  },
-  {
-   "id": "fabrizioromano-2qsag3",
-   "page_id": "fabrizioromano",
-   "page_name": "Fabrizio Romano",
-   "text": "Are Football Sponsorships Becoming More Complicated?. There was a time when sponsorship in football seemed relatively straightforward.",
-   "image": "https://substackcdn.com/image/fetch/$s_!9fY8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4715592a-a0c7-4f6b-99da-830597461ee5_2636x1758.jpeg",
-   "credit": "",
-   "url": "https://thedailybriefing.io/p/are-football-sponsorships-becoming",
-   "time": "2026-12-23T17:10:31.000Z"
   }
  ]
 }

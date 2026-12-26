@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-26T11:34:46.760Z",
+ "updated_at": "2026-12-26T12:36:02.728Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,61 +61,171 @@
  ],
  "posts": [
   {
-   "id": "goal-1uivjv2",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Lammens opens up on weight of playing for Manchester United. Senne Lammens has admitted nothing could have prepared him for the scale of playing for Manchester United after arriving from Royal Antwerp. Speaking at the club's Disabled Supporters Association Christmas party, the 24-year-old reflected on adjusting to relentless…",
-   "image": "https://assets.goal.com/images/v3/getty-2306318297/crop/MM5DGMBSGA5DCNRZHE5G433XMU5DAORSGA4Q====/GettyImages-2306318297.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/senne-lammens-manchester-united-global-spotlight-pressure/bltcf0a114948715226",
-   "time": "2026-12-26T11:25:03.265Z"
+   "id": "bbc-1iepe23",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Listen: Off the Ball with Tam Cowan & Ray Bradshaw. The most petty and ill-informed football show on radio.",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0d5ff0c.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_scotland_fm",
+   "time": "2026-12-26T14:00:00.000Z"
   },
   {
-   "id": "goal-19tsbsy",
+   "id": "goal-1soj3g",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Barcelona run into Mohammed VI Academy's demands over Ilyas Haidaoui deal. Young Moroccan defender Ilyas Haidaoui's move to Barcelona is no longer simply a matter of mutual desire between the player and the Catalan club. Negotiations have entered a more complicated phase because of disagreement over the structure of the deal…",
-   "image": "https://assets.goal.com/images/v3/getty-2214592278/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2214592278.jpg",
+   "text": "Demiral answers: is he leaving for Turkish club Fenerbahce?. Al-Ahli's Turkish defender Merih Demiral has revealed the reason he might hesitate before accepting the idea of a move to Fenerbahce, even if it were a one-season loan. He insisted that fans of the Jeddah club would not accept seeing him in another team's shirt, now…",
+   "image": "https://assets.goal.com/images/v3/getty-2309957400/crop/MM5DINZVGY5DENRXGU5G433XMU5DAORSGQ4A====/GettyImages-2309957400.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/barcelona-run-into-mohammed-vi-academy-s-demands-over-ilyas-haidaoui-deal/blt62ef359fbee564a4",
-   "time": "2026-12-26T11:22:43.447Z"
+   "url": "https://www.goal.com/en/news/demiral-answers-is-he-leaving-for-turkish-club-fenerbahce/blt83242ca69c6faff9",
+   "time": "2026-12-26T12:24:48.447Z"
+  },
+  {
+   "id": "goal-122dxkw",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Referee faces tense test: how do Zamalek and Pyramids fare under Bassiouni?. The Egyptian Football Association's referees committee have appointed Mahmoud Bassiouni to take charge of Pyramids against Zamalek, scheduled for tomorrow evening, Sunday, in round 13 of the Egyptian Premier League. The match comes amid a charged…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1076525194/crop/MM5DEMJVGY5DCMRRGM5G433XMU5DAORRGEZQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / NurPhoto",
+   "url": "https://www.goal.com/en/news/referee-faces-tense-test-how-do-zamalek-and-pyramids-fare-under-bassiouni/blt2053f120821cb2ef",
+   "time": "2026-12-26T12:20:05.899Z"
+  },
+  {
+   "id": "bbc-1rqyukk",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Alexander-Arnold linked with Bayern move - Saturday's gossip. Trent Alexander-Arnold linked with a move to Bayern Munich, Manchester United target Jarell Quansah and Tottenham join the race to sign Inter striker Marcus Thuram.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ec28/live/d5f69a00-0126-11f2-83aa-1be806eb3ef7.png",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno",
+   "time": "2026-12-26T12:17:02.000Z"
+  },
+  {
+   "id": "goal-3wwsdv",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Donnarumma in the dock: why has the Manchester City goalkeeper lost his sparkle and what is the solution?. Signing Gianluigi Donnarumma was an exceptional move for Manchester City, who looked at the start of the season as though they had finally found the perfect formula for winning: a striker who never stops scoring in Erling…",
+   "image": "https://assets.goal.com/images/v3/blt350ffb5271cedecd/cm%20grafica%20donnarumma%20manchester%20city%202026%2027%2016%209.jpg",
+   "credit": "الصورة: Getty Images / Calciomercato",
+   "url": "https://www.goal.com/en/news/donnarumma-in-the-dock-why-has-the-manchester-city-goalkeeper-lost-his-sparkle-and-what-is-the-solution/blt860dcdbd7096f9c3",
+   "time": "2026-12-26T12:09:14.794Z"
+  },
+  {
+   "id": "fourfourtwo-b1nn4t",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Watch Tottenham Hotspur vs Bournemouth: Free Streams.",
+   "image": "https://cdn.mos.cms.futurecdn.net/7LHaPgxmGfBQuYH8XDvUsQ-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-bournemouth-premier-league-2026-27-free",
+   "time": "2026-12-26T12:00:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-27l67y",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Watch Everton vs Sunderland: Free Streams and TV Channels.",
+   "image": "https://cdn.mos.cms.futurecdn.net/gWtYUzt6gjvNtjAWmVg8bj-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-everton-vs-sunderland-premier-league-2026-27-free",
+   "time": "2026-12-26T12:00:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-139z5dp",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Watch Ipswich Town vs Brentford: Live Streams and TV Details.",
+   "image": "https://cdn.mos.cms.futurecdn.net/Ar2TBAH5Gn6ipPhiFfFvU8-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-ipswich-town-vs-brentford-premier-league-2026-27-free",
+   "time": "2026-12-26T12:00:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-ofq473",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Watch Fulham vs Brighton: Live Streams and TV Channels.",
+   "image": "https://cdn.mos.cms.futurecdn.net/cjmz4HnuRr6u39RjdsPh4k-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-fulham-vs-brighton-premier-league-2026-27-free",
+   "time": "2026-12-26T12:00:00.000Z"
+  },
+  {
+   "id": "goal-1h98yr9",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "More misery for Man Utd! Arsenal plot transfer hijack for £29m Espanyol star. Manchester United’s nightmare season is threatening to go from bad to worse as Premier League rivals Arsenal reportedly prepare to rivals their pursuit of Roberto Fernandez. The Espanyol striker has emerged as a key target for the Gunners, who are…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087338772/crop/MM5DINZYGQ5DENRZGE5G433XMU5DCORQ/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ZUMA Press Wire",
+   "url": "https://www.goal.com/en/news/arsenal-roberto-fernandez-manchester-united-espanyol-transfer/bltd6b5ba211e13200f",
+   "time": "2026-12-26T11:54:22.342Z"
+  },
+  {
+   "id": "goal-56pbr6",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Taylor: Juve dream of a Nedved-style deal, but where do Lazio stand?. Juventus want to add quality to their midfield and dream of signing Kenneth Taylor from Lazio, but it will be far from easy.",
+   "image": "https://assets.goal.com/images/v3/getty-2311273150/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2311273150.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/taylor-juventus-dream-of-a-nedved-style-deal-but-where-do-lazio-stand/bltd291c83b93fa4ef6",
+   "time": "2026-12-26T11:52:24.690Z"
+  },
+  {
+   "id": "goal-17wyuwu",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Video: 'He accused me of betrayal and I don't like hypocrisy': Abdelmonem reveals why he refused to bid farewell to Hossam Hassan. Egypt defender Mohamed Abdelmonem has revealed the behind-the-scenes details of his dispute with former Pharaohs coach Hossam Hassan during the national team's camp ahead of the Angola match. He…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1078281440/crop/MM5DEMRUG45DCMRWGQ5G433XMU5DAORRGE3Q====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ZUMA Press Wire",
+   "url": "https://www.goal.com/en/news/video-he-accused-me-of-betrayal-and-i-don-t-like-hypocrisy-abdelmonem-reveals-why-he-refused-to-bid-farewell-to-hossam-hassan/bltb745e9cbe60d6c48",
+   "time": "2026-12-26T11:46:08.057Z"
+  },
+  {
+   "id": "goal-otmeu8",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Real Madrid divided over Paz return as player sets decisive condition. Real Madrid are monitoring two Como players, defender Jacobo Ramon and attacking midfielder Nico Paz, with a view to potentially bringing them back in the coming period.",
+   "image": "https://assets.goal.com/images/v3/getty-2309166137/crop/MM5DENBYGU5DCMZZHA5G433XMU5DAORRGMYA====/GettyImages-2309166137.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/real-madrid-divided-over-paz-return-as-player-sets-decisive-condition/bltca5f0d9c9467261e",
+   "time": "2026-12-26T11:44:43.701Z"
+  },
+  {
+   "id": "goal-hqotdx",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"We are not a second-class partner\": Morocco defend their dream of hosting the 2030 World Cup final. The debate over which stadium will host the 2030 World Cup final has entered a new phase after Moroccan voices called for an end to what they described as attempts to influence the decision of world governing body FIFA, and to…",
+   "image": "https://assets.goal.com/images/v3/getty-2284784287/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORQ/GettyImages-2284784287.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/we-are-not-a-second-class-partner-morocco-defend-their-dream-of-hosting-the-2030-world-cup-final/bltb2c37b49a9cf307d",
+   "time": "2026-12-26T11:43:34.769Z"
+  },
+  {
+   "id": "goal-vl0rif",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Inzaghi could return to Europe as another top club joins race. Simone Inzaghi has a two-year contract worth €50 million net at Al-Hilal, but he could leave this summer. Napoli have reportedly joined Juventus, AC Milan and Atletico Madrid in pursuing him.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1065123141/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / HMB-Media",
+   "url": "https://www.goal.com/en/news/simone-inzaghi-could-return-to-europe-as-another-top-club-joins-race/blte88dcb973cf9d7ff",
+   "time": "2026-12-26T11:26:55.358Z"
   },
   {
    "id": "skysports-17opqic",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Cooper, Phillips absent as Sheff Utd host Middlesbrough LIVE!.",
+   "text": "Sheff Utd vs Middlesbrough LIVE!.",
    "image": "https://e1.365dm.com/26/12/1920x1080/skysports-sheffield-united_7431364.jpg?20261212161018",
    "credit": "",
    "url": "https://www.skysports.com/football/sheffield-united-vs-middlesbrough/live/560770",
    "time": "2026-12-26T11:10:00.000Z"
   },
   {
-   "id": "goal-1ru2nnd",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "'Perfect time to leave Arsenal' - Saliba sent transfer warning. William Saliba has established himself as arguably the most dominant defender in European football, but a former Arsenal captain believes the Frenchman’s time at the Emirates could be reaching a natural conclusion. Despite Mikel Arteta’s desire to keep his…",
-   "image": "https://assets.goal.com/images/v3/getty-2309728409/crop/MM5DIMBUHA5DEMRXG45G433XMU5DAORQ/GettyImages-2309728409.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/arsenal-william-saliba-transfer-mikel-arteta-real-madrid/bltfe6341deb65bfb5a",
-   "time": "2026-12-26T11:05:05.727Z"
-  },
-  {
-   "id": "goal-rkeeth",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Mazzarri sacked by Iraklis, club confirm.",
-   "image": "https://assets.goal.com/images/v3/blt043aa6eb09d9fb4d/crop/MM5DCOJSGA5DCMBYGA5G433XMU5DAORR/Mazzarri.jpg",
-   "credit": "",
-   "url": "https://www.goal.com/en/news/mazzarri-sacked-by-iraklis-club-confirm/blt5f71ac0f2651fb54",
-   "time": "2026-12-26T11:01:00.935Z"
-  },
-  {
    "id": "skysports-1do356y",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Aston Villa vs Leeds team news LIVE!.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ibrahim-mbaye-aston-villa_7425317.jpg?20261205170353",
+   "text": "Aston Villa vs Leeds United LIVE!.",
+   "image": "https://e0.365dm.com/26/10/1920x1080/skysports-alysson-aston-villa_7383224.jpg?20261021220231",
    "credit": "",
    "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604",
    "time": "2026-12-26T11:00:00.000Z"
@@ -129,56 +239,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/products-kit/william-morris-legacy-has-rarely-looked-as-beautiful-or-had-more-of-a-wider-impact-than-on-the-sublimated-polyester-of-the-non-league-football-team-hailing-from-his-birthplace-walthamstow-away-2023-25-the-shirts-a-bit-special-8",
    "time": "2026-12-26T11:00:00.000Z"
-  },
-  {
-   "id": "goal-i56vy9",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "From La Liga defeat to Ballon d'Or shock: 2026, a year to forget at Real Madrid. Real Madrid endured a year full of disappointment in 2026, failing to win any team trophies, losing the La Liga title race to arch-rivals Barcelona and bowing out of the Champions League in the quarter-finals.",
-   "image": "https://assets.goal.com/images/v3/blt518a5b5ac13d9f2b/Mourinho%20up%20to%20his%20old%20tricks.jpg",
-   "credit": "الصورة: GOAL ",
-   "url": "https://www.goal.com/en/news/from-la-liga-defeat-to-ballon-d-or-shock-2026-a-year-to-forget-at-real-madrid/blt24def1c274136c7e",
-   "time": "2026-12-26T10:47:04.749Z"
-  },
-  {
-   "id": "goal-1d0cczp",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Two historic records await Newcastle and Hull: will Manchester City and Liverpool slip up?. All eyes in the Premier League are on two fixtures that carry historic ambitions for the home sides. Newcastle United are aiming to record back-to-back home wins over Manchester City for the first time since 2005, while Hull City hope to…",
-   "image": "https://assets.goal.com/images/v3/getty-2264763927/crop/MM5DGMJWHA5DCNZYGI5G433XMU5DGOJSHI3TK===/GettyImages-2264763927.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/two-historic-records-await-newcastle-and-hull-will-manchester-city-and-liverpool-slip-up/blt0fb827d1271f4f03",
-   "time": "2026-12-26T10:44:41.095Z"
-  },
-  {
-   "id": "goal-1hdk20f",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Premier League Boxing Day LIVE from 1.30pm. Premier League matchday 17 on Boxing Day: follow the traditional festive fixtures live.",
-   "image": "https://assets.goal.com/images/v3/getty-2304140177/crop/MM5DGNJUGM5DCOJZGM5G433XMU5DAORRHA2Q====/GettyImages-2304140177.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/premier-league-boxing-day-live/bltbc1e67339ee92bee",
-   "time": "2026-12-26T10:35:10.107Z"
-  },
-  {
-   "id": "goal-1ip8xzt",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Chelsea's lost deal: Liverpool close in on snatching an African gem. Liverpool appear to have started moving early to shape their midfield for the next phase, after press reports revealed their serious interest in signing an African gem. The squad needs to strengthen the position with players capable of restoring defensive…",
-   "image": "https://assets.goal.com/images/v3/getty-2310834917/crop/MM5DGNRUG45DEMBVGE5G433XMU5DAORRHEYA====/GettyImages-2310834917.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/chelsea-s-lost-deal-liverpool-close-in-on-snatching-an-african-gem/blt94af8e67ec2f19b2",
-   "time": "2026-12-26T10:30:48.823Z"
-  },
-  {
-   "id": "goal-13k9fpf",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Trent to Bayern ? Real star tipped for Bundesliga switch after Mourinho snub. Trent Alexander-Arnold’s dream move to Real Madrid has not quite unfolded as the England international envisioned when he swapped Anfield for the Bernabeu. The 28-year-old is now being backed to seek a fresh start in the Bundesliga with reigning…",
-   "image": "https://assets.goal.com/images/v3/getty-2306349033/crop/MM5DGNRQGA5DEMBSGU5G433XMU5DAORRGE4A====/GettyImages-2306349033.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/trent-alexander-arnold-bayern-munich-real-madrid-jose-mourinho-liverpool/bltfe5a2f4f4a2c6681",
-   "time": "2026-12-26T10:27:08.204Z"
   },
   {
    "id": "skysports-13g36lm",
@@ -301,36 +361,6 @@
    "time": "2026-12-26T06:07:10.000Z"
   },
   {
-   "id": "fourfourtwo-1hxg9kr",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "“I would love to have stayed at Manchester United, I had a five-year contract but wasn’t getting the opportunities I wanted. I made the right decision” Diego Forlan reveals why he walked away from Old Trafford.",
-   "image": "https://cdn.mos.cms.futurecdn.net/vJTDkfiyg5PPmtKyerbHki-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/person/player/i-would-love-to-have-stayed-at-manchester-united-i-had-a-five-year-contract-but-wasnt-getting-the-opportunities-i-wanted-i-made-the-right-decision-diego-forlan-reveals-why-he-walked-away-from-old-trafford",
-   "time": "2026-12-25T17:00:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-cfdd9u",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "How to watch Boxing Day Football 2026: The 7 matches you can't miss.",
-   "image": "https://cdn.mos.cms.futurecdn.net/J757SNu9rpXaM4GGPS2AC8-1920-80.png",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/watch-boxing-day-football-2026-the-7-matches-you-cant-miss",
-   "time": "2026-12-25T17:00:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-167d3r7",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "“I got off the coach and was told I couldn't play. I went to my hotel room and rang my agent. I was absolutely stunned” Rob Holding lifts the lid on the day he learned Arsenal wanted to sign him.",
-   "image": "https://cdn.mos.cms.futurecdn.net/PgPf4wEeU8XWhrWmmi6Yv4-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/person/coaches-managers/i-got-off-the-coach-and-was-told-i-couldnt-play-i-went-to-my-hotel-room-and-rang-my-agent-i-was-absolutely-stunned-rob-holding-lifts-the-lid-on-the-day-he-learned-arsenal-wanted-to-sign-him",
-   "time": "2026-12-25T13:00:00.000Z"
-  },
-  {
    "id": "bbc-267t3n",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -339,16 +369,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo",
    "time": "2026-12-25T12:02:24.000Z"
-  },
-  {
-   "id": "fourfourtwo-17gw0ge",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Ranked! The 100 best players in the world, 2026.",
-   "image": "https://cdn.mos.cms.futurecdn.net/kEtU4ykWHJBaQnVENefMC7-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/person/player/ranked-the-100-best-players-in-the-world-2026",
-   "time": "2026-12-25T12:00:00.000Z"
   },
   {
    "id": "skysports-1m3oypn",
@@ -379,26 +399,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/excl-man-united-and-tottenham-monitoring",
    "time": "2026-12-25T08:28:38.000Z"
-  },
-  {
-   "id": "bbc-v6ff35",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Who will be football's winners and losers in 2027? BBC Sport predictions. BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo",
-   "time": "2026-12-24T23:02:45.000Z"
-  },
-  {
-   "id": "bbc-1f3e8et",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Arsenal back in for Vinicius Jr - Friday's gossip. Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/92f1/live/05619670-ffae-11f1-b462-6bbda1ac84cb.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o",
-   "time": "2026-12-24T18:59:18.000Z"
   },
   {
    "id": "skysports-1o731i6",

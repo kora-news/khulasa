@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-26T12:36:02.728Z",
+ "updated_at": "2026-12-26T13:37:29.448Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -71,24 +71,154 @@
    "time": "2026-12-26T14:00:00.000Z"
   },
   {
-   "id": "goal-1soj3g",
+   "id": "goal-nmu6gc",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Demiral answers: is he leaving for Turkish club Fenerbahce?. Al-Ahli's Turkish defender Merih Demiral has revealed the reason he might hesitate before accepting the idea of a move to Fenerbahce, even if it were a one-season loan. He insisted that fans of the Jeddah club would not accept seeing him in another team's shirt, now…",
-   "image": "https://assets.goal.com/images/v3/getty-2309957400/crop/MM5DINZVGY5DENRXGU5G433XMU5DAORSGQ4A====/GettyImages-2309957400.jpg",
+   "text": "Lecce choose new manager: who is Antonio Calabro?. After days of deliberation, prolonged by Leonardo Bonucci's unexpected refusal yesterday, Lecce have finally chosen a successor to Eusebio Di Francesco.",
+   "image": "https://assets.goal.com/images/v3/getty-879035898/crop/MM5DIMJWGQ5DEMZUGI5G433XMU5DAORSGEZA====/GettyImages-879035898.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/demiral-answers-is-he-leaving-for-turkish-club-fenerbahce/blt83242ca69c6faff9",
-   "time": "2026-12-26T12:24:48.447Z"
+   "url": "https://www.goal.com/en/news/lecce-choose-antonio-calabro-as-manager-after-leonardo-bonucci-turns-them-down-who-he-is-how-he-plays-and-what-remains-to-be-agreed/bltad3a3732c6cf06f0",
+   "time": "2026-12-26T13:30:15.703Z"
   },
   {
-   "id": "goal-122dxkw",
+   "id": "skysports-1k496gv",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Everton vs Sunderland team news LIVE!.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-thierno-barry-everton_7436069.jpg?20261217211405",
+   "credit": "",
+   "url": "https://www.skysports.com/football/everton-vs-sunderland/live/559607",
+   "time": "2026-12-26T13:29:00.000Z"
+  },
+  {
+   "id": "skysports-1y6b29d",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Spurs vs Bournemouth team news LIVE!.",
+   "image": "https://e1.365dm.com/26/10/1920x1080/skysports-james-maddison-goal_7381102.jpg?20261020060641",
+   "credit": "",
+   "url": "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/live/559613",
+   "time": "2026-12-26T13:28:00.000Z"
+  },
+  {
+   "id": "goal-szkhrb",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Referee faces tense test: how do Zamalek and Pyramids fare under Bassiouni?. The Egyptian Football Association's referees committee have appointed Mahmoud Bassiouni to take charge of Pyramids against Zamalek, scheduled for tomorrow evening, Sunday, in round 13 of the Egyptian Premier League. The match comes amid a charged…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1076525194/crop/MM5DEMJVGY5DCMRRGM5G433XMU5DAORRGEZQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / NurPhoto",
-   "url": "https://www.goal.com/en/news/referee-faces-tense-test-how-do-zamalek-and-pyramids-fare-under-bassiouni/blt2053f120821cb2ef",
-   "time": "2026-12-26T12:20:05.899Z"
+   "text": "Marotta explains why Barcelona backed off the Lautaro deal. Giuseppe Marotta, Inter's president and chief executive, has confirmed that Barcelona contacted the Italian club's management and the entourage of Argentine striker Lautaro Martinez to explore the possibility of signing him. He noted that the Catalan club respected the…",
+   "image": "https://assets.goal.com/images/v3/getty-2310534429/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DCNJRHIZDO===/GettyImages-2310534429.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/marotta-explains-why-barcelona-backed-off-the-lautaro-deal/blt061db4af61ed9de9",
+   "time": "2026-12-26T13:25:56.230Z"
+  },
+  {
+   "id": "goal-71tn0y",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Postecoglou opens fire before Al-Wasl clash: Al-Nassr victims of an unfair schedule!. Al-Nassr head coach Ange Postecoglou has voiced his strong displeasure at the date of his side's meeting with UAE club Al-Wasl, postponed from the third round of the AFC Champions League Elite. The Australian insisted his team had no say in…",
+   "image": "https://assets.goal.com/images/v3/getty-2302051547/crop/MM5DKMBQGM5DEOBRGQ5G433XMU5DAORSGYYQ====/GettyImages-2302051547.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/postecoglou-opens-fire-before-al-wasl-clash-al-nassr-victims-of-an-unfair-schedule/blt90effe869d28093d",
+   "time": "2026-12-26T13:22:13.635Z"
+  },
+  {
+   "id": "goal-jh3608",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Police step up Old Trafford security ahead of Man Utd vs Forest protests. Greater Manchester Police have confirmed that additional resources will be deployed at Old Trafford this weekend to prevent a repeat of the chaotic scenes that blighted the club's last home outing. While officials claim they have not been formally…",
+   "image": "https://assets.goal.com/images/v3/blt5d89fb6c360734a6/GOAL%20-%20Multiple%20Images%20-%203%20Stacked%20-%20Facebook%20-%202026-12-07T122833.322.png",
+   "credit": "الصورة: Getty/GOAL",
+   "url": "https://www.goal.com/en/news/old-trafford-police-manchester-united-protest-carrington-nottingham-forest/blt4f6b1795b5e9b69e",
+   "time": "2026-12-26T13:10:52.608Z"
+  },
+  {
+   "id": "goal-cpx1b",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "In 130 days: Rodri turns Pedri into a more dangerous playmaker at Barcelona. Barcelona's signing of Rodri last August has proved a major success, with the Spanish midfielder becoming one of the key figures in coach Hansi Flick's plans and delivering performances that have exceeded the expectations surrounding his arrival.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1085362462/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORSGA4Q====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Revierfoto",
+   "url": "https://www.goal.com/en/news/in-130-days-rodri-turns-pedri-into-a-more-dangerous-playmaker-at-barcelona/bltbfb38580ba7aad00",
+   "time": "2026-12-26T13:08:17.134Z"
+  },
+  {
+   "id": "bbc-2a39oi",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Bristol City hold talks with Oxford boss Ramsey. Oxford United boss Aaron Ramsey holds talks with Championship side Bristol City over their head coach vacancy.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5d0f/live/0368ca00-012a-11f2-b23c-992667df8a33.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o",
+   "time": "2026-12-26T13:00:15.000Z"
+  },
+  {
+   "id": "fourfourtwo-196pdjr",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Cenk Tosun on how he almost made his Crystal Palace move sooner.",
+   "image": "https://cdn.mos.cms.futurecdn.net/PHnSGUb6BGfvYr9Xas6VxL-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/player/in-the-summer-i-could-have-moved-to-crystal-palace-they-offered-around-eur15-million-but-the-president-said-it-wasnt-enough-for-a-player-of-my-quality-cenk-tosun-on-nearly-joining-the-eagles-sooner",
+   "time": "2026-12-26T13:00:00.000Z"
+  },
+  {
+   "id": "goal-tqz1p",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Better than Barcelona: six rules that reveal Mourinho's defensive secrets at Real Madrid. Jose Mourinho began his job at Real Madrid with a precise diagnosis of what the team needed, making the rebuilding of their collective identity his top priority before relying on the individual quality of his stars. While he has given his…",
+   "image": "https://assets.goal.com/images/v3/getty-2309060450/crop/MM5DINJZGI5DENJYGM5G433XMU5DAORQ/GettyImages-2309060450.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/better-than-barcelona-six-rules-that-reveal-mourinho-s-defensive-secrets-at-real-madrid/blt64b86063a4eae261",
+   "time": "2026-12-26T12:56:02.710Z"
+  },
+  {
+   "id": "skysports-18hwf70",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Fulham vs Brighton LIVE!.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-calvin-basse-bassey_7423197.jpg?20261203094553",
+   "credit": "",
+   "url": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/live/559608",
+   "time": "2026-12-26T12:51:00.000Z"
+  },
+  {
+   "id": "goal-6v43pi",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Double blow rocks Emam Ashour: Al Ahly and Al-Taawoun stun Egypt star. Emam Ashour's hopes of leaving Egyptian side Al Ahly for Saudi club Al-Taawoun in the upcoming transfer window have become more complicated after talks between the two clubs ran into major financial disagreements. Al-Taawoun have been forced to rethink their…",
+   "image": "https://assets.goal.com/images/v3/getty-2283503585/crop/MM5DGNRWGQ5DEMBWGE5G433XMU5DCMRYGE5DA===/GettyImages-2283503585.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/double-blow-rocks-emam-ashour-al-ahly-and-al-taawoun-stun-egypt-star/blt789938e4755e2c49",
+   "time": "2026-12-26T12:50:49.388Z"
+  },
+  {
+   "id": "skysports-1qjonbw",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Ipswich vs Brentford team news LIVE!.",
+   "image": "https://e2.365dm.com/26/10/1920x1080/skysports-julio-enciso-premier-league_7392882.jpg?20261031164032",
+   "credit": "",
+   "url": "https://www.skysports.com/football/ipswich-town-vs-brentford/live/559610",
+   "time": "2026-12-26T12:50:00.000Z"
+  },
+  {
+   "id": "goal-1gflkrd",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Led by the \"Joy\" magician: Postecoglou names three indispensable players at Al-Nassr!. Al-Nassr's young talents are no longer just stopgaps to plug holes or cover absences. Several rising players have forced their way into Australian coach Ange Postecoglou's plans and are now considered worth securing on long-term contracts…",
+   "image": "https://assets.goal.com/images/v3/getty-2307601002/crop/MM5DKMBQGM5DEOBRGQ5G433XMU5DAORSGYYQ====/GettyImages-2307601002.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/led-by-the-joy-magician-postecoglou-names-three-indispensable-players-at-al-nassr/blteced5abbfdfc404b",
+   "time": "2026-12-26T12:47:15.410Z"
+  },
+  {
+   "id": "goal-1u9cmiw",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Lampard weighs Chelsea legacy against managerial scrutiny. Frank Lampard has reflected on how his Chelsea icon status shapes life in the dugout as The Sky Blues prepare to host The Blues. He weighed outside scrutiny against behind-the-scenes recruiting advantages.",
+   "image": "https://assets.goal.com/images/v3/getty-2308426570/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3A====/GettyImages-2308426570.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/frank-lampard-chelsea-legend-status-management-scrutiny/blte3eb0e2d8708d162",
+   "time": "2026-12-26T12:37:16.479Z"
   },
   {
    "id": "bbc-1rqyukk",
@@ -99,16 +229,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno",
    "time": "2026-12-26T12:17:02.000Z"
-  },
-  {
-   "id": "goal-3wwsdv",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Donnarumma in the dock: why has the Manchester City goalkeeper lost his sparkle and what is the solution?. Signing Gianluigi Donnarumma was an exceptional move for Manchester City, who looked at the start of the season as though they had finally found the perfect formula for winning: a striker who never stops scoring in Erling…",
-   "image": "https://assets.goal.com/images/v3/blt350ffb5271cedecd/cm%20grafica%20donnarumma%20manchester%20city%202026%2027%2016%209.jpg",
-   "credit": "الصورة: Getty Images / Calciomercato",
-   "url": "https://www.goal.com/en/news/donnarumma-in-the-dock-why-has-the-manchester-city-goalkeeper-lost-his-sparkle-and-what-is-the-solution/blt860dcdbd7096f9c3",
-   "time": "2026-12-26T12:09:14.794Z"
   },
   {
    "id": "fourfourtwo-b1nn4t",
@@ -131,16 +251,6 @@
    "time": "2026-12-26T12:00:00.000Z"
   },
   {
-   "id": "fourfourtwo-139z5dp",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Watch Ipswich Town vs Brentford: Live Streams and TV Details.",
-   "image": "https://cdn.mos.cms.futurecdn.net/Ar2TBAH5Gn6ipPhiFfFvU8-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/watch-ipswich-town-vs-brentford-premier-league-2026-27-free",
-   "time": "2026-12-26T12:00:00.000Z"
-  },
-  {
    "id": "fourfourtwo-ofq473",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -151,71 +261,21 @@
    "time": "2026-12-26T12:00:00.000Z"
   },
   {
-   "id": "goal-1h98yr9",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "More misery for Man Utd! Arsenal plot transfer hijack for £29m Espanyol star. Manchester United’s nightmare season is threatening to go from bad to worse as Premier League rivals Arsenal reportedly prepare to rivals their pursuit of Roberto Fernandez. The Espanyol striker has emerged as a key target for the Gunners, who are…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087338772/crop/MM5DINZYGQ5DENRZGE5G433XMU5DCORQ/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ZUMA Press Wire",
-   "url": "https://www.goal.com/en/news/arsenal-roberto-fernandez-manchester-united-espanyol-transfer/bltd6b5ba211e13200f",
-   "time": "2026-12-26T11:54:22.342Z"
-  },
-  {
-   "id": "goal-56pbr6",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Taylor: Juve dream of a Nedved-style deal, but where do Lazio stand?. Juventus want to add quality to their midfield and dream of signing Kenneth Taylor from Lazio, but it will be far from easy.",
-   "image": "https://assets.goal.com/images/v3/getty-2311273150/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2311273150.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/taylor-juventus-dream-of-a-nedved-style-deal-but-where-do-lazio-stand/bltd291c83b93fa4ef6",
-   "time": "2026-12-26T11:52:24.690Z"
-  },
-  {
-   "id": "goal-17wyuwu",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Video: 'He accused me of betrayal and I don't like hypocrisy': Abdelmonem reveals why he refused to bid farewell to Hossam Hassan. Egypt defender Mohamed Abdelmonem has revealed the behind-the-scenes details of his dispute with former Pharaohs coach Hossam Hassan during the national team's camp ahead of the Angola match. He…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1078281440/crop/MM5DEMRUG45DCMRWGQ5G433XMU5DAORRGE3Q====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ZUMA Press Wire",
-   "url": "https://www.goal.com/en/news/video-he-accused-me-of-betrayal-and-i-don-t-like-hypocrisy-abdelmonem-reveals-why-he-refused-to-bid-farewell-to-hossam-hassan/bltb745e9cbe60d6c48",
-   "time": "2026-12-26T11:46:08.057Z"
-  },
-  {
-   "id": "goal-otmeu8",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Real Madrid divided over Paz return as player sets decisive condition. Real Madrid are monitoring two Como players, defender Jacobo Ramon and attacking midfielder Nico Paz, with a view to potentially bringing them back in the coming period.",
-   "image": "https://assets.goal.com/images/v3/getty-2309166137/crop/MM5DENBYGU5DCMZZHA5G433XMU5DAORRGMYA====/GettyImages-2309166137.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/real-madrid-divided-over-paz-return-as-player-sets-decisive-condition/bltca5f0d9c9467261e",
-   "time": "2026-12-26T11:44:43.701Z"
-  },
-  {
-   "id": "goal-hqotdx",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"We are not a second-class partner\": Morocco defend their dream of hosting the 2030 World Cup final. The debate over which stadium will host the 2030 World Cup final has entered a new phase after Moroccan voices called for an end to what they described as attempts to influence the decision of world governing body FIFA, and to…",
-   "image": "https://assets.goal.com/images/v3/getty-2284784287/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORQ/GettyImages-2284784287.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/we-are-not-a-second-class-partner-morocco-defend-their-dream-of-hosting-the-2030-world-cup-final/bltb2c37b49a9cf307d",
-   "time": "2026-12-26T11:43:34.769Z"
-  },
-  {
-   "id": "goal-vl0rif",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Inzaghi could return to Europe as another top club joins race. Simone Inzaghi has a two-year contract worth €50 million net at Al-Hilal, but he could leave this summer. Napoli have reportedly joined Juventus, AC Milan and Atletico Madrid in pursuing him.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1065123141/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / HMB-Media",
-   "url": "https://www.goal.com/en/news/simone-inzaghi-could-return-to-europe-as-another-top-club-joins-race/blte88dcb973cf9d7ff",
-   "time": "2026-12-26T11:26:55.358Z"
+   "id": "fourfourtwo-139z5dp",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Watch Ipswich Town vs Brentford: Live Streams and TV Details.",
+   "image": "https://cdn.mos.cms.futurecdn.net/Ar2TBAH5Gn6ipPhiFfFvU8-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-ipswich-town-vs-brentford-premier-league-2026-27-free",
+   "time": "2026-12-26T12:00:00.000Z"
   },
   {
    "id": "skysports-17opqic",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Sheff Utd vs Middlesbrough LIVE!.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-sheffield-united_7431364.jpg?20261212161018",
+   "text": "Brereton Diaz strikes! Sheff Utd lead Boro LIVE!.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-sheffield-united_7441670.jpg?20261226125831",
    "credit": "",
    "url": "https://www.skysports.com/football/sheffield-united-vs-middlesbrough/live/560770",
    "time": "2026-12-26T11:10:00.000Z"
@@ -224,8 +284,8 @@
    "id": "skysports-1do356y",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Aston Villa vs Leeds United LIVE!.",
-   "image": "https://e0.365dm.com/26/10/1920x1080/skysports-alysson-aston-villa_7383224.jpg?20261021220231",
+   "text": "Howler! Comical Leeds own goal puts Villa two up LIVE!.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-ilia-gruev-leeds-united_7441676.jpg?20261226130545",
    "credit": "",
    "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604",
    "time": "2026-12-26T11:00:00.000Z"
@@ -331,16 +391,6 @@
    "time": "2026-12-26T08:26:40.000Z"
   },
   {
-   "id": "fourfourtwo-1equloq",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "RANKED! The best Boxing Day matches in Premier League history.",
-   "image": "https://cdn.mos.cms.futurecdn.net/tfbfwJHjJEMHNbXxQsGuuF-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/ranked-the-best-boxing-day-matches-in-premier-league-history",
-   "time": "2026-12-26T07:00:00.000Z"
-  },
-  {
    "id": "bbc-1yuz9j8",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -359,26 +409,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo",
    "time": "2026-12-26T06:07:10.000Z"
-  },
-  {
-   "id": "bbc-267t3n",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "66 goals in 10 games - the most remarkable day in English football history?. If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo",
-   "time": "2026-12-25T12:02:24.000Z"
-  },
-  {
-   "id": "skysports-1m3oypn",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Aston Villa latest: Buendia pens new Villa deal.",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2026-12-25T10:03:00.000Z"
   },
   {
    "id": "fabrizioromano-182m9kf",
@@ -419,36 +449,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
    "time": "2026-12-24T13:30:00.000Z"
-  },
-  {
-   "id": "skysports-58tzmx",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Arsenal latest: Vini Jr or Nusa? Who would be the better signing?.",
-   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2026-12-24T12:20:00.000Z"
-  },
-  {
-   "id": "skysports-1ti08jm",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Boxing Day talking points: Gakpo key for Liverpool, is this Solanke's moment?.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league_7440452.jpg?20261223105529",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
-   "time": "2026-12-24T10:30:00.000Z"
-  },
-  {
-   "id": "skysports-i5w92q",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "How will promotion race unfold over Christmas? - Championship Catch-up.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-efl-championship_7440423.jpg?20261223101116",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13627031/how-will-promotion-race-unfold-over-christmas-championship-catch-up",
-   "time": "2026-12-24T10:00:00.000Z"
   },
   {
    "id": "fabrizioromano-7bc4ew",

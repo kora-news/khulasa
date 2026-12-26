@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-26T14:38:33.294Z",
+ "updated_at": "2026-12-26T15:39:48.603Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -68,17 +68,87 @@
    "image": "https://e0.365dm.com/26/12/1920x1080/skysports-ilia-gruev-leeds-united_7441676.jpg?20261226130545",
    "credit": "",
    "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/report/559604",
-   "time": "2026-12-26T14:38:34.332Z"
+   "time": "2026-12-26T15:39:49.909Z"
   },
   {
-   "id": "skysports-1uunfno",
+   "id": "goal-abdedg",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Leave or stay? Real Madrid star makes his decision ahead of the winter transfer window. English star Trent Alexander-Arnold is in a complicated situation at Real Madrid, after his playing time dropped markedly under Jose Mourinho.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1083482328/crop/MM5DGMRTGI5DCOBRHA5G433XMU5DCNZVGU5DCMJS/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ZUMA Press Wire",
+   "url": "https://www.goal.com/en/news/leave-or-stay-real-madrid-star-makes-his-decision-ahead-of-the-winter-transfer-window/blt98cb9855cc551872",
+   "time": "2026-12-26T15:37:35.381Z"
+  },
+  {
+   "id": "goal-7cqzld",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Palace star Mateta open to January Man Utd move. Manchester United have received a significant boost in their desperate search for January reinforcements as Crystal Palace striker Jean-Philippe Mateta has reportedly opened the door to a move. The Frenchman is understood to be keen on exploring a potential switch to Old Trafford…",
+   "image": "https://assets.goal.com/images/v3/bltcdc6398af3be3cea/crop/MM5DGMZWGQ5DCOBZGI5G433XMU5DAORRG44Q====/GettyImages-2309731347%20(1).jpg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/jean-philippe-mateta-manchester-united-transfer-mauricio-pochettino-relegation/blt886a64295ffd4b28",
+   "time": "2026-12-26T15:11:30.542Z"
+  },
+  {
+   "id": "goal-13iwkjn",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "AS on Salah's brilliance: the Egyptian King asserts his dominance in Turkey. A Spanish newspaper report claimed on Saturday that Egyptian star Mohamed Salah is continuing to shine in Turkey. He has extended the dominance he previously enjoyed in England and become one of the leading scorers in the Turkish Super Lig in his first…",
+   "image": "https://assets.goal.com/images/v3/getty-2301012150/crop/MM5DENZWHA5DCNJVG45G433XMU5DENB2GMYQ====/GettyImages-2301012150.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/as-on-salah-s-brilliance-the-egyptian-king-asserts-his-dominance-in-turkey/blted710e79bffdbf74",
+   "time": "2026-12-26T15:05:45.440Z"
+  },
+  {
+   "id": "goal-19otqno",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Between French temptation and Iraqi money: two different paths for Tunisia's stars. The transfer market is moving on two different fronts for a pair of Tunisian defenders. Montassar Talbi is closing in on an exit from French side Lorient amid serious interest from Toulouse, while Iraqi club Al-Quwa Al-Jawiya have won the battle…",
+   "image": "https://assets.goal.com/images/v3/getty-2278620191/crop/MM5DINRQGQ5DENJZGA5G433XMU5DAORQ/GettyImages-2278620191.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/between-french-temptation-and-iraqi-money-two-different-paths-for-tunisia-s-stars/bltfd4b4ed733188229",
+   "time": "2026-12-26T15:04:13.980Z"
+  },
+  {
+   "id": "skysports-1o731i6",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Late Burnley error gifts Bolton victory on Boxing Day. Ryan Hardie scored a 79th-minute winner as Steven Schumacher celebrated his 100th game in charge of Bolton with three points from a 2-1 Sky Bet Championship derby success over Burnley.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-bolton-burnley_7441710.jpg?20261226135053",
+   "text": "Man Utd latest: Martinez could be back to face Sunderland, says Pochettino.",
+   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
    "credit": "",
-   "url": "https://www.skysports.com/football/bolton-wanderers-vs-burnley/report/560763",
-   "time": "2026-12-26T14:30:00.000Z"
+   "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2026-12-26T14:55:00.000Z"
+  },
+  {
+   "id": "goal-y24u5h",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "De Zerbi explains Marmoush absence against Bournemouth. Tottenham Hotspur left Omar Marmoush out of their matchday squad for the Boxing Day meeting with Bournemouth. Head coach Roberto De Zerbi explained the forward needed extra days with the physical staff after calling his condition \"not good enough\".",
+   "image": "https://assets.goal.com/images/v3/getty-2308215684/crop/MM5DGOBUGA5DEMJWGA5G433XMU5DAORQ/GettyImages-2308215684.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/roberto-de-zerbi-omar-marmoush-tottenham-bournemouth-absence/blt3f5e0e43c7586106",
+   "time": "2026-12-26T14:52:45.306Z"
+  },
+  {
+   "id": "goal-1r4534a",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Why have Al-Ahli not sacked Pusic after Super Cup defeat?. Al-Ahli are set to put off a decision on the future of Dutch first-team head coach Marino Pusic, with no final call on whether he stays or goes to be made for now as the club wait for Englishman Lawrence Stewart to take charge of sporting affairs, according to a source…",
+   "image": "https://assets.goal.com/images/v3/getty-2194686457/crop/MM5DGOBQHA5DEMJUGI5G433XMU5DINBZHIYA====/GettyImages-2194686457.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/why-have-al-ahli-not-sacked-pusic-after-super-cup-defeat/blt22592fa5f6795a35",
+   "time": "2026-12-26T14:39:14.712Z"
+  },
+  {
+   "id": "goal-lp5ibf",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Varela, are Inter telling the truth? Juve and Napoli mean business.",
+   "image": "https://assets.goal.com/images/v3/blt0eb0e38f17b7252f/crop/MM5DCNZQG45DSNRQHJXG653FHIYTANZ2GA======/varela%202_1.png",
+   "credit": "",
+   "url": "https://www.goal.com/en/news/varela-are-inter-telling-the-truth-juventus-and-napoli-mean-business/blt4398e8200e4886e6",
+   "time": "2026-12-26T14:35:42.548Z"
   },
   {
    "id": "skysports-3ga7no",
@@ -88,6 +158,16 @@
    "image": "https://e1.365dm.com/26/12/1920x1080/skysports-sheffield-united_7441670.jpg?20261226125831",
    "credit": "",
    "url": "https://www.skysports.com/football/sheffield-united-vs-middlesbrough/report/560770",
+   "time": "2026-12-26T14:30:00.000Z"
+  },
+  {
+   "id": "skysports-1uunfno",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Late Burnley error gifts Bolton victory on Boxing Day. Ryan Hardie scored a 79th-minute winner as Steven Schumacher celebrated his 100th game in charge of Bolton with three points from a 2-1 Sky Bet Championship derby success over Burnley.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-bolton-burnley_7441710.jpg?20261226135053",
+   "credit": "",
+   "url": "https://www.skysports.com/football/bolton-wanderers-vs-burnley/report/560763",
    "time": "2026-12-26T14:30:00.000Z"
   },
   {
@@ -101,111 +181,51 @@
    "time": "2026-12-26T14:30:00.000Z"
   },
   {
-   "id": "goal-1hdk20f",
+   "id": "goal-fkqci4",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Premier League Boxing Day LIVE: Aston Villa win, Tottenham play at 4pm. The Premier League's 17th round takes place on Boxing Day. Follow the traditional fixtures live.",
-   "image": "https://assets.goal.com/images/v3/getty-2311783988/crop/MM5DIMBZGY5DEMZQGQ5G433XMU5DAORSGY2Q====/GettyImages-2311783988.jpg",
+   "text": "Omar Marmoush in surprise omission as Tottenham coach explains why. Tottenham head coach Roberto De Zerbi has named his squad for this Saturday evening's meeting with Bournemouth at Tottenham's stadium in the 17th round of the Premier League. The Italian left Egypt's Omar Marmoush out of both the starting line-up and the…",
+   "image": "https://assets.goal.com/images/v3/getty-2308215684/crop/MM5DGMZXGY5DCOBZHE5G433XMU5DENZUHIYA====/GettyImages-2308215684.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/premier-league-boxing-day-live/bltbc1e67339ee92bee",
-   "time": "2026-12-26T14:23:10.000Z"
+   "url": "https://www.goal.com/en/news/omar-marmoush-in-surprise-omission-as-tottenham-coach-explains-why/blt35196d91c7e8a2e1",
+   "time": "2026-12-26T14:29:01.429Z"
   },
   {
-   "id": "goal-1rrtylz",
+   "id": "goal-18judm8",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Barcelona map out exit route for their star as the ball lands in Liverpool's court. Alejandro Balde's future at Barcelona is now wide open after his standing in coach Hansi Flick's plans slipped amid stiff competition for the left-back spot, opening the door to a possible exit during the upcoming winter transfer window.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087036348/crop/MM5DGMBYHA5DCNZTG45G433XMU5DAORQ/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ZUMA Press Wire",
-   "url": "https://www.goal.com/en/news/barcelona-map-out-exit-route-for-their-star-as-the-ball-lands-in-liverpool-s-court/blte5c2a2d7651d0caf",
-   "time": "2026-12-26T14:13:54.999Z"
-  },
-  {
-   "id": "goal-5tbmak",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Inter chief Marotta reveals why Lautaro rejected Barca summer approach. Inter president Giuseppe Marotta has opened up on the summer transfer saga that saw Barcelona aggressively pursue Lautaro Martinez. The Nerazzurri chief confirmed that while the Catalan giants were incredibly professional in their conduct, the Argentine…",
-   "image": "https://assets.goal.com/images/v3/getty-2309678759/crop/MM5DGMBVGU5DCNZRHA5G433XMU5DAORRGU4Q====/GettyImages-2309678759.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/inter-milan-giuseppe-marotta-lautaro-martinez-barcelona-transfer/blt61fad1aa607c7aa1",
-   "time": "2026-12-26T14:06:44.750Z"
-  },
-  {
-   "id": "goal-4j18nl",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Scoring surge: Yamal's numbers reveal remarkable development at Barcelona. Barcelona star Lamine Yamal scored five goals and provided six assists in the six matches he played for Barca after losing out on the 2026 Ballon d'Or at the end of October, up until he picked up an injury against Atletico Madrid at the Spotify Camp Nou…",
-   "image": "https://assets.goal.com/images/v3/getty-2307926765/crop/MM5DENRUGA5DCNBYGU5G433XMU5DEMBZHIYA====/GettyImages-2307926765.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/scoring-surge-yamal-s-numbers-reveal-remarkable-development-at-barcelona/blt545fc1af62ae5f81",
-   "time": "2026-12-26T14:04:57.221Z"
-  },
-  {
-   "id": "goal-o5h8aq",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Another disaster: What next for a Klopp favourite?. As at Aston Villa, Elliott's loan at Valencia looks to have been a failure. The talented midfielder reportedly wants to leave Los Ches.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1086163440/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / AgenciaLOF",
-   "url": "https://www.goal.com/en/news/total-disaster-in-valencia-what-next-for-liverpool-s-former-juergen-klopp-favourite-harvey-elliott/bltae901841a753fdc1",
-   "time": "2026-12-26T14:02:13.533Z"
-  },
-  {
-   "id": "goal-gyuch2",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Where will Alejandro Balde play? The latest developments. Juventus and Milan are among the clubs to whom agent Jorge Mendes has suggested Barcelona's Alejandro Balde as a reinforcement on the left flank. But a dangerous rival has emerged for the two Italian clubs in recent hours.",
-   "image": "https://assets.goal.com/images/v3/bltb7595258ca3b4845/balde%20juve%20milan.jpg",
+   "text": "Marotta sets out who could renew at Inter and who might not. \"We know we are dealing with serious professionals, with people who want to stay at Inter. We are working towards that, talking to them and their agents, while always safeguarding financial sustainability.\"",
+   "image": "https://assets.goal.com/images/v3/blt8d40d9946065571f/bastoni2.jpg",
    "credit": "",
-   "url": "https://www.goal.com/en/news/juventus-and-milan-remain-keen-on-alejandro-balde-but-liverpool-enter-the-race-barcelona-s-asking-price-and-the-premier-league-factor/blt24d5f12e439f6ac8",
-   "time": "2026-12-26T13:57:06.108Z"
+   "url": "https://www.goal.com/en/news/inter-marotta-sets-out-contract-renewal-plans-for-calhanoglu-dimarco-bastoni-and-thuram/blt2329148d312cb57b",
+   "time": "2026-12-26T14:28:38.831Z"
   },
   {
-   "id": "goal-ki1qeh",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Three European clubs chase Inzaghi: where he stands on staying at Al Hilal. The future of Italian coach Simone Inzaghi, head coach of Saudi side Al Hilal, has begun to attract interest from Europe's leading clubs as his contract with Al Hilal approaches its end in the summer of 2027. Reports suggest he wants to return to the…",
-   "image": "https://assets.goal.com/images/v3/getty-2310372066/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DSNJ2GA======/GettyImages-2310372066.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/three-european-clubs-chase-inzaghi-where-he-stands-on-staying-at-al-hilal/blt36fc3fc37729632d",
-   "time": "2026-12-26T13:48:39.454Z"
-  },
-  {
-   "id": "goal-vptgnq",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Deserved reward or a plan to fend off the big clubs? Lazio surprise Reda Belahyane. Morocco's Reda Belahyane appears to be on the verge of a new chapter in his career at Lazio, after the Italian club's management decided to move early to secure the young midfielder's contract. His stock is rising within the squad and a number…",
-   "image": "https://assets.goal.com/images/v3/getty-2311035551/crop/MM5DGOJWGA5DEMRSHA5G433XMU5DAORQ/GettyImages-2311035551.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/deserved-reward-or-a-plan-to-fend-off-the-big-clubs-lazio-surprise-reda-belahyane/blt4798eeab5bda14af",
-   "time": "2026-12-26T13:46:35.421Z"
+   "id": "skysports-1m55wpy",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "'We're working on it' - Pochettino gives Man Utd January transfer plans update. Ahead of Manchester United's Premier League clash against Nottingham Forest, Mauricio Pochettino gives an update on the club's plans for the January transfer window.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-man-utd-mauricio-pochettino_7441765.jpg?20261226143953",
+   "credit": "",
+   "url": "https://www.skysports.com/watch/video/13627503/mauricio-pochettino-gives-manchester-united-january-transfer-plans-update-we-are-working-on-it",
+   "time": "2026-12-26T14:18:00.000Z"
   },
   {
    "id": "skysports-1qnweu8",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Jota starts for Celtic vs Motherwell LIVE!.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-celtic-jota-motherwell_7441728.jpg?20261226140300",
+   "text": "Celtic pushing for opener vs Motherwell LIVE!.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-scottish-premierhip_7441803.jpg?20261226153334",
    "credit": "",
    "url": "https://www.skysports.com/football/celtic-vs-motherwell/live/558447",
    "time": "2026-12-26T13:45:00.000Z"
   },
   {
-   "id": "goal-12hzaci",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "PSV target Ilyes Hamache reaches agreement in principle.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1086494557/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ANP",
-   "url": "https://www.goal.com/en/news/psv-target-ilyes-hamache-reaches-agreement-in-principle/blt541fa48bbca89ad4",
-   "time": "2026-12-26T13:42:28.812Z"
-  },
-  {
    "id": "skysports-1k496gv",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Grealish and Armstrong return for Everton vs Sunderland LIVE!.",
-   "image": "https://e0.365dm.com/26/10/1920x1080/skysports-jack-grealish-everton_7391253.jpg?20261029185811",
+   "text": "Pickford denies Sunderland an early opener LIVE!.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-everton_7441796.jpg?20261226152412",
    "credit": "",
    "url": "https://www.skysports.com/football/everton-vs-sunderland/live/559607",
    "time": "2026-12-26T13:29:00.000Z"
@@ -214,8 +234,8 @@
    "id": "skysports-1y6b29d",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Solanke keeps his spot for Spurs as Kroupi and Rayan start for Bournemouth LIVE!.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-solanke-tottenham_7441723.jpg?20261226135814",
+   "text": "Spurs on top vs Bournemouth after Maddison opener LIVE!.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-spurs_7441792.jpg?20261226151837",
    "credit": "",
    "url": "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/live/559613",
    "time": "2026-12-26T13:28:00.000Z"
@@ -244,21 +264,11 @@
    "id": "skysports-18hwf70",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Fulham hand 18-year-old Zepa surprise first start vs Brighton LIVE!.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-macauley-zepa-fulham_7441711.jpg?20261226135058",
+   "text": "Hinshelwood gives Brighton early lead at Fulham LIVE!.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-jack-hinshelwood_7441798.jpg?20261226152729",
    "credit": "",
    "url": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/live/559608",
    "time": "2026-12-26T12:51:00.000Z"
-  },
-  {
-   "id": "skysports-1qjonbw",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Balcombe makes Brentford PL debut in goal vs Ipswich LIVE!.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-balcombe-brentford_7441732.jpg?20261226140549",
-   "credit": "",
-   "url": "https://www.skysports.com/football/ipswich-town-vs-brentford/live/559610",
-   "time": "2026-12-26T12:50:00.000Z"
   },
   {
    "id": "bbc-1rqyukk",
@@ -309,16 +319,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/competition/watch-fulham-vs-brighton-premier-league-2026-27-free",
    "time": "2026-12-26T12:00:00.000Z"
-  },
-  {
-   "id": "skysports-17opqic",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Sheff Utd battle to victory against leaders Boro LIVE!.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-sheffield-united_7441670.jpg?20261226125831",
-   "credit": "",
-   "url": "https://www.skysports.com/football/sheffield-united-vs-middlesbrough/live/560770",
-   "time": "2026-12-26T11:10:00.000Z"
   },
   {
    "id": "fourfourtwo-1uo9j5c",

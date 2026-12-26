@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-26T10:03:58.402Z",
+ "updated_at": "2026-12-26T10:28:47.462Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -60,6 +60,36 @@
   }
  ],
  "posts": [
+  {
+   "id": "goal-13k9fpf",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Trent to Bayern ? Real star tipped for Bundesliga switch after Mourinho snub. Trent Alexander-Arnold’s dream move to Real Madrid has not quite unfolded as the England international envisioned when he swapped Anfield for the Bernabeu. The 28-year-old is now being backed to seek a fresh start in the Bundesliga with reigning…",
+   "image": "https://assets.goal.com/images/v3/getty-2306349033/crop/MM5DGNRQGA5DEMBSGU5G433XMU5DAORRGE4A====/GettyImages-2306349033.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/trent-alexander-arnold-bayern-munich-real-madrid-jose-mourinho-liverpool/bltfe5a2f4f4a2c6681",
+   "time": "2026-12-26T10:27:08.204Z"
+  },
+  {
+   "id": "goal-15acbfb",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Lammens explains why United are confident of avoiding relegation. Manchester United sit bottom of the Premier League at Christmas, yet goalkeeper Senne Lammens insists panic has not set in inside the dressing room. Echoing captain Bruno Fernandes, the Belgian explained why the squad believes a turnaround is imminent ahead of…",
+   "image": "https://assets.goal.com/images/v3/getty-2308350878/crop/MM5DIOJVGY5DENZYHA5G433XMU5DAORRGY3A====/GettyImages-2308350878.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/senne-lammens-manchester-united-relegation-bruno-fernandes/bltb082cfbe6bfd9206",
+   "time": "2026-12-26T10:18:28.836Z"
+  },
+  {
+   "id": "goal-293h1b",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Pochettino identifies ex-Liverpool star as 'ideal' January solution for Man Utd. Manchester United are readying a significant move for Bayer Leverkusen's Jarell Quansah as Mauricio Pochettino looks to overhaul his struggling backline. The former Liverpool academy graduate has emerged as a primary target for the Red Devils, who…",
+   "image": "https://assets.goal.com/images/v3/getty-2305900689/crop/MM5DGMZSHA5DCOBXGI5G433XMU5DKMZYHI3TS===/GettyImages-2305900689.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/manchester-united-jarell-quansah-liverpool-leverkusen-mauricio-pochettino/blt4cbbed76c0554c0b",
+   "time": "2026-12-26T10:05:51.871Z"
+  },
   {
    "id": "goal-8g0eup",
    "page_id": "goal",
@@ -139,36 +169,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/competition/watch-aston-villa-vs-leeds-united-premier-league-2026-27-free",
    "time": "2026-12-26T09:30:00.000Z"
-  },
-  {
-   "id": "goal-c6gyod",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "De Zerbi offers public support to Spurs' Solanke as goal drought continues. Tottenham Hotspur manager Roberto De Zerbi has revealed he is taking a hands-on approach to rebuilding Dominic Solanke's confidence following a difficult period in front of goal. The former Bournemouth forward has struggled to find the back of the net…",
-   "image": "https://assets.goal.com/images/v3/getty-2309981070/crop/MM5DGMJQGQ5DCNZUGY5G433XMU5DGNBRHIYTGMA=/GettyImages-2309981070.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/roberto-de-zerbi-dominic-solanke-tottenham/bltbac56c527f2f7d2f",
-   "time": "2026-12-26T09:18:30.699Z"
-  },
-  {
-   "id": "goal-ydor7f",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Former Valencia and Raja goalkeeper to Kooora: I took on Ronaldo and Benzema, and I will always choose Morocco. He left home at the age of five and spent his childhood on the pitches of Valencia, living for ten years at \"Paterna\" with the dream of becoming a goalkeeper.",
-   "image": "https://assets.goal.com/images/v3/blt2e433d3cbe285456/crop/MM5DCNJTGY5DQNRUHJXG653FHIYDUOBQ/c3f108d8-27e6-4ac2-8afb-a04112ede0a9.jpg",
-   "credit": "",
-   "url": "https://www.goal.com/en/news/former-valencia-and-raja-goalkeeper-to-kooora-i-took-on-ronaldo-and-benzema-and-i-will-always-choose-morocco/blt1f4b2d48a4d21c6e",
-   "time": "2026-12-26T09:14:40.008Z"
-  },
-  {
-   "id": "goal-rhrja7",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "The Anfield puzzle: how do Liverpool run less but outsprint everyone?. Liverpool appear to be living through an intriguing physical and tactical paradox under Andoni Iraola. The team, whose coach arrived with a reputation for high-tempo football and relentless pressing, sit bottom of the Premier League for total distance…",
-   "image": "https://assets.goal.com/images/v3/blt023625e034ccbd3c/Iraola.png",
-   "credit": "الصورة: Kooora.com",
-   "url": "https://www.goal.com/en/news/the-anfield-puzzle-how-do-liverpool-run-less-but-outsprint-everyone/bltda2244f4d00190d8",
-   "time": "2026-12-26T09:11:55.414Z"
   },
   {
    "id": "fourfourtwo-1hn22y2",

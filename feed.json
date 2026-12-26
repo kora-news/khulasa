@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-26T20:28:27.059Z",
+ "updated_at": "2026-12-26T21:16:45.487Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -68,7 +68,7 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-hull-liverpool_7442075.jpg?20261226185513",
    "credit": "",
    "url": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
-   "time": "2026-12-26T20:28:27.509Z"
+   "time": "2026-12-26T21:16:45.894Z"
   },
   {
    "id": "skysports-qqvmdu",
@@ -78,13 +78,163 @@
    "image": "https://e0.365dm.com/26/12/1920x1080/skysports-ilia-gruev-leeds-united_7441676.jpg?20261226130545",
    "credit": "",
    "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/report/559604",
-   "time": "2026-12-26T20:28:27.509Z"
+   "time": "2026-12-26T21:16:45.894Z"
+  },
+  {
+   "id": "skysports-dcxa5n",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Liverpool latest: Carragher fumes at 'ridiculous' Hull equaliser.",
+   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2026-12-26T21:04:00.000Z"
+  },
+  {
+   "id": "goal-kghi8f",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Simone Inzaghi undergoes emergency surgery: Al-Hilal statement. The former Inter manager has undergone emergency surgery.",
+   "image": "https://assets.goal.com/images/v3/bltf491d987746c3e5b/cm%20grafica%20inzaghi%20al%20hilal%202026%2027%2016%209.jpg",
+   "credit": "الصورة: Getty Images / Calciomercato",
+   "url": "https://www.goal.com/en/news/simone-inzaghi-undergoes-emergency-surgery-al-hilal-statement/bltb062b100acfbae8a",
+   "time": "2026-12-26T21:02:54.764Z"
+  },
+  {
+   "id": "goal-1e6fot4",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Donnarumma howler gifts Newcastle goal. Gianluigi Donnarumma endured another nightmare evening as his latest high-profile blunder briefly threatened Manchester City's Boxing Day clash with Newcastle United. The Italian international, who has struggled for consistency in recent weeks, handed the Magpies a way back into the game…",
+   "image": "https://assets.goal.com/images/v3/getty-2311822267/crop/MM5DIMJXGY5DEMZUHE5G433XMU5DMORRGUZA====/GettyImages-2311822267.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/-christmas-gift-donnarumma-man-city-goalkeeper-newcastle-an-equaliser-gary-neville-/blt8bea029c2cc6e4a1",
+   "time": "2026-12-26T20:59:06.000Z"
+  },
+  {
+   "id": "goal-eqkhf1",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "De Zerbi: What Marmoush is offering is not enough, and I have made him face reality. Tottenham Hotspur head coach Roberto De Zerbi has publicly criticised his Egyptian player Omar Marmoush and demanded better performances from him. The Italian insisted the forward is one of the players closest to him in the squad and has great…",
+   "image": "https://assets.goal.com/images/v3/getty-2306881934/crop/MM5DIOBWGA5DENZTGQ5G433XMU5DAORSGUZQ====/GettyImages-2306881934.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/de-zerbi-what-marmoush-is-offering-is-not-enough-and-i-have-made-him-face-reality/blt360005f40372b18d",
+   "time": "2026-12-26T20:56:46.303Z"
+  },
+  {
+   "id": "fabrizioromano-12e0afl",
+   "page_id": "fabrizioromano",
+   "page_name": "Fabrizio Romano",
+   "text": "Nine line-breaking passes, eight ground duels won: Liverpool star produces masterclass vs Hull City. The 18-year-old delivered a sensational creative display, but Liverpool's wastefulness in front of goal meant his performance went unrewarded.",
+   "image": "https://substackcdn.com/image/fetch/$s_!MYlM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6cb8fac9-7570-439f-b71d-fb3b41c4bb00_2651x1767.png",
+   "credit": "",
+   "url": "https://thedailybriefing.io/p/rio-ngumoha-outrageous-performance-liverpool-hull-city-stats",
+   "time": "2026-12-26T20:54:01.000Z"
+  },
+  {
+   "id": "skysports-1e3xx05",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "'What is THAT?!' - Donnarumma throws straight to Murphy for Newcastle goal. Gianluigi Donnarumma throws straight to Jacob Murphy for Newcastle goal.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-donnarumma-city_7442176.jpg?20261226205414",
+   "credit": "",
+   "url": "https://www.skysports.com/watch/video/13627732/gianluigi-donnarumma-throws-straight-to-jacob-murphy-for-newcastle-goal",
+   "time": "2026-12-26T20:48:00.000Z"
+  },
+  {
+   "id": "bbc-1d5vcsk",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Hull assistant head coach Holden 'surprised' ref blew whistle in Gomez incident. Hull City's Assistant Head-Coach Dean Holden says he understand why Liverpool are unhappy with the referee's decision to force Joe Gomez off the pitch for a minute after being fouled, which led to Hull scoring their equaliser against ten men in the…",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9352/live/e74f3410-016c-11f2-857b-116d6e26972c.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o",
+   "time": "2026-12-26T20:47:53.000Z"
+  },
+  {
+   "id": "goal-ubfgyj",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Bayern Munich consider former Barcelona star as Kane replacement. Bayern Munich are continuing their serious efforts to find attacking solutions to make up for the significant absences that have hit their squad recently.",
+   "image": "https://assets.goal.com/images/v3/getty-2306124774/crop/MM5DGNBXGI5DCOJVGM5G433XMU5DQNBVHI2DCMA=/GettyImages-2306124774.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/bayern-munich-consider-former-barcelona-star-as-kane-replacement/blt457427c732a88127",
+   "time": "2026-12-26T20:47:22.174Z"
+  },
+  {
+   "id": "goal-94bu8i",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Final deadline and a non-negotiable condition: Al Ahly put Al-Taawoun before a decisive call. Imam Ashour's proposed move away from Al Ahly is nearing a decisive stage. The Egyptian club's midfield star is the subject of fresh developments in negotiations with Saudi side Al-Taawoun, which have reshaped the deal ahead of the…",
+   "image": "https://assets.goal.com/images/v3/getty-2284519596/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGQZQ====/GettyImages-2284519596.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/final-deadline-and-a-non-negotiable-condition-al-ahly-put-al-taawoun-before-a-decisive-call/blt09993353e8c440f3",
+   "time": "2026-12-26T20:45:05.754Z"
+  },
+  {
+   "id": "goal-bsuk9h",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Sudden twist: Flick blocks Balde exit. Barcelona's German head coach Hansi Flick has changed his plans at the last minute regarding the future of Alejandro Balde, one of the squad's least-used players this season, after he was linked with a move away in January amid interest from Liverpool in signing him.",
+   "image": "https://assets.goal.com/images/v3/getty-2308055887/crop/MM5DINJQGA5DENJTGE5G433XMU5DAORSGM2Q====/GettyImages-2308055887.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/sudden-twist-flick-blocks-balde-exit/bltabbcad7f225ca0fc",
+   "time": "2026-12-26T20:44:15.994Z"
+  },
+  {
+   "id": "goal-1s2yk3n",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Portugal goalkeeper stuns Jesus: \"We're not better without Ronaldo, we dream of him reversing his retirement\". Diogo Costa, the Porto and Portugal goalkeeper, has stunned his national team coach Jorge Jesus with strong comments about Al-Nassr captain Cristiano Ronaldo and the dispute between the two.",
+   "image": "https://assets.goal.com/images/v3/getty-2297696224/crop/MM5DKMBQGM5DEOBRGQ5G433XMU5DAORSGYYQ====/GettyImages-2297696224.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/portugal-goalkeeper-stuns-jesus-we-re-not-better-without-ronaldo-we-dream-of-him-reversing-his-retirement/blte323345cb7ec64ea",
+   "time": "2026-12-26T20:41:46.099Z"
+  },
+  {
+   "id": "skysports-1izr95",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw. Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored their controversial equaliser.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-joe-gomez-liverpool_7442162.jpg?20261226203354",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+   "time": "2026-12-26T20:35:00.000Z"
+  },
+  {
+   "id": "goal-o30w4y",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "'Prove you're a real star': Brazilian president sends shocking message to Vinicius. Brazilian president Luiz Inácio Lula da Silva has reopened the debate over his country's football talent with comments that have sparked widespread controversy, after questioning the standing of Real Madrid star Vinicius Junior and his ability…",
+   "image": "https://assets.goal.com/images/v3/getty-2310935707/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2310935707.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/prove-you-re-a-real-star-brazilian-president-sends-shocking-message-to-vinicius/blt1cc06a1e45b702d9",
+   "time": "2026-12-26T20:34:32.466Z"
+  },
+  {
+   "id": "bbc-1a96qc2",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Wide open title race & Ramsey decision - Aaron McLean's EFL takeaways. BBC Final Score pundit Aaron McLean looks at Saturday's talking points in the EFL, including Aaron Ramsey's future at Oxford United.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/86f8/live/785fef60-801f-11f0-ab3e-bd52082cd0ae.png",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c5evvgmkw97zo",
+   "time": "2026-12-26T20:32:11.000Z"
+  },
+  {
+   "id": "goal-12jozq3",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Top or bottom? Arsenal and Manchester United the options for Spain striker. Manchester United have suffered a major blow in their pursuit of Espanyol's Spanish striker Roberto Fernandez, with Arsenal entering the race for his signature.",
+   "image": "https://assets.goal.com/images/v3/getty-2310919218/crop/MM5DGNJUHA5DCOJZGY5G433XMU5DAORRHAYA====/GettyImages-2310919218.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/top-or-bottom-arsenal-and-manchester-united-the-options-for-spain-striker/bltf9affb2188219c3f",
+   "time": "2026-12-26T20:28:52.206Z"
   },
   {
    "id": "bbc-qeknpl",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
-   "text": "The referee 'panicked' - Iraola criticical over Hull equaliser. Andoni Iraola expresses his unhappiness with referee Darren England's decision to force Joe Gomez off the pitch after having to stop play when the Liverpool defender was fouled, which led to the visitors being down to ten men when Hull City scored their equaliser…",
+   "text": "The referee 'panicked' - Iraola critical over Hull equaliser. Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defender was fouled - with Hull then equalising as the visitors were down to 10 men.",
    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/edc9/live/55218280-0169-11f2-857b-116d6e26972c.jpg",
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo",
@@ -101,44 +251,34 @@
    "time": "2026-12-26T20:21:21.000Z"
   },
   {
+   "id": "bbc-18rbyqz",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Podcast: Sportsound reaction to Boxing Day Scottish Premiership games. Reaction to Boxing Day's matches with wins for Rangers, Dundee, Dundee Utd and Aberdeen.",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0gf9mfx.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sounds/play/p0pw7s1l",
+   "time": "2026-12-26T20:20:00.000Z"
+  },
+  {
    "id": "bbc-o08x2",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
-   "text": "Gomez unsure why he was asked to leave pitch. Joe Gomez expresses his confusion over the situation which saw him told to leave the pitch after play was stopped over an injury concern, which resulted in his side being without the defender when Hull scored their equalising goal.",
+   "text": "Gomez unsure why he was asked to leave pitch. Joe Gomez says he was confused as to why told to leave the pitch after play was stopped over an injury concern, which resulted in Liverpool being without him when Hull scored their equalising goal.",
    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/da73/live/983b9e90-0167-11f2-857b-116d6e26972c.jpg",
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo",
    "time": "2026-12-26T20:19:36.000Z"
   },
   {
-   "id": "goal-1xplu0f",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Bach double as AS FAR tame Moghreb Tetouan. AS FAR asserted their superiority over Moghreb Tetouan, settling the contest 2-0 in the 12th round of the Botola Pro on Saturday thanks to a brace from Anas Bach. The match featured chances at both ends and impressive displays from both goalkeepers, as well as two Tetouan penalty…",
-   "image": "https://assets.goal.com/images/v3/getty-2277499447/crop/MM5DGNZXHE5DEMJSGY5G433XMU5DAORRHE3A====/GettyImages-2277499447.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/bach-double-as-as-far-tame-moghreb-tetouan/bltd3e6301ca94a8cda",
-   "time": "2026-12-26T20:13:20.322Z"
-  },
-  {
-   "id": "goal-xbrfmt",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Liverpool ratings: Mac Allister scores in frustrating Hull draw. Liverpool were left to rue missed opportunities as they were held to a 1-1 draw by a resilient Hull City side on Boxing Day. Despite Alexis Mac Allister opening the scoring, the Reds failed to capitalise on their 69% possession and were punished by a second-half…",
-   "image": "https://assets.goal.com/images/v3/getty-2311814019/crop/MM5DGNRYHE5DEMBXGU5G433XMU5DAORRG42A====/GettyImages-2311814019.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/liverpool-player-ratings-hull-city-alexis-mac-allister-reds-/bltbf3678bd1d791a8b",
-   "time": "2026-12-26T20:00:29.000Z"
-  },
-  {
-   "id": "goal-11kw1to",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "'FC Barcelona set to move for Eredivisie sensation'.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1081371581/crop/MM5DINBXHE5DENJRHE5G433XMU5DAORSGI3Q====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ZUMA Press Wire",
-   "url": "https://www.goal.com/en/news/fc-barcelona-set-to-move-for-eredivisie-sensation/blt0ac5122b03ab9b0e",
-   "time": "2026-12-26T19:56:13.412Z"
+   "id": "skysports-28xna0",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Redknapp analyses Hull's controversial equaliser after Gomez told to leave pitch. Jamie Redknapp analyses Hull's controversial equaliser after Liverpool's Joe Gomez told to leave pitch.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-football_7442188.jpg?20261226210617",
+   "credit": "",
+   "url": "https://www.skysports.com/watch/video/13627720/jamie-redknapp-analyses-hulls-controversial-equaliser-after-joe-gomez-told-to-leave-pitch",
+   "time": "2026-12-26T19:49:00.000Z"
   },
   {
    "id": "skysports-rpnm90",
@@ -151,16 +291,6 @@
    "time": "2026-12-26T19:36:00.000Z"
   },
   {
-   "id": "goal-vv83sn",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "More dropped points as Liverpool fall into Hull City trap. Liverpool dropped points again as they were held to a 1-1 draw away to Hull City on Saturday evening in the 17th round of the Premier League.",
-   "image": "https://assets.goal.com/images/v3/getty-2311809766/crop/MM5DENBUHA5DCMZXG45G433XMU5DAORVHA4A====/GettyImages-2311809766.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/more-dropped-points-as-liverpool-fall-into-hull-city-trap/blt7fdc351e7799f25d",
-   "time": "2026-12-26T19:35:33.384Z"
-  },
-  {
    "id": "bbc-x8th77",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -169,46 +299,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo",
    "time": "2026-12-26T19:34:43.000Z"
-  },
-  {
-   "id": "goal-1two9uz",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Kane replacement? Bayern reportedly enquire about England international. Harry Kane's absence has hit Bayern Munich hard. As they look for an attacking solution in January, Manchester United's Marcus Rashford is reportedly on their radar.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087400428/crop/MM5DKMBQGM5DEOBRGQ5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Every Second Media",
-   "url": "https://www.goal.com/en/news/former-barca-loanee-to-replace-kane-bayern-reportedly-enquire-about-marcus-rashford/bltbee6c07e97dd83f8",
-   "time": "2026-12-26T19:33:03.367Z"
-  },
-  {
-   "id": "goal-1m63ws2",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Morocco in the firing line of Spanish comments: Madrid raise the stakes over the 2030 World Cup final. The battle to host the biggest matches of the 2030 World Cup has taken a new turn as the decision on which stadiums will stage the tournament draws closer, with competition growing to host the final, the most important event…",
-   "image": "https://assets.goal.com/images/v3/getty-2303675083/crop/MM5DKMBQGA5DEOBRGM5G433XMU5DAORSGYYA====/GettyImages-2303675083.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/morocco-in-the-firing-line-of-spanish-comments-madrid-raise-the-stakes-over-the-2030-world-cup-final/blt55a208d505d759c0",
-   "time": "2026-12-26T19:31:13.946Z"
-  },
-  {
-   "id": "goal-19ln8tb",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "More than Al Ahly are asking: Al-Taawoun prepare staggering new loan offer for Emam Ashour. Saudi press reports have revealed a staggering new offer that Al-Taawoun are preparing in a bid to sign Emam Ashour, midfielder of Egyptian club Al Ahly, on loan in the upcoming winter transfer window.",
-   "image": "https://assets.goal.com/images/v3/getty-2310306593/crop/MM5DINBQGM5DENBXG45G433XMU5DAORVGIZQ====/GettyImages-2310306593.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/more-than-al-ahly-are-asking-al-taawoun-prepare-staggering-new-loan-offer-for-emam-ashour/blte6fe95010e24e740",
-   "time": "2026-12-26T19:29:54.126Z"
-  },
-  {
-   "id": "goal-1vloxcp",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Bayern eye shock move for Man Utd star. Bayern Munich are exploring the possibility of a stunning January move for Manchester United forward Marcus Rashford as they look to solve a growing injury crisis in attack. The Bundesliga giants have reached out with initial enquiries for the England international, who has recently…",
-   "image": "https://assets.goal.com/images/v3/getty-2295628787/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3Q====/GettyImages-2295628787.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/bayern-munich-manchester-united-star-german-marcus-rashford-january-transfer-window/bltb5bdee5f2e3ee8c0",
-   "time": "2026-12-26T19:27:55.625Z"
   },
   {
    "id": "bbc-8d6u9a",
@@ -231,16 +321,6 @@
    "time": "2026-12-26T19:26:00.000Z"
   },
   {
-   "id": "skysports-dcxa5n",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Liverpool latest: 'No action to be taken over Hull equaliser,' says Iraola.",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2026-12-26T19:25:00.000Z"
-  },
-  {
    "id": "skysports-pa5k29",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -251,16 +331,6 @@
    "time": "2026-12-26T19:25:00.000Z"
   },
   {
-   "id": "goal-3ctjkt",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Verdict reached on Bounou's availability for Al-Nassr derby. Al-Hilal fans are waiting on the status of Moroccan goalkeeper Yassine Bounou after a substitution raised questions about his condition during the recent match against Al-Riyadh, which he left in the second half.",
-   "image": "https://assets.goal.com/images/v3/getty-2307459066/crop/MM5DIMZZGI5DENBXGE5G433XMU5DAORSGI4Q====/GettyImages-2307459066.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/verdict-reached-on-bounou-s-availability-for-al-nassr-derby/blt3885abdee31c7f58",
-   "time": "2026-12-26T19:24:03.923Z"
-  },
-  {
    "id": "bbc-noi1y8",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -269,66 +339,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo",
    "time": "2026-12-26T19:22:15.000Z"
-  },
-  {
-   "id": "bbc-1dwbeu1",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Pochettino wants Man Utd players to ignore transfer rumours. Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/515c/live/efb40b50-0142-11f2-a84a-8b8cbb0ee789.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o",
-   "time": "2026-12-26T18:55:02.000Z"
-  },
-  {
-   "id": "skysports-10okp2g",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Gomez off pitch as Egan hits home Hull equaliser vs Liverpool. Egan hits home Hull equaliser vs Liverpool",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-hull-egan_7442070.jpg?20261226185231",
-   "credit": "",
-   "url": "https://www.skysports.com/watch/video/13627695/egan-hits-home-hull-equaliser-vs-liverpool",
-   "time": "2026-12-26T18:54:00.000Z"
-  },
-  {
-   "id": "bbc-2a39oi",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Ramsey confirms contact over Bristol City role. Oxford United boss Aaron Ramsey confirms that he will hold talks about the managerial vacancy at Bristol City.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9d2d/live/d0cf2ef0-015a-11f2-bc13-2bdd798e3731.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o",
-   "time": "2026-12-26T18:33:34.000Z"
-  },
-  {
-   "id": "skysports-99ubll",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "'Not enough for the level of Spurs' - De Zerbi on Marmoush and attacking issues. Spurs boss Roberto De Zerbi gave a frank assessment of Omar Marmoush's performance levels after the forward was left out of the matchday squad for the Boxing Day win over Bournemouth.",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-omar-marmoush-tottenham_7335149.jpg?20260829194618",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13627527/spurs-boss-roberto-de-zerbi-says-omar-marmoush-has-not-delivered-at-required-level-with-attacking-issues-in-focus",
-   "time": "2026-12-26T18:23:00.000Z"
-  },
-  {
-   "id": "bbc-r6mphr",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Performance made me proud - Ipswich caretaker head coach Aluko. Ipswich Town caretaker manager Sone Aluko feels his side \"battled really well\" in their 0-0 draw with Brentford at Portman Road in the Premier League.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1884/live/b7d40f50-0156-11f2-857b-116d6e26972c.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cm5yy3v4lk02o",
-   "time": "2026-12-26T18:08:37.000Z"
-  },
-  {
-   "id": "skysports-1t0t0gn",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "'That's not my team, that's not my players' says Arbeloa as fans call for sack. A defiant Alvaro Arbeloa said he had not seen his players or his team in Fulham's 4-0 defeat to Brighton, which ended with fans calling for his head.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-alvaro-arbeloa-fulham_7442046.jpg?20261226182956",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
-   "time": "2026-12-26T18:07:00.000Z"
   },
   {
    "id": "fourfourtwo-5b87tl",
@@ -449,16 +459,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/excl-man-united-and-tottenham-monitoring",
    "time": "2026-12-25T08:28:38.000Z"
-  },
-  {
-   "id": "fabrizioromano-7bc4ew",
-   "page_id": "fabrizioromano",
-   "page_name": "Fabrizio Romano",
-   "text": "🚨 Former Liverpool star to Man United, Arsenal prepare midfielder sale, Chelsea make enquiry, Liverpool getting closer to January signing, Striker wants Old Trafford move & more. Plus all the latest updates from the world of football.",
-   "image": "https://substackcdn.com/image/fetch/$s_!JliE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6e0d8516-d5a2-405a-94ac-17db3c9ad639_1079x660.jpeg",
-   "credit": "",
-   "url": "https://thedailybriefing.io/p/former-liverpool-star-to-man-united",
-   "time": "2026-12-24T07:41:36.000Z"
   }
  ]
 }

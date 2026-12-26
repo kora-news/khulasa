@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-26T00:20:47.358Z",
+ "updated_at": "2026-12-26T02:23:19.710Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -60,6 +60,26 @@
   }
  ],
  "posts": [
+  {
+   "id": "goal-167sz06",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Former Premier League star: United players don't realise how much trouble they're in, and these are the people most worried about relegation. Troy Deeney, the former Watford star turned pundit, believes Manchester United's players still do not grasp how serious the team's situation is, despite sitting bottom of the Premier…",
+   "image": "https://assets.goal.com/images/v3/bltfb77f1e90ae32969/manchester%20united%20(5).jpg",
+   "credit": "",
+   "url": "https://www.goal.com/en/news/former-premier-league-star-united-players-don-t-realise-how-much-trouble-they-re-in-and-these-are-the-people-most-worried-about-relegation/bltf2e49b2927369937",
+   "time": "2026-12-26T01:41:43.949Z"
+  },
+  {
+   "id": "goal-19cmvv7",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Shobeir: Emam Ashour wants Saudi move, Al Ahly must be flexible with Bencharki. Egyptian media personality Ahmed Shobeir has stated that his compatriot Emam Ashour, the Al Ahly midfielder, wants to join Saudi side Al-Taawoun, while the Al Ahly board have yet to make a final decision on his future.",
+   "image": "https://assets.goal.com/images/v3/getty-2310306658/crop/MM5DIMBVGQ5DEMRYGA5G433XMU5DAORUHAYQ====/GettyImages-2310306658.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/shobeir-emam-ashour-wants-saudi-move-al-ahly-must-be-flexible-with-bencharki/blt2c3dbdd759d39f91",
+   "time": "2026-12-26T01:05:20.002Z"
+  },
   {
    "id": "goal-1xj3bv",
    "page_id": "goal",
@@ -129,26 +149,6 @@
    "credit": "الصورة: Getty Images Sport",
    "url": "https://www.goal.com/en/news/no-christmas-day-off-man-utd-mauricio-pochettino-bottom-table-squad-carrington-nottingham-forest/blt44fd1507a6062e07",
    "time": "2026-12-25T22:05:53.374Z"
-  },
-  {
-   "id": "goal-16fyba1",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Why Iñigo Martínez is out of Al-Nassr's plans: three reasons that end his spell. Spaniard Iñigo Martínez is all but out of Saudi club Al-Nassr's plans after a combination of technical, physical and contractual factors made it unlikely he will stay with the team once his contract expires.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1083373672/crop/MM5DGNBXGY5DCOJVGU5G433XMU5DAORRHAYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Sebastian Frej",
-   "url": "https://www.goal.com/en/news/why-inigo-martinez-is-out-of-al-nassr-s-plans-three-reasons-that-end-his-spell/blt9e3e80bc5482eb47",
-   "time": "2026-12-25T22:02:42.849Z"
-  },
-  {
-   "id": "goal-1cpich8",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Al-Ittihad make official offer to tie down player before free negotiation period. Saudi club Al-Ittihad's sporting management have made an official offer to renew the contract of a first-team player as part of their efforts to keep him in the squad in the coming period.",
-   "image": "https://assets.goal.com/images/v3/getty-2217194864/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2217194864.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/al-ittihad-make-official-offer-to-tie-down-player-before-free-negotiation-period/blte798511add0431c9",
-   "time": "2026-12-25T21:26:12.311Z"
   },
   {
    "id": "fourfourtwo-1hxg9kr",

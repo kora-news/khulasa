@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-26T21:16:45.487Z",
+ "updated_at": "2026-12-26T22:17:59.348Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,16 @@
  ],
  "posts": [
   {
+   "id": "skysports-xzjucq",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Donnarumma's blushes spared once again as Man City beat Newcastle. Manchester City beat Newcastle 2-1 to close the gap on leaders Arsenal - despite another high-profile error from goalkeeper Gianluigi Donnarumma that led to a goal.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ruben-dias-gianluigi-donnarumma_7442200.jpg?20261226214858",
+   "credit": "",
+   "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
+   "time": "2026-12-26T22:17:59.768Z"
+  },
+  {
    "id": "skysports-jgdab1",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -68,17 +78,117 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-hull-liverpool_7442075.jpg?20261226185513",
    "credit": "",
    "url": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
-   "time": "2026-12-26T21:16:45.894Z"
+   "time": "2026-12-26T22:17:59.768Z"
   },
   {
-   "id": "skysports-qqvmdu",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Villa leapfrog Leeds into fifth after calamitous Gruev own goal. Aston Villa moved above Leeds United into fifth with a 2-0 win at Villa Park thanks in part to an astonishing own goal by Ilia Gruev.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-ilia-gruev-leeds-united_7441676.jpg?20261226130545",
+   "id": "goal-11mbigk",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "The blow Real Madrid fear: Barcelona lay the groundwork for blockbuster Haaland deal. The outlines of one of the biggest potential deals in European football have begun to take shape early, with quiet moves behind the scenes at Barcelona aimed at seizing an opportunity that could put them in a direct battle with Real Madrid to…",
+   "image": "https://assets.goal.com/images/v3/getty-2310789514/crop/MM5DIOJQG45DENZWGA5G433XMU5DAORYGM======/GettyImages-2310789514.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/the-blow-real-madrid-fear-barcelona-lay-the-groundwork-for-blockbuster-haaland-deal/bltde0ea783cbe5178e",
+   "time": "2026-12-26T22:06:02.218Z"
+  },
+  {
+   "id": "goal-thxuu0",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Video: Doku leaves his mark against Newcastle with special milestone. Belgium's Jeremy Doku reached a new personal milestone in a Manchester City shirt against Newcastle United on Saturday evening, in the 17th round of Premier League fixtures.",
+   "image": "https://assets.goal.com/images/v3/getty-2311821615/crop/MM5DENJUGQ5DCNBTGE5G433XMU5DINJWHIYA====/GettyImages-2311821615.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/video-doku-leaves-his-mark-against-newcastle-with-special-milestone/blt77b82d1fee0f6bd2",
+   "time": "2026-12-26T22:00:57.756Z"
+  },
+  {
+   "id": "goal-rz96aj",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Al Ahly stun Al-Taawoun with official statement: no talks over Imam Ashour and loan rejected. Egyptian club Al Ahly have stunned Saudi side Al-Taawoun after announcing their complete rejection of the idea of letting midfielder Imam Ashour leave on loan during the upcoming winter transfer window.",
+   "image": "https://assets.goal.com/images/v3/getty-2296608617/crop/MM5DGMRQGQ5DCOBQGI5G433XMU5DAORRGY3Q====/GettyImages-2296608617.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/al-ahly-stun-al-taawoun-with-official-statement-no-talks-over-imam-ashour-and-loan-rejected/blta24582afa28a5d98",
+   "time": "2026-12-26T22:00:08.659Z"
+  },
+  {
+   "id": "bbc-y1ru27",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings. How Newcastle and Man City players rated following their Premier League match.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0fcd/live/699a5180-0171-11f2-b118-b398feeac5c9.jpg",
    "credit": "",
-   "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/report/559604",
-   "time": "2026-12-26T21:16:45.894Z"
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo",
+   "time": "2026-12-26T22:00:02.000Z"
+  },
+  {
+   "id": "goal-13oolxg",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Photo: Real Madrid star reignites debate over Olise. Real Madrid's French star Eduardo Camavinga has reignited the debate over a possible move to Los Blancos for his compatriot Michael Olise.",
+   "image": "https://assets.goal.com/images/v3/getty-2310593076/crop/MM5DGNBYHA5DCOJWGI5G433XMU5DQNBWHIYTEOI=/GettyImages-2310593076.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/photo-real-madrid-star-reignites-debate-over-olise/blt568dcdab34df06d4",
+   "time": "2026-12-26T21:58:13.992Z"
+  },
+  {
+   "id": "goal-cznbzv",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Five seconds that caused disaster: refereeing call sparks Iraola fury and ignites Liverpool's night. The draw alone was not what angered Liverpool after their meeting with Hull City. A controversial refereeing incident became the focus of widespread protests after a goal was scored against them while one of their defenders was…",
+   "image": "https://assets.goal.com/images/v3/getty-2311813376/crop/MM5DENJSHA5DCNBSGI5G433XMU5DENR2GA======/GettyImages-2311813376.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/five-seconds-that-caused-disaster-refereeing-call-sparks-iraola-fury-and-ignites-liverpool-s-night/bltf596f57bee549791",
+   "time": "2026-12-26T21:47:58.894Z"
+  },
+  {
+   "id": "goal-1ukl6hz",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Coach's sharp criticism marks new low for Marmoush. Omar Marmoush has hit his lowest point yet, with his coach delivering harsh criticism.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087217429/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORQ/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / News Images",
+   "url": "https://www.goal.com/en/news/squad-omission-and-sharp-criticism-from-coach-former-bundesliga-star-omar-marmoush-hits-lowest-point-yet/blt03a00352be57881d",
+   "time": "2026-12-26T21:47:31.424Z"
+  },
+  {
+   "id": "goal-yjl8kv",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Al-Nassr leave out all but two foreign players for Asian clash with Al-Wasl. Al-Nassr head coach Ange Postecoglou, the Australian, has decided to do without his foreign players, with the exception of just two, for the clash with Emirati side Al-Wasl in the AFC Champions League Elite.",
+   "image": "https://assets.goal.com/images/v3/getty-2310618773/crop/MM5DIOJXG45DEOBQGA5G433XMU5DAORSGU4Q====/GettyImages-2310618773.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/al-nassr-leave-out-all-but-two-foreign-players-for-asian-clash-with-al-wasl/blt007443df978a92d1",
+   "time": "2026-12-26T21:42:29.801Z"
+  },
+  {
+   "id": "goal-1x2ao0u",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Rooney warns Moyes faces Everton scrap. Everton legend Wayne Rooney has sent a stark warning to the club's hierarchy, insisting that David Moyes will be dragged into a harrowing relegation scrap if the squad is not reinforced in January. The Toffees are currently reeling from a dismal run of form that has seen them go seven…",
+   "image": "https://assets.goal.com/images/v3/getty-2303360433/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DQNRUHI4TC===/GettyImages-2303360433.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/wayne-rooney-sounds-the-alarm-everton-legend-warns-david-moyes-faces-a-relegation-battle-unless-club-finally-addresses-squad-problems-in-january/bltc0bf33b91391c2b6",
+   "time": "2026-12-26T21:23:10.000Z"
+  },
+  {
+   "id": "bbc-67shal",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal. Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo",
+   "time": "2026-12-26T21:16:32.000Z"
+  },
+  {
+   "id": "goal-2dz4lt",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Inzaghi holds the key: crazy scenario could take Simeone to Saudi Arabia. Big changes to Europe's coaching landscape are on the horizon next summer, with Al Hilal coach Simone Inzaghi on the radar of three major clubs: Napoli, Juventus and Atlético Madrid.",
+   "image": "https://assets.goal.com/images/v3/getty-2308588098/crop/MM5DGMRRGY5DCOBQHE5G433XMU5DINRWHIYTK===/GettyImages-2308588098.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/inzaghi-holds-the-key-crazy-scenario-could-take-simeone-to-saudi-arabia/blt74e52dc86a3dcf6d",
+   "time": "2026-12-26T21:15:34.776Z"
   },
   {
    "id": "skysports-dcxa5n",
@@ -89,36 +199,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "time": "2026-12-26T21:04:00.000Z"
-  },
-  {
-   "id": "goal-kghi8f",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Simone Inzaghi undergoes emergency surgery: Al-Hilal statement. The former Inter manager has undergone emergency surgery.",
-   "image": "https://assets.goal.com/images/v3/bltf491d987746c3e5b/cm%20grafica%20inzaghi%20al%20hilal%202026%2027%2016%209.jpg",
-   "credit": "الصورة: Getty Images / Calciomercato",
-   "url": "https://www.goal.com/en/news/simone-inzaghi-undergoes-emergency-surgery-al-hilal-statement/bltb062b100acfbae8a",
-   "time": "2026-12-26T21:02:54.764Z"
-  },
-  {
-   "id": "goal-1e6fot4",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Donnarumma howler gifts Newcastle goal. Gianluigi Donnarumma endured another nightmare evening as his latest high-profile blunder briefly threatened Manchester City's Boxing Day clash with Newcastle United. The Italian international, who has struggled for consistency in recent weeks, handed the Magpies a way back into the game…",
-   "image": "https://assets.goal.com/images/v3/getty-2311822267/crop/MM5DIMJXGY5DEMZUHE5G433XMU5DMORRGUZA====/GettyImages-2311822267.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/-christmas-gift-donnarumma-man-city-goalkeeper-newcastle-an-equaliser-gary-neville-/blt8bea029c2cc6e4a1",
-   "time": "2026-12-26T20:59:06.000Z"
-  },
-  {
-   "id": "goal-eqkhf1",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "De Zerbi: What Marmoush is offering is not enough, and I have made him face reality. Tottenham Hotspur head coach Roberto De Zerbi has publicly criticised his Egyptian player Omar Marmoush and demanded better performances from him. The Italian insisted the forward is one of the players closest to him in the squad and has great…",
-   "image": "https://assets.goal.com/images/v3/getty-2306881934/crop/MM5DIOBWGA5DENZTGQ5G433XMU5DAORSGUZQ====/GettyImages-2306881934.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/de-zerbi-what-marmoush-is-offering-is-not-enough-and-i-have-made-him-face-reality/blt360005f40372b18d",
-   "time": "2026-12-26T20:56:46.303Z"
   },
   {
    "id": "fabrizioromano-12e0afl",
@@ -151,46 +231,6 @@
    "time": "2026-12-26T20:47:53.000Z"
   },
   {
-   "id": "goal-ubfgyj",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Bayern Munich consider former Barcelona star as Kane replacement. Bayern Munich are continuing their serious efforts to find attacking solutions to make up for the significant absences that have hit their squad recently.",
-   "image": "https://assets.goal.com/images/v3/getty-2306124774/crop/MM5DGNBXGI5DCOJVGM5G433XMU5DQNBVHI2DCMA=/GettyImages-2306124774.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/bayern-munich-consider-former-barcelona-star-as-kane-replacement/blt457427c732a88127",
-   "time": "2026-12-26T20:47:22.174Z"
-  },
-  {
-   "id": "goal-94bu8i",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Final deadline and a non-negotiable condition: Al Ahly put Al-Taawoun before a decisive call. Imam Ashour's proposed move away from Al Ahly is nearing a decisive stage. The Egyptian club's midfield star is the subject of fresh developments in negotiations with Saudi side Al-Taawoun, which have reshaped the deal ahead of the…",
-   "image": "https://assets.goal.com/images/v3/getty-2284519596/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGQZQ====/GettyImages-2284519596.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/final-deadline-and-a-non-negotiable-condition-al-ahly-put-al-taawoun-before-a-decisive-call/blt09993353e8c440f3",
-   "time": "2026-12-26T20:45:05.754Z"
-  },
-  {
-   "id": "goal-bsuk9h",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Sudden twist: Flick blocks Balde exit. Barcelona's German head coach Hansi Flick has changed his plans at the last minute regarding the future of Alejandro Balde, one of the squad's least-used players this season, after he was linked with a move away in January amid interest from Liverpool in signing him.",
-   "image": "https://assets.goal.com/images/v3/getty-2308055887/crop/MM5DINJQGA5DENJTGE5G433XMU5DAORSGM2Q====/GettyImages-2308055887.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/sudden-twist-flick-blocks-balde-exit/bltabbcad7f225ca0fc",
-   "time": "2026-12-26T20:44:15.994Z"
-  },
-  {
-   "id": "goal-1s2yk3n",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Portugal goalkeeper stuns Jesus: \"We're not better without Ronaldo, we dream of him reversing his retirement\". Diogo Costa, the Porto and Portugal goalkeeper, has stunned his national team coach Jorge Jesus with strong comments about Al-Nassr captain Cristiano Ronaldo and the dispute between the two.",
-   "image": "https://assets.goal.com/images/v3/getty-2297696224/crop/MM5DKMBQGM5DEOBRGQ5G433XMU5DAORSGYYQ====/GettyImages-2297696224.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/portugal-goalkeeper-stuns-jesus-we-re-not-better-without-ronaldo-we-dream-of-him-reversing-his-retirement/blte323345cb7ec64ea",
-   "time": "2026-12-26T20:41:46.099Z"
-  },
-  {
    "id": "skysports-1izr95",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -201,16 +241,6 @@
    "time": "2026-12-26T20:35:00.000Z"
   },
   {
-   "id": "goal-o30w4y",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "'Prove you're a real star': Brazilian president sends shocking message to Vinicius. Brazilian president Luiz Inácio Lula da Silva has reopened the debate over his country's football talent with comments that have sparked widespread controversy, after questioning the standing of Real Madrid star Vinicius Junior and his ability…",
-   "image": "https://assets.goal.com/images/v3/getty-2310935707/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2310935707.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/prove-you-re-a-real-star-brazilian-president-sends-shocking-message-to-vinicius/blt1cc06a1e45b702d9",
-   "time": "2026-12-26T20:34:32.466Z"
-  },
-  {
    "id": "bbc-1a96qc2",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -219,16 +249,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/c5evvgmkw97zo",
    "time": "2026-12-26T20:32:11.000Z"
-  },
-  {
-   "id": "goal-12jozq3",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Top or bottom? Arsenal and Manchester United the options for Spain striker. Manchester United have suffered a major blow in their pursuit of Espanyol's Spanish striker Roberto Fernandez, with Arsenal entering the race for his signature.",
-   "image": "https://assets.goal.com/images/v3/getty-2310919218/crop/MM5DGNJUHA5DCOJZGY5G433XMU5DAORRHAYA====/GettyImages-2310919218.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/top-or-bottom-arsenal-and-manchester-united-the-options-for-spain-striker/bltf9affb2188219c3f",
-   "time": "2026-12-26T20:28:52.206Z"
   },
   {
    "id": "bbc-qeknpl",
@@ -249,16 +269,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo",
    "time": "2026-12-26T20:21:21.000Z"
-  },
-  {
-   "id": "bbc-18rbyqz",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Podcast: Sportsound reaction to Boxing Day Scottish Premiership games. Reaction to Boxing Day's matches with wins for Rangers, Dundee, Dundee Utd and Aberdeen.",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0gf9mfx.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sounds/play/p0pw7s1l",
-   "time": "2026-12-26T20:20:00.000Z"
   },
   {
    "id": "bbc-o08x2",
@@ -329,16 +339,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/kilmarnock-vs-rangers/report/558451",
    "time": "2026-12-26T19:25:00.000Z"
-  },
-  {
-   "id": "bbc-noi1y8",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Rooney says Moyes criticism is unfair, but can he survive latest slump?. Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/39fe/live/c712c580-0159-11f2-bc13-2bdd798e3731.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo",
-   "time": "2026-12-26T19:22:15.000Z"
   },
   {
    "id": "fourfourtwo-5b87tl",

@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-27T09:01:33.263Z",
+ "updated_at": "2026-12-27T10:02:45.224Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -68,7 +68,7 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ruben-dias-gianluigi-donnarumma_7442200.jpg?20261226214858",
    "credit": "",
    "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
-   "time": "2026-12-27T09:01:33.581Z"
+   "time": "2026-12-27T10:02:45.705Z"
   },
   {
    "id": "skysports-jgdab1",
@@ -78,37 +78,117 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-hull-liverpool_7442075.jpg?20261226185513",
    "credit": "",
    "url": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
-   "time": "2026-12-27T09:01:33.581Z"
+   "time": "2026-12-27T10:02:45.705Z"
   },
   {
-   "id": "goal-1lrlaiq",
+   "id": "goal-1egqamg",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Why Sean Steur was absent again for Newcastle United.",
-   "image": "https://assets.goal.com/images/v3/getty-2300651375/crop/MM5DGMRZGY5DCOBVGQ5G433XMU5DIMJUHI4DK===/GettyImages-2300651375.jpg",
+   "text": "'He shouldn't go there. PSV are a perfect fit for him'.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087397318/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ANP",
+   "url": "https://www.goal.com/en/news/he-shouldn-t-go-there-psv-are-a-perfect-fit-for-him/blt7e2f409d6a2f3930",
+   "time": "2026-12-27T09:55:16.207Z"
+  },
+  {
+   "id": "goal-1wc2de2",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"City can't survive Donnarumma sabotage\": Italian in the firing line of the English press. Manchester City goalkeeper Gianluigi Donnarumma has come in for scathing criticism from the English press after a costly error against Newcastle United during the Sky Blues' 2-1 away win on Saturday in the Premier League's Boxing Day…",
+   "image": "https://assets.goal.com/images/v3/getty-2311836686/crop/MM5DGMBVGY5DCNZRHE5G433XMU5DAORRGYYA====/GettyImages-2311836686.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/why-sean-steur-was-absent-again-for-newcastle-united/blt87b056914a4c4924",
-   "time": "2026-12-27T08:53:36.303Z"
+   "url": "https://www.goal.com/en/news/city-can-t-survive-donnarumma-sabotage-italian-in-the-firing-line-of-the-english-press/blt97f475e7c31138ba",
+   "time": "2026-12-27T09:53:37.575Z"
   },
   {
-   "id": "goal-cxqy2q",
+   "id": "goal-1ofeak0",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Will he win Mourinho's trust? Injury stalls Real Madrid star's January exit. Raul Asencio's recurring injury has stalled his potential departure from Real Madrid in the January transfer window, after the player was forced to undergo a second operation on his right shin.",
-   "image": "https://assets.goal.com/images/v3/getty-2263002934/crop/MM5DENBYGA5DCMZZGU5G433XMU5DMMJZHIYA====/GettyImages-2263002934.jpg",
+   "text": "A terrifying coincidence: Lazio revive Manchester United's relegation nightmare. Manchester United are going through one of the most difficult periods in their history, with growing fears of a relegation scenario that the club's supporters do not even want to contemplate. The current season has thrown up a coincidence that puts…",
+   "image": "https://assets.goal.com/images/v3/getty-2310918985/crop/MM5DKMBRGQ5DEOBSGA5G433XMU5DAORSGU2Q====/GettyImages-2310918985.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/a-terrifying-coincidence-lazio-revive-manchester-united-s-relegation-nightmare/blt223b612ca81ee0ee",
+   "time": "2026-12-27T09:51:24.859Z"
+  },
+  {
+   "id": "goal-f2vbqu",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "'Absolute NONSENSE!' - Carragher fumes at 'ridiculous' rule as Liverpool held. Liverpool legend Jamie Carragher has launched a scathing attack on a controversial Premier League regulation after witnessing his former side drop points against Hull City. The Reds were left reeling when a forced injury absence directly led to an…",
+   "image": "https://assets.goal.com/images/v3/getty-2311813375/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRG4ZQ====/GettyImages-2311813375.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/jamie-carragher-premier-league-liverpool-hull-city-joe-gomez-injury/blt6e4685b6c5618239",
+   "time": "2026-12-27T09:46:23.865Z"
+  },
+  {
+   "id": "goal-15lvnmb",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Kvaratskhelia and Doue replacement: PSG prepare huge bid for Juventus star. Paris Saint-Germain are preparing an opening offer worth €80 million to sign Juventus star Kenan Yildiz of Turkey in the upcoming January transfer window.",
+   "image": "https://assets.goal.com/images/v3/getty-2310016118/crop/MM5DEMZSGY5DCMZQHA5G433XMU5DAORRGIYQ====/GettyImages-2310016118.jpg",
    "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/will-he-win-mourinho-s-trust-injury-stalls-real-madrid-star-s-january-exit/blt9461467b3d189090",
-   "time": "2026-12-27T08:51:28.445Z"
+   "url": "https://www.goal.com/en/news/kvaratskhelia-and-doue-replacement-psg-prepare-huge-bid-for-juventus-star/blteb4e31dc8a9e316b",
+   "time": "2026-12-27T09:45:20.348Z"
   },
   {
-   "id": "goal-ht3a20",
+   "id": "goal-wsv30n",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Lampard shocked as Coventry outrank Man Utd. Frank Lampard admits he never imagined newly promoted Coventry City would sit above Manchester United in the Premier League table. Ahead of Sunday's clash with his former club Chelsea, the Sky Blues boss reflected on an improbable top-flight campaign that could soon see his side move…",
-   "image": "https://assets.goal.com/images/v3/getty-2308426570/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3A====/GettyImages-2308426570.jpg",
+   "text": "Pochettino confirms DOUBLE Utd injury blow as six stars sidelined for Forest clash. Manchester United face a significant selection headache as manager Mauricio Pochettino confirmed a growing injury list ahead of their critical clash with Nottingham Forest. The Red Devils are currently desperate for points to climb away from the…",
+   "image": "https://assets.goal.com/images/v3/getty-2307296099/crop/MM5DGNZYG45DEMJTGA5G433XMU5DAORRGMZQ====/GettyImages-2307296099.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/frank-lampard-newly-promoted-coventry-city-manchester-united-premier-league/blt0e049f4c63c89900",
-   "time": "2026-12-27T08:43:25.573Z"
+   "url": "https://www.goal.com/en/news/mauricio-pochettino-man-utd-injury-six-stars-nottingham-forest/blt83da6e59097cf6cf",
+   "time": "2026-12-27T09:21:02.857Z"
+  },
+  {
+   "id": "skysports-13g36lm",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "EFL latest: Oxford Utd boss Ramsey confirms Bristol City interest.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ramsey-oxford_7441578.jpg?20261226102857",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+   "time": "2026-12-27T09:19:00.000Z"
+  },
+  {
+   "id": "goal-8mounr",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Against Mourinho's wishes, Real Madrid press ahead with their winter transfer plan. Real Madrid are preparing to wrap up their first signing of the winter transfer window in January by bringing in English talent JJ Gabriel from Manchester United. He will initially join the reserve team, with the possibility of appearing in…",
+   "image": "https://assets.goal.com/images/v3/bltad8197b76db6e7ab/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORZGE======/GettyImages-2302997016.jpg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/against-mourinho-s-wishes-real-madrid-press-ahead-with-their-winter-transfer-plan/blt42d19858f93df5ae",
+   "time": "2026-12-27T09:18:59.214Z"
+  },
+  {
+   "id": "goal-1ipixnx",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Caicedo demands Chelsea consistency under Xabi Alonso. Moises Caicedo has admitted frustration over Chelsea's patchy 2026-27 campaign after a costly home defeat to Aston Villa. The midfielder also opened up on his one-to-one talks with Xabi Alonso as the Blues chase silverware.",
+   "image": "https://assets.goal.com/images/v3/getty-2300648927/crop/MM5DGOBYGE5DEMJYGM5G433XMU5DAORSGAYQ====/GettyImages-2300648927.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/moises-caicedo-chelsea-consistency-xabi-alonso/blte2b81b117190264a",
+   "time": "2026-12-27T09:00:30.737Z"
+  },
+  {
+   "id": "fourfourtwo-19ipg3o",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Cafu on his incredible career, including playing in three consecutive World Cup finals.",
+   "image": "https://cdn.mos.cms.futurecdn.net/wfPFWT7Cuqab7NyWFjAPUK-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/team/i-was-rejected-nine-times-as-a-youngster-then-i-found-myself-winning-the-world-cup-again-with-pele-handing-me-the-trophy-i-could-never-have-imagined-it-cafu-on-his-incredible-career",
+   "time": "2026-12-27T09:00:00.000Z"
+  },
+  {
+   "id": "goal-3xuctu",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Galatasaray reportedly want Bayern flop Boey back this winter. A costly transfer mistake for Bayern Munich could come to an end this winter. After taking Sacha Boey on loan in the spring, Galatasaray are now reportedly seeking to bring him back permanently.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087399728/crop/MM5DGNJUGM5DCOJZGM5G433XMU5DAORRHAYA====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Ulmer/Teamfoto",
+   "url": "https://www.goal.com/en/news/just-one-condition-remains-galatasaray-reportedly-want-bayern-flop-sacha-boey-back-this-winter/blt9a1a4062ed8896b5",
+   "time": "2026-12-27T08:58:51.100Z"
   },
   {
    "id": "bbc-19rm4ye",
@@ -121,26 +201,6 @@
    "time": "2026-12-27T08:40:07.000Z"
   },
   {
-   "id": "goal-tax6dq",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Galatasaray reportedly want Bayern flop Boey back this winter. One of Bayern Munich's biggest transfer misfires could come to an end this winter: Galatasaray reportedly want to bring Sacha Boey back again, this time permanently.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087333649/crop/MM5DKMBQGI5DEOBRGQ5G433XMU5DAORSGYZA====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Sportfoto Rudel",
-   "url": "https://www.goal.com/en/news/it-would-be-a-huge-loss-for-bayern-munich-sacha-boey-set-for-winter-move/blt9a1a4062ed8896b5",
-   "time": "2026-12-27T08:38:51.977Z"
-  },
-  {
-   "id": "goal-1uy819q",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Donnarumma torn apart by the press as Maresca's patience wears thin. Despite Manchester City's 2-1 win at Newcastle United, Gianluigi Donnarumma's place is under threat. Further mistakes have increased the pressure on manager Enzo Maresca.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087530985/crop/MM5DGNBSGQ5DCOJSGY5G433XMU5DGNZTHIYTAOI=/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Action Plus",
-   "url": "https://www.goal.com/en/news/a-momentary-brain-fade-and-a-liability-for-manchester-city-is-gianluigi-donnarumma-s-starting-place-at-risk/blt3bbd6374f8f69ac7",
-   "time": "2026-12-27T08:36:21.808Z"
-  },
-  {
    "id": "bbc-1j0x64g",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -149,26 +209,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o",
    "time": "2026-12-27T08:35:14.000Z"
-  },
-  {
-   "id": "goal-1hr6r4s",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Worst in years: Jaissle takes Newcastle back to a disastrous record. Newcastle suffered a home defeat to Manchester City, adding another loss to their record in 2026 and equalling an unwanted record they have reached only twice in their Premier League history.",
-   "image": "https://assets.goal.com/images/v3/getty-2310832591/crop/MM5DGMRQGA5DCOBQGA5G433XMU5DONJQHIYA====/GettyImages-2310832591.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/worst-in-years-jaissle-takes-newcastle-back-to-a-disastrous-record/blt103d1441af2eeca6",
-   "time": "2026-12-27T08:31:53.745Z"
-  },
-  {
-   "id": "goal-vz84ow",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"The 2030 World Cup belongs to Europe\": Louzán provokes Morocco again, so who has the stronger claim to the final?. The remarks of Spanish football federation president Rafael Louzán have taken a sharper turn amid the dispute over which country will host the 2030 World Cup final. He has gone as far as declaring that the…",
-   "image": "https://assets.goal.com/images/v3/blt896e3f54ad4df9d2/crop/MM5DCOBQHA5DCMBRG45G433XMU5DKOB2GA======/1920%201080.png",
-   "credit": "",
-   "url": "https://www.goal.com/en/news/the-2030-world-cup-belongs-to-europe-louzan-provokes-morocco-again-so-who-has-the-stronger-claim-to-the-final/blt75908f3cddea1b73",
-   "time": "2026-12-27T08:27:53.980Z"
   },
   {
    "id": "skysports-17j25vr",
@@ -189,26 +229,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/man-city-punishment-timeline-revealed",
    "time": "2026-12-27T08:21:33.000Z"
-  },
-  {
-   "id": "goal-1pwbzi1",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Busy January for Barcelona as three fronts await. Barcelona will play between eight and nine matches next January across three different competitions: La Liga, the Copa del Rey and the Champions League.",
-   "image": "https://assets.goal.com/images/v3/blt37a01746351eb716/barcelona%20(15).jpg",
-   "credit": "",
-   "url": "https://www.goal.com/en/news/busy-january-for-barcelona-as-three-fronts-await/bltef884f6e4b951421",
-   "time": "2026-12-27T08:19:26.147Z"
-  },
-  {
-   "id": "goal-o7wehs",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Anger and disbelief at Liverpool over bizarre goal conceded.",
-   "image": "https://assets.goal.com/images/v3/getty-2310809803/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2310809803.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/anger-and-disbelief-at-liverpool-over-bizarre-goal-conceded/blt26d3e1427c1de5df",
-   "time": "2026-12-27T08:14:46.589Z"
   },
   {
    "id": "skysports-w95zip",
@@ -258,16 +278,6 @@
    "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-hits-and-misses_7442080.jpg?20261226185827",
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
-   "time": "2026-12-27T07:03:00.000Z"
-  },
-  {
-   "id": "skysports-1y846sm",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Do Arsenal have a midfield dilemma?. Arsenal are back to winning ways but a dilemma still remains. Who is the best player to sit next to Declan Rice and Martin Odegaard in midfield?",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-arsenal-midifeld_7440449.jpg?20261223105217",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13627017/arsenal-have-a-midfield-dilemma-so-who-should-play-alongside-declan-rice-and-martin-odegaard-in-the-middle",
    "time": "2026-12-27T07:03:00.000Z"
   },
   {
@@ -418,16 +428,6 @@
    "image": "https://cdn.mos.cms.futurecdn.net/Ar2TBAH5Gn6ipPhiFfFvU8-1920-80.jpg",
    "credit": "",
    "url": "https://www.fourfourtwo.com/competition/watch-ipswich-town-vs-brentford-premier-league-2026-27-free",
-   "time": "2026-12-26T12:00:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-ofq473",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Watch Fulham vs Brighton: Live Streams and TV Channels.",
-   "image": "https://cdn.mos.cms.futurecdn.net/cjmz4HnuRr6u39RjdsPh4k-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/watch-fulham-vs-brighton-premier-league-2026-27-free",
    "time": "2026-12-26T12:00:00.000Z"
   },
   {

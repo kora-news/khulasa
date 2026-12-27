@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-27T10:02:45.224Z",
+ "updated_at": "2026-12-27T11:03:59.865Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -68,7 +68,7 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ruben-dias-gianluigi-donnarumma_7442200.jpg?20261226214858",
    "credit": "",
    "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
-   "time": "2026-12-27T10:02:45.705Z"
+   "time": "2026-12-27T11:04:00.644Z"
   },
   {
    "id": "skysports-jgdab1",
@@ -78,67 +78,137 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-hull-liverpool_7442075.jpg?20261226185513",
    "credit": "",
    "url": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
-   "time": "2026-12-27T10:02:45.705Z"
+   "time": "2026-12-27T11:04:00.644Z"
   },
   {
-   "id": "goal-1egqamg",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "'He shouldn't go there. PSV are a perfect fit for him'.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087397318/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ANP",
-   "url": "https://www.goal.com/en/news/he-shouldn-t-go-there-psv-are-a-perfect-fit-for-him/blt7e2f409d6a2f3930",
-   "time": "2026-12-27T09:55:16.207Z"
+   "id": "fourfourtwo-tx2zyy",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "\"Reversible shirts were a popular, albeit short-lived concept, with some fans seizing the opportunity to wear a shirt for twice as long. Now that’s value for money\" Manchester United Away (and Third) reversible 2001/02 – The Shirt's A Bit Special #9.",
+   "image": "https://cdn.mos.cms.futurecdn.net/6h8FuogovRsrZeEwKD8KSG-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/products-kit/reversible-shirts-were-a-popular-albeit-short-lived-concept-with-some-fans-seizing-the-opportunity-to-wear-a-shirt-for-twice-as-long-now-thats-value-for-money-manchester-united-away-and-third-reversible-2001-02-the-shirts-a-bit-special-9",
+   "time": "2026-12-27T11:00:00.000Z"
   },
   {
-   "id": "goal-1wc2de2",
+   "id": "fourfourtwo-6xmfp6",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Watch Coventry City vs Chelsea: FREE streams and TV channels.",
+   "image": "https://cdn.mos.cms.futurecdn.net/jgnNvWU5Um3x8r8RWpowTD-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-coventry-city-vs-chelsea-premier-league-2026-27-free",
+   "time": "2026-12-27T11:00:00.000Z"
+  },
+  {
+   "id": "goal-1d5ghal",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "\"City can't survive Donnarumma sabotage\": Italian in the firing line of the English press. Manchester City goalkeeper Gianluigi Donnarumma has come in for scathing criticism from the English press after a costly error against Newcastle United during the Sky Blues' 2-1 away win on Saturday in the Premier League's Boxing Day…",
-   "image": "https://assets.goal.com/images/v3/getty-2311836686/crop/MM5DGMBVGY5DCNZRHE5G433XMU5DAORRGYYA====/GettyImages-2311836686.jpg",
+   "text": "Anderson hails City momentum after Newcastle win. Elliot Anderson believes Manchester City are finding their stride at the perfect time following a hard-fought victory at St James' Park. The result moves Enzo Maresca's side significantly closer to the summit as the Premier League title race intensifies during the festive period.",
+   "image": "https://assets.goal.com/images/v3/getty-2310985733/crop/MM5DEOBQGA5DCNJXGU5G433XMU5DQMRRHIYTANI=/GettyImages-2310985733.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/city-can-t-survive-donnarumma-sabotage-italian-in-the-firing-line-of-the-english-press/blt97f475e7c31138ba",
-   "time": "2026-12-27T09:53:37.575Z"
+   "url": "https://www.goal.com/en/news/elliot-anderson-manchester-city-enzo-maresca-arsenal-newcastle/blt4e0c9f634e1f09f0",
+   "time": "2026-12-27T10:58:49.205Z"
   },
   {
-   "id": "goal-1ofeak0",
+   "id": "goal-wang9b",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "A terrifying coincidence: Lazio revive Manchester United's relegation nightmare. Manchester United are going through one of the most difficult periods in their history, with growing fears of a relegation scenario that the club's supporters do not even want to contemplate. The current season has thrown up a coincidence that puts…",
-   "image": "https://assets.goal.com/images/v3/getty-2310918985/crop/MM5DKMBRGQ5DEOBSGA5G433XMU5DAORSGU2Q====/GettyImages-2310918985.jpg",
+   "text": "Pochettino opens up on radical Man Utd rule changes as star admits ‘big shock’. Mauricio Pochettino has shed light on the rigorous new protocols he has introduced at Carrington as he battles to save Manchester United from a disastrous season. The Argentine coach has demanded a total physical and mental overhaul from a squad…",
+   "image": "https://assets.goal.com/images/v3/getty-2306376049/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORTGYYA====/GettyImages-2306376049.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/a-terrifying-coincidence-lazio-revive-manchester-united-s-relegation-nightmare/blt223b612ca81ee0ee",
-   "time": "2026-12-27T09:51:24.859Z"
+   "url": "https://www.goal.com/en/news/mauricio-pochettino-manchester-united/bltefe153f6c0d8623c",
+   "time": "2026-12-27T10:57:11.556Z"
   },
   {
-   "id": "goal-f2vbqu",
+   "id": "goal-1043sbj",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "'Absolute NONSENSE!' - Carragher fumes at 'ridiculous' rule as Liverpool held. Liverpool legend Jamie Carragher has launched a scathing attack on a controversial Premier League regulation after witnessing his former side drop points against Hull City. The Reds were left reeling when a forced injury absence directly led to an…",
-   "image": "https://assets.goal.com/images/v3/getty-2311813375/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRG4ZQ====/GettyImages-2311813375.jpg",
+   "text": "Shobeir: Al Ahly say they will not be punished for withdrawal, with three scenarios facing the FA. Egyptian broadcaster Ahmed Shobeir has discussed Al Ahly's surprise withdrawal from the domestic Super Cup, outlining the scenarios open to the Egyptian FA as they deal with the situation.",
+   "image": "https://assets.goal.com/images/v3/bltb30f719227ace506/crop/MM5DCNJTGY5DQNRUHJXG653FHIYDUNJZGI======/01.jpg",
+   "credit": "الصورة: الحساب الرسمي للنادي الأهلي",
+   "url": "https://www.goal.com/en/news/shobeir-al-ahly-say-they-will-not-be-punished-for-withdrawal-with-three-scenarios-facing-the-fa/blt6cbddd0a5d91c432",
+   "time": "2026-12-27T10:42:02.995Z"
+  },
+  {
+   "id": "goal-40fttc",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "'Ajax receive bad news over Noa Lang'.",
+   "image": "https://assets.goal.com/images/v3/getty-2306716195/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRG4ZA====/GettyImages-2306716195.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/jamie-carragher-premier-league-liverpool-hull-city-joe-gomez-injury/blt6e4685b6c5618239",
-   "time": "2026-12-27T09:46:23.865Z"
+   "url": "https://www.goal.com/en/news/ajax-receive-bad-news-over-noa-lang/bltf8b6c9998ce8055d",
+   "time": "2026-12-27T10:41:51.443Z"
   },
   {
-   "id": "goal-15lvnmb",
+   "id": "goal-kfehmi",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Kvaratskhelia and Doue replacement: PSG prepare huge bid for Juventus star. Paris Saint-Germain are preparing an opening offer worth €80 million to sign Juventus star Kenan Yildiz of Turkey in the upcoming January transfer window.",
-   "image": "https://assets.goal.com/images/v3/getty-2310016118/crop/MM5DEMZSGY5DCMZQHA5G433XMU5DAORRGIYQ====/GettyImages-2310016118.jpg",
+   "text": "Haaland's fury exposes scale of the crisis as Donnarumma exhausts everyone's patience. The sight of Erling Haaland losing his temper after Manchester City conceded an equaliser against Newcastle United has raised questions about the frustration within the squad. Goalkeeper Gianluigi Donnarumma's repeated costly errors are now…",
+   "image": "https://assets.goal.com/images/v3/getty-2311816110/crop/MM5DGMZTGE5DCOBXGQ5G433XMU5DAORRG42A====/GettyImages-2311816110.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/haaland-s-fury-exposes-scale-of-the-crisis-as-donnarumma-exhausts-everyone-s-patience/bltc25a8622b462cbac",
+   "time": "2026-12-27T10:40:17.324Z"
+  },
+  {
+   "id": "goal-1fk9y89",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Donnarumma: Savaged by the press as Maresca runs out of patience!. Italy goalkeeper Gianluigi Donnarumma is set to be taken out of the firing line temporarily at Manchester City after a string of glaring errors.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087332818/crop/MM5DGMJXGM5DCNZYGU5G433XMU5DAORRGY3A====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Every Second Media",
+   "url": "https://www.goal.com/en/news/savaged-by-the-press-maresca-runs-out-of-patience-error-prone-gianluigi-donnarumma-set-to-lose-manchester-city-place/blt3bbd6374f8f69ac7",
+   "time": "2026-12-27T10:38:09.000Z"
+  },
+  {
+   "id": "goal-xl3bfx",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"Disastrous!\" Flagg makes history again but still finds fault. Flagg is already phenomenal, but he has been even more productive this December. Another record is his.",
+   "image": "https://assets.goal.com/images/v3/getty-2311842120/crop/MM5DGNJZGQ5DEMBSGI5G433XMU5DAORRHA3Q====/GettyImages-2311842120.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/disastrous-dallas-mavericks-cooper-flagg-makes-nba-history-again-but-criticises-himself/bltff77d852af9bd2a0",
+   "time": "2026-12-27T10:34:50.723Z"
+  },
+  {
+   "id": "goal-2ljjk7",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Arteta makes 'big alarm' admission as Arsenal boss warns of 'very dangerous' Palace. Mikel Arteta has issued a stern warning to his Arsenal squad, urging the reigning Premier League champions to maintain their relentless intensity during the festive period. Despite facing a string of struggling sides, the Gunners boss is…",
+   "image": "https://assets.goal.com/images/v3/getty-2310173016/crop/MM5DGMRZGY5DCOBVGQ5G433XMU5DIORYGI======/GettyImages-2310173016.jpg",
    "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/kvaratskhelia-and-doue-replacement-psg-prepare-huge-bid-for-juventus-star/blteb4e31dc8a9e316b",
-   "time": "2026-12-27T09:45:20.348Z"
+   "url": "https://www.goal.com/en/news/mikel-arteta-arsenal-crystal-palace-thomas-frank/blt7509099778a843b4",
+   "time": "2026-12-27T10:31:59.548Z"
   },
   {
-   "id": "goal-wsv30n",
+   "id": "goal-el9gc5",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Pochettino confirms DOUBLE Utd injury blow as six stars sidelined for Forest clash. Manchester United face a significant selection headache as manager Mauricio Pochettino confirmed a growing injury list ahead of their critical clash with Nottingham Forest. The Red Devils are currently desperate for points to climb away from the…",
-   "image": "https://assets.goal.com/images/v3/getty-2307296099/crop/MM5DGNZYG45DEMJTGA5G433XMU5DAORRGMZQ====/GettyImages-2307296099.jpg",
+   "text": "Arteta hints at Arsenal January moves after Vinicius exit reports. Arsenal manager Mikel Arteta has hinted that his club will move seriously to strengthen their squad in the January transfer window, after suggesting that relying on players staying free of injury in the second half of the season would be a \"risk\".",
+   "image": "https://assets.goal.com/images/v3/getty-2309670905/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3A====/GettyImages-2309670905.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/mauricio-pochettino-man-utd-injury-six-stars-nottingham-forest/blt83da6e59097cf6cf",
-   "time": "2026-12-27T09:21:02.857Z"
+   "url": "https://www.goal.com/en/news/arteta-hints-at-arsenal-january-moves-after-vinicius-exit-reports/blt251356b2a27b20cc",
+   "time": "2026-12-27T10:28:29.693Z"
+  },
+  {
+   "id": "fabrizioromano-glgro1",
+   "page_id": "fabrizioromano",
+   "page_name": "Fabrizio Romano",
+   "text": "🚨 EXCL: Arsenal and Liverpool scout \"one of the best\" Spaniards with a €60m release clause. Premier League rivals are targeting the same defender..",
+   "image": "https://substackcdn.com/image/fetch/$s_!Bp76!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa52e089a-4e9e-4428-bf3f-30cc0b0a19f7_1495x900.jpeg",
+   "credit": "",
+   "url": "https://thedailybriefing.io/p/excl-arsenal-and-liverpool-scout",
+   "time": "2026-12-27T10:06:39.000Z"
+  },
+  {
+   "id": "fourfourtwo-x3b6kp",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Martin Keown on how his big moment for England for ruined.",
+   "image": "https://cdn.mos.cms.futurecdn.net/hsg5QtxkfsyB7RDuR3Vvv8-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/player/we-should-have-won-with-technology-in-this-day-and-age-thats-a-goal-martin-keown-on-how-his-big-moment-for-england-for-ruined",
+   "time": "2026-12-27T10:00:00.000Z"
   },
   {
    "id": "skysports-13g36lm",
@@ -151,26 +221,6 @@
    "time": "2026-12-27T09:19:00.000Z"
   },
   {
-   "id": "goal-8mounr",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Against Mourinho's wishes, Real Madrid press ahead with their winter transfer plan. Real Madrid are preparing to wrap up their first signing of the winter transfer window in January by bringing in English talent JJ Gabriel from Manchester United. He will initially join the reserve team, with the possibility of appearing in…",
-   "image": "https://assets.goal.com/images/v3/bltad8197b76db6e7ab/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORZGE======/GettyImages-2302997016.jpg",
-   "credit": "الصورة: Getty Images",
-   "url": "https://www.goal.com/en/news/against-mourinho-s-wishes-real-madrid-press-ahead-with-their-winter-transfer-plan/blt42d19858f93df5ae",
-   "time": "2026-12-27T09:18:59.214Z"
-  },
-  {
-   "id": "goal-1ipixnx",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Caicedo demands Chelsea consistency under Xabi Alonso. Moises Caicedo has admitted frustration over Chelsea's patchy 2026-27 campaign after a costly home defeat to Aston Villa. The midfielder also opened up on his one-to-one talks with Xabi Alonso as the Blues chase silverware.",
-   "image": "https://assets.goal.com/images/v3/getty-2300648927/crop/MM5DGOBYGE5DEMJYGM5G433XMU5DAORSGAYQ====/GettyImages-2300648927.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/moises-caicedo-chelsea-consistency-xabi-alonso/blte2b81b117190264a",
-   "time": "2026-12-27T09:00:30.737Z"
-  },
-  {
    "id": "fourfourtwo-19ipg3o",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -179,16 +229,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/team/i-was-rejected-nine-times-as-a-youngster-then-i-found-myself-winning-the-world-cup-again-with-pele-handing-me-the-trophy-i-could-never-have-imagined-it-cafu-on-his-incredible-career",
    "time": "2026-12-27T09:00:00.000Z"
-  },
-  {
-   "id": "goal-3xuctu",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Galatasaray reportedly want Bayern flop Boey back this winter. A costly transfer mistake for Bayern Munich could come to an end this winter. After taking Sacha Boey on loan in the spring, Galatasaray are now reportedly seeking to bring him back permanently.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087399728/crop/MM5DGNJUGM5DCOJZGM5G433XMU5DAORRHAYA====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Ulmer/Teamfoto",
-   "url": "https://www.goal.com/en/news/just-one-condition-remains-galatasaray-reportedly-want-bayern-flop-sacha-boey-back-this-winter/blt9a1a4062ed8896b5",
-   "time": "2026-12-27T08:58:51.100Z"
   },
   {
    "id": "bbc-19rm4ye",
@@ -271,13 +311,13 @@
    "time": "2026-12-27T07:05:00.000Z"
   },
   {
-   "id": "skysports-1mdwfj1",
+   "id": "skysports-1y846sm",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Magical Manzambi produces again as Fulham push self-destruct button.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-hits-and-misses_7442080.jpg?20261226185827",
+   "text": "Do Arsenal have a midfield dilemma?. Arsenal are back to winning ways but a dilemma still remains. Who is the best player to sit next to Declan Rice and Martin Odegaard in midfield?",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-arsenal-midifeld_7440449.jpg?20261223105217",
    "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
+   "url": "https://www.skysports.com/football/news/11095/13627017/arsenal-have-a-midfield-dilemma-so-who-should-play-alongside-declan-rice-and-martin-odegaard-in-the-middle",
    "time": "2026-12-27T07:03:00.000Z"
   },
   {
@@ -401,36 +441,6 @@
    "time": "2026-12-26T13:00:00.000Z"
   },
   {
-   "id": "fourfourtwo-b1nn4t",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Watch Tottenham Hotspur vs Bournemouth: Free Streams.",
-   "image": "https://cdn.mos.cms.futurecdn.net/7LHaPgxmGfBQuYH8XDvUsQ-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-bournemouth-premier-league-2026-27-free",
-   "time": "2026-12-26T12:00:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-27l67y",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Watch Everton vs Sunderland: Free Streams and TV Channels.",
-   "image": "https://cdn.mos.cms.futurecdn.net/gWtYUzt6gjvNtjAWmVg8bj-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/watch-everton-vs-sunderland-premier-league-2026-27-free",
-   "time": "2026-12-26T12:00:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-139z5dp",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Watch Ipswich Town vs Brentford: Live Streams and TV Details.",
-   "image": "https://cdn.mos.cms.futurecdn.net/Ar2TBAH5Gn6ipPhiFfFvU8-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/watch-ipswich-town-vs-brentford-premier-league-2026-27-free",
-   "time": "2026-12-26T12:00:00.000Z"
-  },
-  {
    "id": "fabrizioromano-1g90dp1",
    "page_id": "fabrizioromano",
    "page_name": "Fabrizio Romano",
@@ -449,16 +459,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/arsenal-eye-la-liga-defender-manchester",
    "time": "2026-12-25T09:40:46.000Z"
-  },
-  {
-   "id": "fabrizioromano-nvo2rh",
-   "page_id": "fabrizioromano",
-   "page_name": "Fabrizio Romano",
-   "text": "🚨 EXCL: Man United and Tottenham monitoring prolific 27-G/A attacker ahead of January window. Colombian striker on the radar of Premier League giants...",
-   "image": "https://substackcdn.com/image/fetch/$s_!gp9W!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9633920f-8d29-4f39-9f53-03a8d83ca550_1495x900.jpeg",
-   "credit": "",
-   "url": "https://thedailybriefing.io/p/excl-man-united-and-tottenham-monitoring",
-   "time": "2026-12-25T08:28:38.000Z"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-27T15:09:04.501Z",
+ "updated_at": "2026-12-27T16:10:36.134Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -68,7 +68,7 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ruben-dias-gianluigi-donnarumma_7442200.jpg?20261226214858",
    "credit": "",
    "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
-   "time": "2026-12-27T15:09:05.398Z"
+   "time": "2026-12-27T16:10:36.344Z"
   },
   {
    "id": "skysports-jgdab1",
@@ -78,107 +78,137 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-hull-liverpool_7442075.jpg?20261226185513",
    "credit": "",
    "url": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
-   "time": "2026-12-27T15:09:05.398Z"
+   "time": "2026-12-27T16:10:36.344Z"
   },
   {
-   "id": "goal-1i98wwa",
+   "id": "goal-197jjcw",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Arteta reveals his 'best' season as Arsenal boss - and it isn't the PL title win. Mikel Arteta has guided Arsenal through a remarkable transformation since taking the reins in late 2019, culminating in the end of their long wait for a league title. However, the Spaniard has now made a surprising revelation regarding which of…",
-   "image": "https://assets.goal.com/images/v3/getty-2306703620/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2306703620.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/mikel-arteta-best-arsenal-season-not-premier-league-title-win/blt76b8693f863e850d",
-   "time": "2026-12-27T15:01:01.130Z"
-  },
-  {
-   "id": "goal-1yhvcrq",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Dutch sports star causes awkward moment with Lamine Yamal.",
-   "image": "https://assets.goal.com/images/v3/blt458c18e795895522/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago1087360564h.jpg",
-   "credit": "",
-   "url": "https://www.goal.com/en/news/well-known-dutch-sports-star-causes-extremely-awkward-moment-with-lamine-yamal/bltd5b02102b6b71b7e",
-   "time": "2026-12-27T14:56:32.508Z"
-  },
-  {
-   "id": "goal-1ngewh9",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Klopp reveals secret behind 20kg weight loss. Jurgen Klopp has opened up about the remarkable physical transformation he has undergone since moving into international management. The charismatic German tactician has shed a significant amount of weight, revealing the dedicated routine that has reshaped his lifestyle.",
-   "image": "https://assets.goal.com/images/v3/getty-2307972462/crop/MM5DGMRZGY5DCOBVGQ5G433XMU5DCMRYGY5DA===/GettyImages-2307972462.jpg",
+   "text": "Record-breaking night turns into a nightmare: what happened to João Pedro?. Chelsea's Brazilian striker João Pedro produced an exceptional attacking display against Coventry City, but left Chelsea supporters torn between delight at his performance and concern over an injury after he went off in physical discomfort. The game…",
+   "image": "https://assets.goal.com/images/v3/getty-2310890236/crop/MM5DGMZQGA5DCOBVGY5G433XMU5DAORSGUYQ====/GettyImages-2310890236.jpg",
    "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/germany-jurgen-klopp-secret-dramatic-20kg-weight-loss-fitness/blt8def58aa471731b1",
-   "time": "2026-12-27T14:55:43.939Z"
+   "url": "https://www.goal.com/en/news/record-breaking-night-turns-into-a-nightmare-what-happened-to-joao-pedro/bltae9d390de3698320",
+   "time": "2026-12-27T16:04:17.587Z"
+  },
+  {
+   "id": "goal-1fg04dt",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Hull's Oli McBurnie admits he thought Las Palmas was mainland Spain. Oli McBurnie has admitted he did not realise Las Palmas were based off the coast of Africa when he joined the La Liga club in 2024. The Hull City striker, now flourishing in the Premier League, says he loved his year on the island despite relegation, and…",
+   "image": "https://assets.goal.com/images/v3/getty-2309981966/crop/MM5DGNRUGQ5DEMBVGA5G433XMU5DAORRGY3Q====/GettyImages-2309981966.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/basically-moving-africa-hull-city-oli-mcburnie-las-palmas-astronomical-premier-league-jump/bltf558beceb2715174",
+   "time": "2026-12-27T16:00:56.051Z"
+  },
+  {
+   "id": "fourfourtwo-191x438",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Watch Crystal Palace vs Arsenal for Free: Live streams.",
+   "image": "https://cdn.mos.cms.futurecdn.net/iUYkobAJCB4dnhbh7ecQ8d-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-crystal-palace-vs-arsenal-premier-league-2026-27-free",
+   "time": "2026-12-27T16:00:00.000Z"
+  },
+  {
+   "id": "goal-wdtg26",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Tottenham hunt new winger as Marmoush's future hangs in the balance. Omar Marmoush's place at Tottenham Hotspur has been called into question after mounting criticism from head coach Roberto De Zerbi, at a time when the club's hierarchy have started moving again in search of new attacking options that could reshape the…",
+   "image": "https://assets.goal.com/images/v3/getty-2308215684/crop/MM5DGOBUGU5DEMJWGM5G433XMU5DAORSGAYQ====/GettyImages-2308215684.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/tottenham-hunt-new-winger-as-marmoush-s-future-hangs-in-the-balance/blt819978129e567bd3",
+   "time": "2026-12-27T15:57:48.274Z"
+  },
+  {
+   "id": "goal-q5ys17",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"Came into my office\": Kimmich demanded Bayern signings. Former Bayern Munich chief Hasan Salihamidzic has revealed that Joshua Kimmich called for the club to make signings.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087142275/crop/MM5DGMBUGA5DCNZRGA5G433XMU5DGNRXHIZTIMQ=/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / SOPA Images",
+   "url": "https://www.goal.com/en/news/came-into-my-office-joshua-kimmich-demanded-signings-from-bayern-munich-chief/bltdb40e621e6c58a8c",
+   "time": "2026-12-27T15:46:45.334Z"
+  },
+  {
+   "id": "goal-1enzdg",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Hunting season has begun: Donnarumma's blunders and City's case whet the appetite of an Italian giant. The pressure is mounting on Gianluigi Donnarumma in England after the Manchester City goalkeeper's latest error against Newcastle became the newest chapter in the criticism he has faced, raising further doubts over his future…",
+   "image": "https://assets.goal.com/images/v3/getty-2311822267/crop/MM5DIMJYHA5DEMZVGY5G433XMU5DAORSGE4A====/GettyImages-2311822267.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/hunting-season-has-begun-donnarumma-s-blunders-and-city-s-case-whet-the-appetite-of-an-italian-giant/blte82f41b327c47671",
+   "time": "2026-12-27T15:46:30.784Z"
+  },
+  {
+   "id": "goal-1keioki",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Alisson backs Isak to end drought. Liverpool goalkeeper Alisson Becker has insisted that the entire squad must take responsibility for helping Alexander Isak rediscover his clinical edge. The Swedish international endured a frustrating afternoon during Saturday's 1-1 draw against Hull City, extending his recent barren run to…",
+   "image": "https://assets.goal.com/images/v3/getty-2311810228/crop/MM5DEOJXGY5DCNRXGQ5G433XMU5DGNZYHIZDCMA=/GettyImages-2311810228.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/alisson-backs-alexander-isak-through-liverpool-goal-drought-/blt3020d6a931bab959",
+   "time": "2026-12-27T15:40:21.654Z"
+  },
+  {
+   "id": "goal-yhsbrs",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "A different look and a golden sword: Yamal steals the show in the UAE. Barcelona star Lamine Yamal is continuing to enjoy his holiday in the UAE, using the break to get away from the pressure and recharge before competition resumes next month.",
+   "image": "https://assets.goal.com/images/v3/getty-2311579463/crop/MM5DCOBVGY5DCMBUGQ5G433XMU5DGMZ2GYYA====/GettyImages-2311579463.jpg",
+   "credit": "الصورة: Getty Images Entertainment",
+   "url": "https://www.goal.com/en/news/a-different-look-and-a-golden-sword-yamal-steals-the-show-in-the-uae/bltf0386a5327d319a7",
+   "time": "2026-12-27T15:36:45.920Z"
+  },
+  {
+   "id": "skysports-oowk21",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "'Oh he's back alright!' - Joao Pedro completes clinical hat-trick. Chelsea forward Joao Pedro completes his hat-trick against Coventry after being put through by Morgan Rogers.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-joao-pedro-chelsea_7442493.jpg?20261227152600",
+   "credit": "",
+   "url": "https://www.skysports.com/watch/video/13627866/goal-j-pedro-62-coventry-0-3-chelsea",
+   "time": "2026-12-27T15:23:00.000Z"
+  },
+  {
+   "id": "skysports-2ye9x2",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Joao Pedro and Palmer combine for Chelsea's second. Joao Pedro gets on the end of a flowing Chelsea move orchestrated by Cole Palmer to score his second at Coventry.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-joao-pedro-chelsea_7442484.jpg?20261227152106",
+   "credit": "",
+   "url": "https://www.skysports.com/watch/video/13627863/goal-j-pedro-56-coventry-0-2-chelsea",
+   "time": "2026-12-27T15:21:00.000Z"
+  },
+  {
+   "id": "goal-pt10av",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "After a change of strategy, will Modric renew his contract with Milan?. A phone call from coach Ruben Amorim, together with the stated interest of Milan's owners, settled Luka Modric's decision to give himself a fresh opportunity and keep wearing the Rossoneri shirt in Serie A after playing for Croatia at the 2026 World Cup.",
+   "image": "https://assets.goal.com/images/v3/getty-2308582092/crop/MM5DGOJSHE5DEMRRGA5G433XMU5DAORSGU2A====/GettyImages-2308582092.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/after-a-change-of-strategy-will-modric-renew-his-contract-with-milan/blt03afc4856bd64244",
+   "time": "2026-12-27T15:13:59.566Z"
+  },
+  {
+   "id": "goal-1hzsnb3",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "10 days that changed everything: could Lukaku be La Liga's transfer window surprise?. La Liga's winter transfer window could produce an unexpected deal, with Belgian striker Romelu Lukaku at its centre. He is now the subject of serious negotiations with a La Liga club, after interest in signing him moved from initial contacts…",
+   "image": "https://assets.goal.com/images/v3/getty-2306867141/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGQ4A====/GettyImages-2306867141.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/10-days-that-changed-everything-could-lukaku-be-la-liga-s-transfer-window-surprise/blt280a1fd277cc4b83",
+   "time": "2026-12-27T15:05:05.291Z"
   },
   {
    "id": "skysports-13xioti",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Man Utd vs Nottingham Forest team news LIVE!.",
+   "text": "Dorgu starts for Man Utd but Cunha absent vs Forest LIVE!.",
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7439115.jpg?20261221092100",
    "credit": "",
    "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/live/559611",
    "time": "2026-12-27T14:55:00.000Z"
-  },
-  {
-   "id": "goal-8cf1m6",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Technical faults hit Chelsea's Premier League clash with Coventry, with the video screen worst affected. Coventry City's stadium suffered technical faults during their Premier League clash with Chelsea on Sunday, leaving fans without any visual information about potential interventions from the video assistant referee (VAR).",
-   "image": "https://assets.goal.com/images/v3/getty-2311890538/crop/MM5DGOBSGQ5DEMJVGE5G433XMU5DKNBVHIYA====/GettyImages-2311890538.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/technical-faults-hit-chelsea-s-premier-league-clash-with-coventry-with-the-video-screen-worst-affected/blt54cd92d2874a7e9d",
-   "time": "2026-12-27T14:48:48.997Z"
-  },
-  {
-   "id": "goal-1qi130h",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "March surprise: Al-Hilal and Al-Shabab await a special occasion. Al-Hilal's meeting with Al-Shabab in the second half of the current season will carry significance beyond the points in the Roshn Saudi League. The two clubs are set for a special occasion in Saudi football when they meet next March in Matchday 22.",
-   "image": "https://assets.goal.com/images/v3/getty-2293000195/crop/MM5DINRWGY5DENRSGU5G433XMU5DAORSGQZQ====/GettyImages-2293000195.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/march-surprise-al-hilal-and-al-shabab-await-a-special-occasion/blt0b642d71816983d0",
-   "time": "2026-12-27T14:45:09.104Z"
-  },
-  {
-   "id": "goal-12bls23",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Szoboszlai's outburst at Liverpool star over his hair angers fans. The 1-1 draw with Hull City on Boxing Day angered Liverpool fans, with the team finishing the match fourth in the Premier League, seven points behind defending champions Arsenal.",
-   "image": "https://assets.goal.com/images/v3/getty-2310817308/crop/MM5DIOBTGI5DENZRHA5G433XMU5DAORQ/GettyImages-2310817308.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/szoboszlai-s-outburst-at-liverpool-star-over-his-hair-angers-fans/blt80ed1d18898ad29b",
-   "time": "2026-12-27T14:43:15.680Z"
-  },
-  {
-   "id": "goal-sjy7yi",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Thomas hails Hull fortress after Liverpool draw. Sorba Thomas has underlined the growing reputation of the MKM Stadium as a Premier League \"fortress\" after Hull City fought back to claim a point against Liverpool. The Tigers maintained their impressive undefeated streak at home this season thanks to a resilient second-half…",
-   "image": "https://assets.goal.com/images/v3/getty-2310985306/crop/MM5DGOBSGM5DEMJVGA5G433XMU5DAORRGU3Q====/GettyImages-2310985306.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/sorba-thomas-hull-city-fortress-liverpool/blt0c564f3462cc7d21",
-   "time": "2026-12-27T14:42:03.810Z"
-  },
-  {
-   "id": "goal-r535eu",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Arsenal legend: Vinicius isn't right for us and would cause disruption in the squad. Arsenal legend Alan Smith has warned his former club against making another attempt to sign Real Madrid star Vinicius Junior. He argued that bringing in the Brazilian could upset the balance of the squad, amid talk of the English club's…",
-   "image": "https://assets.goal.com/images/v3/getty-2310990209/crop/MM5DGMRXGM5DCOBUGE5G433XMU5DAORRG4YA====/GettyImages-2310990209.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/arsenal-legend-vinicius-isn-t-right-for-us-and-would-cause-disruption-in-the-squad/bltd7927e40a10c835b",
-   "time": "2026-12-27T14:36:27.125Z"
-  },
-  {
-   "id": "goal-1bqld0k",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Doku targets more goals after Newcastle stunner. Manchester City winger Jeremy Doku has admitted he needs to become more prolific in front of goal despite firing his side to a hard-fought victory on Tyneside. The Belgian international was the difference-maker as Enzo Maresca’s side continued their pursuit of more silverware…",
-   "image": "https://assets.goal.com/images/v3/getty-2309803690/crop/MM5DGMRQGA5DCOBQGA5G433XMU5DCMBZGU5DCMJR/GettyImages-2309803690.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/jeremy-doku-man-city-newcastle-stunning-curler/bltfcc3360f40e07afe",
-   "time": "2026-12-27T14:34:14.594Z"
   },
   {
    "id": "skysports-1wurq4j",
@@ -221,16 +251,6 @@
    "time": "2026-12-27T13:35:00.000Z"
   },
   {
-   "id": "skysports-1o731i6",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Man Utd latest: Poch's biggest worry won't be solved in January, says Keane.",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2026-12-27T13:31:00.000Z"
-  },
-  {
    "id": "fourfourtwo-scxti8",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -249,16 +269,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/player/i-thought-i-was-moving-to-mainland-spain-i-didnt-realise-i-was-basically-moving-to-africa-oli-mcburnie-on-his-la-liga-experience-with-las-palmas",
    "time": "2026-12-27T13:00:00.000Z"
-  },
-  {
-   "id": "skysports-boxz0d",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Joao Pedro scores early for Chelsea at Coventry LIVE!.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-joao-pedro-premier-league_7442445.jpg?20261227141626",
-   "credit": "",
-   "url": "https://www.skysports.com/football/coventry-city-vs-chelsea/live/559605",
-   "time": "2026-12-27T12:00:00.000Z"
   },
   {
    "id": "fourfourtwo-tx2zyy",
@@ -428,16 +438,6 @@
    "image": "https://cdn.mos.cms.futurecdn.net/rQmYYuXpyTcHqTDB2ncPwN-1920-80.jpg",
    "credit": "",
    "url": "https://www.fourfourtwo.com/competition/watch-newcastle-united-vs-manchester-city-premier-league-2026-27-free",
-   "time": "2026-12-26T17:00:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-nsdht2",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Igor Thiago opens up on his tough upbringing.",
-   "image": "https://cdn.mos.cms.futurecdn.net/ZCxo3Qw3bXE8BxJ7yiEBHK-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/person/player/there-were-days-when-we-didnt-have-breakfast-or-lunch-we-had-to-go-to-relatives-houses-to-see-whether-we-could-get-something-to-eat-crime-was-a-huge-problem-and-during-my-adolescence-there-were-many-opportunities-to-get-involved-in-it-igor-thiago-on-his-tough-upbringing",
    "time": "2026-12-26T17:00:00.000Z"
   },
   {

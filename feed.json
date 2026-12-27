@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-27T06:58:42.941Z",
+ "updated_at": "2026-12-27T08:00:04.363Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -68,7 +68,7 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ruben-dias-gianluigi-donnarumma_7442200.jpg?20261226214858",
    "credit": "",
    "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
-   "time": "2026-12-27T06:58:44.102Z"
+   "time": "2026-12-27T08:00:05.662Z"
   },
   {
    "id": "skysports-jgdab1",
@@ -78,97 +78,157 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-hull-liverpool_7442075.jpg?20261226185513",
    "credit": "",
    "url": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
-   "time": "2026-12-27T06:58:44.102Z"
+   "time": "2026-12-27T08:00:05.662Z"
   },
   {
-   "id": "goal-qer4k4",
+   "id": "goal-1o5qfb",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Karl comparison: Hamann puzzled by Bayern interest in Ngumoha. Dietmar Hamann does not understand why Bayern Munich are interested in Liverpool's Rio Ngumoha while their own 18-year-old talent Lennart Karl is at times being talked down.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087311427/crop/MM5DKMBQGM5DEOBRGQ5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "text": "Karl comparison: Hamann questions Bayern's interest in Ngumoha. Bayern Munich have reportedly been trying to sign Liverpool talent Rio Ngumoha for months, while academy product Lennart Karl has recently been linked with a winter sale. Dietmar Hamann is puzzled by Bayern's approach.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087306882/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORSGA4Q====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Jan Huebner",
+   "url": "https://www.goal.com/en/news/that-s-why-i-don-t-really-understand-it-dietmar-hamann-puzzled-by-bayern-munich-s-interest-in-rio-ngumoha/blt23bf341ff8909b4f",
+   "time": "2026-12-27T07:47:27.857Z"
+  },
+  {
+   "id": "goal-1h1eedq",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Bart Verbruggen chases impressive Premier League record.",
+   "image": "https://assets.goal.com/images/v3/getty-2309718936/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2309718936.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/bart-verbruggen-chases-impressive-premier-league-record/bltcfac8ee63b501b30",
+   "time": "2026-12-27T07:46:42.021Z"
+  },
+  {
+   "id": "goal-9wuxv2",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Africa in 2026: AFCON title in search of a champion and a disappointing World Cup return. African football saw dramatic events in 2026, from administrative crises to refereeing controversy, while a number of stars shone in European and global competitions.",
+   "image": "https://assets.goal.com/images/v3/getty-2256419825/crop/MM5DEMJRGE5DCMJYG45G433XMU5DAORRGEYA====/GettyImages-2256419825.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/africa-in-2026-afcon-title-in-search-of-a-champion-and-a-disappointing-world-cup-return/blt7c41ba8e16993628",
+   "time": "2026-12-27T07:46:01.495Z"
+  },
+  {
+   "id": "goal-1qqdd94",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "7 names: Flick's Barcelona gambles for 2027 revealed. Barcelona continue to deliver impressive performances under German coach Hansi Flick, thanks to the strong harmony in the dressing room, the players' commitment and their physical and technical readiness, as well as their huge enthusiasm for the project led by the coach, who…",
+   "image": "https://assets.goal.com/images/v3/blt05956d2a5cf7d51f/crop/MM5DIMJWGA5DEMZUGA5G433XMU5DAORQ/GettyImages-2303745808.jpg",
+   "credit": "الصورة: Getty",
+   "url": "https://www.goal.com/en/news/7-names-flick-s-barcelona-gambles-for-2027-revealed/blt47ef69a6856ee5d2",
+   "time": "2026-12-27T07:43:56.119Z"
+  },
+  {
+   "id": "goal-19g22g3",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"That's when I'm boiling inside\": Wirtz reveals what makes him lose his cool. Florian Wirtz has become one of Liverpool's key players. Away from the pitch, something quite different leaves the Germany international seething.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087087116/crop/MM5DIOJSGM5DENZWHE5G433XMU5DAORSGU3A====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Propaganda Photo",
+   "url": "https://www.goal.com/en/news/germany-star-florian-wirtz-opens-up-that-s-when-i-m-boiling-inside/blt8ea96ea17c2984cd",
+   "time": "2026-12-27T07:38:35.229Z"
+  },
+  {
+   "id": "goal-189m35v",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Garnacho wants Villa exit as Buendia signs new deal. Unai Emery has confirmed that Alejandro Garnacho wants to leave Aston Villa in the January transfer window after playing just 34 Premier League minutes this season. On the same wave of Villa Park updates, fellow Argentine Emiliano Buendia has signed a new contract following…",
+   "image": "https://assets.goal.com/images/v3/getty-2289039752/crop/MM5DEOBRGU5DCNJYGM5G433XMU5DAORQ/GettyImages-2289039752.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/alejandro-garnacho-aston-villa-exit-emiliano-buendia-new-contract/blt7613248a1720f15d",
+   "time": "2026-12-27T07:35:55.029Z"
+  },
+  {
+   "id": "goal-1awd7t3",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "More goals than Kane: his team-mates even call him Harry!. The little-known striker is scoring freely for a historic German club, even finding the net more often than Bayern Munich's Harry Kane. And he has his sights set high.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1086956860/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
    "credit": "الصورة: IMAGO / Eibner",
-   "url": "https://www.goal.com/en/news/lennart-karl-comparison-dietmar-hamann-puzzled-by-bayern-munich-interest-in-rio-ngumoha/blt23bf341ff8909b4f",
-   "time": "2026-12-27T06:49:38.622Z"
+   "url": "https://www.goal.com/en/news/his-team-mates-even-call-him-harry-third-tier-striker-outscores-kane-to-post-year-s-best-tally/blt9699542c49b3fcd2",
+   "time": "2026-12-27T07:30:26.355Z"
   },
   {
-   "id": "goal-1sjqgoy",
+   "id": "goal-1o9a6ro",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Gomez baffled by rule after costly touchline exit at Hull. Stand-in Liverpool captain Joe Gomez has admitted he felt like he was letting his team-mates down after being ordered off the pitch moments before Hull City equalised. The defender insisted he never asked for treatment following the challenge from Matt Crooks.",
-   "image": "https://assets.goal.com/images/v3/getty-2310817455/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2310817455.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/joe-gomez-frustrated-liverpool-hull-city-equaliser/blt4ac11cc17ad35c08",
-   "time": "2026-12-27T06:08:53.965Z"
+   "text": "Donnarumma's place in doubt after Manchester City manager Maresca's comments.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087531585/crop/MM5DGMJVGI5DCNZXGM5G433XMU5DEMBUHI3A====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Sports Press Photo",
+   "url": "https://www.goal.com/en/news/donnarumma-s-place-in-doubt-after-manchester-city-manager-maresca-s-comments/blta330481bbd9e4cb7",
+   "time": "2026-12-27T07:06:58.544Z"
   },
   {
-   "id": "goal-1nms2me",
+   "id": "goal-26uhx1",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Maresca considers resting Donnarumma as Doku backs keeper. Enzo Maresca has admitted he may rest goalkeeper Gianluigi Donnarumma after another costly blunder in Manchester City's 2-1 win at Newcastle United. Match-winner Jeremy Doku also spoke out after City rallied around the Italian following the mistake.",
-   "image": "https://assets.goal.com/images/v3/getty-2311836695/crop/MM5DIMZTGU5DENBTHA5G433XMU5DAORQ/GettyImages-2311836695.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/enzo-maresca-drop-gianluigi-donnarumma-jeremy-doku-man-city/blt9c933fd689f981a2",
-   "time": "2026-12-27T05:56:55.489Z"
-  },
-  {
-   "id": "goal-13eef86",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Iraola reveals linesman apology after controversial Hull equaliser. Andoni Iraola has claimed a match official apologised to him after Liverpool conceded a controversial equaliser while temporarily reduced to 10 men at Hull City. The Reds boss accused referee Darren England of making a string of mistakes before refusing to…",
-   "image": "https://assets.goal.com/images/v3/getty-2311815191/crop/MM5DGMZXGY5DCOBZHE5G433XMU5DCORQ/GettyImages-2311815191.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/andoni-iraola-linesman-sorry-darren-england-liverpool-hull/blt66cb1586ce3483d6",
-   "time": "2026-12-27T05:36:50.812Z"
-  },
-  {
-   "id": "goal-14ggewk",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Pochettino looks to Espanyol escape in Man Utd survival fight. Mauricio Pochettino has turned to his first managerial job at Espanyol as he bids to haul Manchester United off the foot of the Premier League. The Argentine explained why building a protective \"bubble\" and applying internal pressure matter more than outside…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087451548/crop/MM5DINRZHA5DENRUGM5G433XMU5DAORSHA4A====/imago-image.jpeg",
+   "text": "Pochettino reveals 'boring' Christmas sacrifice for Man Utd cause. Mauricio Pochettino has joked about enduring a \"boring\" Christmas Day without lunch or a drink while plotting Manchester United's revival. The Argentine explained how he balanced double sessions with family time for his players while insisting belief remains…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087443453/crop/MM5DGOBTGY5DEMJVHA5G433XMU5DAORT/imago-image.jpeg",
    "credit": "الصورة: IMAGO / Mark Pain",
-   "url": "https://www.goal.com/en/news/mauricio-pochettino-espanyol-relegation-blueprint-man-utd/blte5c56f8255b71ca0",
-   "time": "2026-12-27T05:34:46.256Z"
+   "url": "https://www.goal.com/en/news/no-drink-no-lunch-mauricio-pochettino-reveals-lonely-christmas-sacrifice-in-man-utd-fight/bltaa3ccff77b396bdf",
+   "time": "2026-12-27T07:05:24.697Z"
   },
   {
-   "id": "goal-1undsjv",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Pochettino coy on Amad future ahead of January window. Mauricio Pochettino has addressed speculation surrounding Amad's future ahead of the January transfer window. The Manchester United head coach also explained why he refuses to make public promises over potential new signings next month.",
-   "image": "https://assets.goal.com/images/v3/getty-2307910106/crop/MM5DGMZQG45DCOBWGA5G433XMU5DAORQ/GettyImages-2307910106.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/mauricio-pochettino-amad-manchester-united-january-future/bltb1eb48b0ce40e121",
-   "time": "2026-12-27T05:16:44.233Z"
+   "id": "skysports-1mma3ip",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Donnarumma might 'need a rest' after latest error, admits Maresca. Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out of the team to \"give him some rest\".",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-donnarumma-man-city_7442218.jpg?20261226232713",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
+   "time": "2026-12-27T07:05:00.000Z"
   },
   {
-   "id": "goal-cz4iak",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Maddison hails Bournemouth winner and Spurs' home turnaround. James Maddison struck his fifth goal of the season to hand Tottenham Hotspur a 1-0 Boxing Day win over Bournemouth. The England midfielder opened up on returning from a year out injured, while Roberto De Zerbi praised the \"special player\" driving Spurs forward.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087529913/crop/MM5DGNRQGA5DEMBSGU5G433XMU5DAORRHA4A====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Action Plus",
-   "url": "https://www.goal.com/en/news/james-maddison-tottenham-bournemouth-winner-home-form/blt5976ad623814dd77",
-   "time": "2026-12-27T05:01:26.221Z"
+   "id": "skysports-1izr95",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw. Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored their controversial equaliser.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-joe-gomez-liverpool_7442162.jpg?20261226203354",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+   "time": "2026-12-27T07:05:00.000Z"
   },
   {
-   "id": "goal-1ci09dx",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Salah still a long way off: Haaland climbs among Premier League legends. Norway's Erling Haaland reached a new scoring milestone for Manchester City, moving up the Premier League's all-time scoring list and overtaking two notable names in the competition after finding the net against Newcastle on Saturday evening.",
-   "image": "https://assets.goal.com/images/v3/getty-2311820732/crop/MM5DINZXGA5DENRYGM5G433XMU5DAORUGA4A====/GettyImages-2311820732.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/salah-still-a-long-way-off-haaland-climbs-among-premier-league-legends/bltc3da7a3f660a2af3",
-   "time": "2026-12-27T01:20:32.076Z"
+   "id": "skysports-1mdwfj1",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Magical Manzambi produces again as Fulham push self-destruct button.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-hits-and-misses_7442080.jpg?20261226185827",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
+   "time": "2026-12-27T07:03:00.000Z"
   },
   {
-   "id": "goal-peyyb3",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Hazard wasn't the first: Real Madrid legends who prefer Messi to Cristiano Ronaldo. Although a number of former Real Madrid stars played in the same era as Cristiano Ronaldo and shared a dressing room with him, some of them have declared, after leaving the club, that they prefer Lionel Messi to the Portugal legend.",
-   "image": "https://assets.goal.com/images/v3/getty-2298755614/crop/MM5DCOJSGA5DCMBYGA5G433XMU5DEMBXHIYA====/GettyImages-2298755614.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/hazard-wasn-t-the-first-real-madrid-legends-who-prefer-messi-to-cristiano-ronaldo/blt41ae891fb1edced8",
-   "time": "2026-12-27T00:56:28.338Z"
+   "id": "skysports-99ubll",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "'Not enough for the level of Spurs' - De Zerbi on Marmoush and attacking issues. Spurs boss Roberto De Zerbi gave a frank assessment of Omar Marmoush's performance levels after the forward was left out of the matchday squad for the Boxing Day win over Bournemouth.",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-omar-marmoush-tottenham_7335149.jpg?20260829194618",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13627527/spurs-boss-roberto-de-zerbi-says-omar-marmoush-has-not-delivered-at-required-level-with-attacking-issues-in-focus",
+   "time": "2026-12-27T07:03:00.000Z"
+  },
+  {
+   "id": "skysports-1t0t0gn",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "'That's not my team, that's not my players' says Arbeloa as fans call for sack. A defiant Alvaro Arbeloa said he had not seen his players or his team in Fulham's 4-0 defeat to Brighton, which ended with fans calling for his head.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-alvaro-arbeloa-fulham_7442046.jpg?20261226182956",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
+   "time": "2026-12-27T07:03:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-1l7hrd2",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "What it’s like to be a football manager who gets sacked at Christmas?.",
+   "image": "https://cdn.mos.cms.futurecdn.net/zHwmUXin8DWGvyhvyzQRsX-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/coaches-managers/what-its-like-to-be-a-football-manager-who-gets-sacked-at-christmas",
+   "time": "2026-12-27T07:00:00.000Z"
   },
   {
    "id": "bbc-19vi7i2",
@@ -271,16 +331,6 @@
    "time": "2026-12-26T22:37:14.000Z"
   },
   {
-   "id": "skysports-1mma3ip",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Donnarumma might 'need a rest' after latest error, admits Maresca. Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out of the team to \"give him some rest\".",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-donnarumma-man-city_7442218.jpg?20261226232713",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
-   "time": "2026-12-26T22:24:00.000Z"
-  },
-  {
    "id": "skysports-bumr3n",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -291,26 +341,6 @@
    "time": "2026-12-26T22:15:00.000Z"
   },
   {
-   "id": "skysports-1jljpha",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Papers: Alexander-Arnold to reject PL return. The top stories and transfer rumours from Sunday's newspapers...",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13627744/trent-alexander-arnold-is-set-to-reject-a-premier-league-return-to-fight-for-real-madrid-place-paper-talk",
-   "time": "2026-12-26T22:15:00.000Z"
-  },
-  {
-   "id": "skysports-dcxa5n",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Liverpool latest: Carragher fumes at 'ridiculous' Hull equaliser.",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2026-12-26T21:04:00.000Z"
-  },
-  {
    "id": "fabrizioromano-12e0afl",
    "page_id": "fabrizioromano",
    "page_name": "Fabrizio Romano",
@@ -319,26 +349,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/rio-ngumoha-outrageous-performance-liverpool-hull-city-stats",
    "time": "2026-12-26T20:54:01.000Z"
-  },
-  {
-   "id": "skysports-1izr95",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw. Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored their controversial equaliser.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-joe-gomez-liverpool_7442162.jpg?20261226203354",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
-   "time": "2026-12-26T20:35:00.000Z"
-  },
-  {
-   "id": "skysports-28xna0",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Redknapp analyses Hull's controversial equaliser after Gomez told to leave pitch. Jamie Redknapp analyses Hull's controversial equaliser after Liverpool's Joe Gomez told to leave pitch.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-football_7442188.jpg?20261226210617",
-   "credit": "",
-   "url": "https://www.skysports.com/watch/video/13627720/jamie-redknapp-analyses-hulls-controversial-equaliser-after-joe-gomez-told-to-leave-pitch",
-   "time": "2026-12-26T19:49:00.000Z"
   },
   {
    "id": "fourfourtwo-5b87tl",
@@ -401,16 +411,6 @@
    "time": "2026-12-26T12:00:00.000Z"
   },
   {
-   "id": "fourfourtwo-ofq473",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Watch Fulham vs Brighton: Live Streams and TV Channels.",
-   "image": "https://cdn.mos.cms.futurecdn.net/cjmz4HnuRr6u39RjdsPh4k-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/watch-fulham-vs-brighton-premier-league-2026-27-free",
-   "time": "2026-12-26T12:00:00.000Z"
-  },
-  {
    "id": "fourfourtwo-139z5dp",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -421,14 +421,14 @@
    "time": "2026-12-26T12:00:00.000Z"
   },
   {
-   "id": "fourfourtwo-1uo9j5c",
+   "id": "fourfourtwo-ofq473",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
-   "text": "\"William Morris' legacy has rarely looked as beautiful or had more of a wider impact than on the sublimated polyester of the non-league football team hailing from his birthplace\" Walthamstow Away 2023-25 – The Shirt's A Bit Special #8.",
-   "image": "https://cdn.mos.cms.futurecdn.net/ZSw3apww8wqprwW72J9Cdg-1920-80.jpg",
+   "text": "Watch Fulham vs Brighton: Live Streams and TV Channels.",
+   "image": "https://cdn.mos.cms.futurecdn.net/cjmz4HnuRr6u39RjdsPh4k-1920-80.jpg",
    "credit": "",
-   "url": "https://www.fourfourtwo.com/products-kit/william-morris-legacy-has-rarely-looked-as-beautiful-or-had-more-of-a-wider-impact-than-on-the-sublimated-polyester-of-the-non-league-football-team-hailing-from-his-birthplace-walthamstow-away-2023-25-the-shirts-a-bit-special-8",
-   "time": "2026-12-26T11:00:00.000Z"
+   "url": "https://www.fourfourtwo.com/competition/watch-fulham-vs-brighton-premier-league-2026-27-free",
+   "time": "2026-12-26T12:00:00.000Z"
   },
   {
    "id": "fabrizioromano-1g90dp1",

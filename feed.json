@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-27T18:43:32.847Z",
+ "updated_at": "2026-12-27T19:44:52.610Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,34 +61,144 @@
  ],
  "posts": [
   {
-   "id": "goal-krx2pr",
+   "id": "bbc-1wr5nb",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Watch extended Sportscene highlights of Sunday's Edinburgh derby. Extended highlights of the Edinburgh derby as Hearts host rivals Hibernian.",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pwb07c.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/iplayer/episode/m00361z4",
+   "time": "2026-12-27T19:45:10.000Z"
+  },
+  {
+   "id": "goal-tsyyte",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Brentford's Igor Thiago watched first Brazil call-up in stadium toilet. Igor Thiago has revealed he slipped into a stadium toilet to watch Carlo Ancelotti name him in the Brazil squad for the first time, on the day he scored for Brentford against Wolves. The striker had been left \"really down\" by an earlier snub, but went on to…",
-   "image": "https://assets.goal.com/images/v3/getty-2283371630/crop/MM5DKMBQGY5DEOBRGY5G433XMU5DAORSGYYA====/GettyImages-2283371630.jpg",
+   "text": "'I was no worse than Cristiano Ronaldo on the pitch'.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087492448/crop/MM5DIMZXGY5DENBWGI5G433XMU5DAORYGY======/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Anadolu Agency",
+   "url": "https://www.goal.com/en/news/i-was-no-worse-than-cristiano-ronaldo-on-the-pitch/bltce73aec3d321d614",
+   "time": "2026-12-27T19:40:36.886Z"
+  },
+  {
+   "id": "goal-3yhs84",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Flick revealed the secret: athletics restore Barcelona star's sparkle. Jules Kounde's return to his best form at Barcelona was no accident. Behind it lie some unusual details in his training routine.",
+   "image": "https://assets.goal.com/images/v3/getty-2174504352/crop/MM5DEOBUHA5DCNRQGI5G433XMU5DQMZSHIYTQNI=/GettyImages-2174504352.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/flick-revealed-the-secret-athletics-restore-barcelona-star-s-sparkle/blt56009530bc1c7050",
+   "time": "2026-12-27T19:39:40.521Z"
+  },
+  {
+   "id": "goal-86878s",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "No early spotlight: Mourinho maps out a different path for Real Madrid's new signing. Real Madrid are close to adding a promising English talent to their project for the future, having made significant progress in the race to sign Manchester United youngster JJ Gabriel and moving ahead of prominent European clubs including…",
+   "image": "https://assets.goal.com/images/v3/getty-2309883164/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2309883164.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/no-early-spotlight-mourinho-maps-out-a-different-path-for-real-madrid-s-new-signing/bltafed60b50c35ffe7",
+   "time": "2026-12-27T19:37:22.899Z"
+  },
+  {
+   "id": "goal-zzjain",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Maguire hails Man Utd victory over Forest. Harry Maguire has expressed his relief after Manchester United secured a vital 2-0 victory over Nottingham Forest to escape the Premier League relegation zone. The experienced defender acknowledged the intense pressure facing the club during a festive period that has finally provided…",
+   "image": "https://assets.goal.com/images/v3/getty-2311913549/crop/MM5DGOBSGQ5DEMJVGE5G433XMU5DKMBYHIZDIOA=/GettyImages-2311913549.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/harry-maguire-man-utd-win-nottingham-forest-relegation-zone/bltec5ff74727944992",
+   "time": "2026-12-27T19:33:42.869Z"
+  },
+  {
+   "id": "goal-gdiwwh",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Hasselbaink: Alonso should have subbed Joao Pedro before Chelsea injury. Jimmy Floyd Hasselbaink believes Xabi Alonso should have taken Joao Pedro off as soon as he completed his hat-trick in Chelsea's 3-1 win at Coventry. The striker went down injured two minutes after his third goal and limped off with a knee problem, leaving…",
+   "image": "https://assets.goal.com/images/v3/getty-2310885916/crop/MM5DGMZQGA5DCOBVGY5G433XMU5DAORRG4ZA====/GettyImages-2310885916.jpg",
    "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/brentford-striker-igor-thiago-reveals-went-stadium-toilet-watch-carlo-ancelotti-name-first-brazil-squad-wolves-clash/blt3aa1be641e743afd",
-   "time": "2026-12-27T18:39:53.902Z"
+   "url": "https://www.goal.com/en/news/get-him-off-straight-away-chelsea-legend-jimmy-floyd-hasselbaink-questions-xabi-alonso-joao-pedro-injury-scare-coventry-hat-trick/blt4b88c181ff53076b",
+   "time": "2026-12-27T19:29:36.558Z"
   },
   {
-   "id": "goal-4okf58",
+   "id": "goal-q1rb14",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "After Coman, another Roshn Saudi League player converts to Islam. Saudi football has produced another human-interest story away from the competition on the pitch. Young Senegalese player Clayton Diandy of Al-Diriyah has announced that he has converted to Islam, a step that drew a wide response on social media and was warmly…",
-   "image": "https://assets.goal.com/images/v3/getty-2310906169/crop/MM5DGOJWG45DEMRTGE5G433XMU5DAORSGA3Q====/GettyImages-2310906169.jpg",
+   "text": "Postecoglou: Al-Nassr are a big club, but I didn't feel it!. Al-Nassr head coach Ange Postecoglou made strong comments after his side's 2-1 defeat to Emirati club Al-Wasl in the AFC Champions League Elite. The Australian sent pointed messages about the state of the team and the options available to him, insisting that competing…",
+   "image": "https://assets.goal.com/images/v3/getty-2307601002/crop/MM5DKMBQGM5DEOBRGQ5G433XMU5DAORSGYYQ====/GettyImages-2307601002.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/after-coman-another-roshn-saudi-league-player-converts-to-islam/blt10cee59ddb6c25b6",
-   "time": "2026-12-27T18:33:47.061Z"
+   "url": "https://www.goal.com/en/news/postecoglou-al-nassr-are-a-big-club-but-i-didn-t-feel-it/bltafac6b96278b55ab",
+   "time": "2026-12-27T19:23:43.570Z"
   },
   {
-   "id": "goal-hb7tyv",
+   "id": "goal-qaqpj8",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Yamal's return hands Flick a welcome dilemma at Barcelona. Germany's Karim Adeyemi has forced his way into contention at Barcelona during Lamine Yamal's absence, seizing the chance to show off his attacking qualities on the left flank.",
-   "image": "https://assets.goal.com/images/v3/getty-2307923129/crop/MM5DEMJRGI5DCMJYHA5G433XMU5DMMBUHIYTENQ=/GettyImages-2307923129.jpg",
+   "text": "Scaroni: \"Marotta? We need a new generation of executives\". Chiellini: \"He's right\". The Milan president has spoken again about the Federal Council vote that left the Inter president out of Serie A's group of councillors.",
+   "image": "https://assets.goal.com/images/v3/getty-1158414754/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORVGI======/GettyImages-1158414754.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/yamal-s-return-hands-flick-a-welcome-dilemma-at-barcelona/bltd2c822f78c4f3a06",
-   "time": "2026-12-27T18:33:42.703Z"
+   "url": "https://www.goal.com/en/news/scaroni-on-his-betrayal-of-marotta-i-m-looking-to-the-future-we-need-a-new-generation-of-executives-chiellini-he-s-right/blt19b8ead792bed557",
+   "time": "2026-12-27T19:22:22.994Z"
+  },
+  {
+   "id": "goal-153n9ux",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Manchester City seal deal: Barcelona miss out on 'precious gem' who played for Real Madrid. Manchester City have sealed a deal for one of the brightest young talents in Spanish football, denying Barcelona the standout player.",
+   "image": "https://assets.goal.com/images/v3/blt161ba3ccea17681a/crop/MM5DIOJWGA5DENZZGA5G433XMU5DCOJ2GA======/GettyImages-2193296265.jpg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/manchester-city-seal-deal-barcelona-miss-out-on-precious-gem-who-played-for-real-madrid/blte421c9ef298516c3",
+   "time": "2026-12-27T19:16:24.198Z"
+  },
+  {
+   "id": "bbc-mv357n",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Pochettino 'so happy' with win over Forest. Manchester United head coach Mauricio Pochettino says he is \"so happy\" after his side take \"one step forward\" following a 2-0 win over Nottingham Forest at Old Trafford.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d1ca/live/d7740900-0228-11f2-857b-116d6e26972c.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo",
+   "time": "2026-12-27T19:14:52.000Z"
+  },
+  {
+   "id": "bbc-ru0xsd",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat. Nottingham Forest head coach Oliver Glasner admits his side's set was \"not good enough\" during their 2-0 defeat against Manchester United at Old Trafford.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/01ce/live/6558df90-0227-11f2-83aa-1be806eb3ef7.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o",
+   "time": "2026-12-27T19:13:56.000Z"
+  },
+  {
+   "id": "goal-1i2p1u8",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Manchester United player ratings vs Nottingham Forest: Rashford shines. Manchester United secured a crucial three points at Old Trafford with a clinical second-half display against Nottingham Forest. Goals from Youri Tielemans and Marcus Rashford proved the difference as the Red Devils showcased improved tactical discipline…",
+   "image": "https://assets.goal.com/images/v3/getty-2310906148/crop/MM5DGOJSGA5DEMRQGU5G433XMU5DIMJYHIZDEOI=/GettyImages-2310906148.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/man-utd-player-ratings-nottingham-forest-home-win/bltd702cc1fe0551c3e",
+   "time": "2026-12-27T19:01:07.557Z"
+  },
+  {
+   "id": "skysports-1o731i6",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Man Utd latest: Pochettino makes Rashford stance clear amid Bayern links.",
+   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2026-12-27T19:00:00.000Z"
+  },
+  {
+   "id": "skysports-yfdceq",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Forest latest: Glasner takes blame for Man Utd defeat.",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-nottingham-forest_7331923.jpg?20260826154014",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "time": "2026-12-27T19:00:00.000Z"
   },
   {
    "id": "skysports-495807",
@@ -101,54 +211,24 @@
    "time": "2026-12-27T18:31:00.000Z"
   },
   {
-   "id": "goal-15frkuc",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Bilic tips Kovacic for City exit amid Milan links. Mateo Kovacic appears to be heading towards the exit door at Manchester City as his contract enters its final months. The Croatian international is reportedly attracting significant interest from AC Milan as they look to bolster their midfield options for next season.",
-   "image": "https://assets.goal.com/images/v3/getty-2308516118/crop/MM5DGNJQGQ5DCOJXGE5G433XMU5DKMRSHI4DG===/GettyImages-2308516118.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/mateo-kovacic-manchester-city-exit-ac-milan-free-transfer-slaven-bilic/bltffb611f20ae7a028",
-   "time": "2026-12-27T18:30:53.016Z"
-  },
-  {
    "id": "skysports-2avymu",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Rashford scores as Man Utd win to move out of drop zone. Marcus Rashford came to his boyhood club's aid to score in a precious 2-0 win over Nottingham Forest as Manchester United rose from the foot of the table to escape the clutches of the relegation zone.",
+   "text": "Rashford to the rescue as Man Utd win to move out of drop zone. Marcus Rashford came to his boyhood club's aid to score in a precious 2-0 win over Nottingham Forest as Manchester United rose from the foot of the table to escape the clutches of the relegation zone.",
    "image": "https://e0.365dm.com/26/12/1920x1080/skysports-marcus-rashford-premier-league_7442576.jpg?20261227174331",
    "credit": "",
    "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
    "time": "2026-12-27T18:30:00.000Z"
   },
   {
-   "id": "goal-uv2167",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Why has a Barcelona star visited Real Madrid's Copa del Rey opponents?. CE Europa received a very special visit ahead of their Copa del Rey clash with Real Madrid.",
-   "image": "https://assets.goal.com/images/v3/getty-2293659586/crop/MM5DGMBSGQ5DCNZQGE5G433XMU5DCNB2GA======/GettyImages-2293659586.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/why-has-a-barcelona-star-visited-real-madrid-s-copa-del-rey-opponents/bltdda968114b98b070",
-   "time": "2026-12-27T18:29:51.149Z"
-  },
-  {
-   "id": "goal-tztspk",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Surprise: Hossam Abdelmaguid close to a return to the Egyptian league!. A fresh surprise is looming in the Egyptian transfer market, with one club close to making a move to bring back Ludogorets defender Hossam Abdelmaguid. The deal could see the player return quickly to the Egyptian league, despite his earlier ambitions of…",
-   "image": "https://assets.goal.com/images/v3/getty-2306877627/crop/MM5DGOBSGQ5DEMJVGE5G433XMU5DEORRGYYQ====/GettyImages-2306877627.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/surprise-hossam-abdelmaguid-close-to-a-return-to-the-egyptian-league/bltd5d2dd82f6f0a0ac",
-   "time": "2026-12-27T18:25:18.847Z"
-  },
-  {
-   "id": "goal-fxpshg",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Video: Al-Nassr fall to Al-Wasl on a night of costly errors and Ronaldo's absence!.",
-   "image": "https://assets.goal.com/images/v3/getty-2310906461/crop/MM5DGMJWHE5DCNZYGM5G433XMU5DAORRGY2A====/GettyImages-2310906461.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/video-al-nassr-fall-to-al-wasl-on-a-night-of-costly-errors-and-ronaldo-s-absence/bltfba973c482d41673",
-   "time": "2026-12-27T18:17:13.459Z"
+   "id": "bbc-8wmu5i",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "A rare win - but who rated highest for Man Utd against Nottm Forest?. Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2f3f/live/33c08580-0224-11f2-857b-116d6e26972c.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo",
+   "time": "2026-12-27T18:24:04.000Z"
   },
   {
    "id": "bbc-184idf0",
@@ -161,41 +241,11 @@
    "time": "2026-12-27T18:07:23.000Z"
   },
   {
-   "id": "goal-5wow6y",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Sudden crisis sidelines Haitham Farouk: a striking message from beIN SPORTS. Haitham Farouk, the former Zamalek and Egypt star and beIN SPORTS pundit, has caused concern among Egyptian football fans after suffering a health setback that required him to be taken to a hospital in the Netherlands to undergo delicate heart surgery.…",
-   "image": "https://assets.goal.com/images/v3/blt5eba1d75903d3022/crop/MM5DCNRXGI5DSNBRHJXG653FHIYDUMA=/Smiling%20trio%20at%20a%20festive%20banquet.png",
-   "credit": "الصورة: chatgpt",
-   "url": "https://www.goal.com/en/news/sudden-crisis-sidelines-haitham-farouk-a-striking-message-from-bein-sports/blt78d7206ba11e407f",
-   "time": "2026-12-27T18:06:21.735Z"
-  },
-  {
-   "id": "goal-10eoahp",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Carragher tells Arteta Arsenal need 'real A-lister' to win Champions League. Jamie Carragher has told Mikel Arteta that Arsenal need a genuine star in attack if they are to win the Champions League. Asked by the Gunners boss what single change he would make to take the club to another level, the former Liverpool defender called…",
-   "image": "https://assets.goal.com/images/v3/getty-2299662634/crop/MM5DIOBVHA5DENZTGM5G433XMU5DAORTGUZA====/GettyImages-2299662634.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/mikel-arteta-asks-jamie-carragher-improve-arsenal-blunt-real-a-lister-verdict-champions-league/blt81cbcc4705af21dd",
-   "time": "2026-12-27T18:05:16.434Z"
-  },
-  {
-   "id": "skysports-1qedcn7",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Rashford scores first PL goal in two years to put Man Utd two up. Manchester United forward Marcus Rashford fires the home side into a two-goal lead against Nottingham Forest.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-rashford-man-utd_7442574.jpg?20261227174312",
-   "credit": "",
-   "url": "https://www.skysports.com/watch/video/13627902/goal-m-rashford-man-utd-2-0-nottm-forest",
-   "time": "2026-12-27T17:43:00.000Z"
-  },
-  {
    "id": "skysports-wp5yy",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Dowman starts for Arsenal against Crystal Palace LIVE!.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-crystal-palace-arsenal_7440540.jpg?20261223132044",
+   "text": "Dowman denied by Henderson against Palace LIVE! & highlights.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-crystal-palace_7442628.jpg?20261227191953",
    "credit": "",
    "url": "https://www.skysports.com/football/crystal-palace-vs-arsenal/live/559606",
    "time": "2026-12-27T17:15:00.000Z"
@@ -204,21 +254,11 @@
    "id": "skysports-1jeoxu2",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Alonso says Joao Pedro among world's best strikers and gives injury update. Chelsea manager Xabi Alonso labelled Joao Pedro one of the world's best strikers as he marked his first start after two months out with a hat-trick in their 3-1 win at Coventry - but issued a word of caution over a potential knock.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-joao-pedro-chelsea_7442569.jpg?20261227173133",
+   "text": "Joao Pedro among world's best, says Alonso... but is striker injured again?. Chelsea manager Xabi Alonso labelled Joao Pedro one of the world's best strikers as he marked his first start after two months out with a hat-trick in their 3-1 win at Coventry - but issued a word of caution over a potential knock.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-joao-pedro-xabi-alonso_7442621.jpg?20261227190436",
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
    "time": "2026-12-27T17:13:00.000Z"
-  },
-  {
-   "id": "skysports-ujm5l6",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "'Goodness me, get up!' - Gary Neville unimpressed by Mount theatrics. Gary Neville was unimpressed with Mason Mount after he theatrically went down when challenged by Ousmane Diomande.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-mount-man-utd_7442567.jpg?20261227170749",
-   "credit": "",
-   "url": "https://www.skysports.com/watch/video/13627896/booked-b-fernandes-man-utd-0-0-nottm-forest",
-   "time": "2026-12-27T17:05:00.000Z"
   },
   {
    "id": "skysports-wstbwe",
@@ -361,16 +401,6 @@
    "time": "2026-12-27T09:00:00.000Z"
   },
   {
-   "id": "bbc-19rm4ye",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Chiakha ready for move amid links to Celtic - gossip. Injury issues for Celtic as linked striker says he is ready to move away from Norway...",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/37ec/live/8efb35c0-01d0-11f2-857b-116d6e26972c.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o",
-   "time": "2026-12-27T08:40:07.000Z"
-  },
-  {
    "id": "bbc-1j0x64g",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -401,26 +431,6 @@
    "time": "2026-12-27T07:00:00.000Z"
   },
   {
-   "id": "bbc-19vi7i2",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Is the injury time out law flawed?. Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down on the ground long enough after being fouled to have been considered as requiring to be taken off the field to receive treatment, after Liverpool conceded an equaliser against Hull City while being forced to…",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a9b1/live/60b0d100-0187-11f2-83aa-1be806eb3ef7.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo",
-   "time": "2026-12-27T00:10:58.000Z"
-  },
-  {
-   "id": "bbc-f77k1t",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Donnarumma needs to be taken out of Man City team - Rooney. Match of the Day pundits Wayne Rooney and Glenn Murray believe Gianluigi Donnarumma should be dropped after another \"terrible\" mistake cost Manchester City a goal in their 2-1 win over Newcastle United in the Premier League.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e535/live/1e04b5d0-0185-11f2-b462-6bbda1ac84cb.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o",
-   "time": "2026-12-27T00:10:52.000Z"
-  },
-  {
    "id": "fabrizioromano-12e0afl",
    "page_id": "fabrizioromano",
    "page_name": "Fabrizio Romano",
@@ -449,16 +459,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/arsenal-eye-la-liga-defender-manchester",
    "time": "2026-12-25T09:40:46.000Z"
-  },
-  {
-   "id": "fabrizioromano-nvo2rh",
-   "page_id": "fabrizioromano",
-   "page_name": "Fabrizio Romano",
-   "text": "🚨 EXCL: Man United and Tottenham monitoring prolific 27-G/A attacker ahead of January window. Colombian striker on the radar of Premier League giants...",
-   "image": "https://substackcdn.com/image/fetch/$s_!gp9W!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9633920f-8d29-4f39-9f53-03a8d83ca550_1495x900.jpeg",
-   "credit": "",
-   "url": "https://thedailybriefing.io/p/excl-man-united-and-tottenham-monitoring",
-   "time": "2026-12-25T08:28:38.000Z"
   }
  ]
 }

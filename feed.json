@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-27T16:10:36.134Z",
+ "updated_at": "2026-12-27T17:11:52.193Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,44 +61,134 @@
  ],
  "posts": [
   {
-   "id": "skysports-xzjucq",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Donnarumma's blushes spared once again as Man City beat Newcastle. Manchester City beat Newcastle 2-1 to close the gap on leaders Arsenal - despite another high-profile error from goalkeeper Gianluigi Donnarumma that led to a goal.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ruben-dias-gianluigi-donnarumma_7442200.jpg?20261226214858",
-   "credit": "",
-   "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
-   "time": "2026-12-27T16:10:36.344Z"
-  },
-  {
-   "id": "skysports-jgdab1",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Hull extend unbeaten home run with controversial equaliser against Liverpool. Hull extended their unbeaten home record in the Premier League this season following a controversial 1-1 draw with Liverpool.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-hull-liverpool_7442075.jpg?20261226185513",
-   "credit": "",
-   "url": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
-   "time": "2026-12-27T16:10:36.344Z"
-  },
-  {
-   "id": "goal-197jjcw",
+   "id": "goal-19rq4p4",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Record-breaking night turns into a nightmare: what happened to João Pedro?. Chelsea's Brazilian striker João Pedro produced an exceptional attacking display against Coventry City, but left Chelsea supporters torn between delight at his performance and concern over an injury after he went off in physical discomfort. The game…",
-   "image": "https://assets.goal.com/images/v3/getty-2310890236/crop/MM5DGMZQGA5DCOBVGY5G433XMU5DAORSGUYQ====/GettyImages-2310890236.jpg",
+   "text": "Alonso hails ‘special’ Pedro after hat-trick downing Coventry. Chelsea manager Xabi Alonso has lauded Joao Pedro as one of the premier forwards in world football after the Brazilian international marked his return to the starting lineup with a clinical hat-trick. The striker made his first start in two months and inspired the…",
+   "image": "https://assets.goal.com/images/v3/getty-2310885892/crop/MM5DENRUGA5DCNBYGU5G433XMU5DINRUHI2TO===/GettyImages-2310885892.jpg",
    "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/record-breaking-night-turns-into-a-nightmare-what-happened-to-joao-pedro/bltae9d390de3698320",
-   "time": "2026-12-27T16:04:17.587Z"
+   "url": "https://www.goal.com/en/news/joao-pedro-hat-trick-chelsea-coventry-city-xabi-alonso/blt8fbb5b01ba3651f0",
+   "time": "2026-12-27T17:09:07.715Z"
   },
   {
-   "id": "goal-1fg04dt",
+   "id": "goal-oxzvxp",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Hull's Oli McBurnie admits he thought Las Palmas was mainland Spain. Oli McBurnie has admitted he did not realise Las Palmas were based off the coast of Africa when he joined the La Liga club in 2024. The Hull City striker, now flourishing in the Premier League, says he loved his year on the island despite relegation, and…",
-   "image": "https://assets.goal.com/images/v3/getty-2309981966/crop/MM5DGNRUGQ5DEMBVGA5G433XMU5DAORRGY3Q====/GettyImages-2309981966.jpg",
+   "text": "\"Best signings\" on the way: welcome boost for Flick before the start of 2027. A press report on Sunday revealed when Barcelona's injured players are expected to recover, which will be a major boost for German coach Hansi Flick's side.",
+   "image": "https://assets.goal.com/images/v3/getty-2308142242/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/GettyImages-2308142242.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/best-signings-on-the-way-welcome-boost-for-flick-before-the-start-of-2027/blt12edf0cd51b15222",
+   "time": "2026-12-27T17:08:50.034Z"
+  },
+  {
+   "id": "goal-tpyiyx",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Dramatic footage: police forced to rescue Real Madrid forward after frightening moments at concert.",
+   "image": "https://assets.goal.com/images/v3/blt327b0f4d6a827c66/Ontwerp%20zonder%20titel%20(40).png",
+   "credit": "",
+   "url": "https://www.goal.com/en/news/dramatic-footage-police-forced-to-rescue-real-madrid-forward-after-frightening-moments-at-concert/blt7f8582c10e5da48f",
+   "time": "2026-12-27T17:06:57.363Z"
+  },
+  {
+   "id": "goal-1lh0p4t",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "From the pain of departure to a life lesson: emotional insight into Messi's early days in Paris. The years go by, but 5 August 2021 will remain a day Barcelona fans never forget. On that day, Lionel Messi left the Blaugrana to join Paris Saint-Germain as a free agent, after 17 seasons with the first team in which he played 778…",
+   "image": "https://assets.goal.com/images/v3/getty-1239028124/crop/MM5DINBTGI5DENBZGM5G433XMU5DAORT/GettyImages-1239028124.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/from-the-pain-of-departure-to-a-life-lesson-emotional-insight-into-messi-s-early-days-in-paris/bltdb01ce6f5130cfbb",
+   "time": "2026-12-27T17:00:21.197Z"
+  },
+  {
+   "id": "fourfourtwo-6do50a",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Igor Thiago on what it meant to make his Brazil debut.",
+   "image": "https://cdn.mos.cms.futurecdn.net/44q8mXJjLZGtxknjQ2tnW6-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/player/it-took-me-a-while-to-believe-id-actually-been-called-up-for-a-world-cup-then-i-even-started-the-first-match-at-the-tournament-the-best-feeling-of-my-life-igor-thiago-on-playing-for-brazil",
+   "time": "2026-12-27T17:00:00.000Z"
+  },
+  {
+   "id": "goal-15z01q4",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Neville urges Man Utd to let Rashford join Bayern Munich. Gary Neville has urged Manchester United to let Marcus Rashford leave in January as Bayern Munich weigh up a move for the forward. The Sky Sports pundit believes a switch to Germany would suit both player and club, describing the relationship as a marriage that ended…",
+   "image": "https://assets.goal.com/images/v3/getty-2274948645/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2274948645.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/basically-moving-africa-hull-city-oli-mcburnie-las-palmas-astronomical-premier-league-jump/bltf558beceb2715174",
-   "time": "2026-12-27T16:00:56.051Z"
+   "url": "https://www.goal.com/en/news/gary-neville-urges-man-utd-let-marcus-rashford-join-bayern-munich-january/blt2ecf8b118a610f69",
+   "time": "2026-12-27T16:55:17.068Z"
+  },
+  {
+   "id": "goal-1sugu7z",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Video: Al-Nassr goalkeeper marks return after 417 days out with costly blunder against Al-Wasl. Al-Nassr suffered an early blow in their ongoing clash with visitors Al-Wasl of the UAE on Sunday evening at Al-Awwal Park, in the postponed matchday-three fixture of the AFC Champions League Elite, after a glaring error from their…",
+   "image": "https://assets.goal.com/images/v3/getty-1952889661/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DKORVGQ======/GettyImages-1952889661.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/video-al-nassr-goalkeeper-marks-return-after-417-days-out-with-costly-blunder-against-al-wasl/bltdac22c7875de64dd",
+   "time": "2026-12-27T16:53:39.220Z"
+  },
+  {
+   "id": "goal-9mrbks",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Manchester United fans send a fiery message to the owners. Manchester United's crisis is no longer confined to disastrous results on the pitch. It has now ignited the anger of the club's supporters, who have decided to take their fight to the stands and send a strongly worded message to the owners in protest at the…",
+   "image": "https://assets.goal.com/images/v3/getty-2311903191/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2311903191.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/manchester-united-fans-send-a-fiery-message-to-the-owners/bltc6a7b0d46ee30c1b",
+   "time": "2026-12-27T16:48:42.195Z"
+  },
+  {
+   "id": "goal-hveu64",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Real Madrid alarm: three deals that threaten the balance of power between Barcelona and Real. The upcoming transfer window could bring dramatic changes to the futures of several of European football's biggest stars, potentially redrawing the map of the rivalry between Barcelona and Real Madrid.",
+   "image": "https://assets.goal.com/images/v3/getty-2147989097/crop/MM5DEOJRGI5DCNRTHA5G433XMU5DKMBWHIYA====/GettyImages-2147989097.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/real-madrid-alarm-three-deals-that-threaten-the-balance-of-power-between-barcelona-and-real/blt919763f1b6d393b2",
+   "time": "2026-12-27T16:47:27.128Z"
+  },
+  {
+   "id": "goal-g0as95",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"Surprised he said that\": Liverpool legend criticises Maresca's public attack on Donnarumma. Sky Sports pundit Jamie Redknapp has expressed his shock at the interview given by Manchester City manager Enzo Maresca after his side's 2-1 win over Newcastle United at St James' Park on Saturday evening, in the 17th round of Premier…",
+   "image": "https://assets.goal.com/images/v3/getty-2311822415/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3Q====/GettyImages-2311822415.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/surprised-he-said-that-liverpool-legend-criticises-maresca-s-public-attack-on-donnarumma/blte532509c172f9355",
+   "time": "2026-12-27T16:37:30.565Z"
+  },
+  {
+   "id": "bbc-zxsh7s",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare. An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ffbc/live/4b9963b0-0211-11f2-8da9-0d258fad57f6.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo",
+   "time": "2026-12-27T16:20:12.000Z"
+  },
+  {
+   "id": "skysports-1qxmqy9",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Joao Pedro scores hat-trick as Chelsea see off Coventry. Highlights from the Premier League match between Coventry and Chelsea.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-coventry-chelsea_7442520.jpg?20261227160119",
+   "credit": "",
+   "url": "https://www.skysports.com/watch/video/13627883/coventry-1-3-chelsea-premier-league-highlights",
+   "time": "2026-12-27T16:11:00.000Z"
+  },
+  {
+   "id": "skysports-hyd01x",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Joao Pedro hat-trick guides Chelsea to win at Coventry. Joao Pedro scored a hat-trick to guide Chelsea to a 3-1 win over Coventry City at the CBS Arena.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-joao-pedro-premier-league_7442496.jpg?20261227152749",
+   "credit": "",
+   "url": "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605",
+   "time": "2026-12-27T16:00:00.000Z"
   },
   {
    "id": "fourfourtwo-191x438",
@@ -111,124 +201,24 @@
    "time": "2026-12-27T16:00:00.000Z"
   },
   {
-   "id": "goal-wdtg26",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Tottenham hunt new winger as Marmoush's future hangs in the balance. Omar Marmoush's place at Tottenham Hotspur has been called into question after mounting criticism from head coach Roberto De Zerbi, at a time when the club's hierarchy have started moving again in search of new attacking options that could reshape the…",
-   "image": "https://assets.goal.com/images/v3/getty-2308215684/crop/MM5DGOBUGU5DEMJWGM5G433XMU5DAORSGAYQ====/GettyImages-2308215684.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/tottenham-hunt-new-winger-as-marmoush-s-future-hangs-in-the-balance/blt819978129e567bd3",
-   "time": "2026-12-27T15:57:48.274Z"
-  },
-  {
-   "id": "goal-q5ys17",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"Came into my office\": Kimmich demanded Bayern signings. Former Bayern Munich chief Hasan Salihamidzic has revealed that Joshua Kimmich called for the club to make signings.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087142275/crop/MM5DGMBUGA5DCNZRGA5G433XMU5DGNRXHIZTIMQ=/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / SOPA Images",
-   "url": "https://www.goal.com/en/news/came-into-my-office-joshua-kimmich-demanded-signings-from-bayern-munich-chief/bltdb40e621e6c58a8c",
-   "time": "2026-12-27T15:46:45.334Z"
-  },
-  {
-   "id": "goal-1enzdg",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Hunting season has begun: Donnarumma's blunders and City's case whet the appetite of an Italian giant. The pressure is mounting on Gianluigi Donnarumma in England after the Manchester City goalkeeper's latest error against Newcastle became the newest chapter in the criticism he has faced, raising further doubts over his future…",
-   "image": "https://assets.goal.com/images/v3/getty-2311822267/crop/MM5DIMJYHA5DEMZVGY5G433XMU5DAORSGE4A====/GettyImages-2311822267.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/hunting-season-has-begun-donnarumma-s-blunders-and-city-s-case-whet-the-appetite-of-an-italian-giant/blte82f41b327c47671",
-   "time": "2026-12-27T15:46:30.784Z"
-  },
-  {
-   "id": "goal-1keioki",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Alisson backs Isak to end drought. Liverpool goalkeeper Alisson Becker has insisted that the entire squad must take responsibility for helping Alexander Isak rediscover his clinical edge. The Swedish international endured a frustrating afternoon during Saturday's 1-1 draw against Hull City, extending his recent barren run to…",
-   "image": "https://assets.goal.com/images/v3/getty-2311810228/crop/MM5DEOJXGY5DCNRXGQ5G433XMU5DGNZYHIZDCMA=/GettyImages-2311810228.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/alisson-backs-alexander-isak-through-liverpool-goal-drought-/blt3020d6a931bab959",
-   "time": "2026-12-27T15:40:21.654Z"
-  },
-  {
-   "id": "goal-yhsbrs",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "A different look and a golden sword: Yamal steals the show in the UAE. Barcelona star Lamine Yamal is continuing to enjoy his holiday in the UAE, using the break to get away from the pressure and recharge before competition resumes next month.",
-   "image": "https://assets.goal.com/images/v3/getty-2311579463/crop/MM5DCOBVGY5DCMBUGQ5G433XMU5DGMZ2GYYA====/GettyImages-2311579463.jpg",
-   "credit": "الصورة: Getty Images Entertainment",
-   "url": "https://www.goal.com/en/news/a-different-look-and-a-golden-sword-yamal-steals-the-show-in-the-uae/bltf0386a5327d319a7",
-   "time": "2026-12-27T15:36:45.920Z"
-  },
-  {
-   "id": "skysports-oowk21",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "'Oh he's back alright!' - Joao Pedro completes clinical hat-trick. Chelsea forward Joao Pedro completes his hat-trick against Coventry after being put through by Morgan Rogers.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-joao-pedro-chelsea_7442493.jpg?20261227152600",
+   "id": "bbc-12pl46a",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Sportsound: Reaction as Hearts edge by Hibs in the Edinburgh derby. Richard Gordon and the team review Hearts 1-0 Hibs in the Scottish Premiership",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0gf9mfx.jpg",
    "credit": "",
-   "url": "https://www.skysports.com/watch/video/13627866/goal-j-pedro-62-coventry-0-3-chelsea",
-   "time": "2026-12-27T15:23:00.000Z"
-  },
-  {
-   "id": "skysports-2ye9x2",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Joao Pedro and Palmer combine for Chelsea's second. Joao Pedro gets on the end of a flowing Chelsea move orchestrated by Cole Palmer to score his second at Coventry.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-joao-pedro-chelsea_7442484.jpg?20261227152106",
-   "credit": "",
-   "url": "https://www.skysports.com/watch/video/13627863/goal-j-pedro-56-coventry-0-2-chelsea",
-   "time": "2026-12-27T15:21:00.000Z"
-  },
-  {
-   "id": "goal-pt10av",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "After a change of strategy, will Modric renew his contract with Milan?. A phone call from coach Ruben Amorim, together with the stated interest of Milan's owners, settled Luka Modric's decision to give himself a fresh opportunity and keep wearing the Rossoneri shirt in Serie A after playing for Croatia at the 2026 World Cup.",
-   "image": "https://assets.goal.com/images/v3/getty-2308582092/crop/MM5DGOJSHE5DEMRRGA5G433XMU5DAORSGU2A====/GettyImages-2308582092.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/after-a-change-of-strategy-will-modric-renew-his-contract-with-milan/blt03afc4856bd64244",
-   "time": "2026-12-27T15:13:59.566Z"
-  },
-  {
-   "id": "goal-1hzsnb3",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "10 days that changed everything: could Lukaku be La Liga's transfer window surprise?. La Liga's winter transfer window could produce an unexpected deal, with Belgian striker Romelu Lukaku at its centre. He is now the subject of serious negotiations with a La Liga club, after interest in signing him moved from initial contacts…",
-   "image": "https://assets.goal.com/images/v3/getty-2306867141/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGQ4A====/GettyImages-2306867141.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/10-days-that-changed-everything-could-lukaku-be-la-liga-s-transfer-window-surprise/blt280a1fd277cc4b83",
-   "time": "2026-12-27T15:05:05.291Z"
+   "url": "https://www.bbc.co.uk/sounds/play/p0pwb7xc",
+   "time": "2026-12-27T15:31:00.000Z"
   },
   {
    "id": "skysports-13xioti",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Dorgu starts for Man Utd but Cunha absent vs Forest LIVE!.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7439115.jpg?20261221092100",
+   "text": "Man Utd and Forest goalless as hosts waste early momentum LIVE!.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7442561.jpg?20261227165258",
    "credit": "",
    "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/live/559611",
    "time": "2026-12-27T14:55:00.000Z"
-  },
-  {
-   "id": "skysports-1wurq4j",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Joao Pedro opens scoring after Chelsea carve through Coventry defence. Joao Pedro scores early on to silence the home crowd and give Chelsea a 1-0 lead.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-joao-pedro-chelsea_7442444.jpg?20261227141401",
-   "credit": "",
-   "url": "https://www.skysports.com/watch/video/13627843/goal-j-pedro-7-coventry-0-1-chelsea",
-   "time": "2026-12-27T14:12:00.000Z"
-  },
-  {
-   "id": "skysports-upo9tm",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "RefCam to make Scottish football debut in Old Firm on Sky Sports!.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-scottish-premiership_7442461.jpg?20261227143941",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
-   "time": "2026-12-27T14:00:00.000Z"
   },
   {
    "id": "skysports-18eorzq",
@@ -241,14 +231,14 @@
    "time": "2026-12-27T13:50:00.000Z"
   },
   {
-   "id": "skysports-1wr3mnu",
+   "id": "skysports-1o731i6",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Altena curls sensational free-kick to break derby deadlock!. Jordi Altena curls a sensational free-kick to break the deadlock in the derby between Hearts and Hibernian.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-freekick-goal_7442431.jpg?20261227133852",
+   "text": "Man Utd latest: Poch's biggest worry won't be solved in January, says Keane.",
+   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
    "credit": "",
-   "url": "https://www.skysports.com/watch/video/13627836/hearts-vs-hibernian-jordi-altena-curls-sensational-free-kick-to-break-derby-deadlock",
-   "time": "2026-12-27T13:35:00.000Z"
+   "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2026-12-27T13:31:00.000Z"
   },
   {
    "id": "fourfourtwo-scxti8",
@@ -269,6 +259,16 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/player/i-thought-i-was-moving-to-mainland-spain-i-didnt-realise-i-was-basically-moving-to-africa-oli-mcburnie-on-his-la-liga-experience-with-las-palmas",
    "time": "2026-12-27T13:00:00.000Z"
+  },
+  {
+   "id": "skysports-wstbwe",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Chelsea latest: Gusto and Penders staying in January, says Alonso.",
+   "image": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2026-12-27T11:00:00.000Z"
   },
   {
    "id": "fourfourtwo-tx2zyy",
@@ -311,6 +311,16 @@
    "time": "2026-12-27T10:00:00.000Z"
   },
   {
+   "id": "skysports-13g36lm",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "EFL latest: Oxford Utd boss Ramsey confirms Bristol City interest.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ramsey-oxford_7441578.jpg?20261226102857",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+   "time": "2026-12-27T09:19:00.000Z"
+  },
+  {
    "id": "fourfourtwo-19ipg3o",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -319,16 +329,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/team/i-was-rejected-nine-times-as-a-youngster-then-i-found-myself-winning-the-world-cup-again-with-pele-handing-me-the-trophy-i-could-never-have-imagined-it-cafu-on-his-incredible-career",
    "time": "2026-12-27T09:00:00.000Z"
-  },
-  {
-   "id": "bbc-19rm4ye",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Chiakha ready for move amid links to Celtic - gossip. Injury issues for Celtic as linked striker says he is ready to move away from Norway...",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/37ec/live/8efb35c0-01d0-11f2-857b-116d6e26972c.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o",
-   "time": "2026-12-27T08:40:07.000Z"
   },
   {
    "id": "bbc-1j0x64g",
@@ -341,6 +341,16 @@
    "time": "2026-12-27T08:35:14.000Z"
   },
   {
+   "id": "skysports-17j25vr",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Transfer Centre LIVE! Espanyol's Fernandez opens door for PL move.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-roberto-fernandez_7442309.jpg?20261227082313",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "time": "2026-12-27T08:26:00.000Z"
+  },
+  {
    "id": "fabrizioromano-14b122x",
    "page_id": "fabrizioromano",
    "page_name": "Fabrizio Romano",
@@ -349,6 +359,16 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/man-city-punishment-timeline-revealed",
    "time": "2026-12-27T08:21:33.000Z"
+  },
+  {
+   "id": "skysports-w95zip",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Merson: Man Utd's next two games are their biggest in 20 years. Paul Merson says Man Utd's next two games are their biggest in two decades.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-pochettino-man-utd_7439223.jpg?20261221115901",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson",
+   "time": "2026-12-27T07:10:00.000Z"
   },
   {
    "id": "fourfourtwo-1l7hrd2",
@@ -401,26 +421,6 @@
    "time": "2026-12-26T23:02:03.000Z"
   },
   {
-   "id": "bbc-drz9jg",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Doku spares Donnarumma's blushes as Man City beat Newcastle. Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d26c/live/1a770e20-0178-11f2-b462-6bbda1ac84cb.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo",
-   "time": "2026-12-26T22:37:47.000Z"
-  },
-  {
-   "id": "bbc-12hxxai",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Contentious Hull equaliser earns draw with Liverpool. Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0fc1/live/fa23fb90-016a-11f2-857b-116d6e26972c.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo",
-   "time": "2026-12-26T22:37:30.000Z"
-  },
-  {
    "id": "fabrizioromano-12e0afl",
    "page_id": "fabrizioromano",
    "page_name": "Fabrizio Romano",
@@ -429,16 +429,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/rio-ngumoha-outrageous-performance-liverpool-hull-city-stats",
    "time": "2026-12-26T20:54:01.000Z"
-  },
-  {
-   "id": "fourfourtwo-5b87tl",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Watch Newcastle United vs Manchester City: Free streams.",
-   "image": "https://cdn.mos.cms.futurecdn.net/rQmYYuXpyTcHqTDB2ncPwN-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/watch-newcastle-united-vs-manchester-city-premier-league-2026-27-free",
-   "time": "2026-12-26T17:00:00.000Z"
   },
   {
    "id": "fabrizioromano-1g90dp1",
@@ -459,6 +449,16 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/arsenal-eye-la-liga-defender-manchester",
    "time": "2026-12-25T09:40:46.000Z"
+  },
+  {
+   "id": "fabrizioromano-nvo2rh",
+   "page_id": "fabrizioromano",
+   "page_name": "Fabrizio Romano",
+   "text": "🚨 EXCL: Man United and Tottenham monitoring prolific 27-G/A attacker ahead of January window. Colombian striker on the radar of Premier League giants...",
+   "image": "https://substackcdn.com/image/fetch/$s_!gp9W!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9633920f-8d29-4f39-9f53-03a8d83ca550_1495x900.jpeg",
+   "credit": "",
+   "url": "https://thedailybriefing.io/p/excl-man-united-and-tottenham-monitoring",
+   "time": "2026-12-25T08:28:38.000Z"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-27T11:10:03.623Z",
+ "updated_at": "2026-12-27T12:05:15.547Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -68,7 +68,7 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ruben-dias-gianluigi-donnarumma_7442200.jpg?20261226214858",
    "credit": "",
    "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
-   "time": "2026-12-27T11:10:05.760Z"
+   "time": "2026-12-27T12:05:16.597Z"
   },
   {
    "id": "skysports-jgdab1",
@@ -78,7 +78,107 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-hull-liverpool_7442075.jpg?20261226185513",
    "credit": "",
    "url": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
-   "time": "2026-12-27T11:10:05.760Z"
+   "time": "2026-12-27T12:05:16.597Z"
+  },
+  {
+   "id": "goal-1khhqyi",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Not a coincidence: Endrick provokes Real Madrid while flirting with his wife. Brazilian Endrick has once again hinted at his desire to join Milan after posting a message on his Instagram account.",
+   "image": "https://assets.goal.com/images/v3/getty-2309810934/crop/MM5DGNJQGA5DCOJWHE5G433XMU5DAORRHAZA====/GettyImages-2309810934.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/not-a-coincidence-endrick-provokes-real-madrid-while-flirting-with-his-wife/blt102b94efac6edc6d",
+   "time": "2026-12-27T12:00:46.474Z"
+  },
+  {
+   "id": "goal-5d2g6v",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "First Nigerian and African manager guides Ipswich to clean sheet before Chelsea. Former Nigeria international Sone Aluko made history on Boxing Day as the first Nigerian and African manager in the Premier League. Stepping into the Ipswich Town dugout as caretaker, he immediately snapped their 35-game clean sheet drought with a…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087522750/crop/MM5DIMRQGA5DEMZWGM5G433XMU5DAORSGE4Q====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Sports Press Photo",
+   "url": "https://www.goal.com/en/news/sone-aluko-first-nigerian-african-manager-premier-league-ipswich/blt2b228c985929c687",
+   "time": "2026-12-27T12:00:13.080Z"
+  },
+  {
+   "id": "goal-113z3ut",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Foreign coach was interested in Feyenoord.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1060027567/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DCMBQGQ5DCNJQ/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / LaPresse",
+   "url": "https://www.goal.com/en/news/foreign-coach-was-interested-in-feyenoord/blt006e89f27c54a632",
+   "time": "2026-12-27T12:00:00.000Z"
+  },
+  {
+   "id": "goal-1kwazxh",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Flick blocks Balde Barca exit. Hansi Flick has reportedly intervened to prevent Alejandro Balde from leaving Barcelona during the upcoming January transfer window. Despite strong interest from Liverpool and the player’s lack of minutes earlier this term, the German manager is determined to keep his squad intact for the business…",
+   "image": "https://assets.goal.com/images/v3/getty-2292344706/crop/MM5DEMJXGY5DCMRSGQ5G433XMU5DMMZWHIYTCNY=/GettyImages-2292344706.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/hansi-flick-alejandro-balde-january-barcelona-german-liverpool-left-back-winter/blt2a6899e1c241dd45",
+   "time": "2026-12-27T11:59:09.632Z"
+  },
+  {
+   "id": "goal-53dj6m",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Isak's turbulent Boxing Day: \"Miss of the season\" and scandal. Alexander Isak missed a huge chance in Liverpool's draw. At the same time, serious allegations have emerged concerning one of the striker's transfers.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087523308/crop/MM5DGNJSGM5DCOJYGI5G433XMU5DAORRHAZQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Propaganda Photo",
+   "url": "https://www.goal.com/en/news/miss-of-the-season-and-money-laundering-scandal-turbulent-boxing-day-for-liverpool-s-alexander-isak/blt80f7f14c942a67d9",
+   "time": "2026-12-27T11:58:25.927Z"
+  },
+  {
+   "id": "goal-wgr6kn",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Szoboszlai slams 'scared' referee after Liverpool's frustrating draw at Hull City. Liverpool midfielder Dominik Szoboszlai has hit out at the officiating during the Reds' frustrating Boxing Day draw against Hull City. The Hungarian international suggested that referee Darren England may have been intimidated by the home crowd…",
+   "image": "https://assets.goal.com/images/v3/getty-2310817221/crop/MM5DIOBTGA5DENZRG45G433XMU5DAORQ/GettyImages-2310817221.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/liverpool-dominik-szoboszlai-scared-referee-hull-city-goal/blt95d9e09984021ea8",
+   "time": "2026-12-27T11:50:48.140Z"
+  },
+  {
+   "id": "goal-p9ger9",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"You'll be sacked in the morning\": Historic club with \"Real outpost\" slide towards relegation. Fulham are sinking deeper into crisis. Their last win came in October, manager Alvaro Arbeloa faces the sack, his Real Madrid recruits are struggling and a former Bayern Munich prospect has faded from view.",
+   "image": "https://assets.goal.com/images/v3/getty-2309506480/crop/MM5DGNBVGM5DCOJUGI5G433XMU5DAORRHAYA====/GettyImages-2309506480.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/you-ll-be-sacked-in-the-morning-historic-club-with-real-outpost-slide-towards-relegation/blt710005b811b4ef98",
+   "time": "2026-12-27T11:39:51.662Z"
+  },
+  {
+   "id": "goal-acysqx",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Holden explains Jakirovic absence in Liverpool draw. Hull City assistant head coach Dean Holden has provided a light-hearted explanation for why manager Sergej Jakirovic vanished from the touchline during Saturday's 1-1 draw with Liverpool. The Tigers boss was forced to retreat inside during the first half after feeling unwell…",
+   "image": "https://assets.goal.com/images/v3/getty-2309900716/crop/MM5DGNZRGI5DEMBYHA5G433XMU5DCOBUHI3DS===/GettyImages-2309900716.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/turkey-dean-holden-sergej-jakirovic-touchline-boxing-day-liverpool/blt6326184b3761514e",
+   "time": "2026-12-27T11:28:12.148Z"
+  },
+  {
+   "id": "goal-3lg2w2",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Arteta hints at January transfer spree as Arsenal look to protect Premier League lead. Arsenal manager Mikel Arteta has admitted that relying on the current squad’s fitness for the remainder of the season would be a \"risky\" strategy. Despite sitting comfortably at the top of the Premier League table, the Gunners boss appears…",
+   "image": "https://assets.goal.com/images/v3/blta164efff739f42ec/1600.jpg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/mikel-arteta-arsenal-january-transfers-gunners/blt327ec00ca3ba83d4",
+   "time": "2026-12-27T11:23:42.684Z"
+  },
+  {
+   "id": "skysports-12b46li",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Hearts host Hibs in Edinburgh derby LIVE on Sky!.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-scottish-premiership_7440648.jpg?20261223155058",
+   "credit": "",
+   "url": "https://www.skysports.com/football/hearts-vs-hibernian/live/558450",
+   "time": "2026-12-27T11:20:00.000Z"
   },
   {
    "id": "fourfourtwo-tx2zyy",
@@ -101,96 +201,6 @@
    "time": "2026-12-27T11:00:00.000Z"
   },
   {
-   "id": "goal-1d5ghal",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Anderson hails City momentum after Newcastle win. Elliot Anderson believes Manchester City are finding their stride at the perfect time following a hard-fought victory at St James' Park. The result moves Enzo Maresca's side significantly closer to the summit as the Premier League title race intensifies during the festive period.",
-   "image": "https://assets.goal.com/images/v3/getty-2310985733/crop/MM5DEOBQGA5DCNJXGU5G433XMU5DQMRRHIYTANI=/GettyImages-2310985733.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/elliot-anderson-manchester-city-enzo-maresca-arsenal-newcastle/blt4e0c9f634e1f09f0",
-   "time": "2026-12-27T10:58:49.205Z"
-  },
-  {
-   "id": "goal-wang9b",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Pochettino opens up on radical Man Utd rule changes as star admits ‘big shock’. Mauricio Pochettino has shed light on the rigorous new protocols he has introduced at Carrington as he battles to save Manchester United from a disastrous season. The Argentine coach has demanded a total physical and mental overhaul from a squad…",
-   "image": "https://assets.goal.com/images/v3/getty-2306376049/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORTGYYA====/GettyImages-2306376049.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/mauricio-pochettino-manchester-united/bltefe153f6c0d8623c",
-   "time": "2026-12-27T10:57:11.556Z"
-  },
-  {
-   "id": "goal-1043sbj",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Shobeir: Al Ahly say they will not be punished for withdrawal, with three scenarios facing the FA. Egyptian broadcaster Ahmed Shobeir has discussed Al Ahly's surprise withdrawal from the domestic Super Cup, outlining the scenarios open to the Egyptian FA as they deal with the situation.",
-   "image": "https://assets.goal.com/images/v3/bltb30f719227ace506/crop/MM5DCNJTGY5DQNRUHJXG653FHIYDUNJZGI======/01.jpg",
-   "credit": "الصورة: الحساب الرسمي للنادي الأهلي",
-   "url": "https://www.goal.com/en/news/shobeir-al-ahly-say-they-will-not-be-punished-for-withdrawal-with-three-scenarios-facing-the-fa/blt6cbddd0a5d91c432",
-   "time": "2026-12-27T10:42:02.995Z"
-  },
-  {
-   "id": "goal-40fttc",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "'Ajax receive bad news over Noa Lang'.",
-   "image": "https://assets.goal.com/images/v3/getty-2306716195/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRG4ZA====/GettyImages-2306716195.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/ajax-receive-bad-news-over-noa-lang/bltf8b6c9998ce8055d",
-   "time": "2026-12-27T10:41:51.443Z"
-  },
-  {
-   "id": "goal-kfehmi",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Haaland's fury exposes scale of the crisis as Donnarumma exhausts everyone's patience. The sight of Erling Haaland losing his temper after Manchester City conceded an equaliser against Newcastle United has raised questions about the frustration within the squad. Goalkeeper Gianluigi Donnarumma's repeated costly errors are now…",
-   "image": "https://assets.goal.com/images/v3/getty-2311816110/crop/MM5DGMZTGE5DCOBXGQ5G433XMU5DAORRG42A====/GettyImages-2311816110.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/haaland-s-fury-exposes-scale-of-the-crisis-as-donnarumma-exhausts-everyone-s-patience/bltc25a8622b462cbac",
-   "time": "2026-12-27T10:40:17.324Z"
-  },
-  {
-   "id": "goal-1fk9y89",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Donnarumma: Savaged by the press as Maresca runs out of patience!. Italy goalkeeper Gianluigi Donnarumma is set to be taken out of the firing line temporarily at Manchester City after a string of glaring errors.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087332818/crop/MM5DGMJXGM5DCNZYGU5G433XMU5DAORRGY3A====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Every Second Media",
-   "url": "https://www.goal.com/en/news/savaged-by-the-press-maresca-runs-out-of-patience-error-prone-gianluigi-donnarumma-set-to-lose-manchester-city-place/blt3bbd6374f8f69ac7",
-   "time": "2026-12-27T10:38:09.000Z"
-  },
-  {
-   "id": "goal-xl3bfx",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"Disastrous!\" Flagg makes history again but still finds fault. Flagg is already phenomenal, but he has been even more productive this December. Another record is his.",
-   "image": "https://assets.goal.com/images/v3/getty-2311842120/crop/MM5DGNJZGQ5DEMBSGI5G433XMU5DAORRHA3Q====/GettyImages-2311842120.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/disastrous-dallas-mavericks-cooper-flagg-makes-nba-history-again-but-criticises-himself/bltff77d852af9bd2a0",
-   "time": "2026-12-27T10:34:50.723Z"
-  },
-  {
-   "id": "goal-2ljjk7",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Arteta makes 'big alarm' admission as Arsenal boss warns of 'very dangerous' Palace. Mikel Arteta has issued a stern warning to his Arsenal squad, urging the reigning Premier League champions to maintain their relentless intensity during the festive period. Despite facing a string of struggling sides, the Gunners boss is…",
-   "image": "https://assets.goal.com/images/v3/getty-2310173016/crop/MM5DGMRZGY5DCOBVGQ5G433XMU5DIORYGI======/GettyImages-2310173016.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/mikel-arteta-arsenal-crystal-palace-thomas-frank/blt7509099778a843b4",
-   "time": "2026-12-27T10:31:59.548Z"
-  },
-  {
-   "id": "goal-el9gc5",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Arteta hints at Arsenal January moves after Vinicius exit reports. Arsenal manager Mikel Arteta has hinted that his club will move seriously to strengthen their squad in the January transfer window, after suggesting that relying on players staying free of injury in the second half of the season would be a \"risk\".",
-   "image": "https://assets.goal.com/images/v3/getty-2309670905/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3A====/GettyImages-2309670905.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/arteta-hints-at-arsenal-january-moves-after-vinicius-exit-reports/blt251356b2a27b20cc",
-   "time": "2026-12-27T10:28:29.693Z"
-  },
-  {
    "id": "fabrizioromano-glgro1",
    "page_id": "fabrizioromano",
    "page_name": "Fabrizio Romano",
@@ -209,16 +219,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/player/we-should-have-won-with-technology-in-this-day-and-age-thats-a-goal-martin-keown-on-how-his-big-moment-for-england-for-ruined",
    "time": "2026-12-27T10:00:00.000Z"
-  },
-  {
-   "id": "skysports-13g36lm",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "EFL latest: Oxford Utd boss Ramsey confirms Bristol City interest.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ramsey-oxford_7441578.jpg?20261226102857",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-   "time": "2026-12-27T09:19:00.000Z"
   },
   {
    "id": "fourfourtwo-19ipg3o",

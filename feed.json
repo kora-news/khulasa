@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-27T05:57:32.559Z",
+ "updated_at": "2026-12-27T06:58:42.941Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -68,7 +68,7 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ruben-dias-gianluigi-donnarumma_7442200.jpg?20261226214858",
    "credit": "",
    "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
-   "time": "2026-12-27T05:57:33.930Z"
+   "time": "2026-12-27T06:58:44.102Z"
   },
   {
    "id": "skysports-jgdab1",
@@ -78,7 +78,27 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-hull-liverpool_7442075.jpg?20261226185513",
    "credit": "",
    "url": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
-   "time": "2026-12-27T05:57:33.930Z"
+   "time": "2026-12-27T06:58:44.102Z"
+  },
+  {
+   "id": "goal-qer4k4",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Karl comparison: Hamann puzzled by Bayern interest in Ngumoha. Dietmar Hamann does not understand why Bayern Munich are interested in Liverpool's Rio Ngumoha while their own 18-year-old talent Lennart Karl is at times being talked down.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087311427/crop/MM5DKMBQGM5DEOBRGQ5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Eibner",
+   "url": "https://www.goal.com/en/news/lennart-karl-comparison-dietmar-hamann-puzzled-by-bayern-munich-interest-in-rio-ngumoha/blt23bf341ff8909b4f",
+   "time": "2026-12-27T06:49:38.622Z"
+  },
+  {
+   "id": "goal-1sjqgoy",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Gomez baffled by rule after costly touchline exit at Hull. Stand-in Liverpool captain Joe Gomez has admitted he felt like he was letting his team-mates down after being ordered off the pitch moments before Hull City equalised. The defender insisted he never asked for treatment following the challenge from Matt Crooks.",
+   "image": "https://assets.goal.com/images/v3/getty-2310817455/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2310817455.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/joe-gomez-frustrated-liverpool-hull-city-equaliser/blt4ac11cc17ad35c08",
+   "time": "2026-12-27T06:08:53.965Z"
   },
   {
    "id": "goal-1nms2me",
@@ -151,16 +171,6 @@
    "time": "2026-12-27T00:56:28.338Z"
   },
   {
-   "id": "goal-e2lu8j",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "In numbers: not just among goalkeepers, Donnarumma is the most dangerous player to his own team in the Premier League. Italian goalkeeper Gianluigi Donnarumma continued his run of costly errors for Manchester City, gifting Newcastle United their goal in the meeting between the two sides, which ended in a 2-1 win for the Sky…",
-   "image": "https://assets.goal.com/images/v3/getty-2311822238/crop/MM5DIMBYGU5DEMRZHA5G433XMU5DAORSGE2A====/GettyImages-2311822238.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/in-numbers-not-just-among-goalkeepers-donnarumma-is-the-most-dangerous-player-to-his-own-team-in-the-premier-league/blt55414e1fec310d28",
-   "time": "2026-12-27T00:12:37.891Z"
-  },
-  {
    "id": "bbc-19vi7i2",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -189,16 +199,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o",
    "time": "2026-12-26T23:41:23.000Z"
-  },
-  {
-   "id": "goal-ar1d0r",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Haaland draws level with Mbappe in the 2026 race as Raphinha sits top. Norwegian star Erling Haaland continued his prolific scoring form, leading Manchester City to a valuable 2-1 win away to hosts Newcastle United at St James' Park on Saturday in the 17th round of the Premier League.",
-   "image": "https://assets.goal.com/images/v3/getty-2311828097/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3A====/GettyImages-2311828097.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/haaland-draws-level-with-mbappe-in-the-2026-race-as-raphinha-sits-top/bltfa199d3d0d3623a9",
-   "time": "2026-12-26T23:29:33.308Z"
   },
   {
    "id": "bbc-yj6t6e",

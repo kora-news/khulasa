@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-26T23:55:27.554Z",
+ "updated_at": "2026-12-27T00:51:11.683Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -68,7 +68,7 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ruben-dias-gianluigi-donnarumma_7442200.jpg?20261226214858",
    "credit": "",
    "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
-   "time": "2026-12-26T23:55:28.168Z"
+   "time": "2026-12-27T00:51:12.688Z"
   },
   {
    "id": "skysports-jgdab1",
@@ -78,7 +78,37 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-hull-liverpool_7442075.jpg?20261226185513",
    "credit": "",
    "url": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
-   "time": "2026-12-26T23:55:28.168Z"
+   "time": "2026-12-27T00:51:12.688Z"
+  },
+  {
+   "id": "goal-e2lu8j",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "In numbers: not just among goalkeepers, Donnarumma is the most dangerous player to his own team in the Premier League. Italian goalkeeper Gianluigi Donnarumma continued his run of costly errors for Manchester City, gifting Newcastle United their goal in the meeting between the two sides, which ended in a 2-1 win for the Sky…",
+   "image": "https://assets.goal.com/images/v3/getty-2311822238/crop/MM5DIMBYGU5DEMRZHA5G433XMU5DAORSGE2A====/GettyImages-2311822238.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/in-numbers-not-just-among-goalkeepers-donnarumma-is-the-most-dangerous-player-to-his-own-team-in-the-premier-league/blt55414e1fec310d28",
+   "time": "2026-12-27T00:12:37.891Z"
+  },
+  {
+   "id": "bbc-19vi7i2",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Is the injury time out law flawed?. Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down on the ground long enough after being fouled to have been considered as requiring to be taken off the field to receive treatment, after Liverpool conceded an equaliser against Hull City while being forced to…",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a9b1/live/60b0d100-0187-11f2-83aa-1be806eb3ef7.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo",
+   "time": "2026-12-27T00:10:58.000Z"
+  },
+  {
+   "id": "bbc-f77k1t",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Donnarumma needs to be taken out of Man City team - Rooney. Match of the Day pundits Wayne Rooney and Glenn Murray believe Gianluigi Donnarumma should be dropped after another \"terrible\" mistake cost Manchester City a goal in their 2-1 win over Newcastle United in the Premier League.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e535/live/1e04b5d0-0185-11f2-b462-6bbda1ac84cb.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o",
+   "time": "2026-12-27T00:10:52.000Z"
   },
   {
    "id": "bbc-161lsjs",
@@ -91,14 +121,14 @@
    "time": "2026-12-26T23:41:23.000Z"
   },
   {
-   "id": "goal-1dkvs5h",
+   "id": "goal-ar1d0r",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Haaland draws level with Mbappe in 2026 race as Raphinha sits top. Norwegian star Erling Haaland continued his prolific scoring form, leading Manchester City to a valuable 2-1 win away at Newcastle United at St James' Park on Saturday, in the 17th round of the Premier League.",
+   "text": "Haaland draws level with Mbappe in the 2026 race as Raphinha sits top. Norwegian star Erling Haaland continued his prolific scoring form, leading Manchester City to a valuable 2-1 win away to hosts Newcastle United at St James' Park on Saturday in the 17th round of the Premier League.",
    "image": "https://assets.goal.com/images/v3/getty-2311828097/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3A====/GettyImages-2311828097.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/haaland-draws-level-with-mbappe-in-2026-race-as-raphinha-sits-top/bltfa199d3d0d3623a9",
-   "time": "2026-12-26T23:37:46.666Z"
+   "url": "https://www.goal.com/en/news/haaland-draws-level-with-mbappe-in-the-2026-race-as-raphinha-sits-top/bltfa199d3d0d3623a9",
+   "time": "2026-12-26T23:29:33.308Z"
   },
   {
    "id": "goal-cu2jvy",
@@ -239,36 +269,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo",
    "time": "2026-12-26T22:37:14.000Z"
-  },
-  {
-   "id": "bbc-rfzzkw",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Sunderland win at Everton as pressure mounts on Moyes. Sunderland earn a 2-0 away win over Everton to move four points clear of the relegation zone, as David Moyes' side suffer a third successive defeat in the Premier League.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/152a/live/db65d420-014d-11f2-83aa-1be806eb3ef7.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo",
-   "time": "2026-12-26T22:37:09.000Z"
-  },
-  {
-   "id": "bbc-rvlsau",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Gruev howler condemns Leeds to defeat at Villa. Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/09f8/live/2d25a310-0141-11f2-857b-116d6e26972c.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno",
-   "time": "2026-12-26T22:37:06.000Z"
-  },
-  {
-   "id": "goal-137hk5u",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Held captive in London: Arsenal tighten grip on Barcelona target and complicate his exit. Barcelona are still looking for ways to strengthen their defence, as they need to sign a defender capable of giving the team stability for years to come. However, one of the options to emerge recently appears to be beyond the reach of the…",
-   "image": "https://assets.goal.com/images/v3/getty-2299796976/crop/MM5DGNJRGM5DCOJXGY5G433XMU5DAORRHAZQ====/GettyImages-2299796976.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/held-captive-in-london-arsenal-tighten-grip-on-barcelona-target-and-complicate-his-exit/blt62239c55758a89da",
-   "time": "2026-12-26T22:36:05.081Z"
   },
   {
    "id": "skysports-1mma3ip",

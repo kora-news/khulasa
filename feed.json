@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-27T04:56:12.822Z",
+ "updated_at": "2026-12-27T05:57:32.559Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -68,7 +68,7 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ruben-dias-gianluigi-donnarumma_7442200.jpg?20261226214858",
    "credit": "",
    "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
-   "time": "2026-12-27T04:56:13.413Z"
+   "time": "2026-12-27T05:57:33.930Z"
   },
   {
    "id": "skysports-jgdab1",
@@ -78,7 +78,57 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-hull-liverpool_7442075.jpg?20261226185513",
    "credit": "",
    "url": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
-   "time": "2026-12-27T04:56:13.413Z"
+   "time": "2026-12-27T05:57:33.930Z"
+  },
+  {
+   "id": "goal-1nms2me",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Maresca considers resting Donnarumma as Doku backs keeper. Enzo Maresca has admitted he may rest goalkeeper Gianluigi Donnarumma after another costly blunder in Manchester City's 2-1 win at Newcastle United. Match-winner Jeremy Doku also spoke out after City rallied around the Italian following the mistake.",
+   "image": "https://assets.goal.com/images/v3/getty-2311836695/crop/MM5DIMZTGU5DENBTHA5G433XMU5DAORQ/GettyImages-2311836695.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/enzo-maresca-drop-gianluigi-donnarumma-jeremy-doku-man-city/blt9c933fd689f981a2",
+   "time": "2026-12-27T05:56:55.489Z"
+  },
+  {
+   "id": "goal-13eef86",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Iraola reveals linesman apology after controversial Hull equaliser. Andoni Iraola has claimed a match official apologised to him after Liverpool conceded a controversial equaliser while temporarily reduced to 10 men at Hull City. The Reds boss accused referee Darren England of making a string of mistakes before refusing to…",
+   "image": "https://assets.goal.com/images/v3/getty-2311815191/crop/MM5DGMZXGY5DCOBZHE5G433XMU5DCORQ/GettyImages-2311815191.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/andoni-iraola-linesman-sorry-darren-england-liverpool-hull/blt66cb1586ce3483d6",
+   "time": "2026-12-27T05:36:50.812Z"
+  },
+  {
+   "id": "goal-14ggewk",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Pochettino looks to Espanyol escape in Man Utd survival fight. Mauricio Pochettino has turned to his first managerial job at Espanyol as he bids to haul Manchester United off the foot of the Premier League. The Argentine explained why building a protective \"bubble\" and applying internal pressure matter more than outside…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087451548/crop/MM5DINRZHA5DENRUGM5G433XMU5DAORSHA4A====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Mark Pain",
+   "url": "https://www.goal.com/en/news/mauricio-pochettino-espanyol-relegation-blueprint-man-utd/blte5c56f8255b71ca0",
+   "time": "2026-12-27T05:34:46.256Z"
+  },
+  {
+   "id": "goal-1undsjv",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Pochettino coy on Amad future ahead of January window. Mauricio Pochettino has addressed speculation surrounding Amad's future ahead of the January transfer window. The Manchester United head coach also explained why he refuses to make public promises over potential new signings next month.",
+   "image": "https://assets.goal.com/images/v3/getty-2307910106/crop/MM5DGMZQG45DCOBWGA5G433XMU5DAORQ/GettyImages-2307910106.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/mauricio-pochettino-amad-manchester-united-january-future/bltb1eb48b0ce40e121",
+   "time": "2026-12-27T05:16:44.233Z"
+  },
+  {
+   "id": "goal-cz4iak",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Maddison hails Bournemouth winner and Spurs' home turnaround. James Maddison struck his fifth goal of the season to hand Tottenham Hotspur a 1-0 Boxing Day win over Bournemouth. The England midfielder opened up on returning from a year out injured, while Roberto De Zerbi praised the \"special player\" driving Spurs forward.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087529913/crop/MM5DGNRQGA5DEMBSGU5G433XMU5DAORRHA4A====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Action Plus",
+   "url": "https://www.goal.com/en/news/james-maddison-tottenham-bournemouth-winner-home-form/blt5976ad623814dd77",
+   "time": "2026-12-27T05:01:26.221Z"
   },
   {
    "id": "goal-1ci09dx",
@@ -149,56 +199,6 @@
    "credit": "الصورة: Getty Images Sport",
    "url": "https://www.goal.com/en/news/haaland-draws-level-with-mbappe-in-the-2026-race-as-raphinha-sits-top/bltfa199d3d0d3623a9",
    "time": "2026-12-26T23:29:33.308Z"
-  },
-  {
-   "id": "goal-cu2jvy",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "New challenge awaits Mourinho's golden signing in 2027. Marc Cucurella has put an end to the instability Real Madrid suffered for many years at left-back, establishing himself as a key figure in Jose Mourinho's plans.",
-   "image": "https://assets.goal.com/images/v3/getty-2307898722/crop/MM5DCNBSGQ5DQMBRHJXG653FHIZDKOB2GE2DS===/GettyImages-2307898722.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/new-challenge-awaits-mourinho-s-golden-signing-in-2027/blt61f4b0ec0b7c4442",
-   "time": "2026-12-26T23:28:27.803Z"
-  },
-  {
-   "id": "goal-1tdk5b5",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Dias consoling Donnarumma infuriates Man United legend: he deserved a real rollicking. Manchester City's Portuguese defender Ruben Dias raised eyebrows after making a point of consoling and celebrating with team-mate Gianluigi Donnarumma, following the Italian goalkeeper's costly error against Newcastle United during the teams'…",
-   "image": "https://assets.goal.com/images/v3/getty-2311821893/crop/MM5DGNBXGI5DCOJVGM5G433XMU5DOORQ/GettyImages-2311821893.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/dias-consoling-donnarumma-infuriates-man-united-legend-he-deserved-a-real-rollicking/blt010791d8545659cc",
-   "time": "2026-12-26T23:25:29.667Z"
-  },
-  {
-   "id": "goal-1ksxe8d",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Hasn't led a team in 12 years: who is Inzaghi's replacement at Al-Hilal?. Al-Hilal have revealed the coach who will lead the team on an interim basis in the coming period in place of Italian coach Simone Inzaghi.",
-   "image": "https://assets.goal.com/images/v3/getty-1252776820/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-1252776820.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/hasn-t-led-a-team-in-12-years-who-is-inzaghi-s-replacement-at-al-hilal/blt0698e147660513c3",
-   "time": "2026-12-26T23:24:26.526Z"
-  },
-  {
-   "id": "goal-tw7vww",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Spanish lifeline for Real Madrid star as Mourinho holds the final say on his exit. Thiago Pitarch's future at Real Madrid has taken a new turn after he emerged on Racing Santander's radar, in a move that could give the young midfielder the chance to get more playing time in the second half of the season.",
-   "image": "https://assets.goal.com/images/v3/getty-2310898798/crop/MM5DINBSGM5DENBYHA5G433XMU5DAORTGE4A====/GettyImages-2310898798.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/spanish-lifeline-for-real-madrid-star-as-mourinho-holds-the-final-say-on-his-exit/blt516de62d320dd977",
-   "time": "2026-12-26T23:11:53.302Z"
-  },
-  {
-   "id": "goal-1tdenqh",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Is enough enough? Maresca threatens Donnarumma. Gianluigi Donnarumma's error against Newcastle United has once again raised questions about the Manchester City goalkeeper's form. The Italian almost cost his side the points in the Premier League's Matchweek 17 \"Boxing Day\" clash, which ended in a 2-1 win for his team on Saturday…",
-   "image": "https://assets.goal.com/images/v3/getty-2311822204/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3A====/GettyImages-2311822204.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/is-enough-enough-maresca-threatens-donnarumma/blt205394a2734e6fca",
-   "time": "2026-12-26T23:06:46.826Z"
   },
   {
    "id": "bbc-yj6t6e",

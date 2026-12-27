@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-27T12:05:15.547Z",
+ "updated_at": "2026-12-27T13:06:34.959Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -68,7 +68,7 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ruben-dias-gianluigi-donnarumma_7442200.jpg?20261226214858",
    "credit": "",
    "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
-   "time": "2026-12-27T12:05:16.597Z"
+   "time": "2026-12-27T13:06:35.534Z"
   },
   {
    "id": "skysports-jgdab1",
@@ -78,7 +78,97 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-hull-liverpool_7442075.jpg?20261226185513",
    "credit": "",
    "url": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
-   "time": "2026-12-27T12:05:16.597Z"
+   "time": "2026-12-27T13:06:35.534Z"
+  },
+  {
+   "id": "fourfourtwo-112o3dh",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Oli McBurnie on his La Liga experience with Las Palmas.",
+   "image": "https://cdn.mos.cms.futurecdn.net/bk2WtgMMigpsgwUP7j7xaV-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/player/i-thought-i-was-moving-to-mainland-spain-i-didnt-realise-i-was-basically-moving-to-africa-oli-mcburnie-on-his-la-liga-experience-with-las-palmas",
+   "time": "2026-12-27T13:00:00.000Z"
+  },
+  {
+   "id": "goal-vobg8f",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Rashford's future: could United spoil Bayern's plan?. Bayern Munich's interest in signing Marcus Rashford has reopened speculation over the England forward's future, with the German club needing to bolster their attacking options in the winter transfer window and Manchester United looking to make money from some of their…",
+   "image": "https://assets.goal.com/images/v3/getty-2309803276/crop/MM5DINBRGM5DENBYGI5G433XMU5DAORSGMYA====/GettyImages-2309803276.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/rashford-s-future-could-united-spoil-bayern-s-plan/blt40d60d6fd6132d65",
+   "time": "2026-12-27T12:50:43.933Z"
+  },
+  {
+   "id": "goal-1cczayt",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "PSV target De Bruyne sends clear signal to Napoli.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087200518/crop/MM5DENZWHA5DCNJVG45G433XMU5DKMBVHIYA====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Fotoagenzia",
+   "url": "https://www.goal.com/en/news/psv-target-de-bruyne-sends-clear-signal-to-napoli/blt58f2cfde7da99c17",
+   "time": "2026-12-27T12:49:44.517Z"
+  },
+  {
+   "id": "goal-sfktd6",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "United line up shock move for Juve defender as Bianconeri open to January transfer. Manchester United have reportedly identified Juventus defender Lloyd Kelly as a primary target for the upcoming January transfer window. With the Red Devils currently languishing at the bottom of the Premier League table, manager Mauricio…",
+   "image": "https://assets.goal.com/images/v3/getty-2307759057/crop/MM5DGMRZGY5DCOBVGQ5G433XMU5DIORQ/GettyImages-2307759057.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/man-utd-juventus-lloyd-kelly-transfer-mauricio-pochettino/blt82b9e48354022b16",
+   "time": "2026-12-27T12:41:01.189Z"
+  },
+  {
+   "id": "skysports-1o731i6",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Man Utd latest: Players arrive at Old Trafford four hours early.",
+   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2026-12-27T12:31:00.000Z"
+  },
+  {
+   "id": "goal-184znen",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "PSG plot €100m Yildiz raid on Juve. Paris Saint-Germain have sensationally opened negotiations with Juventus over a stunning January swoop for Kenan Yıldız. Facing Financial Fair Play pressure, the Bianconeri no longer view their No. 10 as untouchable and have slapped a €100m price tag on the Turkey star, with Premier League…",
+   "image": "https://assets.goal.com/images/v3/getty-2291800167/crop/MM5DGNJTGY5DCOJYHE5G433XMU5DAORQ/GettyImages-2291800167.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/psg-eur100m-kenan-yildiz-french-juventus-arsenal-chelsea/blt7bebbcbfd893db2e",
+   "time": "2026-12-27T12:29:14.188Z"
+  },
+  {
+   "id": "goal-mr48mq",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Shobeir: Bakrar and Benjdida's futures decided, two domestic players on their way to Al Ahly. Media personality Ahmed Shobeir revealed on Sunday the moves Al Ahly are making ahead of the upcoming winter transfer window, discussing the team's defensive needs and the situation of strikers Soufiane Benjdida and Mounsef Bakrar, as…",
+   "image": "https://assets.goal.com/images/v3/getty-2310343353/crop/MM5DCOBVGY5DCMBUGQ5G433XMU5DENZSHIYA====/GettyImages-2310343353.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/shobeir-bakrar-and-benjdida-s-futures-decided-two-domestic-players-on-their-way-to-al-ahly/blteb39c336ca2134d0",
+   "time": "2026-12-27T12:19:24.944Z"
+  },
+  {
+   "id": "goal-c3zw0",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Isak's turbulent Boxing Day: \"Miss of the season\" and scandal. A glaring miss, a 1-1 draw with Hull City and an investigation linked to an old transfer: Liverpool's Alexander Isak had a Boxing Day evening to forget.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087523308/crop/MM5DGNJSGM5DCOJYGI5G433XMU5DAORRHAZQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Propaganda Photo",
+   "url": "https://www.goal.com/en/news/as-if-he-d-gifted-the-opposition-a-goal-liverpool-s-alexander-isak-leaves-observers-stunned/blt80f7f14c942a67d9",
+   "time": "2026-12-27T12:12:56.703Z"
+  },
+  {
+   "id": "goal-qm307s",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Former Real Madrid and Barcelona target: United come knocking for major German deal. Manchester United have set their sights on a high-profile defensive target, a player previously linked with Real Madrid and Barcelona, in a fresh move to strengthen their back line. They face expected competition for a player rated by a number…",
+   "image": "https://assets.goal.com/images/v3/getty-2310918601/crop/MM5DENZRGI5DCNJSGY5G433XMU5DAORRGQ3A====/GettyImages-2310918601.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/former-real-madrid-and-barcelona-target-united-come-knocking-for-major-german-deal/bltbc17722c317b4f5f",
+   "time": "2026-12-27T12:10:35.156Z"
   },
   {
    "id": "goal-1khhqyi",
@@ -101,81 +191,21 @@
    "time": "2026-12-27T12:00:13.080Z"
   },
   {
-   "id": "goal-113z3ut",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Foreign coach was interested in Feyenoord.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1060027567/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DCMBQGQ5DCNJQ/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / LaPresse",
-   "url": "https://www.goal.com/en/news/foreign-coach-was-interested-in-feyenoord/blt006e89f27c54a632",
+   "id": "skysports-boxz0d",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Coventry vs Chelsea team news as Joao Pedro and Palmer start LIVE!.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-coventry_7439116.jpg?20261221092130",
+   "credit": "",
+   "url": "https://www.skysports.com/football/coventry-city-vs-chelsea/live/559605",
    "time": "2026-12-27T12:00:00.000Z"
-  },
-  {
-   "id": "goal-1kwazxh",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Flick blocks Balde Barca exit. Hansi Flick has reportedly intervened to prevent Alejandro Balde from leaving Barcelona during the upcoming January transfer window. Despite strong interest from Liverpool and the player’s lack of minutes earlier this term, the German manager is determined to keep his squad intact for the business…",
-   "image": "https://assets.goal.com/images/v3/getty-2292344706/crop/MM5DEMJXGY5DCMRSGQ5G433XMU5DMMZWHIYTCNY=/GettyImages-2292344706.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/hansi-flick-alejandro-balde-january-barcelona-german-liverpool-left-back-winter/blt2a6899e1c241dd45",
-   "time": "2026-12-27T11:59:09.632Z"
-  },
-  {
-   "id": "goal-53dj6m",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Isak's turbulent Boxing Day: \"Miss of the season\" and scandal. Alexander Isak missed a huge chance in Liverpool's draw. At the same time, serious allegations have emerged concerning one of the striker's transfers.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087523308/crop/MM5DGNJSGM5DCOJYGI5G433XMU5DAORRHAZQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Propaganda Photo",
-   "url": "https://www.goal.com/en/news/miss-of-the-season-and-money-laundering-scandal-turbulent-boxing-day-for-liverpool-s-alexander-isak/blt80f7f14c942a67d9",
-   "time": "2026-12-27T11:58:25.927Z"
-  },
-  {
-   "id": "goal-wgr6kn",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Szoboszlai slams 'scared' referee after Liverpool's frustrating draw at Hull City. Liverpool midfielder Dominik Szoboszlai has hit out at the officiating during the Reds' frustrating Boxing Day draw against Hull City. The Hungarian international suggested that referee Darren England may have been intimidated by the home crowd…",
-   "image": "https://assets.goal.com/images/v3/getty-2310817221/crop/MM5DIOBTGA5DENZRG45G433XMU5DAORQ/GettyImages-2310817221.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/liverpool-dominik-szoboszlai-scared-referee-hull-city-goal/blt95d9e09984021ea8",
-   "time": "2026-12-27T11:50:48.140Z"
-  },
-  {
-   "id": "goal-p9ger9",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"You'll be sacked in the morning\": Historic club with \"Real outpost\" slide towards relegation. Fulham are sinking deeper into crisis. Their last win came in October, manager Alvaro Arbeloa faces the sack, his Real Madrid recruits are struggling and a former Bayern Munich prospect has faded from view.",
-   "image": "https://assets.goal.com/images/v3/getty-2309506480/crop/MM5DGNBVGM5DCOJUGI5G433XMU5DAORRHAYA====/GettyImages-2309506480.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/you-ll-be-sacked-in-the-morning-historic-club-with-real-outpost-slide-towards-relegation/blt710005b811b4ef98",
-   "time": "2026-12-27T11:39:51.662Z"
-  },
-  {
-   "id": "goal-acysqx",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Holden explains Jakirovic absence in Liverpool draw. Hull City assistant head coach Dean Holden has provided a light-hearted explanation for why manager Sergej Jakirovic vanished from the touchline during Saturday's 1-1 draw with Liverpool. The Tigers boss was forced to retreat inside during the first half after feeling unwell…",
-   "image": "https://assets.goal.com/images/v3/getty-2309900716/crop/MM5DGNZRGI5DEMBYHA5G433XMU5DCOBUHI3DS===/GettyImages-2309900716.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/turkey-dean-holden-sergej-jakirovic-touchline-boxing-day-liverpool/blt6326184b3761514e",
-   "time": "2026-12-27T11:28:12.148Z"
-  },
-  {
-   "id": "goal-3lg2w2",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Arteta hints at January transfer spree as Arsenal look to protect Premier League lead. Arsenal manager Mikel Arteta has admitted that relying on the current squad’s fitness for the remainder of the season would be a \"risky\" strategy. Despite sitting comfortably at the top of the Premier League table, the Gunners boss appears…",
-   "image": "https://assets.goal.com/images/v3/blta164efff739f42ec/1600.jpg",
-   "credit": "الصورة: Getty Images",
-   "url": "https://www.goal.com/en/news/mikel-arteta-arsenal-january-transfers-gunners/blt327ec00ca3ba83d4",
-   "time": "2026-12-27T11:23:42.684Z"
   },
   {
    "id": "skysports-12b46li",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Hearts host Hibs in Edinburgh derby LIVE on Sky!.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-scottish-premiership_7440648.jpg?20261223155058",
+   "text": "WOW! Braga misses penalty for Hearts in derby vs Hibs LIVE!.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-hearts-hibernian_7442395.jpg?20261227125256",
    "credit": "",
    "url": "https://www.skysports.com/football/hearts-vs-hibernian/live/558450",
    "time": "2026-12-27T11:20:00.000Z"
@@ -301,26 +331,6 @@
    "time": "2026-12-27T07:05:00.000Z"
   },
   {
-   "id": "skysports-1izr95",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw. Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored their controversial equaliser.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-joe-gomez-liverpool_7442162.jpg?20261226203354",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
-   "time": "2026-12-27T07:05:00.000Z"
-  },
-  {
-   "id": "skysports-1y846sm",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Do Arsenal have a midfield dilemma?. Arsenal are back to winning ways but a dilemma still remains. Who is the best player to sit next to Declan Rice and Martin Odegaard in midfield?",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-arsenal-midifeld_7440449.jpg?20261223105217",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13627017/arsenal-have-a-midfield-dilemma-so-who-should-play-alongside-declan-rice-and-martin-odegaard-in-the-middle",
-   "time": "2026-12-27T07:03:00.000Z"
-  },
-  {
    "id": "fourfourtwo-1l7hrd2",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -429,16 +439,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/competition/watch-hull-city-vs-liverpool-premier-league-2026-27-free",
    "time": "2026-12-26T14:30:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-196pdjr",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Cenk Tosun on how he almost made his Crystal Palace move sooner.",
-   "image": "https://cdn.mos.cms.futurecdn.net/PHnSGUb6BGfvYr9Xas6VxL-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/person/player/in-the-summer-i-could-have-moved-to-crystal-palace-they-offered-around-eur15-million-but-the-president-said-it-wasnt-enough-for-a-player-of-my-quality-cenk-tosun-on-nearly-joining-the-eagles-sooner",
-   "time": "2026-12-26T13:00:00.000Z"
   },
   {
    "id": "fabrizioromano-1g90dp1",

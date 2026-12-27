@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-27T22:18:05.075Z",
+ "updated_at": "2026-12-27T23:19:18.303Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,54 +61,124 @@
  ],
  "posts": [
   {
-   "id": "bbc-ab3h6s",
+   "id": "goal-ztt5mn",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Sweeping Catalan attack on Mourinho: 'A loser who is only good at making noise'. Real Madrid head coach Jose Mourinho has come under a sweeping attack from Catalonia, just months after his return to the club.",
+   "image": "https://assets.goal.com/images/v3/getty-2310898798/crop/MM5DINBRGY5DENBYGQ5G433XMU5DAORRG43A====/GettyImages-2310898798.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/sweeping-catalan-attack-on-mourinho-a-loser-who-is-only-good-at-making-noise/blt95328970a817869e",
+   "time": "2026-12-27T23:04:07.707Z"
+  },
+  {
+   "id": "bbc-1csdhmd",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
-   "text": "Watch: Match of the Day. Highlights from three games as the festive Premier League fixtures continue.",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvtr10.jpg",
+   "text": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?. Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c92e/live/b5dfd1d0-0245-11f2-bbe6-b9c16e1f1995.jpg",
    "credit": "",
-   "url": "https://www.bbc.co.uk/iplayer/episode/m0035zc4",
-   "time": "2026-12-27T23:01:25.000Z"
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro",
+   "time": "2026-12-27T23:01:46.000Z"
   },
   {
-   "id": "goal-q3ghno",
+   "id": "bbc-4ezzls",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Should Arsenal's goal have been ruled out for handball?. Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kyle Havertz's goal for Arsenal at Crystal Palace.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5915/live/712a8e40-0245-11f2-b462-6bbda1ac84cb.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo",
+   "time": "2026-12-27T23:01:18.000Z"
+  },
+  {
+   "id": "goal-177mdr0",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Arteta opens fire on Arsenal players and admits costly mistakes. Arsenal manager Mikel Arteta openly criticised his players' performance after a disappointing 1-1 draw with Crystal Palace at Selhurst Park on Sunday evening in the 17th round of the Premier League. The result has reopened questions about whether the London club…",
-   "image": "https://assets.goal.com/images/v3/getty-2311917335/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORQ/GettyImages-2311917335.jpg",
+   "text": "TRANSFER WINDOW OPENS: 10 players to watch. With the football calendar for 2026 now complete, attention turns to 2027: the months ahead in the league and cup competitions, and the transfer window that will open the year and shape the fortunes of many teams and players.",
+   "image": "https://assets.goal.com/images/v3/blt8188ad25930bb62a/5affd6af-9852-4816-838f-15b6d76fd029.jpg",
+   "credit": "الصورة: getty",
+   "url": "https://www.goal.com/en/lists/endrick-varela-chiesa-and-more-10-players-who-could-change-clubs-in-january/blt9eef6541618bd296",
+   "time": "2026-12-27T22:56:19.415Z"
+  },
+  {
+   "id": "goal-1cu6yk",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "€14 million leaves Barcelona facing three legal battles. At a time when Barcelona are trying to overcome their economic crises and restore their financial balance, the Catalan club are being pursued by a series of legal disputes with former players. These have turned into open cases that threaten to place fresh financial…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087126867/crop/MM5DGNZWGA5DEMJRGU5G433XMU5DCMRUGQ5DEMBZ/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / NurPhoto",
+   "url": "https://www.goal.com/en/news/eur14-million-leaves-barcelona-facing-three-legal-battles/blt7879e96395d55143",
+   "time": "2026-12-27T22:51:30.988Z"
+  },
+  {
+   "id": "goal-v9n2ji",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"I hate myself\": Glasner puts himself in the dock after Manchester United defeat. Nottingham Forest's Austrian manager Oliver Glasner did not just take responsibility for the defeat to Manchester United. He turned harsh criticism on himself, a scene that showed the depth of his frustration after his side lost 2-0 in the 17th…",
+   "image": "https://assets.goal.com/images/v3/getty-2311911979/crop/MM5DGOJVGI5DEMRSGM5G433XMU5DAORQ/GettyImages-2311911979.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/arteta-opens-fire-on-arsenal-players-and-admits-costly-mistakes/blt2fc19a99f3891dee",
-   "time": "2026-12-27T22:10:53.638Z"
+   "url": "https://www.goal.com/en/news/i-hate-myself-glasner-puts-himself-in-the-dock-after-manchester-united-defeat/blta4e40d606f522f91",
+   "time": "2026-12-27T22:46:23.330Z"
   },
   {
-   "id": "goal-r4198o",
+   "id": "goal-1vpfgkz",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Major refereeing surprise ahead of Al-Hilal v Al-Nassr derby!. Romanian referee Stefan Kovacs is now in the frame to take charge of the eagerly awaited clash between Al-Nassr and Al-Hilal in the 17th round of the Roshn Saudi League. The highly anticipated showdown will be staged at \"Al-Awwal Park\" and has attracted huge…",
-   "image": "https://assets.goal.com/images/v3/getty-2275861790/crop/MM5DGNBUGA5DCOJTGU5G433XMU5DGOBXHIYTANA=/GettyImages-2275861790.jpg",
+   "text": "Video: \"I didn't want to get to this moment\" as Valverde breaks down in tears on camera. Away from the competition and the pressures of football, one of Real Madrid's captains shared a moving, deeply human moment after being overcome by tears on camera while recalling his childhood and the sacrifices his parents made to set him…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087168292/crop/MM5DINRWGE5DENRSGI5G433XMU5DAORSGQZQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / DeFodi Images",
+   "url": "https://www.goal.com/en/news/video-i-didn-t-want-to-get-to-this-moment-as-valverde-breaks-down-in-tears-on-camera/blt35d4505cf3f066c0",
+   "time": "2026-12-27T22:35:05.166Z"
+  },
+  {
+   "id": "goal-1f3qpo7",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "End of a historic era: 4 reasons that led Al-Hilal to part ways with Salem Al-Dawsari!. Al-Hilal fans could be facing one of the saddest moments in the club's modern history. Reports have begun to emerge that the board are leaning towards not renewing the contract of captain Salem Al-Dawsari, who is nearing the end of an…",
+   "image": "https://assets.goal.com/images/v3/getty-2309670603/crop/MM5DIOJWGA5DENZZGA5G433XMU5DAORSGU4Q====/GettyImages-2309670603.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/major-refereeing-surprise-ahead-of-al-hilal-v-al-nassr-derby/blt81c20a745f8f21a3",
-   "time": "2026-12-27T21:56:09.031Z"
+   "url": "https://www.goal.com/en/news/end-of-a-historic-era-4-reasons-that-led-al-hilal-to-part-ways-with-salem-al-dawsari/bltfc182c518c3d61fa",
+   "time": "2026-12-27T22:34:48.275Z"
   },
   {
-   "id": "goal-a72tbr",
+   "id": "goal-64iwdj",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Egypt coach meets Hamza Abdelkarim amid uncertainty over his future. Egypt head coach Ali Maher welcomed Barcelona player Hamza Abdelkarim at the headquarters of the Egyptian Football Association.",
-   "image": "https://assets.goal.com/images/v3/getty-2304593639/crop/MM5DCNZWGA5DSOJQHJXG653FHIZTQOB2GEYTAMQ=/GettyImages-2304593639.jpg",
+   "text": "Mokwena hits out at the reality facing coaches after Wydad spell and sparks debate with unexpected remark. Pyramids coach Rhulani Mokwena made some striking comments after the valuable win over Zamalek. The South African recalled his previous spell at Moroccan side Wydad and spoke frankly about how results shape a coach's…",
+   "image": "https://assets.goal.com/images/v3/getty-2149760410/crop/MM5DENZTGY5DCNJTHE5G433XMU5DGNZWHIYA====/GettyImages-2149760410.jpg",
    "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/egypt-coach-meets-hamza-abdelkarim-amid-uncertainty-over-his-future/bltf6eca35682d9e992",
-   "time": "2026-12-27T21:55:40.248Z"
+   "url": "https://www.goal.com/en/news/mokwena-hits-out-at-the-reality-facing-coaches-after-wydad-spell-and-sparks-debate-with-unexpected-remark/blt601e273f1f757eed",
+   "time": "2026-12-27T22:30:48.426Z"
   },
   {
-   "id": "goal-1mf9mmu",
+   "id": "goal-6f9rx2",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "A night to forget at Al-Awwal Park: Al-Nassr break with tradition after Super Cup triumph. Saudi side Al-Nassr broke with tradition after winning the Super Cup, suffering a surprise 2-1 defeat to Emirati club Al-Wasl at Al-Awwal Park on Sunday evening. The rearranged AFC Champions League Elite group-stage fixture cost them a…",
-   "image": "https://assets.goal.com/images/v3/getty-2310909907/crop/MM5DIMRZGI5DENBRGQ5G433XMU5DAORSGIZQ====/GettyImages-2310909907.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/a-night-to-forget-at-al-awwal-park-al-nassr-break-with-tradition-after-super-cup-triumph/blt82b1254cb67a50f5",
-   "time": "2026-12-27T21:52:52.466Z"
+   "text": "Mourinho's solidity is not enough: Real Madrid unable to keep pace with Barcelona's onslaught. Although coach José Mourinho has succeeded in building a defensive wall that has given Real Madrid a solidity the team lacked in previous spells, that strength has not been enough to cope with the attacking hurricane Hansi Flick is…",
+   "image": "https://assets.goal.com/images/v3/getty-2301541328/crop/MM5DENZWHA5DCNJVG45G433XMU5DMNZWHIYTMNQ=/GettyImages-2301541328.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/mourinho-s-solidity-is-not-enough-real-madrid-unable-to-keep-pace-with-barcelona-s-onslaught/blt81d861f136944c75",
+   "time": "2026-12-27T22:29:26.384Z"
+  },
+  {
+   "id": "goal-a0ddl1",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Within hours: Valencia very close to signing Moroccan international star. A press report said on Sunday that Valencia are closing in on the signing of a standout Moroccan star in the winter transfer window, which opens in a few days.",
+   "image": "https://assets.goal.com/images/v3/getty-2255668351/crop/MM5DGMBZGM5DCNZUGA5G433XMU5DAORRGYYA====/GettyImages-2255668351.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/within-hours-valencia-very-close-to-signing-moroccan-international-star/bltb208be098983f2fb",
+   "time": "2026-12-27T22:29:14.082Z"
+  },
+  {
+   "id": "skysports-1m9iou",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Keane: 'Complacent' Arsenal slacking and giving teams hope. Roy Keane accused Arsenal off \"slacking off\" and \"giving teams hope\" after throwing away their lead in a 1-1 draw at Crystal Palace.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-arsenal-rice_7442757.jpg?20261227224006",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13627908/arsenal-accused-of-complacency-after-crystal-palace-draw-as-premier-league-lead-cut-to-four-points",
+   "time": "2026-12-27T22:00:00.000Z"
   },
   {
    "id": "bbc-16w7n07",
@@ -129,46 +199,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo",
    "time": "2026-12-27T21:50:09.000Z"
-  },
-  {
-   "id": "goal-5wdiuv",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Where does Yildiz to PSG stand? Figures, doubts, bonuses and Juventus' position. Paris Saint-Germain are serious about signing Kenan Yildiz and, after talks a few days ago, are now preparing their first offer to Juventus.",
-   "image": "https://assets.goal.com/images/v3/getty-2309308015/crop/MM5DENRYHA5DCNJRGI5G433XMU5DGMRWHI2DS===/GettyImages-2309308015.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/where-does-yildiz-to-paris-saint-germain-stand-the-figures-the-talks-and-juventus-position/bltb3f7d1fd7f0209df",
-   "time": "2026-12-27T21:49:51.628Z"
-  },
-  {
-   "id": "goal-5xy22u",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Glasner 'hates himself' after Forest defeat. Nottingham Forest manager Oliver Glasner has issued a scathing self-assessment following his side's disappointing 2-0 defeat against Manchester United on Sunday afternoon. The Austrian tactician refused to hide behind his players after a clinical second-half blitz from the Red Devils…",
-   "image": "https://assets.goal.com/images/v3/getty-2311913279/crop/MM5DEOJWGA5DCNRWGU5G433XMU5DINZXHIZDEOA=/GettyImages-2311913279.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/oliver-glasner-takes-responsibility-nottingham-forest-set-piece-failures-man-utd-defeat/blt3ef6f15dcb423a25",
-   "time": "2026-12-27T21:49:14.259Z"
-  },
-  {
-   "id": "goal-udpg2j",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Lampard 'emotional' over Chelsea fans' tribute in reported WhatsApp message. Frank Lampard has reportedly admitted that the travelling Chelsea fans' tribute left him emotional after Coventry City were beaten 3-1 by his former club at the CBS Arena on Sunday. In a WhatsApp message shared online, the 48-year-old praised Chelsea's…",
-   "image": "https://assets.goal.com/images/v3/getty-2311899101/crop/MM5DIMZYGI5DENBWGU5G433XMU5DAORSGI4A====/GettyImages-2311899101.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/made-me-emotional-coventry-boss-frank-lampard-reacts-chelsea-fans-tribute-reported-whatsapp-message-3-1-defeat/bltc74fe52f52b56cc4",
-   "time": "2026-12-27T21:42:40.253Z"
-  },
-  {
-   "id": "goal-gynaoh",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Inter-Jones, is that all? Premier League return already possible. What next for Curtis Jones at Inter? Will the club keep faith with him or consider selling him?",
-   "image": "https://assets.goal.com/images/v3/blt54cc4d34ebb80c9d/GettyImages-2294206923(1).jpg",
-   "credit": "الصورة: Getty Images",
-   "url": "https://www.goal.com/en/news/inter-jones-is-that-all-ex-liverpool-midfielder-wants-more-minutes-as-two-premier-league-clubs-eye-january-move/blt1f0459e7fefc8d07",
-   "time": "2026-12-27T21:41:47.449Z"
   },
   {
    "id": "bbc-sdsbq1",
@@ -221,16 +251,6 @@
    "time": "2026-12-27T21:30:29.000Z"
   },
   {
-   "id": "bbc-8wmu5i",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "A rare win - but who rated highest for Man Utd against Nottm Forest?. Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d183/live/4975cf50-0230-11f2-857b-116d6e26972c.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo",
-   "time": "2026-12-27T21:30:23.000Z"
-  },
-  {
    "id": "skysports-n3li7p",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -239,16 +259,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
    "time": "2026-12-27T21:30:00.000Z"
-  },
-  {
-   "id": "goal-htq2md",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Al-Nassr escaped an even crueller night: Mehdi Taremi reveals what he could have done!. Al-Nassr's defeat to Emirati side Al-Wasl was not just another stumble in the AFC Champions League Elite. It was a night that carried an even bigger threat for the Saudi side, after Iranian Mehdi Taremi revealed that his team could have…",
-   "image": "https://assets.goal.com/images/v3/getty-2310906405/crop/MM5DKMBQGM5DEOBRGQ5G433XMU5DAORSGYYQ====/GettyImages-2310906405.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/al-nassr-escaped-an-even-crueller-night-mehdi-taremi-reveals-what-he-could-have-done/blt4cc41d1b5850fcf0",
-   "time": "2026-12-27T21:26:08.102Z"
   },
   {
    "id": "skysports-142d9rx",
@@ -274,7 +284,7 @@
    "id": "skysports-58tzmx",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Arsenal latest: Wright calls for attacking reinforcements in January.",
+   "text": "Arsenal latest: Wright calls for attacking signings as Arteta quizzed on Lewis-Skelly omission.",
    "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959",
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
@@ -308,16 +318,6 @@
    "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2026-12-27T19:00:00.000Z"
-  },
-  {
-   "id": "skysports-yfdceq",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Forest latest: Gary Neville on 'nothing performance' vs Man Utd.",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-nottingham-forest_7331923.jpg?20260826154014",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
    "time": "2026-12-27T19:00:00.000Z"
   },
   {

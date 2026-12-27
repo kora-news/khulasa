@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-27T00:51:11.683Z",
+ "updated_at": "2026-12-27T01:52:26.216Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -68,7 +68,7 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ruben-dias-gianluigi-donnarumma_7442200.jpg?20261226214858",
    "credit": "",
    "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
-   "time": "2026-12-27T00:51:12.688Z"
+   "time": "2026-12-27T01:52:26.796Z"
   },
   {
    "id": "skysports-jgdab1",
@@ -78,7 +78,27 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-hull-liverpool_7442075.jpg?20261226185513",
    "credit": "",
    "url": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
-   "time": "2026-12-27T00:51:12.688Z"
+   "time": "2026-12-27T01:52:26.796Z"
+  },
+  {
+   "id": "goal-1ci09dx",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Salah still a long way off: Haaland climbs among Premier League legends. Norway's Erling Haaland reached a new scoring milestone for Manchester City, moving up the Premier League's all-time scoring list and overtaking two notable names in the competition after finding the net against Newcastle on Saturday evening.",
+   "image": "https://assets.goal.com/images/v3/getty-2311820732/crop/MM5DINZXGA5DENRYGM5G433XMU5DAORUGA4A====/GettyImages-2311820732.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/salah-still-a-long-way-off-haaland-climbs-among-premier-league-legends/bltc3da7a3f660a2af3",
+   "time": "2026-12-27T01:20:32.076Z"
+  },
+  {
+   "id": "goal-peyyb3",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Hazard wasn't the first: Real Madrid legends who prefer Messi to Cristiano Ronaldo. Although a number of former Real Madrid stars played in the same era as Cristiano Ronaldo and shared a dressing room with him, some of them have declared, after leaving the club, that they prefer Lionel Messi to the Portugal legend.",
+   "image": "https://assets.goal.com/images/v3/getty-2298755614/crop/MM5DCOJSGA5DCMBYGA5G433XMU5DEMBXHIYA====/GettyImages-2298755614.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/hazard-wasn-t-the-first-real-madrid-legends-who-prefer-messi-to-cristiano-ronaldo/blt41ae891fb1edced8",
+   "time": "2026-12-27T00:56:28.338Z"
   },
   {
    "id": "goal-e2lu8j",
@@ -189,26 +209,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o",
    "time": "2026-12-26T23:02:03.000Z"
-  },
-  {
-   "id": "goal-u4yrcf",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Shrewd deal: Real Madrid stand to make millions from former player. Fran García has made notable gains since leaving Real Madrid for Real Betis, with his market value rising by 20% thanks to the impressive performances he has been producing under coach Manuel Pellegrini.",
-   "image": "https://assets.goal.com/images/v3/getty-2299696233/crop/MM5DENBRGY5DCMZVHE5G433XMU5DCNZRHIZTA===/GettyImages-2299696233.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/shrewd-deal-real-madrid-stand-to-make-millions-from-former-player/bltadc6fff3cc7ac215",
-   "time": "2026-12-26T22:53:40.203Z"
-  },
-  {
-   "id": "goal-12un3i1",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "'we need to give him a rest' - Maresca loses patience with error-prone Donnarumma. Enzo Maresca has admitted that Gianluigi Donnarumma may need to be removed from the firing line after his latest high-profile blunder nearly cost Manchester City at St James' Park. The Italian goalkeeper handed Newcastle United a way back into…",
-   "image": "https://assets.goal.com/images/v3/getty-2311822415/crop/MM5DENJZGI5DCNBVHA5G433XMU5DIMBYHI2TIMY=/GettyImages-2311822415.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/-enzo-maresca-manchester-city-boss-gianluigi-donnarumma-silly-mistakes-italian-goalkeeper-/blt5a1f3d2c80913cc0",
-   "time": "2026-12-26T22:48:17.000Z"
   },
   {
    "id": "skysports-1mrzl6j",
@@ -401,16 +401,6 @@
    "time": "2026-12-26T12:00:00.000Z"
   },
   {
-   "id": "fourfourtwo-139z5dp",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Watch Ipswich Town vs Brentford: Live Streams and TV Details.",
-   "image": "https://cdn.mos.cms.futurecdn.net/Ar2TBAH5Gn6ipPhiFfFvU8-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/watch-ipswich-town-vs-brentford-premier-league-2026-27-free",
-   "time": "2026-12-26T12:00:00.000Z"
-  },
-  {
    "id": "fourfourtwo-ofq473",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -418,6 +408,16 @@
    "image": "https://cdn.mos.cms.futurecdn.net/cjmz4HnuRr6u39RjdsPh4k-1920-80.jpg",
    "credit": "",
    "url": "https://www.fourfourtwo.com/competition/watch-fulham-vs-brighton-premier-league-2026-27-free",
+   "time": "2026-12-26T12:00:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-139z5dp",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Watch Ipswich Town vs Brentford: Live Streams and TV Details.",
+   "image": "https://cdn.mos.cms.futurecdn.net/Ar2TBAH5Gn6ipPhiFfFvU8-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-ipswich-town-vs-brentford-premier-league-2026-27-free",
    "time": "2026-12-26T12:00:00.000Z"
   },
   {

@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-28T05:57:31.027Z",
+ "updated_at": "2026-12-28T06:58:47.577Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,46 @@
  ],
  "posts": [
   {
+   "id": "goal-n7jqlt",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Pochettino demands more from Man Utd despite finally climb out of the relegation zone. Mauricio Pochettino has insisted Manchester United must keep improving despite a 2-0 victory over Nottingham Forest lifting them out of the relegation zone. Quickfire second-half goals from Youri Tielemans and Marcus Rashford secured the win…",
+   "image": "https://assets.goal.com/images/v3/getty-2311932236/crop/MM5DGMRUHA5DCOBSG45G433XMU5DCMZSHIZTEMI=/GettyImages-2311932236.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/mauricio-pochettino-demands-more-man-utd-nottingham-forest-win/bltcce35a7fbff5d842",
+   "time": "2026-12-28T06:34:36.077Z"
+  },
+  {
+   "id": "bbc-3i53ef",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "'Totally obsessed' Fabregas tipped for top as coach. Como's head of development tips Cesc Fabregas to rise to the very top of the coaching game and believes the Spaniard is already among the elite.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d308/live/b4f1bf90-0209-11f2-857b-116d6e26972c.png",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo",
+   "time": "2026-12-28T06:16:24.000Z"
+  },
+  {
+   "id": "goal-1j5r9l6",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "'They are suffering' - Pochettino opens up on emotional celebration after Forest win. Mauricio Pochettino has explained the emotion behind his full-time celebration after Manchester United claimed a 2-0 victory over Nottingham Forest. Having remained calm on the touchline since arriving just over a month ago, the manager spoke…",
+   "image": "https://assets.goal.com/images/v3/getty-2311932272/crop/MM5DGMZTGU5DCOBXGY5G433XMU5DAORRGAYA====/GettyImages-2311932272.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/mauricio-pochettino-emotional-celebration-man-utd-nottingham-forest/blt8f6de59929284392",
+   "time": "2026-12-28T06:13:42.200Z"
+  },
+  {
+   "id": "goal-1mqh3l0",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Rashford to Bayern Munich? Pochettino makes his stance clear. Manchester United boss Mauricio Pochettino hopes Marcus Rashford will stay despite rumours of a move to Bayern Munich.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087550715/crop/MM5DEOBWGQ5DCNRRGE5G433XMU5DAORSG4YQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Colorsport",
+   "url": "https://www.goal.com/en/news/bayern-munich-move-united-boss-pochettino-makes-his-stance-on-marcus-rashford-clear/blta16e6888d1c51aeb",
+   "time": "2026-12-28T06:04:20.887Z"
+  },
+  {
    "id": "goal-1aryob3",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -79,6 +119,16 @@
    "credit": "الصورة: Getty Images Sport",
    "url": "https://www.goal.com/en/news/bruno-fernandes-marcus-rashford-break-ryan-giggs-andy-cole-man-utd-record/bltbdcfbb38979c4cc3",
    "time": "2026-12-28T05:22:39.678Z"
+  },
+  {
+   "id": "bbc-f9mm9w",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Football Daily. It’s been a bleak midwinter. Matt Jones & Adam Clery join Rick & Lloyd for a closer look.",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pwc3fc.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sounds/play/p0pwc3dz",
+   "time": "2026-12-28T00:34:00.000Z"
   },
   {
    "id": "bbc-1go3uzm",
@@ -171,36 +221,6 @@
    "time": "2026-12-27T22:51:30.988Z"
   },
   {
-   "id": "goal-v9n2ji",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"I hate myself\": Glasner puts himself in the dock after Manchester United defeat. Nottingham Forest's Austrian manager Oliver Glasner did not just take responsibility for the defeat to Manchester United. He turned harsh criticism on himself, a scene that showed the depth of his frustration after his side lost 2-0 in the 17th…",
-   "image": "https://assets.goal.com/images/v3/getty-2311911979/crop/MM5DGOJVGI5DEMRSGM5G433XMU5DAORQ/GettyImages-2311911979.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/i-hate-myself-glasner-puts-himself-in-the-dock-after-manchester-united-defeat/blta4e40d606f522f91",
-   "time": "2026-12-27T22:46:23.330Z"
-  },
-  {
-   "id": "goal-1vpfgkz",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Video: \"I didn't want to get to this moment\" as Valverde breaks down in tears on camera. Away from the competition and the pressures of football, one of Real Madrid's captains shared a moving, deeply human moment after being overcome by tears on camera while recalling his childhood and the sacrifices his parents made to set him…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087168292/crop/MM5DINRWGE5DENRSGI5G433XMU5DAORSGQZQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / DeFodi Images",
-   "url": "https://www.goal.com/en/news/video-i-didn-t-want-to-get-to-this-moment-as-valverde-breaks-down-in-tears-on-camera/blt35d4505cf3f066c0",
-   "time": "2026-12-27T22:35:05.166Z"
-  },
-  {
-   "id": "goal-1f3qpo7",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "End of a historic era: 4 reasons that led Al-Hilal to part ways with Salem Al-Dawsari!. Al-Hilal fans could be facing one of the saddest moments in the club's modern history. Reports have begun to emerge that the board are leaning towards not renewing the contract of captain Salem Al-Dawsari, who is nearing the end of an…",
-   "image": "https://assets.goal.com/images/v3/getty-2309670603/crop/MM5DIOJWGA5DENZZGA5G433XMU5DAORSGU4Q====/GettyImages-2309670603.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/end-of-a-historic-era-4-reasons-that-led-al-hilal-to-part-ways-with-salem-al-dawsari/bltfc182c518c3d61fa",
-   "time": "2026-12-27T22:34:48.275Z"
-  },
-  {
    "id": "skysports-1m9iou",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -239,26 +259,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo",
    "time": "2026-12-27T21:50:09.000Z"
-  },
-  {
-   "id": "bbc-sdsbq1",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Disasi header earns Palace deserved draw against Arsenal. Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5887/live/e9452180-0239-11f2-b462-6bbda1ac84cb.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno",
-   "time": "2026-12-27T21:32:28.000Z"
-  },
-  {
-   "id": "bbc-3xdjnz",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Rashford scores stunner as Man Utd beat Forest. Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/389e/live/0a895330-0239-11f2-857b-116d6e26972c.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo",
-   "time": "2026-12-27T21:32:23.000Z"
   },
   {
    "id": "skysports-n3li7p",

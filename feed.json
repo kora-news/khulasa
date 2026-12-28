@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-28T12:05:18.767Z",
+ "updated_at": "2026-12-28T13:06:39.075Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,94 +61,144 @@
  ],
  "posts": [
   {
-   "id": "goal-14nzifo",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Lampard hails world-class Joao Pedro after Chelsea win. Frank Lampard admitted Chelsea's attacking quality exposed Coventry City's backline during their 3-1 defeat at the Coventry Building Society Arena. The former Blues boss singled out Joao Pedro, Cole Palmer and Morgan Rogers for making the difference.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087544689/crop/MM5DKMBQGY5DEOBRGY5G433XMU5DAORQ/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Pro Sports Images",
-   "url": "https://www.goal.com/en/news/frank-lampard-chelsea-players-joao-pedro-morgan-rogers-cole-palmer-coventry-city/blt99ebc6decd08cbd9",
-   "time": "2026-12-28T12:01:39.830Z"
+   "id": "skysports-rv7ho2",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "The most eye-catching sports images of 2026.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-best-sports-pics_7442985.jpg?20261228113159",
+   "credit": "",
+   "url": "https://www.skysports.com/football/story-telling/11095/13628055/the-most-eye-catching-sports-images-of-2026",
+   "time": "2026-12-28T13:00:00.000Z"
   },
   {
-   "id": "goal-pxlny4",
+   "id": "fourfourtwo-xgcxpg",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "'I want to help Fulham produce more England internationals' Tom Cairney on mentoring Josh King, eyeing a testimonial and one last Wembley dream.",
+   "image": "https://cdn.mos.cms.futurecdn.net/NPwSR6o3GdZw9ZmGKxXxGi-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/player/i-want-to-help-fulham-produce-more-england-internationals-tom-cairney-on-mentoring-josh-king-eyeing-a-testimonial-and-one-last-wembley-dream",
+   "time": "2026-12-28T13:00:00.000Z"
+  },
+  {
+   "id": "goal-1p2b9ye",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Napoli: Lang could leave as Gabriel Sara swap deal emerges. Napoli are set for a busy January transfer window. Allegri wants reinforcements and is keen on Galatasaray's Brazilian midfielder, while Lang could leave.",
-   "image": "https://assets.goal.com/images/v3/getty-2293855616/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/GettyImages-2293855616.jpg",
+   "text": "Yildiz in demand: €100m for former Bayern prospect?. Kenan Yildiz got no chance at Bayern Munich and left for Juventus. Could he now move on for €100m?",
+   "image": "https://assets.goal.com/images/v3/blt83d3d58c9e658075/1600.jpg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/former-bayern-munich-player-worth-eur100m-kenan-yildiz-could-be-set-for-spectacular-winter-move/blt34e1329ee67ce9f7",
+   "time": "2026-12-28T12:52:29.763Z"
+  },
+  {
+   "id": "goal-1py2pa9",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "De Telegraaf reveals: Feyenoord approached Koeman 'immediately'.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1086737562/crop/MM5DGNJUGM5DCOJZGM5G433XMU5DAORRHA2Q====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Pro Shots",
+   "url": "https://www.goal.com/en/news/de-telegraaf-reveals-feyenoord-approached-ronald-koeman-immediately/blt269bdb779ce40f80",
+   "time": "2026-12-28T12:48:56.948Z"
+  },
+  {
+   "id": "goal-1nxgjgv",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Courtois eyes three more years at Madrid. Thibaut Courtois has offered a definitive update on his future at Real Madrid, insisting that he has no intention of hanging up his gloves in the immediate future. The Belgian goalkeeper has outlined a clear timeline for his remaining years at the top level while simultaneously…",
+   "image": "https://assets.goal.com/images/v3/getty-2308535516/crop/MM5DGMZZGI5DCOJQHA5G433XMU5DAORXHA======/GettyImages-2308535516.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/napoli-is-noa-lang-also-on-his-way-out-gabriel-sara-swap-deal-with-galatasaray-possible/blt8a21a884c9573a22",
-   "time": "2026-12-28T11:57:23.641Z"
+   "url": "https://www.goal.com/en/news/real-madrid-thibaut-courtois-retirement-football-career/bltee4abc8c28591bee",
+   "time": "2026-12-28T12:45:19.854Z"
   },
   {
-   "id": "goal-139cw8i",
+   "id": "goal-66usjz",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Diallo exit? PSG, Milan and Atletico eye Man Utd winger. Manchester United face a pivotal January decision over Amad Diallo after Paris Saint-Germain, AC Milan and Atletico Madrid enquired about the winger, according to Fabrizio Romano. Limited minutes under Mauricio Pochettino have left the Ivory Coast international's future…",
-   "image": "https://assets.goal.com/images/v3/getty-2306874970/crop/MM5DGMRQGA5DCOBQGA5G433XMU5DIMJWHIZQ====/GettyImages-2306874970.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/man-utd-amad-diallo-psg-ac-milan-atletico-madrid-transfer/blt3d54fa48f3a72678",
-   "time": "2026-12-28T11:52:44.313Z"
-  },
-  {
-   "id": "goal-1m6sru1",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Paratici confirms Madrid talks over Mastantuono. Fiorentina sporting director Fabio Paratici has addressed the growing uncertainty surrounding Franco Mastantuono’s loan spell at the Stadio Artemio Franchi. The teenage sensation has reportedly voiced his frustrations regarding his recent usage and tactical role within the squad.",
-   "image": "https://assets.goal.com/images/v3/getty-2310117801/crop/MM5DEOJUGQ5DCNRVGY5G433XMU5DAORQ/GettyImages-2310117801.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/fiorentina-fabio-paratici-real-madrid-loanee-franco-mastantuono/blt7630751562261428",
-   "time": "2026-12-28T11:50:43.823Z"
-  },
-  {
-   "id": "goal-grqjr",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Lost glory: Mbappe chases his biggest dream in 2027. Real Madrid star Kylian Mbappe enters 2027 with ambitions that go beyond continuing to break records.",
-   "image": "https://assets.goal.com/images/v3/getty-2172721285/crop/MM5DGNJQGQ5DCOJXGE5G433XMU5DSNRVHIYA====/GettyImages-2172721285.jpg",
+   "text": "Motsepe hails Senegal's achievement and the Morocco AFCON, sets date for 2028 host announcement. Patrice Motsepe, president of the Confederation of African Football, has revealed when the host nation for the 2028 Africa Cup of Nations is expected to be announced, with the body having received several bids to stage upcoming…",
+   "image": "https://assets.goal.com/images/v3/getty-2306002873/crop/MM5DINJQGA5DENJTGE5G433XMU5DAORSGM2A====/GettyImages-2306002873.jpg",
    "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/lost-glory-mbappe-chases-his-biggest-dream-in-2027/blt7c45b3be66c16f0f",
-   "time": "2026-12-28T11:49:59.349Z"
+   "url": "https://www.goal.com/en/news/motsepe-hails-senegal-s-achievement-and-the-morocco-afcon-sets-date-for-2028-host-announcement/blt16cbd68dde2a9778",
+   "time": "2026-12-28T12:44:10.908Z"
   },
   {
-   "id": "goal-1w10kmt",
+   "id": "goal-8v0t1j",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Liverpool finally find Salah replacement: surprise breakthrough paves the way for winter move. Liverpool have begun a fresh move to secure a potential replacement for Mohamed Salah on the right flank, after signs emerged that Brighton's stance on letting one of their brightest talents leave has changed. The development could…",
-   "image": "https://assets.goal.com/images/v3/getty-2278291731/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2278291731.jpg",
+   "text": "Deal agreed: Mourinho changes stance and allows Real Madrid star to leave. A Real Madrid star is on the verge of leaving in the upcoming winter transfer window after José Mourinho, the club's head coach, opened the door to his exit, having previously opposed the move.",
+   "image": "https://assets.goal.com/images/v3/blt44b423f98fba4dc2/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2307279716.jpg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/deal-agreed-mourinho-changes-stance-and-allows-real-madrid-star-to-leave/bltefe6917ca8d2d07a",
+   "time": "2026-12-28T12:29:01.709Z"
+  },
+  {
+   "id": "goal-1baajwo",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Pochettino eyes reunion as Man Utd boss urges swoop for 'priceless' Spurs star. Mauricio Pochettino is urging Manchester United to sign Tottenham midfielder Conor Gallagher in the January transfer window, according to reports. The 26-year-old has been short of Premier League starts this season, and a reunion with the boss who…",
+   "image": "https://assets.goal.com/images/v3/bltd61b4e832999d494/crop/MM5DGNRVHA5DEMBVHA5G433XMU5DAORYGM======/GettyImages-2308955070%20(1).jpg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/mauricio-pochettino-man-utd-conor-gallagher-tottenham-january-transfer/blt2123422d639f85f0",
+   "time": "2026-12-28T12:28:38.030Z"
+  },
+  {
+   "id": "goal-1lod5f1",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Fiorentina end Mastantuono exit debate with decisive message to Real Madrid. Amid growing speculation over Franco Mastantuono's future, Fiorentina sporting director Fabio Paratici has moved to calm talk of the Argentine possibly leaving during the winter transfer window.",
+   "image": "https://assets.goal.com/images/v3/getty-2309709074/crop/MM5DGMJWHA5DCNZYGI5G433XMU5DKNBWHI3DO===/GettyImages-2309709074.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/liverpool-finally-find-salah-replacement-surprise-breakthrough-paves-the-way-for-winter-move/blt8811198fcec348ca",
-   "time": "2026-12-28T11:44:37.315Z"
+   "url": "https://www.goal.com/en/news/fiorentina-end-mastantuono-exit-debate-with-decisive-message-to-real-madrid/blt6844a55862df921b",
+   "time": "2026-12-28T12:23:39.308Z"
   },
   {
-   "id": "goal-1bwgjaj",
+   "id": "goal-1ddyjz3",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Salah effect: Van Dijk agrees to Trabzonspor move. Turkish journalist Zeki Uzundurukan has revealed a new development regarding the future of Liverpool captain Virgil van Dijk, indicating that the Dutchman has agreed to join Trabzonspor. The Turkish club aim to complete the deal after the end of the current season, taking…",
-   "image": "https://assets.goal.com/images/v3/blt79ef8063fba45350/crop/MM5DINJUGQ5DENJVGY5G433XMU5DCNZ2GA======/GettyImages-2187214707.jpg",
-   "credit": "الصورة: (C)Getty Images",
-   "url": "https://www.goal.com/en/news/salah-effect-van-dijk-agrees-to-trabzonspor-move/blt5f6091a8ac1a4913",
-   "time": "2026-12-28T11:40:35.320Z"
+   "text": "Real Madrid enquire about Real Betis striker. Uruguayan Gonzalo Petit, the Real Betis striker currently on loan at Cadiz, has entered Real Madrid's thinking for the coming period after catching the eye with his attacking ability, as the club look for ways to boost the goalscoring output of their reserve side, Castilla.",
+   "image": "https://assets.goal.com/images/v3/getty-2198261424/crop/MM5DINRXGI5DENRSHA5G433XMU5DAORSGM4A====/GettyImages-2198261424.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/real-madrid-enquire-about-real-betis-striker/blt2b87125a10f05880",
+   "time": "2026-12-28T12:20:24.126Z"
   },
   {
-   "id": "goal-vlgb6h",
+   "id": "goal-1dff7xp",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Terms agreed with player and Barcelona: Hamza Abdelkarim knocking on the door of a new club. Egyptian Hamza Abdelkarim appears to be close to leaving Barcelona in the upcoming winter transfer window, given how difficult it is for him to get a chance with the first team.",
-   "image": "https://assets.goal.com/images/v3/getty-2299569974/crop/MM5DINBZGY5DENJSHE5G433XMU5DAORZHA======/GettyImages-2299569974.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/terms-agreed-with-player-and-barcelona-hamza-abdelkarim-knocking-on-the-door-of-a-new-club/blt4c6359d6973161c2",
-   "time": "2026-12-28T11:36:50.395Z"
+   "text": "Official: Barcelona complete long-awaited renewal and secure one of their key players until 2030. Barcelona continue to strengthen their women's team after settling the future of one of their standout players, in a move aimed at keeping the squad stable and boosting their ability to keep competing for titles in the coming…",
+   "image": "https://assets.goal.com/images/v3/blt0d4d1e93a399d549/crop/MM5DENZUHA5DCNJUGY5G433XMU5DAORRGQZQ====/GettyImages-2266296384.jpg",
+   "credit": "الصورة: Getty images",
+   "url": "https://www.goal.com/en/news/official-barcelona-complete-long-awaited-renewal-and-secure-one-of-their-key-players-until-2030/blt49627be81a9f3d9e",
+   "time": "2026-12-28T12:08:05.972Z"
   },
   {
-   "id": "goal-17jjrg5",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Kallon: 'I cried for three days after seeing Ronaldo on 5 May'.",
-   "image": "https://assets.goal.com/images/v3/getty-1060920/crop/MM5DCMBXGI5DMMBTHJXG653FHI4TMORUGQ======/GettyImages-1060920.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/kallon-i-cried-for-three-days-after-seeing-ronaldo-on-5-may/blt50a49a062ca8cf82",
-   "time": "2026-12-28T11:23:06.980Z"
+   "id": "bbc-lh7yo7",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "McNulty's Premier League half-term report: How have teams fared so far?. BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a812/live/9e10a450-021b-11f2-bd56-651598cca0c5.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo",
+   "time": "2026-12-28T12:02:20.000Z"
+  },
+  {
+   "id": "skysports-1o731i6",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Man Utd latest: Tielemans backs Rashford to play 'massive' role after ending goal drought.",
+   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2026-12-28T12:00:00.000Z"
+  },
+  {
+   "id": "skysports-1tybg0x",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Fulham latest: Arbeloa under increasing pressure ahead of Arsenal match.",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-fulham-news-rumours_7331920.jpg?20260826153855",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "time": "2026-12-28T12:00:00.000Z"
   },
   {
    "id": "skysports-1bbfp3s",
@@ -311,16 +361,6 @@
    "time": "2026-12-27T23:21:56.000Z"
   },
   {
-   "id": "bbc-6kqdbw",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "How Rashford gave Man Utd something different in number nine role. Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d679/live/e7d0e850-024a-11f2-b462-6bbda1ac84cb.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o",
-   "time": "2026-12-27T23:21:05.000Z"
-  },
-  {
    "id": "skysports-1m9iou",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -328,16 +368,6 @@
    "image": "https://e0.365dm.com/26/12/1920x1080/skysports-arsenal-rice_7442757.jpg?20261227224006",
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13627908/arsenal-accused-of-complacency-after-crystal-palace-draw-as-premier-league-lead-cut-to-four-points",
-   "time": "2026-12-27T22:00:00.000Z"
-  },
-  {
-   "id": "skysports-hlc7jz",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Papers: Inter Milan to offer Donnarumma a Man City exit?. The top stories and transfer rumours from Monday's newspapers...",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk",
    "time": "2026-12-27T22:00:00.000Z"
   },
   {
@@ -371,26 +401,6 @@
    "time": "2026-12-27T21:00:00.000Z"
   },
   {
-   "id": "skysports-k9rfga",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Crystal Palace fight back to frustrate Arsenal in draw. Crystal Palace fought back from a goal down to claim a 1-1 draw against leaders Arsenal at Selhurst Park.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-axel-disasi-premier-league_7442681.jpg?20261227204351",
-   "credit": "",
-   "url": "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606",
-   "time": "2026-12-27T21:00:00.000Z"
-  },
-  {
-   "id": "skysports-18iak4a",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Pochettino says Rashford Man Utd exit 'not on the table'. Mauricio Pochettino has appeared to rule out Marcus Rashord leaving Manchester United in January amid interest from Bayern Munich.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-rashford-manchester-united_7442643.jpg?20261227194221",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
-   "time": "2026-12-27T19:36:00.000Z"
-  },
-  {
    "id": "fourfourtwo-6do50a",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -419,16 +429,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/competition/watch-manchester-united-vs-nottingham-forest-premier-league-2026-27-free",
    "time": "2026-12-27T13:30:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-112o3dh",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Oli McBurnie on his La Liga experience with Las Palmas.",
-   "image": "https://cdn.mos.cms.futurecdn.net/bk2WtgMMigpsgwUP7j7xaV-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/person/player/i-thought-i-was-moving-to-mainland-spain-i-didnt-realise-i-was-basically-moving-to-africa-oli-mcburnie-on-his-la-liga-experience-with-las-palmas",
-   "time": "2026-12-27T13:00:00.000Z"
   },
   {
    "id": "fabrizioromano-glgro1",

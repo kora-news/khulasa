@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-28T15:39:46.009Z",
+ "updated_at": "2026-12-28T16:41:15.542Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,126 @@
  ],
  "posts": [
   {
+   "id": "goal-ry1fsu",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Verbruggen sends warning ahead of Spurs clash. Brighton goalkeeper Bart Verbruggen has warned his team-mates against complacency as the high-flying Seagulls prepare for a crucial Premier League encounter with Tottenham Hotspur. Despite sitting third in the table following a dominant victory over Fulham, the Dutch international…",
+   "image": "https://assets.goal.com/images/v3/getty-2310848092/crop/MM5DIMZTGI5DENBTG45G433XMU5DAORVG4======/GettyImages-2310848092.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/bart-verbruggen-brighton-tottenham-showdown/blta26e29c05e1954c5",
+   "time": "2026-12-28T16:33:32.205Z"
+  },
+  {
+   "id": "bbc-nnpm04",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Sutton's predictions v superstar DJ Paul Oakenfold. BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9367/live/5dfd51a0-02b7-11f2-b462-6bbda1ac84cb.png",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o",
+   "time": "2026-12-28T16:21:26.000Z"
+  },
+  {
+   "id": "goal-79014k",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "De Zerbi demands more from Marmoush ahead of Brighton clash. Roberto De Zerbi has issued a stern challenge to Omar Marmoush after confirming the forward will return to the matchday squad for Tottenham’s encounter with Brighton. The Spurs head coach took the unusual step of publicly demanding more from the Egyptian international…",
+   "image": "https://assets.goal.com/images/v3/getty-2308215684/crop/MM5DGMZXGY5DCOBZHE5G433XMU5DENZUHIYA====/GettyImages-2308215684.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/tottenham-roberto-de-zerbi-omar-marmoush-brighton/blt9611406389e7ee8d",
+   "time": "2026-12-28T16:16:47.746Z"
+  },
+  {
+   "id": "goal-1d4ant8",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Juve, what next for Licina? Yildiz could give him a helping hand. The 'new Yildiz' could see his story change if the Turkish star ends up at Bayern Munich. Juve's strategy and their agreement with Cremonese.",
+   "image": "https://assets.goal.com/images/v3/bltaadedafbf08e2242/GettyImages-2293036234(1).jpg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/juve-what-next-for-licina-yildiz-could-give-him-a-helping-hand/bltcadeafe2973b6de1",
+   "time": "2026-12-28T16:13:58.475Z"
+  },
+  {
+   "id": "bbc-1khk7tv",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Tomasson will not 'throw away' Clement's Norwich work. Norwich City head coach Jon Dahl Tomasson pledges not to \"throw anything away\" from the \"great fundamental\" he has inherited from Philippe Clement.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/86a0/live/d9f02b50-02d2-11f2-abcf-c1c05d62fe1b.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmrllky4k6k2o",
+   "time": "2026-12-28T16:11:30.000Z"
+  },
+  {
+   "id": "goal-1iap8xy",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Roma threaten Paris FC's hopes of signing Inter star. Ligue 1 could offer Luis Henrique a way out of Inter during the upcoming January transfer window, with growing interest in the Brazilian winger, who has caught the eye of more than one European club.",
+   "image": "https://assets.goal.com/images/v3/getty-2301466706/crop/MM5DGMRRGU5DCOBQHA5G433XMU5DAORRGAZA====/GettyImages-2301466706.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/roma-threaten-paris-fc-s-hopes-of-signing-inter-star/blt63db211de688a90f",
+   "time": "2026-12-28T16:08:39.855Z"
+  },
+  {
+   "id": "goal-1as43mh",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "$5 million fuels Bounou's future: unexpected destination awaits his Al-Hilal exit. River Plate have begun to map out their move for Moroccan goalkeeper Yassine Bounou, setting a timeline that could allow them to wrap up the deal at a lower cost, with the player under contract at Saudi side Al-Hilal until the summer of 2028.",
+   "image": "https://assets.goal.com/images/v3/getty-2307459066/crop/MM5DIMZZGI5DENBXGE5G433XMU5DAORSGI4Q====/GettyImages-2307459066.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/usd5-million-fuels-bounou-s-future-unexpected-destination-awaits-his-al-hilal-exit/blt570b22058366ca21",
+   "time": "2026-12-28T16:07:29.992Z"
+  },
+  {
+   "id": "goal-197tj0k",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Alisson urges Liverpool to trust Iraola's blueprint at Villa. Liverpool goalkeeper Alisson Becker has insisted the Reds will not compromise their footballing identity when they face an Aston Villa side currently enjoying a formidable run of form. Despite the challenge posed by Unai Emery's men, the Brazilian shot-stopper…",
+   "image": "https://assets.goal.com/images/v3/getty-2310834249/crop/MM5DGMBUGA5DCNZRGA5G433XMU5DMOJYHIZDQNA=/GettyImages-2310834249.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/alisson-becker-liverpool-andoni-iraola-blueprint-aston-villa/blte1a67686710ab1a9",
+   "time": "2026-12-28T16:05:36.007Z"
+  },
+  {
+   "id": "goal-1sa13g4",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Final decision: Balde makes up his mind on leaving Barcelona in January. Barcelona defender Alejandro Balde has made up his mind about leaving the Catalan club. He has decided to stay with the Catalan side until the end of the current season despite his limited involvement in the first half of the campaign, and will keep…",
+   "image": "https://assets.goal.com/images/v3/getty-2260399103/crop/MM5DGMBWGY5DCNZSGU5G433XMU5DAORRGA2Q====/GettyImages-2260399103.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/final-decision-balde-makes-up-his-mind-on-leaving-barcelona-in-january/blta6a757fb3fbbc47e",
+   "time": "2026-12-28T15:57:01.336Z"
+  },
+  {
+   "id": "goal-10n9tbc",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Geovany Quenda open to January Chelsea exit over lack of minutes. Geovany Quenda is reportedly open to leaving Chelsea on loan in the January transfer window after struggling for minutes in his debut season at Stamford Bridge. The 19-year-old winger has made just one Premier League start since his £40 million move from Sporting…",
+   "image": "https://assets.goal.com/images/v3/getty-2301973520/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2301973520.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/chelsea-winger-geovany-quenda-reportedly-open-january-loan-exit-just-one-premier-league-start-40m-sporting-move/bltc97ed50763a977dc",
+   "time": "2026-12-28T15:52:12.904Z"
+  },
+  {
+   "id": "goal-19zyn60",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Barcelona see Haaland deal as almost impossible as old desire links him to Real Madrid. Barcelona fans' dream of signing Norwegian Erling Haaland has taken a fresh blow after a report revealed that officials at the Catalan club see the deal as almost impossible, despite their continued interest in the Manchester City striker.",
+   "image": "https://assets.goal.com/images/v3/blt60cdcd97250991f1/crop/MM5DGNJXGQ5DEMBRGA5G433XMU5DAORRHA3A====/GettyImages-2309645222%20(1).jpg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/barcelona-see-haaland-deal-as-almost-impossible-as-old-desire-links-him-to-real-madrid/blte446d5fc4f7f06e4",
+   "time": "2026-12-28T15:50:00.584Z"
+  },
+  {
+   "id": "bbc-4b6c36",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Sunderland great Kerr dies aged 79. Former Sunderland captain Bobby Kerr dies at the age of 79.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/db4e/live/b5194b10-02d5-11f2-abcf-c1c05d62fe1b.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o",
+   "time": "2026-12-28T15:41:22.000Z"
+  },
+  {
    "id": "fourfourtwo-6x7odb",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -74,7 +194,7 @@
    "id": "bbc-11x7q46",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
-   "text": "Hibs hit with double stand closure over pyro displays. Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
+   "text": "Hibs hit with double stand closure over pyrotechnics displays. Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7b69/live/5abe6990-02d3-11f2-abcf-c1c05d62fe1b.jpg",
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o",
@@ -84,41 +204,11 @@
    "id": "skysports-1sr1kes",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Spurs attack face tough test as pressure ramps up on Moyes at Everton.",
+   "text": "PL talking points: Spurs attack face tough test as pressure ramps up on Moyes.",
    "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-talking-points_7443132.jpg?20261228142936",
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
    "time": "2026-12-28T15:30:00.000Z"
-  },
-  {
-   "id": "goal-hpwc61",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Tielemans backs Rashford after goal ends Man Utd drought. Marcus Rashford is finally back on the scoresheet for Manchester United, ending a staggering 756-day wait to find the back of the net for his boyhood club. His teammate Youri Tielemans believes this milestone marks the beginning of a vital new chapter for the forward…",
-   "image": "https://assets.goal.com/images/v3/getty-2311909862/crop/MM5DGNZSHA5DEMBZG45G433XMU5DEMBQHI4TE===/GettyImages-2311909862.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/youri-tielemans-marcus-rashford-man-utd-756-day-goal-drought-red-devils-relegation-zone/blt4f9a8323d192ee00",
-   "time": "2026-12-28T15:29:44.961Z"
-  },
-  {
-   "id": "goal-w9l4ff",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Deeply embarrassing recording leaked at NEC: 'He said in a private group that Schreuder...'.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087399181/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORQ/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Orange Pictures",
-   "url": "https://www.goal.com/en/news/deeply-embarrassing-recording-leaked-at-nec-he-said-in-a-private-group-that-schreuder/blt0c82eff3374ad2f8",
-   "time": "2026-12-28T15:29:14.268Z"
-  },
-  {
-   "id": "goal-1iaw8o9",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Heavyweight surprise: goalscoring legend offers his services to Manchester United. Manchester United could be in line for one of the most controversial deals of the winter transfer window, after one of the greatest goalscorers in football history entered the list of options available to the club's hierarchy, amid reports that…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087548158/crop/MM5DGNRWGE5DEMBVHE5G433XMU5DAORRHEYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / News Images",
-   "url": "https://www.goal.com/en/news/heavyweight-surprise-goalscoring-legend-offers-his-services-to-manchester-united/blt00da808f0f7c992d",
-   "time": "2026-12-28T15:15:37.969Z"
   },
   {
    "id": "fourfourtwo-1hsgdde",
@@ -129,66 +219,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/tactic/why-arsenal-need-to-be-more-like-hull-city-to-save-their-premier-league-title-defence",
    "time": "2026-12-28T15:12:41.000Z"
-  },
-  {
-   "id": "goal-1nnseyd",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Lookman to Roma remains on the cards: Gasperini wants him, Atletico set their terms. The Nigerian is a top target for the manager who coached him at Atalanta, and D'Amico is working to bring him in immediately.",
-   "image": "https://assets.goal.com/images/v3/bltcc0e196b5b1b0154/WhatsApp%20Image%202026-02-13%20at%2010.34.57.jpeg",
-   "credit": "الصورة: Getty Images",
-   "url": "https://www.goal.com/en/news/lookman-to-roma-remains-on-the-cards-gasperini-wants-him-atletico-set-their-terms/blt52bc63e818edce1b",
-   "time": "2026-12-28T15:11:58.456Z"
-  },
-  {
-   "id": "goal-7d5kzp",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"Messi the saviour\": girl turns to Argentina legend to rescue her village. Argentina star Lionel Messi has answered the call of an 11-year-old girl who sent him a heartfelt message asking for his help to rescue the people of her village from the aftermath of the floods that swept through it. Her story has become a source of…",
-   "image": "https://assets.goal.com/images/v3/getty-2310251496/crop/MM5DIMJWG45DEMZUGQ5G433XMU5DAORSGE3Q====/GettyImages-2310251496.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/messi-the-saviour-girl-turns-to-argentina-legend-to-rescue-her-village/blt3aacb8c88ffdb1a1",
-   "time": "2026-12-28T15:08:00.903Z"
-  },
-  {
-   "id": "goal-jdk2on",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "End of the 'Tornado' era: four destinations that could shape Salem Al-Dawsari's future after Al-Hilal. Questions are mounting over the future of Salem Al-Dawsari, captain of Al-Hilal and Saudi Arabia, as his current contract nears its end at the close of the 2026-27 season. There are no clear signs that the Al-Hilal hierarchy…",
-   "image": "https://assets.goal.com/images/v3/getty-2309670400/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2309670400.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/end-of-the-tornado-era-four-destinations-that-could-shape-salem-al-dawsari-s-future-after-al-hilal/bltad25bb24428457dd",
-   "time": "2026-12-28T15:02:05.001Z"
-  },
-  {
-   "id": "goal-1x2gibx",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Juve: Varela if Yildiz leaves, but five other strikers are in contention. If Juventus sell Yildiz, Monza striker Varela would be their top target, and they would have the money to sign him. But he is not the only forward Carnevali is targeting.",
-   "image": "https://assets.goal.com/images/v3/blt0eb0e38f17b7252f/crop/MM5DCNZQG45DSNRQHJXG653FHIYTANZ2GA======/varela%202_1.png",
-   "credit": "",
-   "url": "https://www.goal.com/en/news/juventus-varela-to-arrive-if-yildiz-leaves-but-five-other-strikers-are-in-contention/blt4742258412cfcc75",
-   "time": "2026-12-28T14:58:42.445Z"
-  },
-  {
-   "id": "goal-1sahvlc",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Raya demands Arsenal raise standards in title defence after Palace draw. Arsenal goalkeeper David Raya has issued a stern warning to his team-mates, insisting that the standards that secured the Premier League title last season will no longer suffice. Following a frustrating 1-1 draw against Crystal Palace, the Spaniard…",
-   "image": "https://assets.goal.com/images/v3/getty-2309728591/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DCMZQHI2TS===/GettyImages-2309728591.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/david-raya-arsenal-crystal-palace-premier-league/blt4ca990e0a9c4cf8b",
-   "time": "2026-12-28T14:53:06.129Z"
-  },
-  {
-   "id": "goal-1w9l97r",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Ranieri: \"Back in the dugout? I'm a fatalist, if something comes along...\". The former Roma manager, 75, has not ruled out a return to the dugout. He also takes a swipe at Gasperini.",
-   "image": "https://assets.goal.com/images/v3/blt268f0509990e8129/crop/MM5DENRWG45DCNJQGA5G433XMU5DCNRXHIYA====/ranieri%20desk.jpg",
-   "credit": "الصورة: Getty Images",
-   "url": "https://www.goal.com/en/news/ranieri-back-in-the-dugout-i-m-a-fatalist-if-something-comes-along/blt45e7c7a61ac6102c",
-   "time": "2026-12-28T14:44:40.603Z"
   },
   {
    "id": "skysports-1mrzl6j",
@@ -331,20 +361,10 @@
    "time": "2026-12-28T09:48:05.000Z"
   },
   {
-   "id": "bbc-2v74ls",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "'Kuhn among Celtic wing targets' - gossip. Celtic are reportedly considering a move to bring back Nicolas Kuhn from Como, while former Rangers midfielder Ianis Hagi could sign for Europa League opponents Marseille.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/903b/live/ec41d660-029f-11f2-857b-116d6e26972c.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cq144nv5y74ko",
-   "time": "2026-12-28T09:40:40.000Z"
-  },
-  {
    "id": "skysports-jln55",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Why Gomez is the Premier League's most unique player. Alvaro Arbeloa had warned his Fulham players to be wary of Brighton's diagonal passes out to Diego Gomez. \"We knew that they like to play long to the right side and try to win the second ball,\" he said afterwards. But stopping them is another thing.",
+   "text": "Why Gomez is the Premier League's most unusual player. Alvaro Arbeloa had warned his Fulham players to be wary of Brighton's diagonal passes out to Diego Gomez. \"We knew that they like to play long to the right side and try to win the second ball,\" he said afterwards. But stopping them is another thing.",
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-brighton_7442970.jpg?20261228110206",
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player",
@@ -361,23 +381,13 @@
    "time": "2026-12-28T09:00:00.000Z"
   },
   {
-   "id": "bbc-6dobar",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "'Player farming' and loyalty bonuses - inside football's loan market. Loans have become big business for clubs in the Premier League.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/cfd7/live/6011ae90-ff89-11f1-9fa0-6d7365de9e4a.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo",
-   "time": "2026-12-28T08:46:22.000Z"
-  },
-  {
-   "id": "skysports-1m3oypn",
+   "id": "skysports-zrwl61",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Aston Villa latest: Neville hails Emery 'as best coach in the Premier League'.",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826",
+   "text": "Geronimo! Is Rulli good enough to replace Donnarumma for Man City?. In the summer, Geronimo Rulli received a phone call from Manchester City that presented him with a major career decision: remain at Marseille as their first-choice goalkeeper or move to the Etihad Stadium to become Gianluigi Donnarumma’s deputy.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-city_7442469.jpg?20261227145828",
    "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "url": "https://www.skysports.com/football/news/11095/13627816/geronimo-rulli-who-is-the-manchester-city-goalkeeper-set-to-replace-gianluigi-donnarumma-in-enzo-marescas-side",
    "time": "2026-12-28T08:00:00.000Z"
   },
   {
@@ -399,26 +409,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/competition/dont-listen-to-the-naysayers-the-premier-league-is-as-exciting-as-ever",
    "time": "2026-12-28T07:00:00.000Z"
-  },
-  {
-   "id": "bbc-3i53ef",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "'Totally obsessed' Fabregas tipped for top as coach. Como's head of development tips Cesc Fabregas to rise to the very top of the coaching game and believes the Spaniard is already among the elite.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d308/live/b4f1bf90-0209-11f2-857b-116d6e26972c.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo",
-   "time": "2026-12-28T06:16:24.000Z"
-  },
-  {
-   "id": "bbc-f9mm9w",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Football Daily. It’s been a bleak midwinter. Matt Jones & Adam Clery join Rick & Lloyd for a closer look.",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pwc3fc.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sounds/play/p0pwc3dz",
-   "time": "2026-12-28T00:34:00.000Z"
   },
   {
    "id": "fourfourtwo-6do50a",
@@ -459,6 +449,16 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/rio-ngumoha-outrageous-performance-liverpool-hull-city-stats",
    "time": "2026-12-26T20:54:01.000Z"
+  },
+  {
+   "id": "fabrizioromano-1g90dp1",
+   "page_id": "fabrizioromano",
+   "page_name": "Fabrizio Romano",
+   "text": "🚨 Man United eye Celtic star, Arsenal target’s price reduced to £84m, surprise Real Madrid update, Chelsea star can leave for £75m, & more. The latest transfer headlines all in one place for you...",
+   "image": "https://substackcdn.com/image/fetch/$s_!OyJG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F65f888d1-baab-457a-b229-0edff2f3c885_1200x799.jpeg",
+   "credit": "",
+   "url": "https://thedailybriefing.io/p/man-united-eye-celtic-star-arsenal",
+   "time": "2026-12-26T08:26:40.000Z"
   }
  ]
 }

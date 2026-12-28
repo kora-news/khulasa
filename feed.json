@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-28T14:38:32.691Z",
+ "updated_at": "2026-12-28T15:39:46.009Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,104 +61,154 @@
  ],
  "posts": [
   {
-   "id": "goal-jdmcsz",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "'Golden opportunity': PSG, Milan and Atletico Madrid move to snatch Manchester United star. The Manchester United player is attracting interest from several major European clubs, including Paris Saint-Germain, amid his limited game time this season.",
-   "image": "https://assets.goal.com/images/v3/getty-2308662076/crop/MM5DIMJRGI5DEMZRGM5G433XMU5DOORWHE======/GettyImages-2308662076.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/golden-opportunity-psg-milan-and-atletico-madrid-move-to-snatch-manchester-united-star/blt9f7d876c92983c6f",
-   "time": "2026-12-28T14:34:55.988Z"
-  },
-  {
-   "id": "goal-1rwqmbn",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Video: \"Shameful\": United player's provocative act draws fire from Manchester legends. Manchester United earned an important 2-0 win over Nottingham Forest, but one first-half incident stole the spotlight and sparked fierce criticism. Mason Mount came under attack from club legends over the way he went down after contact with…",
-   "image": "https://assets.goal.com/images/v3/getty-2311913307/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/GettyImages-2311913307.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/video-shameful-united-player-s-provocative-act-draws-fire-from-manchester-legends/blt0241522c45494699",
-   "time": "2026-12-28T14:31:10.706Z"
-  },
-  {
-   "id": "goal-1csssb6",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Stones, Jones and Spence: Inter's €73m English transfer flop. The three internationals arrived from the Premier League in the summer but have disappointed so far. Some could already leave...",
-   "image": "https://assets.goal.com/images/v3/bltada339161682bdd9/jones%20sucic.jpg",
+   "id": "fourfourtwo-6x7odb",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "FPL Gameweek 18 tips: The five Premier League clubs to target right now.",
+   "image": "https://cdn.mos.cms.futurecdn.net/xKChnDJKjEPTs3fSfCSbRP-1920-80.jpg",
    "credit": "",
-   "url": "https://www.goal.com/en/news/stones-jones-and-spence-inter-s-eur73m-english-transfer-flop/bltdf8bb0543af791fd",
-   "time": "2026-12-28T14:16:29.590Z"
+   "url": "https://www.fourfourtwo.com/competition/fpl-gameweek-18-tips-the-five-premier-league-clubs-to-target-right-now",
+   "time": "2026-12-28T15:35:38.000Z"
   },
   {
-   "id": "goal-1b13r35",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "2026 in review: seven Saudi stars who broke foreign dominance and stole the spotlight. Global names generated huge buzz in Saudi stadiums during 2026, yet a group of homegrown talents still made their presence strongly felt. They became decisive figures for their clubs and for the Saudi national team, stealing the spotlight…",
-   "image": "https://assets.goal.com/images/v3/getty-2281179428/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2281179428.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/2026-in-review-seven-saudi-stars-who-broke-foreign-dominance-and-stole-the-spotlight/blt574368196fe993a8",
-   "time": "2026-12-28T14:13:25.837Z"
+   "id": "bbc-11x7q46",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Hibs hit with double stand closure over pyro displays. Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7b69/live/5abe6990-02d3-11f2-abcf-c1c05d62fe1b.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o",
+   "time": "2026-12-28T15:30:19.000Z"
   },
   {
-   "id": "goal-1ywa58t",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Inter target Donnarumma: Marotta has met Raiola. Inter want to sign a world-class goalkeeper next season and resolve the problems caused this year by the rivalry between Martinez and Provedel.",
-   "image": "https://assets.goal.com/images/v3/blt497d1d30807740bd/crop/MM5DCNBSGI5DQMBQHJXG653FHI4DSORQ/cm%20grafica%20donnarumma%20manchester%20city%202026%2027%202%201%20desk.jpg",
-   "credit": "الصورة: Getty Images / Calciomercato",
-   "url": "https://www.goal.com/en/news/pedulla-inter-serious-about-donnarumma-marotta-has-met-agent-raiola-and-is-ready-to-offer-eur10m-a-season/bltd5fe59c3e4f0ec31",
-   "time": "2026-12-28T14:11:33.792Z"
-  },
-  {
-   "id": "goal-14vou7f",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Alonso hails Martinez in Chelsea win over Coventry. Chelsea manager Xabi Alonso has singled out Emiliano Martinez for special praise following his match-defining contributions in the 3-1 victory against Coventry City. While Joao Pedro secured the headlines with a clinical hat-trick, it was the Argentine goalkeeper’s stunning…",
-   "image": "https://assets.goal.com/images/v3/getty-2311093589/crop/MM5DENBQGA5DCMZVGA5G433XMU5DAORTGY2A====/GettyImages-2311093589.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/xabi-alonso-emi-martinez-chelsea-coventry-city/blt8c247feee93fce0d",
-   "time": "2026-12-28T14:10:15.516Z"
-  },
-  {
-   "id": "goal-1xzyvya",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Courtois surprises Real Madrid fans with firm decision on when he will retire. Looking beyond his ambitions with Real Madrid, Thibaut Courtois has revealed how he sees the next stage of his career, setting out how long he expects to keep playing at professional level and insisting that retirement is not on his mind at the…",
-   "image": "https://assets.goal.com/images/v3/getty-2310935543/crop/MM5DGOBSGA5DEMJUHE5G433XMU5DAORRHE4Q====/GettyImages-2310935543.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/courtois-surprises-real-madrid-fans-with-firm-decision-on-when-he-will-retire/bltf0eb3b2b6e8b592f",
-   "time": "2026-12-28T14:07:08.033Z"
-  },
-  {
-   "id": "goal-ibm7bn",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Italy: frosty relations with Mancini as Galliani considers Ancelotti. Relations are cool between the new federation president and Italy's current head coach. A change could come as early as 2027.",
-   "image": "https://assets.goal.com/images/v3/blt193454d778f37514/Ancelotti%20&%20Brazil%20-%20Match%20made%20in%20heaven_.jpg",
-   "credit": "الصورة: GOAL",
-   "url": "https://www.goal.com/en/news/dagospia-italy-frosty-relations-with-mancini-as-galliani-considers-ancelotti-for-head-coach-role/bltc96dc089bca9bd21",
-   "time": "2026-12-28T14:04:48.685Z"
-  },
-  {
-   "id": "goal-duebpa",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "A dark year at Manchester United: from Champions League joy to relegation nightmare. Not even the most pessimistic Manchester United supporter could have expected 2026 to go from one of the most celebratory years to a genuine nightmare that threatens the club's place in the Premier League.",
-   "image": "https://assets.goal.com/images/v3/getty-2306372639/crop/MM5DEMJSHA5DCMJZG45G433XMU5DIMBYHIYTCOA=/GettyImages-2306372639.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/a-dark-year-at-manchester-united-from-champions-league-joy-to-relegation-nightmare/blt2407f27c33e0c319",
-   "time": "2026-12-28T14:01:50.010Z"
-  },
-  {
-   "id": "skysports-116lfze",
+   "id": "skysports-1sr1kes",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Hull latest: Luck not behind bright start, insists Holden.",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-hull-city-club-blog_7326699.jpg?20260820165339",
+   "text": "Spurs attack face tough test as pressure ramps up on Moyes at Everton.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-talking-points_7443132.jpg?20261228142936",
    "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "url": "https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+   "time": "2026-12-28T15:30:00.000Z"
+  },
+  {
+   "id": "goal-hpwc61",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Tielemans backs Rashford after goal ends Man Utd drought. Marcus Rashford is finally back on the scoresheet for Manchester United, ending a staggering 756-day wait to find the back of the net for his boyhood club. His teammate Youri Tielemans believes this milestone marks the beginning of a vital new chapter for the forward…",
+   "image": "https://assets.goal.com/images/v3/getty-2311909862/crop/MM5DGNZSHA5DEMBZG45G433XMU5DEMBQHI4TE===/GettyImages-2311909862.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/youri-tielemans-marcus-rashford-man-utd-756-day-goal-drought-red-devils-relegation-zone/blt4f9a8323d192ee00",
+   "time": "2026-12-28T15:29:44.961Z"
+  },
+  {
+   "id": "goal-w9l4ff",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Deeply embarrassing recording leaked at NEC: 'He said in a private group that Schreuder...'.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087399181/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORQ/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Orange Pictures",
+   "url": "https://www.goal.com/en/news/deeply-embarrassing-recording-leaked-at-nec-he-said-in-a-private-group-that-schreuder/blt0c82eff3374ad2f8",
+   "time": "2026-12-28T15:29:14.268Z"
+  },
+  {
+   "id": "goal-1iaw8o9",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Heavyweight surprise: goalscoring legend offers his services to Manchester United. Manchester United could be in line for one of the most controversial deals of the winter transfer window, after one of the greatest goalscorers in football history entered the list of options available to the club's hierarchy, amid reports that…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087548158/crop/MM5DGNRWGE5DEMBVHE5G433XMU5DAORRHEYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / News Images",
+   "url": "https://www.goal.com/en/news/heavyweight-surprise-goalscoring-legend-offers-his-services-to-manchester-united/blt00da808f0f7c992d",
+   "time": "2026-12-28T15:15:37.969Z"
+  },
+  {
+   "id": "fourfourtwo-1hsgdde",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Why Arsenal need to be more like Hull City to save their Premier League title defence.",
+   "image": "https://cdn.mos.cms.futurecdn.net/uXrBBgSQSzADHDHxmfZkAE-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/tactic/why-arsenal-need-to-be-more-like-hull-city-to-save-their-premier-league-title-defence",
+   "time": "2026-12-28T15:12:41.000Z"
+  },
+  {
+   "id": "goal-1nnseyd",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Lookman to Roma remains on the cards: Gasperini wants him, Atletico set their terms. The Nigerian is a top target for the manager who coached him at Atalanta, and D'Amico is working to bring him in immediately.",
+   "image": "https://assets.goal.com/images/v3/bltcc0e196b5b1b0154/WhatsApp%20Image%202026-02-13%20at%2010.34.57.jpeg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/lookman-to-roma-remains-on-the-cards-gasperini-wants-him-atletico-set-their-terms/blt52bc63e818edce1b",
+   "time": "2026-12-28T15:11:58.456Z"
+  },
+  {
+   "id": "goal-7d5kzp",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"Messi the saviour\": girl turns to Argentina legend to rescue her village. Argentina star Lionel Messi has answered the call of an 11-year-old girl who sent him a heartfelt message asking for his help to rescue the people of her village from the aftermath of the floods that swept through it. Her story has become a source of…",
+   "image": "https://assets.goal.com/images/v3/getty-2310251496/crop/MM5DIMJWG45DEMZUGQ5G433XMU5DAORSGE3Q====/GettyImages-2310251496.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/messi-the-saviour-girl-turns-to-argentina-legend-to-rescue-her-village/blt3aacb8c88ffdb1a1",
+   "time": "2026-12-28T15:08:00.903Z"
+  },
+  {
+   "id": "goal-jdk2on",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "End of the 'Tornado' era: four destinations that could shape Salem Al-Dawsari's future after Al-Hilal. Questions are mounting over the future of Salem Al-Dawsari, captain of Al-Hilal and Saudi Arabia, as his current contract nears its end at the close of the 2026-27 season. There are no clear signs that the Al-Hilal hierarchy…",
+   "image": "https://assets.goal.com/images/v3/getty-2309670400/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2309670400.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/end-of-the-tornado-era-four-destinations-that-could-shape-salem-al-dawsari-s-future-after-al-hilal/bltad25bb24428457dd",
+   "time": "2026-12-28T15:02:05.001Z"
+  },
+  {
+   "id": "goal-1x2gibx",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Juve: Varela if Yildiz leaves, but five other strikers are in contention. If Juventus sell Yildiz, Monza striker Varela would be their top target, and they would have the money to sign him. But he is not the only forward Carnevali is targeting.",
+   "image": "https://assets.goal.com/images/v3/blt0eb0e38f17b7252f/crop/MM5DCNZQG45DSNRQHJXG653FHIYTANZ2GA======/varela%202_1.png",
+   "credit": "",
+   "url": "https://www.goal.com/en/news/juventus-varela-to-arrive-if-yildiz-leaves-but-five-other-strikers-are-in-contention/blt4742258412cfcc75",
+   "time": "2026-12-28T14:58:42.445Z"
+  },
+  {
+   "id": "goal-1sahvlc",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Raya demands Arsenal raise standards in title defence after Palace draw. Arsenal goalkeeper David Raya has issued a stern warning to his team-mates, insisting that the standards that secured the Premier League title last season will no longer suffice. Following a frustrating 1-1 draw against Crystal Palace, the Spaniard…",
+   "image": "https://assets.goal.com/images/v3/getty-2309728591/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DCMZQHI2TS===/GettyImages-2309728591.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/david-raya-arsenal-crystal-palace-premier-league/blt4ca990e0a9c4cf8b",
+   "time": "2026-12-28T14:53:06.129Z"
+  },
+  {
+   "id": "goal-1w9l97r",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Ranieri: \"Back in the dugout? I'm a fatalist, if something comes along...\". The former Roma manager, 75, has not ruled out a return to the dugout. He also takes a swipe at Gasperini.",
+   "image": "https://assets.goal.com/images/v3/blt268f0509990e8129/crop/MM5DENRWG45DCNJQGA5G433XMU5DCNRXHIYA====/ranieri%20desk.jpg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/ranieri-back-in-the-dugout-i-m-a-fatalist-if-something-comes-along/blt45e7c7a61ac6102c",
+   "time": "2026-12-28T14:44:40.603Z"
+  },
+  {
+   "id": "skysports-1mrzl6j",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Man City latest: Maresca seeing signs of consistency needed for title challenge.",
+   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "time": "2026-12-28T13:30:00.000Z"
+  },
+  {
+   "id": "bbc-2a39oi",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Bristol City given permission to hold talks with Ramsey. Bristol City are given permission to hold official talks with Oxford United boss Aaron Ramsey about becoming their new manager.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9d2d/live/d0cf2ef0-015a-11f2-bc13-2bdd798e3731.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o",
+   "time": "2026-12-28T13:18:45.000Z"
   },
   {
    "id": "skysports-rv7ho2",
@@ -371,36 +421,6 @@
    "time": "2026-12-28T00:34:00.000Z"
   },
   {
-   "id": "bbc-1go3uzm",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Who has made Troy's Premier League team of the week?. After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a07c/live/8c3ba020-024a-11f2-83aa-1be806eb3ef7.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko",
-   "time": "2026-12-27T23:56:04.000Z"
-  },
-  {
-   "id": "bbc-1dfbcxe",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope. Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4277/live/d4e7c060-024a-11f2-857b-116d6e26972c.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o",
-   "time": "2026-12-27T23:21:56.000Z"
-  },
-  {
-   "id": "skysports-1m9iou",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Keane: 'Complacent' Arsenal slacking and giving teams hope. Roy Keane accused Arsenal off \"slacking off\" and \"giving teams hope\" after throwing away their lead in a 1-1 draw at Crystal Palace.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-arsenal-rice_7442757.jpg?20261227224006",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13627908/arsenal-accused-of-complacency-after-crystal-palace-draw-as-premier-league-lead-cut-to-four-points",
-   "time": "2026-12-27T22:00:00.000Z"
-  },
-  {
    "id": "fourfourtwo-6do50a",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -409,26 +429,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/player/it-took-me-a-while-to-believe-id-actually-been-called-up-for-a-world-cup-then-i-even-started-the-first-match-at-the-tournament-the-best-feeling-of-my-life-igor-thiago-on-playing-for-brazil",
    "time": "2026-12-27T17:00:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-191x438",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Watch Crystal Palace vs Arsenal for Free: Live streams.",
-   "image": "https://cdn.mos.cms.futurecdn.net/iUYkobAJCB4dnhbh7ecQ8d-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/watch-crystal-palace-vs-arsenal-premier-league-2026-27-free",
-   "time": "2026-12-27T16:00:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-scxti8",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Watch Manchester United vs Nottingham Forest: FREE streams.",
-   "image": "https://cdn.mos.cms.futurecdn.net/tZmK86NvAyZbPyHrPnmRdE-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/watch-manchester-united-vs-nottingham-forest-premier-league-2026-27-free",
-   "time": "2026-12-27T13:30:00.000Z"
   },
   {
    "id": "fabrizioromano-glgro1",

@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-28T16:41:15.542Z",
+ "updated_at": "2026-12-28T17:42:26.660Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,14 +61,124 @@
  ],
  "posts": [
   {
-   "id": "goal-ry1fsu",
+   "id": "bbc-der52j",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "'Scoring 1,000 goals would top winning Ballon d'Or'. Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2b48/live/2ff4ded0-02e5-11f2-93fb-ad5532332e86.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do",
+   "time": "2026-12-28T17:40:29.000Z"
+  },
+  {
+   "id": "goal-1yv5x42",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Verbruggen sends warning ahead of Spurs clash. Brighton goalkeeper Bart Verbruggen has warned his team-mates against complacency as the high-flying Seagulls prepare for a crucial Premier League encounter with Tottenham Hotspur. Despite sitting third in the table following a dominant victory over Fulham, the Dutch international…",
-   "image": "https://assets.goal.com/images/v3/getty-2310848092/crop/MM5DIMZTGI5DENBTG45G433XMU5DAORVG4======/GettyImages-2310848092.jpg",
+   "text": "Al-Nassr move to tie down their young gem as uncertainty surrounds Al-Aqidi. As Al-Nassr look to secure the future of their goalkeeping department by investing in their rising talents, a new off-the-pitch battle with rivals Al-Hilal is looming, after the latter entered negotiations to sign one of Saudi Arabia's brightest young…",
+   "image": "https://assets.goal.com/images/v3/getty-2310613825/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2310613825.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/bart-verbruggen-brighton-tottenham-showdown/blta26e29c05e1954c5",
-   "time": "2026-12-28T16:33:32.205Z"
+   "url": "https://www.goal.com/en/news/al-nassr-move-to-tie-down-their-young-gem-as-uncertainty-surrounds-al-aqidi/blta081ce362a1846dd",
+   "time": "2026-12-28T17:34:57.725Z"
+  },
+  {
+   "id": "goal-1sclisk",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Ferdinand warns Man Utd over 'stupid' Rashford exit amid Bayern interest. Rio Ferdinand has warned Manchester United they would be \"stupid\" to let Marcus Rashford leave in January amid interest from Bayern Munich. The former Red Devils captain, who disagreed with Gary Neville's view on the forward's future, questioned whether…",
+   "image": "https://assets.goal.com/images/v3/getty-2286575098/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/GettyImages-2286575098.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/theyd-stupid-rio-ferdinand-warns-man-utd-against-letting-marcus-rashford-leave-hits-out-recruitment-team-bayern-munich-interest/blt83e4a08ec549f168",
+   "time": "2026-12-28T17:30:17.584Z"
+  },
+  {
+   "id": "goal-9nmp7r",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Hakimi, Yamal and Mbappe among the big winners at the Globe Soccer Awards 2026. Dubai hosted the 17th edition of the Globe Soccer Awards 2026 on Monday. A host of football's biggest stars, coaches and sports officials attended the ceremony, which honoured the best of the year across a range of individual and team categories.",
+   "image": "https://assets.goal.com/images/v3/getty-2253050045/crop/MM5DINJSGQ5DENJUGU5G433XMU5DAORSGM3A====/GettyImages-2253050045.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/hakimi-yamal-and-mbappe-among-the-big-winners-at-the-globe-soccer-awards-2026/bltdf7abf1b8b292e1e",
+   "time": "2026-12-28T17:27:19.701Z"
+  },
+  {
+   "id": "bbc-1bx3j71",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Man Utd transfer stance could open door to Amad exit. Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/359b/live/42006d70-02e4-11f2-93fb-ad5532332e86.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo",
+   "time": "2026-12-28T17:25:57.000Z"
+  },
+  {
+   "id": "goal-k5ze7e",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Final rejection or deal on hold? Arsenal close the door on Vinicius. The chances of Vinicius Junior leaving Real Madrid in January are now very slim, with the situation having reached a point where a move in the winter transfer window looks almost entirely ruled out.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087425100/crop/MM5DGMRSGI5DCOBRGI5G433XMU5DAORRGY4A====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ZUMA Press Wire",
+   "url": "https://www.goal.com/en/news/final-rejection-or-deal-on-hold-arsenal-close-the-door-on-vinicius/blt9320051926de1784",
+   "time": "2026-12-28T17:20:26.540Z"
+  },
+  {
+   "id": "goal-uufquo",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "€30m signing turns into a nightmare at Al-Hilal and threatens to set the winter transfer window alight. Once one of the brightest emerging talents in French football, Mohamed Kader Meite has found himself facing a reality he never expected when he decided to try a new challenge in the Saudi Pro League with Al-Hilal.",
+   "image": "https://assets.goal.com/images/v3/getty-2269254279/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3A====/GettyImages-2269254279.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/eur30m-signing-turns-into-a-nightmare-at-al-hilal-and-threatens-to-set-the-winter-transfer-window-alight/bltde9cc8bfa20532a9",
+   "time": "2026-12-28T17:13:59.536Z"
+  },
+  {
+   "id": "goal-1cn3oe7",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Not Ronaldo or Bono: Globe Soccer pick the best player in the Middle East for 2026. The 2026 Globe Soccer Awards ceremony, held in Dubai on Monday, saw the winner of this year's Best Player in the Middle East award announced. Several of the leading stars of the Roshn Saudi League and the UAE league were in contention for the…",
+   "image": "https://assets.goal.com/images/v3/getty-1988736774/crop/MM5DGMBUGA5DCNZRGA5G433XMU5DEMBYHIYA====/GettyImages-1988736774.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/not-ronaldo-or-bono-globe-soccer-pick-the-best-player-in-the-middle-east-for-2026/blt42a3c080455aed1b",
+   "time": "2026-12-28T17:09:04.710Z"
+  },
+  {
+   "id": "goal-yyg4pl",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "'No pressure!' - Yamal opens up on Barca stardom. Barcelona sensation Lamine Yamal has insisted he does not feel the weight of expectation that comes with wearing the club’s iconic No.10 shirt. The teenage forward spoke out after being officially recognised as the standout performer in Spanish football following a historic…",
+   "image": "https://assets.goal.com/images/v3/getty-2311571462/crop/MM5DGOBYGM5DEMJYGQ5G433XMU5DAORSGAZA====/GettyImages-2311571462.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/-pressure-lamine-yamal-barcelona-no-10-best-player-award/blte140fa9b1c5f44fb",
+   "time": "2026-12-28T17:07:03.000Z"
+  },
+  {
+   "id": "goal-a5ffjb",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Mendes shuts door on Liverpool move for Balde after Laporta talks. Jorge Mendes has shut the door on Liverpool's hopes of signing Alejandro Balde in January, insisting there is no chance the left-back leaves Barcelona. Speaking in Dubai ahead of the Globe Soccer Awards, the super-agent revealed club president Joan Laporta had…",
+   "image": "https://assets.goal.com/images/v3/getty-2232796946/crop/MM5DIMRYGQ5DENBRGA5G433XMU5DAORSGIZQ====/GettyImages-2232796946.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/no-chance-leaves-jorge-mendes-shuts-door-liverpool-move-alejandro-balde-joan-laporta-talks/blt095742183de59722",
+   "time": "2026-12-28T17:06:47.808Z"
+  },
+  {
+   "id": "fourfourtwo-1p0iebg",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "'Juventus signed me and immediately said I had to go to Lazio or Catania' Michael Laudrup on his culture-shock move to Italy, learning the language from Sylvester Stallone and why he was forced to spend two years at Lazio.",
+   "image": "https://cdn.mos.cms.futurecdn.net/k7XJbSXQLrzxnJZ5rxkbba-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/player/juventus-signed-me-and-immediately-said-i-had-to-go-to-lazio-or-catania-michael-laudrup-on-his-culture-shock-move-to-italy-learning-the-language-from-sylvester-stallone-and-why-he-was-forced-to-spend-two-years-at-lazio",
+   "time": "2026-12-28T17:00:00.000Z"
+  },
+  {
+   "id": "goal-1lb0gsi",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Joint interview: Mbappe tells Cristiano \"you are my legend\" as Ronaldo replies \"my son loves you more than me!\". The Globe Soccer Awards 2026 ceremony in Dubai witnessed a remarkable meeting between Portuguese legend Cristiano Ronaldo and Frenchman Kylian Mbappe. Their conversation was full of mutual praise and light-hearted…",
+   "image": "https://assets.goal.com/images/v3/getty-2160778332/crop/MM5DGNBYGI5DCOJVHE5G433XMU5DAORTHA======/GettyImages-2160778332.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/joint-interview-mbappe-tells-cristiano-you-are-my-legend-as-ronaldo-replies-my-son-loves-you-more-than-me/blt3733ea9ceb812815",
+   "time": "2026-12-28T16:59:23.982Z"
   },
   {
    "id": "bbc-nnpm04",
@@ -81,26 +191,6 @@
    "time": "2026-12-28T16:21:26.000Z"
   },
   {
-   "id": "goal-79014k",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "De Zerbi demands more from Marmoush ahead of Brighton clash. Roberto De Zerbi has issued a stern challenge to Omar Marmoush after confirming the forward will return to the matchday squad for Tottenham’s encounter with Brighton. The Spurs head coach took the unusual step of publicly demanding more from the Egyptian international…",
-   "image": "https://assets.goal.com/images/v3/getty-2308215684/crop/MM5DGMZXGY5DCOBZHE5G433XMU5DENZUHIYA====/GettyImages-2308215684.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/tottenham-roberto-de-zerbi-omar-marmoush-brighton/blt9611406389e7ee8d",
-   "time": "2026-12-28T16:16:47.746Z"
-  },
-  {
-   "id": "goal-1d4ant8",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Juve, what next for Licina? Yildiz could give him a helping hand. The 'new Yildiz' could see his story change if the Turkish star ends up at Bayern Munich. Juve's strategy and their agreement with Cremonese.",
-   "image": "https://assets.goal.com/images/v3/bltaadedafbf08e2242/GettyImages-2293036234(1).jpg",
-   "credit": "الصورة: Getty Images",
-   "url": "https://www.goal.com/en/news/juve-what-next-for-licina-yildiz-could-give-him-a-helping-hand/bltcadeafe2973b6de1",
-   "time": "2026-12-28T16:13:58.475Z"
-  },
-  {
    "id": "bbc-1khk7tv",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -109,66 +199,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmrllky4k6k2o",
    "time": "2026-12-28T16:11:30.000Z"
-  },
-  {
-   "id": "goal-1iap8xy",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Roma threaten Paris FC's hopes of signing Inter star. Ligue 1 could offer Luis Henrique a way out of Inter during the upcoming January transfer window, with growing interest in the Brazilian winger, who has caught the eye of more than one European club.",
-   "image": "https://assets.goal.com/images/v3/getty-2301466706/crop/MM5DGMRRGU5DCOBQHA5G433XMU5DAORRGAZA====/GettyImages-2301466706.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/roma-threaten-paris-fc-s-hopes-of-signing-inter-star/blt63db211de688a90f",
-   "time": "2026-12-28T16:08:39.855Z"
-  },
-  {
-   "id": "goal-1as43mh",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "$5 million fuels Bounou's future: unexpected destination awaits his Al-Hilal exit. River Plate have begun to map out their move for Moroccan goalkeeper Yassine Bounou, setting a timeline that could allow them to wrap up the deal at a lower cost, with the player under contract at Saudi side Al-Hilal until the summer of 2028.",
-   "image": "https://assets.goal.com/images/v3/getty-2307459066/crop/MM5DIMZZGI5DENBXGE5G433XMU5DAORSGI4Q====/GettyImages-2307459066.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/usd5-million-fuels-bounou-s-future-unexpected-destination-awaits-his-al-hilal-exit/blt570b22058366ca21",
-   "time": "2026-12-28T16:07:29.992Z"
-  },
-  {
-   "id": "goal-197tj0k",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Alisson urges Liverpool to trust Iraola's blueprint at Villa. Liverpool goalkeeper Alisson Becker has insisted the Reds will not compromise their footballing identity when they face an Aston Villa side currently enjoying a formidable run of form. Despite the challenge posed by Unai Emery's men, the Brazilian shot-stopper…",
-   "image": "https://assets.goal.com/images/v3/getty-2310834249/crop/MM5DGMBUGA5DCNZRGA5G433XMU5DMOJYHIZDQNA=/GettyImages-2310834249.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/alisson-becker-liverpool-andoni-iraola-blueprint-aston-villa/blte1a67686710ab1a9",
-   "time": "2026-12-28T16:05:36.007Z"
-  },
-  {
-   "id": "goal-1sa13g4",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Final decision: Balde makes up his mind on leaving Barcelona in January. Barcelona defender Alejandro Balde has made up his mind about leaving the Catalan club. He has decided to stay with the Catalan side until the end of the current season despite his limited involvement in the first half of the campaign, and will keep…",
-   "image": "https://assets.goal.com/images/v3/getty-2260399103/crop/MM5DGMBWGY5DCNZSGU5G433XMU5DAORRGA2Q====/GettyImages-2260399103.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/final-decision-balde-makes-up-his-mind-on-leaving-barcelona-in-january/blta6a757fb3fbbc47e",
-   "time": "2026-12-28T15:57:01.336Z"
-  },
-  {
-   "id": "goal-10n9tbc",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Geovany Quenda open to January Chelsea exit over lack of minutes. Geovany Quenda is reportedly open to leaving Chelsea on loan in the January transfer window after struggling for minutes in his debut season at Stamford Bridge. The 19-year-old winger has made just one Premier League start since his £40 million move from Sporting…",
-   "image": "https://assets.goal.com/images/v3/getty-2301973520/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2301973520.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/chelsea-winger-geovany-quenda-reportedly-open-january-loan-exit-just-one-premier-league-start-40m-sporting-move/bltc97ed50763a977dc",
-   "time": "2026-12-28T15:52:12.904Z"
-  },
-  {
-   "id": "goal-19zyn60",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Barcelona see Haaland deal as almost impossible as old desire links him to Real Madrid. Barcelona fans' dream of signing Norwegian Erling Haaland has taken a fresh blow after a report revealed that officials at the Catalan club see the deal as almost impossible, despite their continued interest in the Manchester City striker.",
-   "image": "https://assets.goal.com/images/v3/blt60cdcd97250991f1/crop/MM5DGNJXGQ5DEMBRGA5G433XMU5DAORRHA3A====/GettyImages-2309645222%20(1).jpg",
-   "credit": "الصورة: Getty Images",
-   "url": "https://www.goal.com/en/news/barcelona-see-haaland-deal-as-almost-impossible-as-old-desire-links-him-to-real-madrid/blte446d5fc4f7f06e4",
-   "time": "2026-12-28T15:50:00.584Z"
   },
   {
    "id": "bbc-4b6c36",
@@ -321,16 +351,6 @@
    "time": "2026-12-28T11:00:00.000Z"
   },
   {
-   "id": "bbc-dzggw",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026. BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/07f7/live/2c0f1940-feec-11f1-857b-116d6e26972c.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo",
-   "time": "2026-12-28T10:48:42.000Z"
-  },
-  {
    "id": "fabrizioromano-wbcoot",
    "page_id": "fabrizioromano",
    "page_name": "Fabrizio Romano",
@@ -411,16 +431,6 @@
    "time": "2026-12-28T07:00:00.000Z"
   },
   {
-   "id": "fourfourtwo-6do50a",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Igor Thiago on what it meant to make his Brazil debut.",
-   "image": "https://cdn.mos.cms.futurecdn.net/44q8mXJjLZGtxknjQ2tnW6-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/person/player/it-took-me-a-while-to-believe-id-actually-been-called-up-for-a-world-cup-then-i-even-started-the-first-match-at-the-tournament-the-best-feeling-of-my-life-igor-thiago-on-playing-for-brazil",
-   "time": "2026-12-27T17:00:00.000Z"
-  },
-  {
    "id": "fabrizioromano-glgro1",
    "page_id": "fabrizioromano",
    "page_name": "Fabrizio Romano",
@@ -449,16 +459,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/rio-ngumoha-outrageous-performance-liverpool-hull-city-stats",
    "time": "2026-12-26T20:54:01.000Z"
-  },
-  {
-   "id": "fabrizioromano-1g90dp1",
-   "page_id": "fabrizioromano",
-   "page_name": "Fabrizio Romano",
-   "text": "🚨 Man United eye Celtic star, Arsenal target’s price reduced to £84m, surprise Real Madrid update, Chelsea star can leave for £75m, & more. The latest transfer headlines all in one place for you...",
-   "image": "https://substackcdn.com/image/fetch/$s_!OyJG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F65f888d1-baab-457a-b229-0edff2f3c885_1200x799.jpeg",
-   "credit": "",
-   "url": "https://thedailybriefing.io/p/man-united-eye-celtic-star-arsenal",
-   "time": "2026-12-26T08:26:40.000Z"
   }
  ]
 }

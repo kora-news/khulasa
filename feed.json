@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-28T17:42:26.660Z",
+ "updated_at": "2026-12-28T18:43:53.022Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,44 +61,134 @@
  ],
  "posts": [
   {
+   "id": "goal-waiozo",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "De Zerbi reveals the other side of the Omar Marmoush crisis: 'I love him and it hurts me!'. Tottenham head coach Roberto De Zerbi did not hesitate to criticise Omar Marmoush publicly after leaving him out of the squad to face Bournemouth. He sent a clear message to the Egyptian forward about the need to raise his physical and…",
+   "image": "https://assets.goal.com/images/v3/getty-2294950890/crop/MM5DEMBSGU5DCMJTHE5G433XMU5DAORUGA3A====/GettyImages-2294950890.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/de-zerbi-reveals-the-other-side-of-the-omar-marmoush-crisis-i-love-him-and-it-hurts-me/bltdd9c0335e60c5f5a",
+   "time": "2026-12-28T18:30:36.627Z"
+  },
+  {
+   "id": "goal-1704682",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Cristiano Ronaldo pleads with world leaders: 'Stop it!'.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087571523/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORTGUYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / LaPresse",
+   "url": "https://www.goal.com/en/news/cristiano-ronaldo-pleads-with-world-leaders-stop-it/blt238e46aeff393615",
+   "time": "2026-12-28T18:30:33.925Z"
+  },
+  {
+   "id": "goal-1j3yul1",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Ronaldo: My wife asked me to retire, and I dream of this in 2027. Portugal's Cristiano Ronaldo, the Al-Nassr star, collected the \"Greatest\" award at the Globe Soccer Awards ceremony on Monday.",
+   "image": "https://assets.goal.com/images/v3/getty-2310602659/crop/MM5DINBQGA5DENBXGU5G433XMU5DGNZQHI2DM===/GettyImages-2310602659.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/ronaldo-my-wife-asked-me-to-retire-and-i-dream-of-this-in-2027/blt127c22dc0fbe61cf",
+   "time": "2026-12-28T18:24:00.053Z"
+  },
+  {
+   "id": "goal-8plov6",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Emphatic response: Mendes says Barcelona will never sell Yamal. Jorge Mendes, Lamine Yamal's agent, has settled the debate over the Spanish star's future at Barcelona, insisting the player will finish his career at the Catalan club and that the Barca board will not agree to sell him.",
+   "image": "https://assets.goal.com/images/v3/getty-2311571462/crop/MM5DGOBYGM5DEMJYGQ5G433XMU5DAORSGAZA====/GettyImages-2311571462.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/emphatic-response-mendes-says-barcelona-will-never-sell-yamal/blt02ef7bfe0502e1e5",
+   "time": "2026-12-28T18:12:50.638Z"
+  },
+  {
+   "id": "goal-k18t8x",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Globe Soccer Awards 2026: Mbappe steals the show, with special recognition for Hakimi, Yamal and an Al-Nassr star. Dubai hosted the 17th edition of the Globe Soccer Awards 2026 on Monday. Some of football's biggest stars, coaches and sports officials attended the ceremony, which honoured the year's best across a range of…",
+   "image": "https://assets.goal.com/images/v3/getty-1236892721/crop/MM5DEOBVHE5DCNRQHA5G433XMU5DAORRGQ4Q====/GettyImages-1236892721.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/globe-soccer-awards-2026-mbappe-steals-the-show-with-special-recognition-for-hakimi-yamal-and-an-al-nassr-star/bltdf7abf1b8b292e1e",
+   "time": "2026-12-28T18:11:14.950Z"
+  },
+  {
+   "id": "goal-7atn1z",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "The greatest in history: Ronaldo receives exceptional honour at Globe Soccer 2026 ceremony. Legend Cristiano Ronaldo received a special honour at the \"Globe Soccer 2026\" ceremony in Dubai, attended by a number of the biggest stars in world football. Video messages from former team-mates and coaches who worked with him at the…",
+   "image": "https://assets.goal.com/images/v3/getty-2310618400/crop/MM5DIOJWGA5DENZZGA5G433XMU5DAORQ/GettyImages-2310618400.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/the-greatest-in-history-ronaldo-receives-exceptional-honour-at-globe-soccer-2026-ceremony/blt444a18b638cdeda2",
+   "time": "2026-12-28T18:07:37.976Z"
+  },
+  {
+   "id": "goal-12tdhpt",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Haaland raises questions as Maresca issues warning ahead of Everton clash. Manchester City have started to rediscover the look of a side capable of imposing their dominance and mounting a strong challenge for trophies, having managed to overcome some of their stumbles and regain a degree of stability in both performances and…",
+   "image": "https://assets.goal.com/images/v3/getty-2303061437/crop/MM5DENJRGI5DCNBRGM5G433XMU5DAORQ/GettyImages-2303061437.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/haaland-raises-questions-as-maresca-issues-warning-ahead-of-everton-clash/bltaa239f7c244f9664",
+   "time": "2026-12-28T18:04:46.392Z"
+  },
+  {
+   "id": "goal-1lk8mwr",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Balogun back on Milan's radar as Mendes makes his move.",
+   "image": "https://assets.goal.com/images/v3/bltbddc5f34344f5cd9/grafica.calciomercato.balogun.2026.usa.16.9.jpg",
+   "credit": "الصورة: Calciomercato/Getty Images",
+   "url": "https://www.goal.com/en/news/jorge-mendes-seeks-january-monaco-exit-for-balogun-milan-offered-striker-amid-premier-league-interest-and-modest-price-tag/bltd7fe7404f6114191",
+   "time": "2026-12-28T18:03:00.688Z"
+  },
+  {
+   "id": "goal-nri1nk",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Cristiano Ronaldo named 'the greatest'.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087571493/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / LaPresse",
+   "url": "https://www.goal.com/en/news/cristiano-ronaldo-named-the-greatest/blt309a460db40aae61",
+   "time": "2026-12-28T18:01:52.042Z"
+  },
+  {
+   "id": "skysports-58tzmx",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Arsenal latest: French club want to sign highly-rated academy player.",
+   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2026-12-28T17:49:00.000Z"
+  },
+  {
+   "id": "skysports-1dmi94v",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Should players be sent off for feigning injury?. After a spicy encounter between Manchester United and Nottingham Forest, is it time for red cards to be handed out for players trying to feign injury?",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-mount-man-utd_7443265.jpg?20261228175038",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13628176/should-players-get-a-red-card-for-feigning-injury-after-mason-mount-and-ousmane-diomande-went-down-in-man-utd-vs-nottingham-forest",
+   "time": "2026-12-28T17:48:00.000Z"
+  },
+  {
+   "id": "skysports-yfdceq",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Forest latest: Atalanta's Ederson targeted.",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-nottingham-forest_7331923.jpg?20260826154014",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "time": "2026-12-28T17:45:00.000Z"
+  },
+  {
    "id": "bbc-der52j",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
-   "text": "'Scoring 1,000 goals would top winning Ballon d'Or'. Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
+   "text": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo. Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2b48/live/2ff4ded0-02e5-11f2-93fb-ad5532332e86.jpg",
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do",
    "time": "2026-12-28T17:40:29.000Z"
-  },
-  {
-   "id": "goal-1yv5x42",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Al-Nassr move to tie down their young gem as uncertainty surrounds Al-Aqidi. As Al-Nassr look to secure the future of their goalkeeping department by investing in their rising talents, a new off-the-pitch battle with rivals Al-Hilal is looming, after the latter entered negotiations to sign one of Saudi Arabia's brightest young…",
-   "image": "https://assets.goal.com/images/v3/getty-2310613825/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2310613825.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/al-nassr-move-to-tie-down-their-young-gem-as-uncertainty-surrounds-al-aqidi/blta081ce362a1846dd",
-   "time": "2026-12-28T17:34:57.725Z"
-  },
-  {
-   "id": "goal-1sclisk",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Ferdinand warns Man Utd over 'stupid' Rashford exit amid Bayern interest. Rio Ferdinand has warned Manchester United they would be \"stupid\" to let Marcus Rashford leave in January amid interest from Bayern Munich. The former Red Devils captain, who disagreed with Gary Neville's view on the forward's future, questioned whether…",
-   "image": "https://assets.goal.com/images/v3/getty-2286575098/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/GettyImages-2286575098.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/theyd-stupid-rio-ferdinand-warns-man-utd-against-letting-marcus-rashford-leave-hits-out-recruitment-team-bayern-munich-interest/blt83e4a08ec549f168",
-   "time": "2026-12-28T17:30:17.584Z"
-  },
-  {
-   "id": "goal-9nmp7r",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Hakimi, Yamal and Mbappe among the big winners at the Globe Soccer Awards 2026. Dubai hosted the 17th edition of the Globe Soccer Awards 2026 on Monday. A host of football's biggest stars, coaches and sports officials attended the ceremony, which honoured the best of the year across a range of individual and team categories.",
-   "image": "https://assets.goal.com/images/v3/getty-2253050045/crop/MM5DINJSGQ5DENJUGU5G433XMU5DAORSGM3A====/GettyImages-2253050045.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/hakimi-yamal-and-mbappe-among-the-big-winners-at-the-globe-soccer-awards-2026/bltdf7abf1b8b292e1e",
-   "time": "2026-12-28T17:27:19.701Z"
   },
   {
    "id": "bbc-1bx3j71",
@@ -111,56 +201,6 @@
    "time": "2026-12-28T17:25:57.000Z"
   },
   {
-   "id": "goal-k5ze7e",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Final rejection or deal on hold? Arsenal close the door on Vinicius. The chances of Vinicius Junior leaving Real Madrid in January are now very slim, with the situation having reached a point where a move in the winter transfer window looks almost entirely ruled out.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087425100/crop/MM5DGMRSGI5DCOBRGI5G433XMU5DAORRGY4A====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ZUMA Press Wire",
-   "url": "https://www.goal.com/en/news/final-rejection-or-deal-on-hold-arsenal-close-the-door-on-vinicius/blt9320051926de1784",
-   "time": "2026-12-28T17:20:26.540Z"
-  },
-  {
-   "id": "goal-uufquo",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "€30m signing turns into a nightmare at Al-Hilal and threatens to set the winter transfer window alight. Once one of the brightest emerging talents in French football, Mohamed Kader Meite has found himself facing a reality he never expected when he decided to try a new challenge in the Saudi Pro League with Al-Hilal.",
-   "image": "https://assets.goal.com/images/v3/getty-2269254279/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3A====/GettyImages-2269254279.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/eur30m-signing-turns-into-a-nightmare-at-al-hilal-and-threatens-to-set-the-winter-transfer-window-alight/bltde9cc8bfa20532a9",
-   "time": "2026-12-28T17:13:59.536Z"
-  },
-  {
-   "id": "goal-1cn3oe7",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Not Ronaldo or Bono: Globe Soccer pick the best player in the Middle East for 2026. The 2026 Globe Soccer Awards ceremony, held in Dubai on Monday, saw the winner of this year's Best Player in the Middle East award announced. Several of the leading stars of the Roshn Saudi League and the UAE league were in contention for the…",
-   "image": "https://assets.goal.com/images/v3/getty-1988736774/crop/MM5DGMBUGA5DCNZRGA5G433XMU5DEMBYHIYA====/GettyImages-1988736774.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/not-ronaldo-or-bono-globe-soccer-pick-the-best-player-in-the-middle-east-for-2026/blt42a3c080455aed1b",
-   "time": "2026-12-28T17:09:04.710Z"
-  },
-  {
-   "id": "goal-yyg4pl",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "'No pressure!' - Yamal opens up on Barca stardom. Barcelona sensation Lamine Yamal has insisted he does not feel the weight of expectation that comes with wearing the club’s iconic No.10 shirt. The teenage forward spoke out after being officially recognised as the standout performer in Spanish football following a historic…",
-   "image": "https://assets.goal.com/images/v3/getty-2311571462/crop/MM5DGOBYGM5DEMJYGQ5G433XMU5DAORSGAZA====/GettyImages-2311571462.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/-pressure-lamine-yamal-barcelona-no-10-best-player-award/blte140fa9b1c5f44fb",
-   "time": "2026-12-28T17:07:03.000Z"
-  },
-  {
-   "id": "goal-a5ffjb",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Mendes shuts door on Liverpool move for Balde after Laporta talks. Jorge Mendes has shut the door on Liverpool's hopes of signing Alejandro Balde in January, insisting there is no chance the left-back leaves Barcelona. Speaking in Dubai ahead of the Globe Soccer Awards, the super-agent revealed club president Joan Laporta had…",
-   "image": "https://assets.goal.com/images/v3/getty-2232796946/crop/MM5DIMRYGQ5DENBRGA5G433XMU5DAORSGIZQ====/GettyImages-2232796946.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/no-chance-leaves-jorge-mendes-shuts-door-liverpool-move-alejandro-balde-joan-laporta-talks/blt095742183de59722",
-   "time": "2026-12-28T17:06:47.808Z"
-  },
-  {
    "id": "fourfourtwo-1p0iebg",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -169,16 +209,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/player/juventus-signed-me-and-immediately-said-i-had-to-go-to-lazio-or-catania-michael-laudrup-on-his-culture-shock-move-to-italy-learning-the-language-from-sylvester-stallone-and-why-he-was-forced-to-spend-two-years-at-lazio",
    "time": "2026-12-28T17:00:00.000Z"
-  },
-  {
-   "id": "goal-1lb0gsi",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Joint interview: Mbappe tells Cristiano \"you are my legend\" as Ronaldo replies \"my son loves you more than me!\". The Globe Soccer Awards 2026 ceremony in Dubai witnessed a remarkable meeting between Portuguese legend Cristiano Ronaldo and Frenchman Kylian Mbappe. Their conversation was full of mutual praise and light-hearted…",
-   "image": "https://assets.goal.com/images/v3/getty-2160778332/crop/MM5DGNBYGI5DCOJVHE5G433XMU5DAORTHA======/GettyImages-2160778332.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/joint-interview-mbappe-tells-cristiano-you-are-my-legend-as-ronaldo-replies-my-son-loves-you-more-than-me/blt3733ea9ceb812815",
-   "time": "2026-12-28T16:59:23.982Z"
   },
   {
    "id": "bbc-nnpm04",
@@ -271,16 +301,6 @@
    "time": "2026-12-28T13:18:45.000Z"
   },
   {
-   "id": "skysports-rv7ho2",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "The most eye-catching sports images of 2026.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-best-sports-pics_7442985.jpg?20261228113159",
-   "credit": "",
-   "url": "https://www.skysports.com/football/story-telling/11095/13628055/the-most-eye-catching-sports-images-of-2026",
-   "time": "2026-12-28T13:00:00.000Z"
-  },
-  {
    "id": "fourfourtwo-xgcxpg",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -289,16 +309,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/player/i-want-to-help-fulham-produce-more-england-internationals-tom-cairney-on-mentoring-josh-king-eyeing-a-testimonial-and-one-last-wembley-dream",
    "time": "2026-12-28T13:00:00.000Z"
-  },
-  {
-   "id": "bbc-lh7yo7",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "McNulty's Premier League half-term report: How have teams fared so far?. BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a812/live/9e10a450-021b-11f2-bd56-651598cca0c5.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo",
-   "time": "2026-12-28T12:02:20.000Z"
   },
   {
    "id": "skysports-1o731i6",
@@ -381,16 +391,6 @@
    "time": "2026-12-28T09:48:05.000Z"
   },
   {
-   "id": "skysports-jln55",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Why Gomez is the Premier League's most unusual player. Alvaro Arbeloa had warned his Fulham players to be wary of Brighton's diagonal passes out to Diego Gomez. \"We knew that they like to play long to the right side and try to win the second ball,\" he said afterwards. But stopping them is another thing.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-brighton_7442970.jpg?20261228110206",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player",
-   "time": "2026-12-28T09:29:00.000Z"
-  },
-  {
    "id": "fourfourtwo-mhmmg6",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -399,16 +399,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/what-language-are-these-guys-speaking-because-that-isnt-english-fabinho-on-why-he-chose-liverpool-over-manchester-city-and-getting-used-to-the-scouse-accent",
    "time": "2026-12-28T09:00:00.000Z"
-  },
-  {
-   "id": "skysports-zrwl61",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Geronimo! Is Rulli good enough to replace Donnarumma for Man City?. In the summer, Geronimo Rulli received a phone call from Manchester City that presented him with a major career decision: remain at Marseille as their first-choice goalkeeper or move to the Etihad Stadium to become Gianluigi Donnarumma’s deputy.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-city_7442469.jpg?20261227145828",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13627816/geronimo-rulli-who-is-the-manchester-city-goalkeeper-set-to-replace-gianluigi-donnarumma-in-enzo-marescas-side",
-   "time": "2026-12-28T08:00:00.000Z"
   },
   {
    "id": "fabrizioromano-jqphts",
@@ -459,6 +449,16 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/rio-ngumoha-outrageous-performance-liverpool-hull-city-stats",
    "time": "2026-12-26T20:54:01.000Z"
+  },
+  {
+   "id": "fabrizioromano-1g90dp1",
+   "page_id": "fabrizioromano",
+   "page_name": "Fabrizio Romano",
+   "text": "🚨 Man United eye Celtic star, Arsenal target’s price reduced to £84m, surprise Real Madrid update, Chelsea star can leave for £75m, & more. The latest transfer headlines all in one place for you...",
+   "image": "https://substackcdn.com/image/fetch/$s_!OyJG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F65f888d1-baab-457a-b229-0edff2f3c885_1200x799.jpeg",
+   "credit": "",
+   "url": "https://thedailybriefing.io/p/man-united-eye-celtic-star-arsenal",
+   "time": "2026-12-26T08:26:40.000Z"
   }
  ]
 }

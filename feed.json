@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-28T00:20:30.699Z",
+ "updated_at": "2026-12-28T05:57:31.027Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -60,6 +60,26 @@
   }
  ],
  "posts": [
+  {
+   "id": "goal-1aryob3",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Pochettino wants 'special' Rashford to stay at Man Utd amid Bayern links. Mauricio Pochettino has voiced his hope that Marcus Rashford stays at Manchester United after the forward ended a two-year wait for a club goal against Nottingham Forest. Amid links to Bayern Munich ahead of January, the manager hailed his decisive…",
+   "image": "https://assets.goal.com/images/v3/getty-2311913394/crop/MM5DGNRWGQ5DEMBWGE5G433XMU5DAORTHAYA====/GettyImages-2311913394.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/mauricio-pochettino-marcus-rashford-stay-man-utd-bayern-munich/bltc7d3cb3f8ec71ee4",
+   "time": "2026-12-28T05:47:56.421Z"
+  },
+  {
+   "id": "goal-czqx24",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Fernandes and Rashford break Man Utd record in Forest win. Bruno Fernandes and Marcus Rashford made Manchester United history during Sunday's 2-0 win over Nottingham Forest. Their second-half combination broke a Premier League club record previously shared with Ryan Giggs and Andy Cole, while leaving the duo celebrating a…",
+   "image": "https://assets.goal.com/images/v3/getty-2311909570/crop/MM5DGNRTGM5DEMBUGQ5G433XMU5DAORRHA4Q====/GettyImages-2311909570.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/bruno-fernandes-marcus-rashford-break-ryan-giggs-andy-cole-man-utd-record/bltbdcfbb38979c4cc3",
+   "time": "2026-12-28T05:22:39.678Z"
+  },
   {
    "id": "bbc-1go3uzm",
    "page_id": "bbc",
@@ -179,26 +199,6 @@
    "credit": "الصورة: Getty Images Sport",
    "url": "https://www.goal.com/en/news/end-of-a-historic-era-4-reasons-that-led-al-hilal-to-part-ways-with-salem-al-dawsari/bltfc182c518c3d61fa",
    "time": "2026-12-27T22:34:48.275Z"
-  },
-  {
-   "id": "goal-64iwdj",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Mokwena hits out at the reality facing coaches after Wydad spell and sparks debate with unexpected remark. Pyramids coach Rhulani Mokwena made some striking comments after the valuable win over Zamalek. The South African recalled his previous spell at Moroccan side Wydad and spoke frankly about how results shape a coach's…",
-   "image": "https://assets.goal.com/images/v3/getty-2149760410/crop/MM5DENZTGY5DCNJTHE5G433XMU5DGNZWHIYA====/GettyImages-2149760410.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/mokwena-hits-out-at-the-reality-facing-coaches-after-wydad-spell-and-sparks-debate-with-unexpected-remark/blt601e273f1f757eed",
-   "time": "2026-12-27T22:30:48.426Z"
-  },
-  {
-   "id": "goal-6f9rx2",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Mourinho's solidity is not enough: Real Madrid unable to keep pace with Barcelona's onslaught. Although coach José Mourinho has succeeded in building a defensive wall that has given Real Madrid a solidity the team lacked in previous spells, that strength has not been enough to cope with the attacking hurricane Hansi Flick is…",
-   "image": "https://assets.goal.com/images/v3/getty-2301541328/crop/MM5DENZWHA5DCNJVG45G433XMU5DMNZWHIYTMNQ=/GettyImages-2301541328.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/mourinho-s-solidity-is-not-enough-real-madrid-unable-to-keep-pace-with-barcelona-s-onslaught/blt81d861f136944c75",
-   "time": "2026-12-27T22:29:26.384Z"
   },
   {
    "id": "skysports-1m9iou",

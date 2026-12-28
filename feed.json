@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-28T18:43:53.022Z",
+ "updated_at": "2026-12-28T19:43:27.954Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,94 +61,134 @@
  ],
  "posts": [
   {
-   "id": "goal-waiozo",
+   "id": "bbc-1imrres",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Monday Night Club. Mark Chapman is joined by Chris Sutton, Stephen Warnock and Adam Crafton.",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0n3mq8q.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live",
+   "time": "2026-12-28T21:00:00.000Z"
+  },
+  {
+   "id": "goal-15wp83x",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "De Zerbi reveals the other side of the Omar Marmoush crisis: 'I love him and it hurts me!'. Tottenham head coach Roberto De Zerbi did not hesitate to criticise Omar Marmoush publicly after leaving him out of the squad to face Bournemouth. He sent a clear message to the Egyptian forward about the need to raise his physical and…",
-   "image": "https://assets.goal.com/images/v3/getty-2294950890/crop/MM5DEMBSGU5DCMJTHE5G433XMU5DAORUGA3A====/GettyImages-2294950890.jpg",
+   "text": "CR7: 'I'm ready to retire, 1,000 goals matter more than anything'.",
+   "image": "https://assets.goal.com/images/v3/blt5249299b0eebbf89/crop/MM5DCOBVGY5DCMBUGQ5G433XMU5DGMB2GA======/GOAL%20-%20Blank%20WEB%20-%20Facebook.jpg",
+   "credit": "الصورة: Getty",
+   "url": "https://www.goal.com/en/news/cristiano-ronaldo-i-m-ready-to-retire-1-000-goals-matter-most-mbappe-with-his-pace-i-d-have-scored-2-000/blt0c4454edbc09936f",
+   "time": "2026-12-28T19:40:28.392Z"
+  },
+  {
+   "id": "goal-ahdz4w",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"Vini offers himself to Barca\": The truth behind the bizarre rumour. Barcelona-based newspaper Mundo Deportivo ran a sensational headline about Real Madrid's Vinicius Junior on Monday. But there is nothing serious behind the story.",
+   "image": "https://assets.goal.com/images/v3/getty-2310228838/crop/MM5DGOJWHA5DEMRTGI5G433XMU5DCMJZHI2DQ===/GettyImages-2310228838.jpg",
    "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/de-zerbi-reveals-the-other-side-of-the-omar-marmoush-crisis-i-love-him-and-it-hurts-me/bltdd9c0335e60c5f5a",
-   "time": "2026-12-28T18:30:36.627Z"
+   "url": "https://www.goal.com/en/news/vinicius-offers-himself-to-barcelona-the-truth-behind-the-bizarre-rumour-about-the-real-madrid-star/blt24bbf6ddc385b98d",
+   "time": "2026-12-28T19:37:31.354Z"
   },
   {
-   "id": "goal-1704682",
+   "id": "goal-146815i",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Cristiano Ronaldo pleads with world leaders: 'Stop it!'.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087571523/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORTGUYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / LaPresse",
-   "url": "https://www.goal.com/en/news/cristiano-ronaldo-pleads-with-world-leaders-stop-it/blt238e46aeff393615",
-   "time": "2026-12-28T18:30:33.925Z"
-  },
-  {
-   "id": "goal-1j3yul1",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Ronaldo: My wife asked me to retire, and I dream of this in 2027. Portugal's Cristiano Ronaldo, the Al-Nassr star, collected the \"Greatest\" award at the Globe Soccer Awards ceremony on Monday.",
-   "image": "https://assets.goal.com/images/v3/getty-2310602659/crop/MM5DINBQGA5DENBXGU5G433XMU5DGNZQHI2DM===/GettyImages-2310602659.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/ronaldo-my-wife-asked-me-to-retire-and-i-dream-of-this-in-2027/blt127c22dc0fbe61cf",
-   "time": "2026-12-28T18:24:00.053Z"
-  },
-  {
-   "id": "goal-8plov6",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Emphatic response: Mendes says Barcelona will never sell Yamal. Jorge Mendes, Lamine Yamal's agent, has settled the debate over the Spanish star's future at Barcelona, insisting the player will finish his career at the Catalan club and that the Barca board will not agree to sell him.",
-   "image": "https://assets.goal.com/images/v3/getty-2311571462/crop/MM5DGOBYGM5DEMJYGQ5G433XMU5DAORSGAZA====/GettyImages-2311571462.jpg",
+   "text": "Globe Soccer Awards: all the winners. The Globe Soccer Awards were held at a gala in Dubai. Awards for the past Spanish league season, the La Liga Awards, were also presented. Here are all the winners",
+   "image": "https://assets.goal.com/images/v3/getty-2310990374/crop/MM5DGOBUGI5DEMJWGE5G433XMU5DAORSGAYA====/GettyImages-2310990374.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/emphatic-response-mendes-says-barcelona-will-never-sell-yamal/blt02ef7bfe0502e1e5",
-   "time": "2026-12-28T18:12:50.638Z"
+   "url": "https://www.goal.com/en/news/globe-soccer-awards-mbappe-beats-kane-this-time-as-yamal-and-psg-win-while-chivu-and-fabregas-miss-out/blte6663ef713462431",
+   "time": "2026-12-28T19:29:14.988Z"
   },
   {
-   "id": "goal-k18t8x",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Globe Soccer Awards 2026: Mbappe steals the show, with special recognition for Hakimi, Yamal and an Al-Nassr star. Dubai hosted the 17th edition of the Globe Soccer Awards 2026 on Monday. Some of football's biggest stars, coaches and sports officials attended the ceremony, which honoured the year's best across a range of…",
-   "image": "https://assets.goal.com/images/v3/getty-1236892721/crop/MM5DEOBVHE5DCNRQHA5G433XMU5DAORRGQ4Q====/GettyImages-1236892721.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/globe-soccer-awards-2026-mbappe-steals-the-show-with-special-recognition-for-hakimi-yamal-and-an-al-nassr-star/bltdf7abf1b8b292e1e",
-   "time": "2026-12-28T18:11:14.950Z"
+   "id": "bbc-177fzef",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Everton owners at heart of crisis - but Moyes must also take blame. Everton's absentee owners are at the heart of latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d3a7/live/b94b37f0-02b4-11f2-8f7a-674c63c71558.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o",
+   "time": "2026-12-28T19:25:37.000Z"
   },
   {
-   "id": "goal-7atn1z",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "The greatest in history: Ronaldo receives exceptional honour at Globe Soccer 2026 ceremony. Legend Cristiano Ronaldo received a special honour at the \"Globe Soccer 2026\" ceremony in Dubai, attended by a number of the biggest stars in world football. Video messages from former team-mates and coaches who worked with him at the…",
-   "image": "https://assets.goal.com/images/v3/getty-2310618400/crop/MM5DIOJWGA5DENZZGA5G433XMU5DAORQ/GettyImages-2310618400.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/the-greatest-in-history-ronaldo-receives-exceptional-honour-at-globe-soccer-2026-ceremony/blt444a18b638cdeda2",
-   "time": "2026-12-28T18:07:37.976Z"
+   "id": "bbc-1xzkfh0",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "EFL preview: Goodbye or good riddance to 2026?. BBC Sport highlights five things to look for in the final EFL action of 2026",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7ec8/live/c7fa6ea0-02d3-11f2-b462-6bbda1ac84cb.png",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o",
+   "time": "2026-12-28T19:25:13.000Z"
   },
   {
-   "id": "goal-12tdhpt",
+   "id": "goal-7krin2",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Haaland raises questions as Maresca issues warning ahead of Everton clash. Manchester City have started to rediscover the look of a side capable of imposing their dominance and mounting a strong challenge for trophies, having managed to overcome some of their stumbles and regain a degree of stability in both performances and…",
-   "image": "https://assets.goal.com/images/v3/getty-2303061437/crop/MM5DENJRGI5DCNBRGM5G433XMU5DAORQ/GettyImages-2303061437.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/haaland-raises-questions-as-maresca-issues-warning-ahead-of-everton-clash/bltaa239f7c244f9664",
-   "time": "2026-12-28T18:04:46.392Z"
+   "text": "Many reasons behind a failed spell: new step brings De Bruyne closer to Napoli exit. Kevin De Bruyne's assist for Napoli's winner against Milan may prove to be the Belgian star's last meaningful contribution in the Italian side's shirt, with his move to PSV Eindhoven now close to being finalised. It would end a spell that never…",
+   "image": "https://assets.goal.com/images/v3/getty-2309813214/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2309813214.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/many-reasons-behind-a-failed-spell-new-step-brings-de-bruyne-closer-to-napoli-exit/blt5eb10801dd91b91b",
+   "time": "2026-12-28T19:22:39.486Z"
   },
   {
-   "id": "goal-1lk8mwr",
+   "id": "goal-kvhdih",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Balogun back on Milan's radar as Mendes makes his move.",
-   "image": "https://assets.goal.com/images/v3/bltbddc5f34344f5cd9/grafica.calciomercato.balogun.2026.usa.16.9.jpg",
-   "credit": "الصورة: Calciomercato/Getty Images",
-   "url": "https://www.goal.com/en/news/jorge-mendes-seeks-january-monaco-exit-for-balogun-milan-offered-striker-amid-premier-league-interest-and-modest-price-tag/bltd7fe7404f6114191",
-   "time": "2026-12-28T18:03:00.688Z"
+   "text": "Mbappe makes bold claim about Real Madrid winning the Champions League as Ronaldo responds. Real Madrid star Kylian Mbappe has been named the world's best player for 2026 at the 17th edition of the Globe Soccer Awards. The Frenchman received the award at a ceremony held on Monday in Dubai.",
+   "image": "https://assets.goal.com/images/v3/blt970944fd55ffc886/crop/MM5DGMZUGQ5DCOBYGE5G433XMU5DONR2GQ4DC===/GettyImages-2302151291%20(1).jpg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/mbappe-makes-bold-claim-about-real-madrid-winning-the-champions-league-as-ronaldo-responds/blt457dc4e247bd4543",
+   "time": "2026-12-28T19:21:22.553Z"
   },
   {
-   "id": "goal-nri1nk",
+   "id": "goal-156zymi",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Cristiano Ronaldo named 'the greatest'.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087571493/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / LaPresse",
-   "url": "https://www.goal.com/en/news/cristiano-ronaldo-named-the-greatest/blt309a460db40aae61",
-   "time": "2026-12-28T18:01:52.042Z"
+   "text": "Man Utd put strict conditions on Amad exit. Manchester United are prepared to sanction the departure of Amad Diallo during the January transfer window, but the club has set a firm condition for any potential suitor. While the Ivory Coast international has struggled for consistent minutes under Mauricio Pochettino, the Red…",
+   "image": "https://assets.goal.com/images/v3/getty-2307910106/crop/MM5DENRUGA5DCNBYGU5G433XMU5DENRUHI2DG===/GettyImages-2307910106.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/-amad-manchester-united-consider-january-exit-but-insist-on-permanent-deal-or-obligation-to-buy/bltd47d0a95d1a43c12",
+   "time": "2026-12-28T19:20:38.000Z"
+  },
+  {
+   "id": "goal-13yz1dg",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "City star on Rodri: 'He doesn't lose the ball, he has eyes in the back of his head'. Manchester City's Antoine Semenyo has revealed how much he admired the qualities of his former team-mates, above all Rodri, who is now a Barcelona star, as he looked back on his first training session with the English club. He said that what he…",
+   "image": "https://assets.goal.com/images/v3/getty-2299571824/crop/MM5DIMBQGU5DEMRVGM5G433XMU5DAORSGA4Q====/GettyImages-2299571824.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/city-star-on-rodri-he-doesn-t-lose-the-ball-he-has-eyes-in-the-back-of-his-head/blt9f42dfc0797ff28f",
+   "time": "2026-12-28T19:14:18.926Z"
+  },
+  {
+   "id": "goal-1nvhulz",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Joao Felix: \"Return to Serie A after Milan? You never know, I wouldn't rule it out\". Al-Nassr forward and former Milan player Joao Felix spoke to Sky Sport at the Globe Soccer Awards in Dubai. Here is what he said.",
+   "image": "https://assets.goal.com/images/v3/bltb8edfd0ebffc0790/crop/MM5DCNRQGA5DSMBQHJXG653FHIYDUMA=/Projekt%20Bild%20zuschneiden-4%20(2).png",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/joao-felix-return-to-serie-a-you-never-know-i-wouldn-t-rule-it-out-i-have-only-good-memories-of-milan-apart-from-the-coppa-italia/bltad3fbb5ca3597c30",
+   "time": "2026-12-28T18:59:25.064Z"
+  },
+  {
+   "id": "goal-1tp0kah",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Europa deny their fans an exceptional request for Real Madrid clash. Europa have decided not to install additional stands at the Nou Sardenya for their eagerly awaited match against Real Madrid in the Copa del Rey last 16, limiting attendance to a maximum of 3,420 people.",
+   "image": "https://assets.goal.com/images/v3/getty-2310990184/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2310990184.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/europa-deny-their-fans-an-exceptional-request-for-real-madrid-clash/blt899a193d43726eb0",
+   "time": "2026-12-28T18:49:51.775Z"
+  },
+  {
+   "id": "skysports-17j25vr",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Transfer Centre LIVE Retire after 1,000 goals? Ronaldo gives update on future.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-cristiano-ronaldo_7434899.jpg?20261216195014",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "time": "2026-12-28T18:30:00.000Z"
   },
   {
    "id": "skysports-58tzmx",
@@ -251,16 +291,6 @@
    "time": "2026-12-28T15:35:38.000Z"
   },
   {
-   "id": "bbc-11x7q46",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Hibs hit with double stand closure over pyrotechnics displays. Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7b69/live/5abe6990-02d3-11f2-abcf-c1c05d62fe1b.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o",
-   "time": "2026-12-28T15:30:19.000Z"
-  },
-  {
    "id": "skysports-1sr1kes",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -289,16 +319,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "time": "2026-12-28T13:30:00.000Z"
-  },
-  {
-   "id": "bbc-2a39oi",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Bristol City given permission to hold talks with Ramsey. Bristol City are given permission to hold official talks with Oxford United boss Aaron Ramsey about becoming their new manager.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9d2d/live/d0cf2ef0-015a-11f2-bc13-2bdd798e3731.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o",
-   "time": "2026-12-28T13:18:45.000Z"
   },
   {
    "id": "fourfourtwo-xgcxpg",
@@ -339,16 +359,6 @@
    "credit": "",
    "url": "https://www.skysports.com/watch/video/13628048/ref-watch-should-kai-havertz-goal-vs-crystal-palace-have-been-disallowed-for-handball",
    "time": "2026-12-28T11:15:00.000Z"
-  },
-  {
-   "id": "skysports-iwrnki",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Rangers lead the way for 2027 as Celtic look to recover, but who will be bottom at the bells?. Another title race twist means Rangers are guaranteed to end the year top of the Scottish Premiership, but can Celtic find some momentum ahead of their New Year trip to Ibrox?",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-scottish-premiership_7442927.jpg?20261228094657",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13628028/scottish-premiership-rangers-lead-the-way-for-2027-as-celtic-look-to-recover-and-who-will-be-bottom-of-the-table-at-the-bells",
-   "time": "2026-12-28T11:00:00.000Z"
   },
   {
    "id": "fourfourtwo-1fm2isc",
@@ -449,16 +459,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/rio-ngumoha-outrageous-performance-liverpool-hull-city-stats",
    "time": "2026-12-26T20:54:01.000Z"
-  },
-  {
-   "id": "fabrizioromano-1g90dp1",
-   "page_id": "fabrizioromano",
-   "page_name": "Fabrizio Romano",
-   "text": "🚨 Man United eye Celtic star, Arsenal target’s price reduced to £84m, surprise Real Madrid update, Chelsea star can leave for £75m, & more. The latest transfer headlines all in one place for you...",
-   "image": "https://substackcdn.com/image/fetch/$s_!OyJG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F65f888d1-baab-457a-b229-0edff2f3c885_1200x799.jpeg",
-   "credit": "",
-   "url": "https://thedailybriefing.io/p/man-united-eye-celtic-star-arsenal",
-   "time": "2026-12-26T08:26:40.000Z"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-28T20:46:01.448Z",
+ "updated_at": "2026-12-28T21:47:20.132Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,64 +61,94 @@
  ],
  "posts": [
   {
-   "id": "bbc-1imrres",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Monday Night Club. Mark Chapman is joined by Chris Sutton, Stephen Warnock and Adam Crafton.",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0n3mq8q.jpg",
+   "id": "goal-vv2t3w",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Everton ready to pay £29m release clause for Espanyol striker Fernandez. Everton are prepared to pay the £29 million release clause of Espanyol striker Roberto Fernandez as David Moyes looks to strengthen his attack in January. The 24-year-old, who is also on Arsenal's radar, now holds the key to the deal after the Toffees saw…",
+   "image": "https://assets.goal.com/images/v3/getty-2306112077/crop/MM5DGNJQGM5DCOJXGA5G433XMU5DAORRHAZQ====/GettyImages-2306112077.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/everton-ready-trigger-roberto-fernandez-gbp29m-release-clause-january-espanyol-striker-weighs-up-offers-arsenal-interest/blt9f74804496d5cce0",
+   "time": "2026-12-28T21:41:41.526Z"
+  },
+  {
+   "id": "goal-5w310a",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "On Inzaghi's orders: Al Hilal unsettle Europe's elite with €25 million move. Saudi side Al Hilal have entered a heated European race for one of the brightest emerging talents in Serie A, after their coach Simone Inzaghi set his sights on a young player several major clubs are vying to sign. The move could ignite the winter…",
+   "image": "https://assets.goal.com/images/v3/getty-2309670654/crop/MM5DGMRTGI5DCOBRHA5G433XMU5DQNR2GM4DK===/GettyImages-2309670654.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/on-inzaghi-s-orders-al-hilal-unsettle-europe-s-elite-with-eur25-million-move/blta341e6ac816ab6a7",
+   "time": "2026-12-28T21:36:31.459Z"
+  },
+  {
+   "id": "goal-x4hwz",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Because of Maresca: Manchester City star weighs up exit. Manchester City's French midfielder Rayan Cherki has begun to rethink his future with the English side. His relationship with coach Enzo Maresca remains strained and he has not been given the status he wants in the line-up, which could lead him to consider leaving in the…",
+   "image": "https://assets.goal.com/images/v3/getty-2310832761/crop/MM5DGNJVGU5DEMBQGA5G433XMU5DAORRHA2A====/GettyImages-2310832761.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/because-of-maresca-manchester-city-star-weighs-up-exit/blt9b53a4ddf299c3dd",
+   "time": "2026-12-28T21:33:56.188Z"
+  },
+  {
+   "id": "goal-69b4eb",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Italian agent: Milan pushing hard for Endrick, and Real Madrid would consider it in one scenario. Italian player agent Giovanni Branchini, who is following the case of Brazilian Endrick, has revealed the latest on Milan's interest in signing the Real Madrid striker. He insisted the Italian club have made serious offers, but the…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087323321/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ZUMA Press Wire",
+   "url": "https://www.goal.com/en/news/italian-agent-milan-pushing-hard-for-endrick-and-real-madrid-would-consider-it-in-one-scenario/blt48cd5438aae8d7a3",
+   "time": "2026-12-28T21:31:53.175Z"
+  },
+  {
+   "id": "goal-1tx8fol",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Inter, Luis Henrique could unlock transfer business.",
+   "image": "https://assets.goal.com/images/v3/blt21636a7339b5570f/luis%20henrique.jpg",
    "credit": "",
-   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live",
-   "time": "2026-12-28T21:00:00.000Z"
+   "url": "https://www.goal.com/en/news/inter-luis-henrique-could-unlock-transfer-business-suitors-deal-structure-and-fee/blt8dcf72fb30329339",
+   "time": "2026-12-28T21:27:30.201Z"
   },
   {
-   "id": "goal-h9ey8x",
+   "id": "goal-2vc314",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Milan make 'important' Endrick offers but Real Madrid refuse to negotiate. AC Milan have made \"very important\" offers to sign Endrick on a permanent deal, but Real Madrid are refusing to open talks over the Brazilian striker. A leading transfer intermediary has revealed that Jose Mourinho has no intention of letting the…",
-   "image": "https://assets.goal.com/images/v3/getty-2309810387/crop/MM5DGNJQGA5DCOJWHE5G433XMU5DAORRHAZA====/GettyImages-2309810387.jpg",
+   "text": "Mourinho has his say as Liverpool and Chelsea monitor Real Madrid player. Questions are mounting over the future of one Real Madrid player, who has become one of the names being touted in the transfer market amid interest from English and Italian clubs. However, Florentino Perez's administration does not appear willing to give…",
+   "image": "https://assets.goal.com/images/v3/getty-2310898798/crop/MM5DINBSGM5DENBYHA5G433XMU5DAORTGE4A====/GettyImages-2310898798.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/ac-milan-make-very-important-bids-buy-endrick-outright-real-madrid-refuse-talks-jose-mourinho-blocks-january-exit/blteb5134952a839012",
-   "time": "2026-12-28T20:31:13.651Z"
+   "url": "https://www.goal.com/en/news/mourinho-has-his-say-as-liverpool-and-chelsea-monitor-real-madrid-player/blt05c85826456989ae",
+   "time": "2026-12-28T21:24:31.521Z"
   },
   {
-   "id": "goal-k1vjxh",
+   "id": "goal-cieje6",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "\"I learn from him\": Joao Felix raises questions over Ronaldo's future. Portuguese forward Joao Felix has spoken of his pride at winning the Best Middle East Player award at the Globe Soccer Awards 2026, held on Monday. The Al-Nassr man praised the atmosphere he enjoys with the Saudi side and described playing alongside…",
-   "image": "https://assets.goal.com/images/v3/getty-2252917742/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/GettyImages-2252917742.jpg",
+   "text": "Derksen overlooks top clubs in naming Sports Team of the Year.",
+   "image": "https://assets.goal.com/images/v3/blt4ebac38832f2543f/crop/MM5DCOJRHA5DCMBXHE5G433XMU5DAORQ/Schermafbeelding%202026-08-17%20163459.png",
+   "credit": "الصورة: Groeten uit Grolloo",
+   "url": "https://www.goal.com/en/news/derksen-overlooks-top-clubs-in-naming-sports-team-of-the-year/blt7135d3e5d5e760ab",
+   "time": "2026-12-28T21:21:12.509Z"
+  },
+  {
+   "id": "goal-843yi8",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Deeney slams Maresca over Donnarumma 'rest' claim after Trafford sale. Troy Deeney has slammed Enzo Maresca for suggesting Gianluigi Donnarumma may need a rest following his latest costly error. The former Watford captain pointed out that the Manchester City boss had called the goalkeeper world class only a week earlier, and…",
+   "image": "https://assets.goal.com/images/v3/getty-2213183642/crop/MM5DIOJZGI5DEOBQHA5G433XMU5DAORYGA======/GettyImages-2213183642.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/i-learn-from-him-joao-felix-raises-questions-over-ronaldo-s-future/blt15d60bcf07daf838",
-   "time": "2026-12-28T20:15:48.349Z"
+   "url": "https://www.goal.com/en/news/what-tool-troy-deeney-blasts-enzo-maresca-gianluigi-donnarumma-rest-u-turn-man-city-sold-james-trafford-leeds/blt4a1055f7c746449f",
+   "time": "2026-12-28T21:11:49.856Z"
   },
   {
-   "id": "goal-1orswka",
+   "id": "goal-9wi5vh",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Infantino agrees to reveal costs of scrapped FIFA project. FIFA president Gianni Infantino has committed to unveiling a comprehensive breakdown of the massive expenses incurred during the ill-fated FIFA Forward Enterprise (FFE) project. The move comes after significant pressure from governing bodies and council members who have…",
-   "image": "https://assets.goal.com/images/v3/getty-2309555218/crop/MM5DIMJUGQ5DEMZTGE5G433XMU5DQOB2GA======/GettyImages-2309555218.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/-fifa-money-gianni-infantino-legal-fees-adviser-costs-linked-abandoned-project-/bltddb114109b81022b",
-   "time": "2026-12-28T20:15:11.000Z"
-  },
-  {
-   "id": "goal-t7tapv",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Cristiano Ronaldo has no doubt: 'He will win the Ballon d'Or'.",
-   "image": "https://assets.goal.com/images/v3/getty-2310618617/crop/MM5DIOBVHA5DENZTGM5G433XMU5DAORSGUZQ====/GettyImages-2310618617.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/cristiano-ronaldo-has-no-doubt-he-will-win-the-ballon-d-or/blt1f3a9221ad4376db",
-   "time": "2026-12-28T20:15:00.000Z"
-  },
-  {
-   "id": "goal-j34xbo",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Al Ahly keep up Pyramids chase with 3-0 win over Al Ittihad. Al Ahly claimed a big 3-0 win over Al Ittihad Alexandria at Al Salam Stadium on Monday in the 13th round of the Egyptian Premier League. The Red Giants picked up three important points in the race for top spot in the table.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087437653/crop/MM5DINJWHA5DENJXGA5G433XMU5DAORVGQZQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Middle East Images",
-   "url": "https://www.goal.com/en/news/al-ahly-keep-up-pyramids-chase-with-3-0-win-over-al-ittihad/blt83087c7a6061418a",
-   "time": "2026-12-28T20:13:17.448Z"
+   "text": "Two signings in the pipeline: Al-Ittihad open their coffers in the winter. Al-Ittihad are moving on two fronts to boost their chances of competing in the second half of the season. While the board weigh up strengthening the squad with two new signings in the winter transfer window, the coaching staff led by German coach Jens…",
+   "image": "https://assets.goal.com/images/v3/getty-2293694370/crop/MM5DIMJVG45DEMZTHA5G433XMU5DAORSGE3A====/GettyImages-2293694370.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/two-signings-in-the-pipeline-al-ittihad-open-their-coffers-in-the-winter/blt306c20ae41eab5cb",
+   "time": "2026-12-28T21:08:20.002Z"
   },
   {
    "id": "bbc-1reujdb",
@@ -129,46 +159,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o",
    "time": "2026-12-28T20:08:37.000Z"
-  },
-  {
-   "id": "goal-wyzy9h",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "From Bernal to Hamza: Flick keeps backing Barcelona's hidden treasure. Hansi Flick continues to give Barcelona's young talents their chance. Another new face has made his first-team debut, becoming the 16th La Masia graduate to be handed an appearance under the German coach.",
-   "image": "https://assets.goal.com/images/v3/bltdebb03c098dc5633/06.gif",
-   "credit": "",
-   "url": "https://www.goal.com/en/news/from-bernal-to-hamza-flick-keeps-backing-barcelona-s-hidden-treasure/blt889b39177260bf9d",
-   "time": "2026-12-28T19:53:47.284Z"
-  },
-  {
-   "id": "goal-kpp8jy",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Matthaus backs Bayern to sign Rashford over Lewandowski return in January. Lothar Matthaus has backed Bayern Munich to sign Marcus Rashford on loan in January, insisting a move for the Manchester United forward would make more sense than bringing back Robert Lewandowski. The Bayern legend believes Rashford's versatility, shown…",
-   "image": "https://assets.goal.com/images/v3/getty-2310910138/crop/MM5DGMZXGU5DCOBZHA5G433XMU5DAORRG43A====/GettyImages-2310910138.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/bayern-munich-legend-lothar-matthaus-backs-club-sign-man-utd-marcus-rashford-over-robert-lewandowski-return-january/blta58fd6ad341e28d2",
-   "time": "2026-12-28T19:53:40.328Z"
-  },
-  {
-   "id": "goal-15wp83x",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "CR7: 'I'm ready to retire, 1,000 goals matter more than anything'.",
-   "image": "https://assets.goal.com/images/v3/blt5249299b0eebbf89/crop/MM5DCOBVGY5DCMBUGQ5G433XMU5DGMB2GA======/GOAL%20-%20Blank%20WEB%20-%20Facebook.jpg",
-   "credit": "الصورة: Getty",
-   "url": "https://www.goal.com/en/news/cristiano-ronaldo-i-m-ready-to-retire-1-000-goals-matter-most-mbappe-with-his-pace-i-d-have-scored-2-000/blt0c4454edbc09936f",
-   "time": "2026-12-28T19:40:28.392Z"
-  },
-  {
-   "id": "goal-ahdz4w",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"Vini offers himself to Barca\": The truth behind the bizarre rumour. Barcelona-based newspaper Mundo Deportivo ran a sensational headline about Real Madrid's Vinicius Junior on Monday. But there is nothing serious behind the story.",
-   "image": "https://assets.goal.com/images/v3/getty-2310228838/crop/MM5DGOJWHA5DEMRTGI5G433XMU5DCMJZHI2DQ===/GettyImages-2310228838.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/vinicius-offers-himself-to-barcelona-the-truth-behind-the-bizarre-rumour-about-the-real-madrid-star/blt24bbf6ddc385b98d",
-   "time": "2026-12-28T19:37:31.354Z"
   },
   {
    "id": "bbc-177fzef",
@@ -459,6 +449,16 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/man-city-punishment-timeline-revealed",
    "time": "2026-12-27T08:21:33.000Z"
+  },
+  {
+   "id": "fabrizioromano-12e0afl",
+   "page_id": "fabrizioromano",
+   "page_name": "Fabrizio Romano",
+   "text": "Nine line-breaking passes, eight ground duels won: Liverpool star produces masterclass vs Hull City. The 18-year-old delivered a sensational creative display, but Liverpool's wastefulness in front of goal meant his performance went unrewarded.",
+   "image": "https://substackcdn.com/image/fetch/$s_!MYlM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6cb8fac9-7570-439f-b71d-fb3b41c4bb00_2651x1767.png",
+   "credit": "",
+   "url": "https://thedailybriefing.io/p/rio-ngumoha-outrageous-performance-liverpool-hull-city-stats",
+   "time": "2026-12-26T20:54:01.000Z"
   }
  ]
 }

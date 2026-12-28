@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-28T08:00:03.624Z",
+ "updated_at": "2026-12-28T08:52:23.532Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,24 +61,94 @@
  ],
  "posts": [
   {
-   "id": "goal-1tflfse",
+   "id": "goal-xc17tp",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Rabiot's mother holds off on contract extension: what is happening. Milan want to wrap up Rabiot's contract extension, but his mother Veronique is taking her time as she waits to see what the future holds for the club. That, in short, is where things stand with Adrien Rabiot.",
-   "image": "https://assets.goal.com/images/v3/bltd493940de1003284/grafica.cm.rabiot.milan.2026.16.9.jpg",
-   "credit": "الصورة: Calciomercato/Getty Images",
-   "url": "https://www.goal.com/en/news/gazzetta-milan-yet-to-agree-rabiot-extension-as-cardinale-pushes-but-mother-veronique-has-a-strategy/bltc8af34c699199589",
-   "time": "2026-12-28T07:58:42.761Z"
+   "text": "Three big questions on Flick's mind ahead of the Catalan derby. Barcelona are preparing for the return of competitive action with an eagerly awaited Catalan derby against Espanyol, and coach Hansi Flick has several thorny issues to resolve before he picks his starting line-up.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087296560/crop/MM5DGOJQGQ5DEMJZGY5G433XMU5DOMBXHIYTOOA=/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ZUMA Press Wire",
+   "url": "https://www.goal.com/en/news/three-big-questions-on-flick-s-mind-ahead-of-the-catalan-derby/blta9fba80b6437194c",
+   "time": "2026-12-28T08:51:12.606Z"
   },
   {
-   "id": "goal-v9hl9l",
+   "id": "goal-u36v2c",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Neither Messi nor Alvarez: Barcelona fans dream of Haaland in 2027. As Barcelona continue to look for ways to strengthen their squad ahead of next season, a poll has revealed the signing that generates the most excitement among the club's members.",
-   "image": "https://assets.goal.com/images/v3/getty-2310832631/crop/MM5DEMZSGA5DCMZQGU5G433XMU5DENJZHI4DA===/GettyImages-2310832631.jpg",
+   "text": "Transfer news LIVE: PSV close in on De Bruyne as clubs battle for Varela. The winter transfer window in Italy officially opens on Monday 28 December 2026, a few days earlier than usual. Deals are set to close at 8pm on 1 February 2017.",
+   "image": "https://assets.goal.com/images/v3/getty-2309813220/crop/MM5DGMZRGI5DCOBWGM5G433XMU5DOMJXHIYTSNA=/GettyImages-2309813220.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/transfer-news-live-all-the-latest-from-28-december-to-3-january/blt6e9da7c5f456ee27",
+   "time": "2026-12-28T08:32:33.879Z"
+  },
+  {
+   "id": "goal-7ya4zu",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "The Argentine is impressed: former Real Madrid player fulfils Messi's wish at lightning speed. Argentine legend Lionel Messi, the Inter Miami star, is an admirer of the style of a coach with Madrid roots, according to a press report on Monday.",
+   "image": "https://assets.goal.com/images/v3/getty-2310245528/crop/MM5DEOBSHE5DCNJZGE5G433XMU5DAORRGQ3Q====/GettyImages-2310245528.jpg",
    "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/neither-messi-nor-alvarez-barcelona-fans-dream-of-haaland-in-2027/blt19e31021d3371c0e",
-   "time": "2026-12-28T07:57:20.519Z"
+   "url": "https://www.goal.com/en/news/the-argentine-is-impressed-former-real-madrid-player-fulfils-messi-s-wish-at-lightning-speed/blt07f9bb99c1b6329f",
+   "time": "2026-12-28T08:30:40.903Z"
+  },
+  {
+   "id": "goal-13uulca",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "What do cats have to do with it? The truth behind Vinicius offering himself to Barcelona. Uncertainty surrounds Brazilian Vinicius Junior's future at Real Madrid after he dropped out of the plans of his Portuguese coach Jose Mourinho, who prefers Yan Diomande to him.",
+   "image": "https://assets.goal.com/images/v3/getty-2275503578/crop/MM5DENBZGY5DCNBQGQ5G433XMU5DGNZVHIYTE===/GettyImages-2275503578.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/what-do-cats-have-to-do-with-it-the-truth-behind-vinicius-offering-himself-to-barcelona/blt95b5394153d9ac9c",
+   "time": "2026-12-28T08:29:28.177Z"
+  },
+  {
+   "id": "goal-1ns1h4f",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "'Needs more cameras!' - Frank blasts VAR over Havertz call as Palace hold Arsenal. Crystal Palace boss Thomas Frank hit out at VAR after Kai Havertz scored a controversial opener in Sunday's 1-1 Premier League draw with Arsenal at Selhurst Park. Replays showed the ball striking his arm as he controlled it, yet officials allowed…",
+   "image": "https://assets.goal.com/images/v3/getty-2310913183/crop/MM5DGMRZGY5DCOBVGQ5G433XMU5DAORQ/GettyImages-2310913183.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/thomas-frank-blasts-var-kai-havertz-handball-crystal-palace-arsenal/blt8a76a6b93ba74ac5",
+   "time": "2026-12-28T08:22:37.208Z"
+  },
+  {
+   "id": "goal-8dui2l",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"If you kicked a fridge at him, it would go in\": Saudi media personality mocks Al-Nassr goalkeeper. Saudi media personality Battal Al-Gous has joined the criticism aimed at Al-Nassr goalkeeper Raghed Al-Najjar after the shock 2-1 defeat by the UAE's Al-Wasl in the AFC Champions League Elite, a result that sparked widespread…",
+   "image": "https://assets.goal.com/images/v3/getty-2310906191/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/GettyImages-2310906191.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/if-you-kicked-a-fridge-at-him-it-would-go-in-saudi-media-personality-mocks-al-nassr-goalkeeper/blt5b56be98eabbcb49",
+   "time": "2026-12-28T08:21:33.668Z"
+  },
+  {
+   "id": "goal-b9kr80",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Inter plot summer move for Man City stopper Donnarumma. Inter are quietly exploring a summer transfer for Manchester City goalkeeper Gianluigi Donnarumma, with the Italy captain open to returning to Milan. A deal in January looks virtually impossible, yet shifting finances and disciplinary uncertainty in England could open the…",
+   "image": "https://assets.goal.com/images/v3/getty-2287899402/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2287899402.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/inter-gianluigi-donnarumma-manchester-city-summer-transfer/blt8a599128e896ca62",
+   "time": "2026-12-28T08:20:58.045Z"
+  },
+  {
+   "id": "goal-h58025",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "La Liga surprise sparks Premier League battle: Arsenal move to land £29 million deal. Several Premier League clubs are locked in a battle to sign one of the most exciting emerging strikers in La Liga as the winter transfer window approaches. Espanyol's Roberto Fernandez has caught the eye with his goalscoring form, making him a…",
+   "image": "https://assets.goal.com/images/v3/getty-2311941119/crop/MM5DIMRYGM5DENBQHE5G433XMU5DAORSGIZA====/GettyImages-2311941119.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/la-liga-surprise-sparks-premier-league-battle-arsenal-move-to-land-gbp29-million-deal/blt7cea7924646977be",
+   "time": "2026-12-28T08:14:04.361Z"
+  },
+  {
+   "id": "goal-1iur1pa",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Disasi explains how Arsenal were denied at Palace. Arsenal failed to hold on for three points at Selhurst Park after Axel Disasi punished them from a rehearsed set piece to seal a 1-1 draw for Crystal Palace. The Chelsea loanee opened up on the training-ground work that keeps the Eagles believing.",
+   "image": "https://assets.goal.com/images/v3/getty-2311923827/crop/MM5DGOBZGY5DEMJZGI5G433XMU5DAORSGYYA====/GettyImages-2311923827.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/arsenal-denied-victory-crystal-palace-axel-disasi-training-goal/bltf3d3bebe8d42f47e",
+   "time": "2026-12-28T08:03:40.779Z"
   },
   {
    "id": "fabrizioromano-jqphts",
@@ -89,76 +159,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/liverpool-given-green-light-for-january",
    "time": "2026-12-28T07:49:13.000Z"
-  },
-  {
-   "id": "goal-2kab9m",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Big boost for Real Madrid: Mourinho to get an unusual signing in January. A press report said on Monday that Portuguese manager José Mourinho will receive a major boost in the second half of the season in the form of a standout player.",
-   "image": "https://assets.goal.com/images/v3/blt9b4a573a24f32252/crop/MM5DKMBQGA5DEOBRGM5G433XMU5DAORSGYZQ====/GettyImages-2305991801.jpg",
-   "credit": "الصورة: Getty Images",
-   "url": "https://www.goal.com/en/news/big-boost-for-real-madrid-mourinho-to-get-an-unusual-signing-in-january/blta9b7fbcb73e43903",
-   "time": "2026-12-28T07:44:08.856Z"
-  },
-  {
-   "id": "goal-17e50ci",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Real Madrid fans turn on Vinicius amid fears of rebellion. Pressure from the fans is mounting on Vinicius Junior at Real Madrid after the results of a poll conducted by AS revealed a sharp fall in supporters' confidence in the Brazilian star, to the point that a majority want him sold in the upcoming winter transfer window.",
-   "image": "https://assets.goal.com/images/v3/getty-2310990373/crop/MM5DGNRUHA5DEMBVGI5G433XMU5DMNZTHIYTKOI=/GettyImages-2310990373.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/real-madrid-fans-turn-on-vinicius-amid-fears-of-rebellion/bltc3ddc36100cc400c",
-   "time": "2026-12-28T07:34:16.560Z"
-  },
-  {
-   "id": "goal-yi70xp",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Henderson hails Joao Pedro after Chelsea beat Coventry. Jordan Henderson hailed Joao Pedro as \"outstanding\" after the Brazilian's hat-trick powered Chelsea to a 3-1 win over former loan club Coventry City. The experienced midfielder warned that Chelsea must now pair that attacking threat with daily consistency.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087109314/crop/MM5DENZTGY5DCNJTHE5G433XMU5DGOJUHIYA====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / NurPhoto",
-   "url": "https://www.goal.com/en/news/jordan-henderson-chelsea-joao-pedro-coventry-city-consistency/blt28349b4c1c515349",
-   "time": "2026-12-28T07:32:02.032Z"
-  },
-  {
-   "id": "goal-hwlh6i",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Alonso demands Fofana apology after boos in Coventry win. Xabi Alonso has told Wesley Fofana to explain himself and apologise to Chelsea supporters after the defender faced loud boos during Sunday's 3-1 victory at Coventry City. Joao Pedro struck a superb hat-trick to put the visitors in control, yet a costly late substitute…",
-   "image": "https://assets.goal.com/images/v3/getty-2303010817/crop/MM5DEOJWGA5DCNRWGU5G433XMU5DQMBVHI4DSNA=/GettyImages-2303010817.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/xabi-alonso-wesley-fofana-apologise-chelsea-fans-coventry/blt819ad550a585c5c5",
-   "time": "2026-12-28T07:26:15.811Z"
-  },
-  {
-   "id": "goal-zxknit",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Even Klopp had to follow the rules: Bayern Munich sparked a transfer revolution at RB Leipzig. For years, RB Salzburg served as an in-house feeder club for RB Leipzig. The flow of transfers was impossible to miss and drew plenty of criticism. But that has now changed decisively. Why?",
-   "image": "https://assets.goal.com/images/v3/bltf866d244927a0fd5/1600.jpg",
-   "credit": "الصورة: Getty Images",
-   "url": "https://www.goal.com/en/news/even-juergen-klopp-had-to-follow-the-rules-bayern-munich-sparked-a-transfer-revolution-at-rb-leipzig/blt7126dcc477ab78fd",
-   "time": "2026-12-28T07:20:58.540Z"
-  },
-  {
-   "id": "goal-8f57hk",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Will Dortmund sign a key Lazio player?. Borussia Dortmund are looking to Serie A and are reportedly interested in Lazio's Reda Belahyane.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087486390/crop/MM5DINRQHA5DENJZGI5G433XMU5DAORSGQYA====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Marco Canoniero",
-   "url": "https://www.goal.com/en/news/borussia-dortmund-reportedly-interested-in-rising-moroccan-star/bltb98e718a42e55159",
-   "time": "2026-12-28T07:18:52.321Z"
-  },
-  {
-   "id": "goal-1uac5nm",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Raya rues lost composure after Palace draw. David Raya admitted Arsenal lacked calm and composure after letting victory slip in a 1-1 draw at Crystal Palace. Despite conceding from a late set piece, the Spanish goalkeeper reminded critics that the Gunners remain four points clear at the Premier League summit.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087556868/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DINZZHIYA====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Every Second Media",
-   "url": "https://www.goal.com/en/news/david-raya-arsenal-crystal-palace-four-point-lead/blt28945bf280232c2a",
-   "time": "2026-12-28T07:15:19.076Z"
   },
   {
    "id": "fourfourtwo-16fdm2z",
@@ -314,7 +314,7 @@
    "id": "skysports-58tzmx",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Arsenal latest: Wright calls for attacking signings as Arteta quizzed on Lewis-Skelly omission.",
+   "text": "Arsenal latest: Arteta quizzed on Lewis-Skelly omission.",
    "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959",
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
@@ -334,7 +334,7 @@
    "id": "skysports-18iak4a",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Pochettino says Rashford Man Utd exit 'not on the table'. Manchester United boss Mauricio Pochettino has insisted Marcus Rashford's departure is \"not on the table\" amid reports linking the forward with a January move to Bayern Munich.",
+   "text": "Pochettino says Rashford Man Utd exit 'not on the table'. Mauricio Pochettino has appeared to rule out Marcus Rashord leaving Manchester United in January amid interest from Bayern Munich.",
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-rashford-manchester-united_7442643.jpg?20261227194221",
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",

@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-29T20:46:13.253Z",
+ "updated_at": "2026-12-29T21:47:11.948Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,106 @@
  ],
  "posts": [
   {
+   "id": "goal-kmqqee",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Picture: Premier League refereeing row grows. Did Haaland deserve to be sent off against Everton?. Manchester City's clash with hosts Everton on Tuesday evening, in the 18th round of the Premier League, produced a controversial refereeing incident when City's Norwegian striker Erling Haaland caught Everton defender James…",
+   "image": "https://assets.goal.com/images/v3/getty-2312166895/crop/MM5DGOJSGE5DEMRQGY5G433XMU5DAORSGA2A====/GettyImages-2312166895.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/picture-premier-league-refereeing-row-grows-did-haaland-deserve-to-be-sent-off-against-everton/blta86bbd855c55e6ee",
+   "time": "2026-12-29T21:30:20.437Z"
+  },
+  {
+   "id": "skysports-155demk",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Marmoush scores but wasteful Spurs draw with Brighton. Omar Marmoush scored on his return to the Spurs side but then missed a sitter in an entertaining 1-1 draw with high-flying Brighton in north London, which also saw Pedro Porro strike a post when clean through on goal in the final minutes.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-omar-marmoush-premier-league_7443852.jpg?20261229193733",
+   "credit": "",
+   "url": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/report/559623",
+   "time": "2026-12-29T21:30:00.000Z"
+  },
+  {
+   "id": "goal-r2wf24",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Video: Marmoush leaves his mark as Tottenham throw away lead against Brighton. Brighton held hosts Tottenham to a 1-1 draw at the Tottenham Hotspur Stadium on Tuesday evening in round 18 of the Premier League. The two sides traded goals in the first half and failed to make the most of the chances that came their way after the…",
+   "image": "https://assets.goal.com/images/v3/getty-2311233552/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORSGA4A====/GettyImages-2311233552.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/video-marmoush-leaves-his-mark-as-tottenham-throw-away-lead-against-brighton/bltbd69e9b441f5efc5",
+   "time": "2026-12-29T21:27:33.713Z"
+  },
+  {
+   "id": "skysports-vr1gmr",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Brighton claim point at Spurs as Marmoush scores then misses sitter. FREE TO WATCH: Highlights from Tottenham’s match against Brighton in the Premier League.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-spurs-brighton_7443960.jpg?20261229213218",
+   "credit": "",
+   "url": "https://www.skysports.com/watch/video/13628436/spurs-1-1-brighton-premier-league-highlights",
+   "time": "2026-12-29T21:27:00.000Z"
+  },
+  {
+   "id": "goal-17nwns5",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Marmoush matches Zidan's record while Salah stays far clear at the top. Omar Marmoush rediscovered his scoring touch for Tottenham Hotspur, finding the net against Brighton on Tuesday evening in a 1-1 Premier League draw. The goal ended a long drought and brought up a notable record that puts him in a special comparison with…",
+   "image": "https://assets.goal.com/images/v3/getty-2312163535/crop/MM5DGOJVGI5DEMRSGM5G433XMU5DKOBYHIYA====/GettyImages-2312163535.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/marmoush-matches-zidan-s-record-while-salah-stays-far-clear-at-the-top/bltb0cb7af97163f898",
+   "time": "2026-12-29T21:26:13.278Z"
+  },
+  {
+   "id": "goal-7kdes",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Aluko to lead Ipswich against Chelsea and Arsenal. Ipswich Town are set to stick with interim boss Sone Aluko for their daunting upcoming fixtures against Chelsea and Arsenal. The former Nigeria international is holding the fort at Portman Road as the club continues its difficult search for a permanent successor to Gary O'Neil.",
+   "image": "https://assets.goal.com/images/v3/getty-2311801465/crop/MM5DGOJVGI5DEMRSGM5G433XMU5DSOJWHIYTAMI=/GettyImages-2311801465.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/sone-aluko-to-lead-ipswich-town-against-chelsea-and-arsenal/bltda9604bc70ea06f6",
+   "time": "2026-12-29T21:18:55.576Z"
+  },
+  {
+   "id": "goal-ck2ws6",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Juve: Crystal Palace and Sunderland also interested in Kelly.",
+   "image": "https://assets.goal.com/images/v3/getty-2306008841/crop/MM5DGNJUGM5DCOJZGM5G433XMU5DAORRHA3Q====/GettyImages-2306008841.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/juventus-crystal-palace-and-sunderland-also-interested-in-kelly/blt05a5a9d10da97881",
+   "time": "2026-12-29T21:18:40.553Z"
+  },
+  {
+   "id": "goal-5clavh",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Official word: Barcelona make their stance on winter signings clear. Rafa Yuste, Barcelona's vice-president for sporting affairs, has outlined the club's plans for the upcoming winter transfer window, confirming that January will not bring major changes to the squad despite a packed fixture list in the coming period. He also…",
+   "image": "https://assets.goal.com/images/v3/getty-2310016282/crop/MM5DGNBWGQ5DCOJUHE5G433XMU5DAORRHAYQ====/GettyImages-2310016282.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/official-word-barcelona-make-their-stance-on-winter-signings-clear/blt471f61c37b98c6dd",
+   "time": "2026-12-29T21:16:16.859Z"
+  },
+  {
+   "id": "goal-1ydmixq",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Ozil's record is history: Brighton star extends historic Premier League feat. German midfielder Pascal Gross continued his fine form in the Premier League, making another decisive contribution in front of goal for his side against Tottenham on Tuesday evening in round 18 of the Premier League.",
+   "image": "https://assets.goal.com/images/v3/getty-2312163696/crop/MM5DIMBQGQ5DEMRVGI5G433XMU5DAORRHE2A====/GettyImages-2312163696.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/ozil-s-record-is-history-brighton-star-extends-historic-premier-league-feat/bltadcbe093c098d9c5",
+   "time": "2026-12-29T21:08:15.698Z"
+  },
+  {
+   "id": "goal-ywmgy5",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Ajax 'almost certain' to lose young star for just €5m.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087403928/crop/MM5DGNJUGM5DCOJZGM5G433XMU5DAORRHA2Q====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Pro Shots",
+   "url": "https://www.goal.com/en/news/ajax-almost-certain-to-lose-young-star-for-just-eur5m/blt361055e5ca1c4cd5",
+   "time": "2026-12-29T20:52:11.122Z"
+  },
+  {
    "id": "goal-1pxxjcx",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -71,54 +171,14 @@
    "time": "2026-12-29T20:42:57.386Z"
   },
   {
-   "id": "goal-jzkn6l",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Emirati report: Al Ahly move for Juan Bezerra after his Zamalek rebellion. An Emirati press report has dropped a bombshell, stating that Egypt's Al Ahly have asked to take Brazilian Juan Bezerra on loan. The winger currently plays for the UAE's Shabab Al Ahli and previously played for Zamalek, and the approach comes just three…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1078123590/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ZUMA Press Wire",
-   "url": "https://www.goal.com/en/news/emirati-report-al-ahly-move-for-juan-bezerra-after-his-zamalek-rebellion/blt07ad4d8ce1330293",
-   "time": "2026-12-29T20:42:15.037Z"
-  },
-  {
-   "id": "goal-1okwr9",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Video: Hakimi's holiday turns heads with a prestigious award and a religious visit. Achraf Hakimi, the Paris Saint-Germain star and Morocco captain, has used the current break in European football to enjoy a holiday with an Arab flavour. He combined taking part in a global football ceremony with visits to some of the most…",
-   "image": "https://assets.goal.com/images/v3/getty-2312026413/crop/MM5DINRSGM5DENRQGA5G433XMU5DAORTGQ2Q====/GettyImages-2312026413.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/video-hakimi-s-holiday-turns-heads-with-a-prestigious-award-and-a-religious-visit/blt0e2df515b6eb14b9",
-   "time": "2026-12-29T20:32:51.718Z"
-  },
-  {
-   "id": "goal-1umtypn",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Arab network to show Turkish Super Cup free of charge: will it witness Salah's first title with Trabzonspor?. Egyptian broadcaster On Sport has announced that it has acquired the rights to the Turkish Super Cup, which features four of Turkey's leading clubs, headed by Trabzonspor, home of Egyptian star Mohamed Salah. The…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087155556/crop/MM5DGMRRGY5DCOBQHE5G433XMU5DGOBXHIYA====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / PS Images",
-   "url": "https://www.goal.com/en/news/arab-network-to-show-turkish-super-cup-free-of-charge-will-it-witness-salah-s-first-title-with-trabzonspor/bltcde2a54774149446",
-   "time": "2026-12-29T20:19:40.251Z"
-  },
-  {
-   "id": "goal-u36v2c",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Transfer news LIVE: Bologna target emerges, plus André to Napoli and Lucca to Genoa. The winter transfer window in Italy officially opens on Monday 28 December 2026, a few days earlier than usual. Deals must be completed by 8pm on 1 February 2017.",
-   "image": "https://assets.goal.com/images/v3/bltfdf85c10e96b41ea/cm%20grafica%20calciomercato%20zhegrova%20varela%20chiesa%202026%2027%2016%209.jpg",
-   "credit": "الصورة: Getty Images / Calciomercato",
-   "url": "https://www.goal.com/en/news/transfer-news-live-all-the-latest-from-28-december-to-3-january/blt6e9da7c5f456ee27",
-   "time": "2026-12-29T20:11:57.000Z"
-  },
-  {
-   "id": "skysports-1dg3b6y",
+   "id": "skysports-13g36lm",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Kostoulas volleys stunning Brighton leveller as Spurs players fume at ref. Charalampos Kostoulas scored the equaliser for Brighton in their Premier League clash with Tottenham, but Spurs players insisted the free-kick was taken too early.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-spurs-brighton_7443880.jpg?20261229201109",
+   "text": "EFL latest: Appleton set for Oxford return, Ramsey close to Bristol City move.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ramsey-oxford_7441578.jpg?20261226102857",
    "credit": "",
-   "url": "https://www.skysports.com/watch/video/13628414/goal-c-kostoulas-33-tottenham-hotspur-1-1-brighton",
-   "time": "2026-12-29T20:09:00.000Z"
+   "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+   "time": "2026-12-29T20:42:00.000Z"
   },
   {
    "id": "bbc-feqqj3",
@@ -131,36 +191,6 @@
    "time": "2026-12-29T20:00:14.000Z"
   },
   {
-   "id": "goal-1xfuo55",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Chelsea ban players from FPL after Rogers leak. Chelsea have taken the drastic step of ordering all players and staff to delete their Fantasy Premier League accounts following a series of sensitive team news leaks. The decision comes after social media activity appeared to confirm the fitness of key players well before official…",
-   "image": "https://assets.goal.com/images/v3/getty-2311895115/crop/MM5DGMZZGI5DCOJQHA5G433XMU5DGMZYHI3DS===/GettyImages-2311895115.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/chelsea-ban-fpl-accounts-after-joao-pedro-leak/blt7238b5cecda2950d",
-   "time": "2026-12-29T19:54:56.652Z"
-  },
-  {
-   "id": "goal-1rfqix4",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Video: It took just four minutes for Marmoush to answer De Zerbi in the best possible way. Egypt forward Omar Marmoush delivered a swift response to criticism from his manager Roberto De Zerbi, opening the scoring for Tottenham against Brighton in the two sides' meeting on Tuesday in the 18th round of the Premier League.",
-   "image": "https://assets.goal.com/images/v3/getty-2312160712/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2312160712.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/video-it-took-just-four-minutes-for-marmoush-to-answer-de-zerbi-in-the-best-possible-way/blt66a4c0006de0fe4f",
-   "time": "2026-12-29T19:48:46.361Z"
-  },
-  {
-   "id": "goal-1k0rjc",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "'I want to become the best defender in the world, and I know I have it in me'.",
-   "image": "https://assets.goal.com/images/v3/blt6eec4b856544d441/imago1086997198h.jpg",
-   "credit": "",
-   "url": "https://www.goal.com/en/news/i-want-to-become-the-best-defender-in-the-world-and-i-know-i-have-it-in-me/blt41e05712caae7a17",
-   "time": "2026-12-29T19:46:01.284Z"
-  },
-  {
    "id": "skysports-1oek21t",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -169,16 +199,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/wrexham-vs-blackburn-rovers/report/560785",
    "time": "2026-12-29T19:45:00.000Z"
-  },
-  {
-   "id": "goal-abux4s",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Maresca carries out his threat: Donnarumma on the Manchester City bench against Everton. Manchester City head coach Enzo Maresca has named his starting line-up for this Tuesday evening's trip to Everton in the 18th round of the Premier League.",
-   "image": "https://assets.goal.com/images/v3/getty-2311836774/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORQ/GettyImages-2311836774.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/maresca-carries-out-his-threat-donnarumma-on-the-manchester-city-bench-against-everton/blt04669477208cde9c",
-   "time": "2026-12-29T19:31:29.789Z"
   },
   {
    "id": "bbc-1pb1q9a",
@@ -214,8 +234,8 @@
    "id": "skysports-1jxbx79",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Relentless Leeds taking Hull apart LIVE!.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-nico-elvedi-leeds_7443888.jpg?20261229201826",
+   "text": "Leeds score FIVE at Hull to climb into top four LIVE!.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-anton-stach_7443951.jpg?20261229212327",
    "credit": "",
    "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/live/559619",
    "time": "2026-12-29T18:16:00.000Z"
@@ -224,8 +244,8 @@
    "id": "skysports-ghgk4y",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Rulli's scrambling save for Man City denies Everton LIVE!.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-everton_7443907.jpg?20261229203623",
+   "text": "Everton hit crossbar as they test Rulli in Man City goal LIVE!.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-geronimo-rulli-premier-league_7443927.jpg?20261229210404",
    "credit": "",
    "url": "https://www.skysports.com/football/everton-vs-manchester-city/live/559617",
    "time": "2026-12-29T18:00:00.000Z"
@@ -234,8 +254,8 @@
    "id": "skysports-wuyd88",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Marmoush misses sitter after Kostoulas leveller for Brighton LIVE!.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-charalampos-kostoulas_7443877.jpg?20261229200721",
+   "text": "Brighton hold on for a point at improved Spurs LIVE!.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-spurs_7443933.jpg?20261229211146",
    "credit": "",
    "url": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/live/559623",
    "time": "2026-12-29T18:00:00.000Z"
@@ -304,7 +324,7 @@
    "id": "skysports-180tl71",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Southampton and West Ham battling to find opener LIVE!.",
+   "text": "Soucek pen puts West Ham ahead at Southampton LIVE!.",
    "image": "https://e0.365dm.com/26/12/1920x1080/skysports-tomas-soucek-efl_7443903.jpg?20261229203312",
    "credit": "",
    "url": "https://www.skysports.com/football/southampton-vs-west-ham-united/live/560781",
@@ -319,16 +339,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-brighton-premier-league-2026-27",
    "time": "2026-12-29T16:30:00.000Z"
-  },
-  {
-   "id": "skysports-1qy4i3d",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Forrest: Celtic have proven 'dig deep' qualities for title race. James Forrest insists Celtic have shown the ability to \"dig in deep\" as they again find themselves the chasers in the Scottish Premiership title race.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-james-forrest-celtic_7443731.jpg?20261229144754",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13628364/james-forrest-celtic-have-proven-dig-in-deep-qualities-for-scottish-premiership-title-race",
-   "time": "2026-12-29T15:13:00.000Z"
   },
   {
    "id": "bbc-1g9hut2",
@@ -349,16 +359,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/c68xx4revy8no",
    "time": "2026-12-29T14:03:29.000Z"
-  },
-  {
-   "id": "skysports-1ohkxz9",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "'My message was wrong' - Fofana apologises to Chelsea fans over interview. Wesley Fofana has apologised to Chelsea fans for his controversial interview with a YouTuber.",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-chelsea-wesley-fofana_7414745.jpg?20261123193045",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13628325/wesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview",
-   "time": "2026-12-29T13:30:00.000Z"
   },
   {
    "id": "fourfourtwo-c9a5gv",

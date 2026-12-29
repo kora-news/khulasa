@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-29T10:01:44.922Z",
+ "updated_at": "2026-12-29T10:02:34.053Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -60,6 +60,16 @@
   }
  ],
  "posts": [
+  {
+   "id": "goal-o0oryt",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Biggest capacity, furthest from completion: where does Morocco's bid really stand against the Bernabeu and Camp Nou in the race for the 2030 final?. The battle between Morocco and Spain to host the 2030 World Cup final is heating up. It is a race that will not be settled by footballing tradition alone, nor by the size of a…",
+   "image": "https://assets.goal.com/images/v3/blt896e3f54ad4df9d2/1920%201080.png",
+   "credit": "",
+   "url": "https://www.goal.com/en/news/biggest-capacity-furthest-from-completion-where-does-morocco-s-bid-really-stand-against-the-bernabeu-and-camp-nou-in-the-race-for-the-2030-final/bltc4305b4ce03f7811",
+   "time": "2026-12-29T09:59:30.780Z"
+  },
   {
    "id": "goal-1htxv7l",
    "page_id": "goal",
@@ -139,16 +149,6 @@
    "credit": "",
    "url": "https://www.goal.com/en/news/juventus-expect-psg-offer-for-yildiz-by-tomorrow-the-figures-jorge-mendes-role-and-the-french-club-s-alternatives/blted2396a9bd9a6f87",
    "time": "2026-12-29T09:30:03.133Z"
-  },
-  {
-   "id": "goal-iiyuxb",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "‘He will never leave’ - Mendes makes massive claim about Yamal's future. Jorge Mendes has dismissed any prospect of Lamine Yamal leaving Barcelona, insisting the Spain international will spend his entire career with the club. Speaking on the sidelines of the Globe Soccer Awards on Monday, the prominent agent made a bold…",
-   "image": "https://assets.goal.com/images/v3/getty-2302967678/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DINRZHI2TE===/GettyImages-2302967678.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/jorge-mendes-barcelona-never-sell-lamine-yamal/blt3dc0c0ca6c71e2f1",
-   "time": "2026-12-29T09:28:07.389Z"
   },
   {
    "id": "fabrizioromano-101czio",

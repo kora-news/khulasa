@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-28T23:50:31.101Z",
+ "updated_at": "2026-12-29T00:51:06.258Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -60,6 +60,16 @@
   }
  ],
  "posts": [
+  {
+   "id": "goal-wpw7f6",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Battle of the numbers exposes Al-Hilal and Al-Nassr's weak spots: who will exploit the other's weakness?. The eagerly awaited clash between Al-Nassr and Al-Hilal, set for next Friday, goes beyond a battle for points. Both sides boast considerable attacking firepower, but the difference lies in how they reach goal and make the…",
+   "image": "https://assets.goal.com/images/v3/getty-2275322708/crop/MM5DKMBQGM5DEOBRGQ5G433XMU5DAORSGYYQ====/GettyImages-2275322708.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/battle-of-the-numbers-exposes-al-hilal-and-al-nassr-s-weak-spots-who-will-exploit-the-other-s-weakness/blt122eb86592f2dab0",
+   "time": "2026-12-29T00:10:23.356Z"
+  },
   {
    "id": "goal-12gfb12",
    "page_id": "goal",
@@ -139,16 +149,6 @@
    "credit": "الصورة: IMAGO / Box to Box Pictures",
    "url": "https://www.goal.com/en/news/if-i-were-hadj-moussa-i-wouldn-t-go-to-that-club/blt25fcfcb7a1c434cd",
    "time": "2026-12-28T22:38:08.547Z"
-  },
-  {
-   "id": "goal-1ludjjl",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "After the controversial Mount and Diomande incidents, is a red card the best way to stamp out simulation?. Attempts to deceive referees and feign injury have become one of the most controversial issues in modern football. Some players now resort to going down and exaggerating their reactions, not just to win a free-kick but…",
-   "image": "https://assets.goal.com/images/v3/getty-2311907320/crop/MM5DGNJSHE5DCOJYGU5G433XMU5DAORQ/GettyImages-2311907320.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/after-the-controversial-mount-and-diomande-incidents-is-a-red-card-the-best-way-to-stamp-out-simulation/blt71d08a8d72b7289d",
-   "time": "2026-12-28T22:33:11.337Z"
   },
   {
    "id": "skysports-1sb5nc6",

@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-29T19:44:52.922Z",
+ "updated_at": "2026-12-29T20:46:13.253Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,116 @@
  ],
  "posts": [
   {
+   "id": "goal-1pxxjcx",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Varela: \"I'm staying at Monza\". Why Inter, Juve and Napoli still have hope. Despite transfer speculation, Varela has reportedly reassured fans that he wants to stay at Monza. Inter, Napoli and Juventus remain interested in the Portuguese forward.",
+   "image": "https://assets.goal.com/images/v3/blt0eb0e38f17b7252f/crop/MM5DCNZQG45DSNRQHJXG653FHIYTANZ2GA======/varela%202_1.png",
+   "credit": "",
+   "url": "https://www.goal.com/en/news/varela-i-m-staying-at-monza-why-inter-juventus-and-napoli-still-have-hope-who-has-the-edge/bltb8e89a5f709d1332",
+   "time": "2026-12-29T20:42:57.386Z"
+  },
+  {
+   "id": "goal-jzkn6l",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Emirati report: Al Ahly move for Juan Bezerra after his Zamalek rebellion. An Emirati press report has dropped a bombshell, stating that Egypt's Al Ahly have asked to take Brazilian Juan Bezerra on loan. The winger currently plays for the UAE's Shabab Al Ahli and previously played for Zamalek, and the approach comes just three…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1078123590/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ZUMA Press Wire",
+   "url": "https://www.goal.com/en/news/emirati-report-al-ahly-move-for-juan-bezerra-after-his-zamalek-rebellion/blt07ad4d8ce1330293",
+   "time": "2026-12-29T20:42:15.037Z"
+  },
+  {
+   "id": "goal-1okwr9",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Video: Hakimi's holiday turns heads with a prestigious award and a religious visit. Achraf Hakimi, the Paris Saint-Germain star and Morocco captain, has used the current break in European football to enjoy a holiday with an Arab flavour. He combined taking part in a global football ceremony with visits to some of the most…",
+   "image": "https://assets.goal.com/images/v3/getty-2312026413/crop/MM5DINRSGM5DENRQGA5G433XMU5DAORTGQ2Q====/GettyImages-2312026413.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/video-hakimi-s-holiday-turns-heads-with-a-prestigious-award-and-a-religious-visit/blt0e2df515b6eb14b9",
+   "time": "2026-12-29T20:32:51.718Z"
+  },
+  {
+   "id": "goal-1umtypn",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Arab network to show Turkish Super Cup free of charge: will it witness Salah's first title with Trabzonspor?. Egyptian broadcaster On Sport has announced that it has acquired the rights to the Turkish Super Cup, which features four of Turkey's leading clubs, headed by Trabzonspor, home of Egyptian star Mohamed Salah. The…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087155556/crop/MM5DGMRRGY5DCOBQHE5G433XMU5DGOBXHIYA====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / PS Images",
+   "url": "https://www.goal.com/en/news/arab-network-to-show-turkish-super-cup-free-of-charge-will-it-witness-salah-s-first-title-with-trabzonspor/bltcde2a54774149446",
+   "time": "2026-12-29T20:19:40.251Z"
+  },
+  {
+   "id": "goal-u36v2c",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Transfer news LIVE: Bologna target emerges, plus André to Napoli and Lucca to Genoa. The winter transfer window in Italy officially opens on Monday 28 December 2026, a few days earlier than usual. Deals must be completed by 8pm on 1 February 2017.",
+   "image": "https://assets.goal.com/images/v3/bltfdf85c10e96b41ea/cm%20grafica%20calciomercato%20zhegrova%20varela%20chiesa%202026%2027%2016%209.jpg",
+   "credit": "الصورة: Getty Images / Calciomercato",
+   "url": "https://www.goal.com/en/news/transfer-news-live-all-the-latest-from-28-december-to-3-january/blt6e9da7c5f456ee27",
+   "time": "2026-12-29T20:11:57.000Z"
+  },
+  {
+   "id": "skysports-1dg3b6y",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Kostoulas volleys stunning Brighton leveller as Spurs players fume at ref. Charalampos Kostoulas scored the equaliser for Brighton in their Premier League clash with Tottenham, but Spurs players insisted the free-kick was taken too early.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-spurs-brighton_7443880.jpg?20261229201109",
+   "credit": "",
+   "url": "https://www.skysports.com/watch/video/13628414/goal-c-kostoulas-33-tottenham-hotspur-1-1-brighton",
+   "time": "2026-12-29T20:09:00.000Z"
+  },
+  {
+   "id": "bbc-feqqj3",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Man City's Donnarumma dropped for Everton game. Manchester City goalkeeper Gianluigi Donnarumma is dropped for Tuesday's Premier League match at Everton following a string of mistakes.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/58ac/live/b39c3630-03c0-11f2-8023-254009876ebe.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo",
+   "time": "2026-12-29T20:00:14.000Z"
+  },
+  {
+   "id": "goal-1xfuo55",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Chelsea ban players from FPL after Rogers leak. Chelsea have taken the drastic step of ordering all players and staff to delete their Fantasy Premier League accounts following a series of sensitive team news leaks. The decision comes after social media activity appeared to confirm the fitness of key players well before official…",
+   "image": "https://assets.goal.com/images/v3/getty-2311895115/crop/MM5DGMZZGI5DCOJQHA5G433XMU5DGMZYHI3DS===/GettyImages-2311895115.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/chelsea-ban-fpl-accounts-after-joao-pedro-leak/blt7238b5cecda2950d",
+   "time": "2026-12-29T19:54:56.652Z"
+  },
+  {
+   "id": "goal-1rfqix4",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Video: It took just four minutes for Marmoush to answer De Zerbi in the best possible way. Egypt forward Omar Marmoush delivered a swift response to criticism from his manager Roberto De Zerbi, opening the scoring for Tottenham against Brighton in the two sides' meeting on Tuesday in the 18th round of the Premier League.",
+   "image": "https://assets.goal.com/images/v3/getty-2312160712/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2312160712.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/video-it-took-just-four-minutes-for-marmoush-to-answer-de-zerbi-in-the-best-possible-way/blt66a4c0006de0fe4f",
+   "time": "2026-12-29T19:48:46.361Z"
+  },
+  {
+   "id": "goal-1k0rjc",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "'I want to become the best defender in the world, and I know I have it in me'.",
+   "image": "https://assets.goal.com/images/v3/blt6eec4b856544d441/imago1086997198h.jpg",
+   "credit": "",
+   "url": "https://www.goal.com/en/news/i-want-to-become-the-best-defender-in-the-world-and-i-know-i-have-it-in-me/blt41e05712caae7a17",
+   "time": "2026-12-29T19:46:01.284Z"
+  },
+  {
+   "id": "skysports-1oek21t",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Gudjohnsen fires Blackburn past Wrexham. Andri Gudjohnsen put Wrexham to the sword once again as Blackburn ended a five-match winless run with a 1-0 Sky Bet Championship victory that halted the Red Dragons' play-off charge.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-blackb-blackburn_7443847.jpg?20261229192759",
+   "credit": "",
+   "url": "https://www.skysports.com/football/wrexham-vs-blackburn-rovers/report/560785",
+   "time": "2026-12-29T19:45:00.000Z"
+  },
+  {
    "id": "goal-abux4s",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -81,84 +191,14 @@
    "time": "2026-12-29T19:21:32.000Z"
   },
   {
-   "id": "goal-1japlf7",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Obstacle removed: Al-Nassr clear the toughest hurdle in Felix saga. Al-Nassr are close to ending the debate over the future of Joao Felix. The Portuguese has become one of the key pillars of the side thanks to his attacking impact and influential contributions since joining the club, and the news comes days before Friday's…",
-   "image": "https://assets.goal.com/images/v3/getty-2311013174/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/GettyImages-2311013174.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/obstacle-removed-al-nassr-clear-the-toughest-hurdle-in-felix-saga/blt681af573c7f14d7d",
-   "time": "2026-12-29T19:21:13.446Z"
-  },
-  {
-   "id": "goal-1coh1r4",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Juventus: Yildiz does not want to ask to leave. The No.10's stance. The No.10 is not pushing to leave Juventus. Like the club, he is waiting to see whether an offer too good to refuse arrives before they decide together what to do.",
-   "image": "https://assets.goal.com/images/v3/blt2dd5bad9b230d4c4/yildiz.jpg",
+   "id": "bbc-18ksxp",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Oxford to appoint Appleton as interim head coach. Oxford United will appoint former boss Michael Appleton as their interim head coach, BBC Radio Oxford report.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/43e0/live/f7cac1c0-03b9-11f2-94e4-85c06d6c7043.jpg",
    "credit": "",
-   "url": "https://www.goal.com/en/news/gazzetta-yildiz-has-no-intention-of-asking-to-leave-juventus-the-no-10-s-stance/blta17b1d9d5290eeff",
-   "time": "2026-12-29T19:17:47.463Z"
-  },
-  {
-   "id": "goal-1d7j221",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Danny Buijs highly critical of Feyenoord star: 'His interviews are cringeworthy'.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087346296/crop/MM5DKMBQGI5DEOBRGQ5G433XMU5DAORSGYZA====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Box to Box Pictures",
-   "url": "https://www.goal.com/en/news/danny-buijs-highly-critical-of-feyenoord-star-his-interviews-are-cringeworthy/bltbcaf9221a2ba9461",
-   "time": "2026-12-29T19:15:00.000Z"
-  },
-  {
-   "id": "goal-tytgll",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Manchester City confirm: 'Gianluigi Donnarumma out'.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087531585/crop/MM5DGMJVGI5DCNZXGM5G433XMU5DEMBUHI3A====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Sports Press Photo",
-   "url": "https://www.goal.com/en/news/manchester-city-confirm-gianluigi-donnarumma-out/bltbb55f6dc612ab6f0",
-   "time": "2026-12-29T19:13:39.307Z"
-  },
-  {
-   "id": "goal-do5d21",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Captain without the armband: Rodri quickly stamps his personality on Barcelona. Rodri Hernandez did not need long to show he could settle into life at Barcelona. Thanks to his leadership and a style that suits the club's philosophy and way of playing, the Spanish midfielder already looks as though he has worn the Catalan shirt…",
-   "image": "https://assets.goal.com/images/v3/getty-2308900511/crop/MM5DGOJTGY5DEMRRGQ5G433XMU5DAORXGY======/GettyImages-2308900511.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/captain-without-the-armband-rodri-quickly-stamps-his-personality-on-barcelona/blt1af55f4684f5b2b9",
-   "time": "2026-12-29T19:06:03.329Z"
-  },
-  {
-   "id": "goal-1fpfn3v",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Transfer news LIVE: Abraham joins Frosinone, André arrives in Naples, Lucca set for Genoa. The winter transfer window in Italy officially opens on Monday 28 December 2026, a few days earlier than usual. Deals must be completed by 8pm on 1 February 2017.",
-   "image": "https://assets.goal.com/images/v3/bltfdf85c10e96b41ea/cm%20grafica%20calciomercato%20zhegrova%20varela%20chiesa%202026%2027%2016%209.jpg",
-   "credit": "الصورة: Getty Images / Calciomercato",
-   "url": "https://www.goal.com/en/news/transfer-news-live-all-the-updates-from-28-december-to-3-january/blt6e9da7c5f456ee27",
-   "time": "2026-12-29T19:01:57.000Z"
-  },
-  {
-   "id": "goal-1wbayt3",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"The real club of the city of Barcelona\": Espanyol taunt Barca ahead of Catalan derby. Espanyol have stoked the atmosphere early ahead of Saturday's Catalan derby against neighbours Barcelona. They published a promotional poster for the game carrying a controversial message that described them as \"the club of the real…",
-   "image": "https://assets.goal.com/images/v3/getty-2270884564/crop/MM5DIMZTGA5DENBTGY5G433XMU5DAORSGI3A====/GettyImages-2270884564.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/the-real-club-of-the-city-of-barcelona-espanyol-taunt-barca-ahead-of-catalan-derby/blt132484dc189f98b8",
-   "time": "2026-12-29T18:59:38.634Z"
-  },
-  {
-   "id": "goal-1asyzr9",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "De Bruyne eyes Paris FC move. Kevin De Bruyne's time in Italy appears to be reaching an abrupt conclusion as the Belgian playmaker seeks a fresh start away from Napoli. While a move to the Eredivisie was long considered the most likely outcome, a surprising new suitor has emerged to hijack the deal.",
-   "image": "https://assets.goal.com/images/v3/getty-2309813220/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DKMBUHIYA====/GettyImages-2309813220.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/kevin-de-bruyne-paris-fc-transfer-interest-napoli-psv-talks/blt4d9b61d7bff6c8d8",
-   "time": "2026-12-29T18:58:06.595Z"
+   "url": "https://www.bbc.co.uk/sport/football/articles/crq55z04pjqyo",
+   "time": "2026-12-29T19:18:47.000Z"
   },
   {
    "id": "skysports-1o731i6",
@@ -174,31 +214,41 @@
    "id": "skysports-1jxbx79",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Leeds take early lead at Hull through Calvert-Lewin penalty LIVE!.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-dominic-calvert-lewin_7443858.jpg?20261229194202",
+   "text": "Relentless Leeds taking Hull apart LIVE!.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-nico-elvedi-leeds_7443888.jpg?20261229201826",
    "credit": "",
    "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/live/559619",
    "time": "2026-12-29T18:16:00.000Z"
   },
   {
+   "id": "skysports-ghgk4y",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Rulli's scrambling save for Man City denies Everton LIVE!.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-everton_7443907.jpg?20261229203623",
+   "credit": "",
+   "url": "https://www.skysports.com/football/everton-vs-manchester-city/live/559617",
+   "time": "2026-12-29T18:00:00.000Z"
+  },
+  {
    "id": "skysports-wuyd88",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Marmoush answers De Zerbi criticism with opener vs Brighton LIVE!.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-omar-marmoush-premier-league_7443852.jpg?20261229193733",
+   "text": "Marmoush misses sitter after Kostoulas leveller for Brighton LIVE!.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-charalampos-kostoulas_7443877.jpg?20261229200721",
    "credit": "",
    "url": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/live/559623",
    "time": "2026-12-29T18:00:00.000Z"
   },
   {
-   "id": "skysports-ghgk4y",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Donnarumma benched for Man City at Everton LIVE!.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-donnarumma-man-city_7442218.jpg?20261226232713",
+   "id": "bbc-b8qh0h",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Why did clubs fail to vote through youth football changes in 2026?. Plans were put forward aimed at developing home-grown talent, so what were the stumbling blocks?",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3946/live/ccc6cf90-a082-11f1-a9bc-ad5fed338eb5.jpg",
    "credit": "",
-   "url": "https://www.skysports.com/football/everton-vs-manchester-city/live/559617",
-   "time": "2026-12-29T18:00:00.000Z"
+   "url": "https://www.bbc.co.uk/news/articles/cq700ejlgdl8o",
+   "time": "2026-12-29T17:30:56.000Z"
   },
   {
    "id": "bbc-715xn5",
@@ -251,13 +301,13 @@
    "time": "2026-12-29T16:45:00.000Z"
   },
   {
-   "id": "skysports-1ph74lx",
+   "id": "skysports-180tl71",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Wrexham down to 10 men as they trail Blackburn LIVE!.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-blackb-blackburn_7443847.jpg?20261229192759",
+   "text": "Southampton and West Ham battling to find opener LIVE!.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-tomas-soucek-efl_7443903.jpg?20261229203312",
    "credit": "",
-   "url": "https://www.skysports.com/football/wrexham-vs-blackburn-rovers/live/560785",
+   "url": "https://www.skysports.com/football/southampton-vs-west-ham-united/live/560781",
    "time": "2026-12-29T16:30:00.000Z"
   },
   {
@@ -301,16 +351,6 @@
    "time": "2026-12-29T14:03:29.000Z"
   },
   {
-   "id": "bbc-h440wi",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Balogun World Cup ban row backfired on USA - Pochettino. Former USA coach Mauricio Pochettino says the row that led to Folarin Balogun's World Cup ban being overturned had a major impact on his side's elimination from the competition",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e60f/live/a5085e40-0376-11f2-83aa-1be806eb3ef7.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o",
-   "time": "2026-12-29T14:00:33.000Z"
-  },
-  {
    "id": "skysports-1ohkxz9",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -331,26 +371,6 @@
    "time": "2026-12-29T13:00:00.000Z"
   },
   {
-   "id": "skysports-wstbwe",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Chelsea latest: Joao Pedro avoids serious knee injury.",
-   "image": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2026-12-29T12:19:00.000Z"
-  },
-  {
-   "id": "bbc-ylplho",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Pogba urges legends to stop 'killing' Man Utd in media. Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/091c/live/8708be50-0379-11f2-bee4-d9097f1e3b0d.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o",
-   "time": "2026-12-29T11:39:58.000Z"
-  },
-  {
    "id": "fourfourtwo-5s46y8",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -359,16 +379,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/products-kit/one-of-the-most-successful-teams-of-70s-french-football-would-also-don-one-of-the-most-emblematic-football-shirts-of-the-decade-nantes-home-1978-the-shirts-a-bit-special-11",
    "time": "2026-12-29T11:00:00.000Z"
-  },
-  {
-   "id": "bbc-jaiwep",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Konate on Liverpool exit and wanting to become best in the world. Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3eb7/live/db854f30-035f-11f2-a3f2-9da47e927ae1.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o",
-   "time": "2026-12-29T10:11:39.000Z"
   },
   {
    "id": "fabrizioromano-101czio",
@@ -399,16 +409,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/arsenal-seek-assurances-over-100m",
    "time": "2026-12-29T08:13:58.000Z"
-  },
-  {
-   "id": "skysports-579mw5",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "How to watch every midweek PL game on Sky Sports this week. The festive football continues with a full midweek round of Premier League fixtures on December 29 and 30 – and you can watch every match on Sky Sports.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-city_7421293.jpg?20261201115559",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13628095/premier-league-watch-every-game-of-midweek-matchweek-18-festive-fixtures-on-sky-sports-and-stream-with-no-contract-on-now",
-   "time": "2026-12-29T07:00:00.000Z"
   },
   {
    "id": "fourfourtwo-1hcszy3",

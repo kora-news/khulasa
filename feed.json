@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-29T16:40:55.811Z",
+ "updated_at": "2026-12-29T17:42:18.291Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,10 +61,150 @@
  ],
  "posts": [
   {
+   "id": "goal-kzf8b9",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "The calm before the storm: Mourinho's plan ahead of two merciless months. Real Madrid are preparing to return to competitive action after the Christmas break. José Mourinho chose to use the quiet period to rest his players and prepare them physically and mentally for what awaits the team at the start of the new year. He decided…",
+   "image": "https://assets.goal.com/images/v3/bltad8197b76db6e7ab/crop/MM5DINBQGA5DENBXGU5G433XMU5DGOJYHIZDE===/GettyImages-2302997016.jpg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/the-calm-before-the-storm-mourinho-s-plan-ahead-of-two-merciless-months/blt114971530e7f41a1",
+   "time": "2026-12-29T17:37:14.579Z"
+  },
+  {
+   "id": "goal-lo6wng",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Last chance at the old price: will Everton snatch Arsenal and Manchester United's target?. Interest in one of Espanyol's stars is growing among English and Italian clubs on the back of his performances for his side this season. His form has made him one of the names in the frame to strengthen the attack of several clubs looking…",
+   "image": "https://assets.goal.com/images/v3/getty-2310207767/crop/MM5DGMZQGA5DCOBVGY5G433XMU5DAORRG4ZA====/GettyImages-2310207767.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/last-chance-at-the-old-price-will-everton-snatch-arsenal-and-manchester-united-s-target/blt2f8de04fcd3b196d",
+   "time": "2026-12-29T17:31:39.133Z"
+  },
+  {
+   "id": "goal-t9opeg",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Arbeloa defiant despite Fulham sack chants. Alvaro Arbeloa is refusing to back down despite the mounting pressure at Craven Cottage following a disastrous run of form. The Spaniard believes he retains the backing of the board and possesses the necessary tools to navigate the club away from the Premier League's bottom three.",
+   "image": "https://assets.goal.com/images/v3/getty-2311803387/crop/MM5DGNZUGQ5DEMJQGY5G433XMU5DKMZUHI2DE===/GettyImages-2311803387.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/alvaro-arbeloa-insists-he-can-save-fulham-from-relegation/blt330f29851e736189",
+   "time": "2026-12-29T17:21:51.158Z"
+  },
+  {
+   "id": "bbc-715xn5",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Aluko likely to lead Ipswich in next two games. Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d367/live/9b04ead0-03a3-11f2-9391-51c9875fea60.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do",
+   "time": "2026-12-29T17:20:53.000Z"
+  },
+  {
+   "id": "goal-1o6hsv2",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Manchester United revolution: Rooney calls for three players to leave in the winter window. Manchester United legend Wayne Rooney has called for major changes to the squad during the upcoming winter transfer window, naming three players he believes must be offloaded to help manager Mauricio Pochettino rebuild the team and get…",
+   "image": "https://assets.goal.com/images/v3/getty-2303360201/crop/MM5DKMBUGY5DEOBTHA5G433XMU5DAORSGM2Q====/GettyImages-2303360201.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/manchester-united-revolution-rooney-calls-for-three-players-to-leave-in-the-winter-window/blteffe18c05b9ec4ed",
+   "time": "2026-12-29T17:17:04.388Z"
+  },
+  {
+   "id": "fourfourtwo-c51tmy",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Watch Everton vs Manchester City for FREE: Live streams.",
+   "image": "https://cdn.mos.cms.futurecdn.net/9Nvrfmum6AL6ouc54pF8Am-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-everton-vs-manchester-city-premier-league-2026-27-free",
+   "time": "2026-12-29T17:15:00.000Z"
+  },
+  {
+   "id": "goal-1im235t",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Roma: Wesley and Pellegrini fitness updates ahead of Frosinone clash.",
+   "image": "https://assets.goal.com/images/v3/blte94e473e2ee61555/Wesley%20Roma.jpg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/roma-wesley-and-pellegrini-fitness-updates-ahead-of-frosinone-clash/blt65ec0cf976b4fedb",
+   "time": "2026-12-29T17:07:56.820Z"
+  },
+  {
+   "id": "goal-1j7cza4",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Five fixtures to start 2027 with goals galore across Europe. Barcelona average nearly five goals a game this season as Europe’s leading. With four more high-scoring sides in action, goals look like a strong bet.",
+   "image": "https://assets.goal.com/images/v3/blt1e4564ad68f3089d/passion-plan-4dd455fa-en-gb.jpg",
+   "credit": "",
+   "url": "https://www.goal.com/en/betting/opinion/betting-predictions-real-madrid-barcelona-roma/A%3Ablt5c90e4c9931461ed",
+   "time": "2026-12-29T17:05:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-3flwto",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "“I was at the highest moment of my career and then it came crashing down” Lewis Ferguson remembers devastating ACL injury before the Euros with Scotland and the comeback that followed.",
+   "image": "https://cdn.mos.cms.futurecdn.net/Mqe3ZDFNqDKsSWzqdBVA5E-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/player/i-was-at-the-highest-moment-of-my-career-and-then-it-came-crashing-down-lewis-ferguson-remembers-devastating-acl-injury-before-the-euros-with-scotland-and-the-comeback-that-followed",
+   "time": "2026-12-29T17:00:00.000Z"
+  },
+  {
+   "id": "goal-l1pnff",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Danny Buijs launches scathing attack on Feyenoord.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087081645/crop/MM5DGNJUGM5DCOJZGM5G433XMU5DAORRHA2Q====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Pro Shots",
+   "url": "https://www.goal.com/en/news/danny-buijs-launches-scathing-attack-on-feyenoord/blt26a60cea61e9b7a4",
+   "time": "2026-12-29T16:56:09.140Z"
+  },
+  {
+   "id": "goal-17h0dkc",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Serie A referees: Pairetto for Fiorentina-Lazio, all appointments.",
+   "image": "https://assets.goal.com/images/v3/getty-2256941991/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORSGA4Q====/GettyImages-2256941991.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/serie-a-referees-pairetto-for-fiorentina-lazio-all-appointments/blt9e9b833899ec423c",
+   "time": "2026-12-29T16:50:12.438Z"
+  },
+  {
+   "id": "goal-5q4qo0",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Iraola fears Liverpool illness crisis. Liverpool manager Andoni Iraola has admitted he is facing a selection nightmare as a sickness bug continues to sweep through his squad ahead of their upcoming clash with Aston Villa. The Reds boss is struggling to name a settled side following a difficult festive period that has seen key…",
+   "image": "https://assets.goal.com/images/v3/getty-2311815191/crop/MM5DENZQGQ5DCNJSGE5G433XMU5DEMBRHIYTGMQ=/GettyImages-2311815191.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/liverpool-illness-crisis-andoni-iraola-aston-villa-clash/blt04cb5c6cee02fbff",
+   "time": "2026-12-29T16:48:10.689Z"
+  },
+  {
+   "id": "bbc-srqumh",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Celtic not in 'bad shape' for title run-in - Forrest. Celtic are not in the \"bad shape\" they were at this time last season before going on to win the Scottish title, winger James Forrest has insisted despite falling further behind Rangers.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3d7c/live/70233ed0-03a2-11f2-9391-51c9875fea60.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cxj00q7r03rlo",
+   "time": "2026-12-29T16:47:20.000Z"
+  },
+  {
+   "id": "fourfourtwo-1gtkpv2",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Watch Hull City vs Leeds United: Live streams and TV details.",
+   "image": "https://cdn.mos.cms.futurecdn.net/txS5mBDjGGZaZEXNK3mjoV-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-hull-city-vs-leeds-united-premier-league-2026-27",
+   "time": "2026-12-29T16:45:00.000Z"
+  },
+  {
    "id": "skysports-1ph74lx",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Wrexham vs Blackburn team news LIVE!.",
+   "text": "Wrexham vs Blackburn LIVE!.",
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-efl-championship_7439191.jpg?20261221105314",
    "credit": "",
    "url": "https://www.skysports.com/football/wrexham-vs-blackburn-rovers/live/560785",
@@ -79,96 +219,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-brighton-premier-league-2026-27",
    "time": "2026-12-29T16:30:00.000Z"
-  },
-  {
-   "id": "goal-7nac6s",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Official announcement turns out to be a hoax: what's the truth behind Messi's new deal?. Reports that Lionel Messi had struck a new deal to buy a Spanish club turned into one of the biggest media hoaxes of the past few hours. A futsal club announced that the Argentine legend had become their owner, before later revealing that…",
-   "image": "https://assets.goal.com/images/v3/getty-2307190891/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DKNZSHIYA====/GettyImages-2307190891.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/official-announcement-turns-out-to-be-a-hoax-what-s-the-truth-behind-messi-s-new-deal/bltab1577350c3bf543",
-   "time": "2026-12-29T16:27:26.386Z"
-  },
-  {
-   "id": "goal-vtxcaq",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Verdict reached on Inzaghi's availability for Al-Nassr showdown. Al-Hilal's preparations for their eagerly awaited clash with Al-Nassr have reached a key turning point, after the health scare suffered by Italian head coach Simone Inzaghi raised questions over whether he would be able to stand in the technical area for the…",
-   "image": "https://assets.goal.com/images/v3/blt310d3ed70d00a535/crop/MM5DCNZRGI5DSNRTHJXG653FHIYTAMZ2G4======/inzaghi%20(5).jpg",
-   "credit": "الصورة: Getty Images",
-   "url": "https://www.goal.com/en/news/verdict-reached-on-inzaghi-s-availability-for-al-nassr-showdown/blt7568f9c646acc177",
-   "time": "2026-12-29T16:27:18.482Z"
-  },
-  {
-   "id": "goal-1x2je2p",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "'Feyenoord close in on Hadj Moussa deal: this is the transfer fee'.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1084529077/crop/MM5DGMJQGM5DCNZUGU5G433XMU5DAORRGYZA====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Box to Box Pictures",
-   "url": "https://www.goal.com/en/news/feyenoord-close-in-on-hadj-moussa-deal-this-is-the-transfer-fee/bltced06bffaedab352",
-   "time": "2026-12-29T16:19:06.708Z"
-  },
-  {
-   "id": "goal-mqejhy",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "'It was a mistake' - Fofana apologises to Chelsea fans. Wesley Fofana has apologised to Chelsea supporters after taking Xabi Alonso's advice following Sunday's win over Coventry City. Greeted by loud boos on his late appearance off the bench, the defender has now addressed last month's interview and delivered a direct message…",
-   "image": "https://assets.goal.com/images/v3/getty-2302445313/crop/MM5DEMRVGY5DCMRWHE5G433XMU5DAORUGA======/GettyImages-2302445313.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/wesley-fofana-apologises-chelsea-fans-interview-mistake-xabi-alonso/bltfad2a7482dc34758",
-   "time": "2026-12-29T16:17:15.579Z"
-  },
-  {
-   "id": "goal-11hybya",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Jobe Bellingham is Dortmund's treasure: English giants move to avoid a Real Madrid repeat. Jobe Bellingham, the younger brother of Real Madrid star Jude Bellingham, appears to be preparing for a new chapter in his professional career, with his future at Borussia Dortmund now in doubt amid growing interest from a number of the…",
-   "image": "https://assets.goal.com/images/v3/getty-2309517226/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2309517226.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/jobe-bellingham-is-dortmund-s-treasure-english-giants-move-to-avoid-a-real-madrid-repeat/blt971369b7cf019d02",
-   "time": "2026-12-29T16:15:31.636Z"
-  },
-  {
-   "id": "goal-1c865sa",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Konate: Real Madrid move \"a dream\". Ibrahima Konate has opened up on his high-profile move from Liverpool to Real Madrid, suggesting that the narrative surrounding his Anfield exit is inaccurate. The Frenchman is now focused on reaching the pinnacle of the game at the Santiago Bernabeu under the guidance of Jose Mourinho.",
-   "image": "https://assets.goal.com/images/v3/getty-2306794735/crop/MM5DEOBUHA5DCNRQGI5G433XMU5DGOJWHIYTCNA=/GettyImages-2306794735.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/ibrahima-konate-reveals-truth-behind-liverpool-exit-real-madrid/blt6b82ec60f48528b3",
-   "time": "2026-12-29T16:13:28.727Z"
-  },
-  {
-   "id": "goal-kaet1",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"I'm not crazy\": Del Piero proposes reducing the number of players in football!. Italian football legend Alessandro Del Piero has put forward a proposal to reduce the number of players in football matches to 10 against 10 instead of 11. His aim is to create more space and give the game more freedom and enjoyment, as he objects…",
-   "image": "https://assets.goal.com/images/v3/getty-2308513896/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/GettyImages-2308513896.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/i-m-not-crazy-del-piero-proposes-reducing-the-number-of-players-in-football/bltcaf2d8c6be19b0cc",
-   "time": "2026-12-29T15:55:56.429Z"
-  },
-  {
-   "id": "goal-qknnza",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Pochettino breaks his silence: FIFA decision behind USA's World Cup exit. Mauricio Pochettino, the former head coach of the United States and current Manchester United manager, has lifted the lid on the controversy surrounding FIFA's decision to suspend United States striker Folarin Balogun's ban. He insisted the affair had a…",
-   "image": "https://assets.goal.com/images/v3/getty-2304965932/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2304965932.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/pochettino-breaks-his-silence-fifa-decision-behind-usa-s-world-cup-exit/bltc3fc66523f416697",
-   "time": "2026-12-29T15:52:39.835Z"
-  },
-  {
-   "id": "goal-ct20tq",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Record transfer looms! SC Paderborn in line for huge windfall. Stefano Marino has been one of the discoveries of the Bundesliga season so far. The 22-year-old is SC Paderborn's top scorer and has reportedly attracted interest from clubs in Italy and the national team.",
-   "image": "https://assets.goal.com/images/v3/getty-2307347296/crop/MM5DINZVGU5DENRXGU5G433XMU5DAORSGQ4A====/GettyImages-2307347296.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/record-transfer-looms-sc-paderborn-in-line-for-huge-windfall-as-juergen-klopp-faces-another-talent-exit/blt7bfb864736911b8e",
-   "time": "2026-12-29T15:48:55.603Z"
   },
   {
    "id": "skysports-1qy4i3d",
@@ -301,16 +351,6 @@
    "time": "2026-12-29T09:00:00.000Z"
   },
   {
-   "id": "bbc-7hexxk",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "The potential striker signings that could save a club's season. BBC Sport looks at some of the strikers who could be available this January.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/093a/live/08a23be0-02b6-11f2-8f7a-674c63c71558.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo",
-   "time": "2026-12-29T08:21:46.000Z"
-  },
-  {
    "id": "fabrizioromano-gtuykg",
    "page_id": "fabrizioromano",
    "page_name": "Fabrizio Romano",
@@ -319,26 +359,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/arsenal-seek-assurances-over-100m",
    "time": "2026-12-29T08:13:58.000Z"
-  },
-  {
-   "id": "bbc-6pzv38",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Listen: Why do Celtic's numbers not add up? And what now for Hibs?. Scottish Footbal Debrief - Celtic's statistical puzzle and Hibs' struggle for goals.",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pwhpn4.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sounds/play/p0pwhpmk",
-   "time": "2026-12-29T08:00:00.000Z"
-  },
-  {
-   "id": "bbc-ar8ckv",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "The amateur goalkeepers with millions of online fans. In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8037/live/e17b1940-ed9f-11f1-99a1-253766e7ad8b.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o",
-   "time": "2026-12-29T07:32:00.000Z"
   },
   {
    "id": "skysports-579mw5",
@@ -411,36 +431,6 @@
    "time": "2026-12-28T17:00:00.000Z"
   },
   {
-   "id": "fourfourtwo-6x7odb",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "FPL Gameweek 18 tips: The five Premier League clubs to target right now.",
-   "image": "https://cdn.mos.cms.futurecdn.net/xKChnDJKjEPTs3fSfCSbRP-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/fpl-gameweek-18-tips-the-five-premier-league-clubs-to-target-right-now",
-   "time": "2026-12-28T15:35:38.000Z"
-  },
-  {
-   "id": "fourfourtwo-1hsgdde",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Why Arsenal need to be more like Hull City to save their Premier League title defence.",
-   "image": "https://cdn.mos.cms.futurecdn.net/uXrBBgSQSzADHDHxmfZkAE-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/tactic/why-arsenal-need-to-be-more-like-hull-city-to-save-their-premier-league-title-defence",
-   "time": "2026-12-28T15:12:41.000Z"
-  },
-  {
-   "id": "fourfourtwo-xgcxpg",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "'I want to help Fulham produce more England internationals' Tom Cairney on mentoring Josh King, eyeing a testimonial and one last Wembley dream.",
-   "image": "https://cdn.mos.cms.futurecdn.net/NPwSR6o3GdZw9ZmGKxXxGi-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/person/player/i-want-to-help-fulham-produce-more-england-internationals-tom-cairney-on-mentoring-josh-king-eyeing-a-testimonial-and-one-last-wembley-dream",
-   "time": "2026-12-28T13:00:00.000Z"
-  },
-  {
    "id": "fabrizioromano-wbcoot",
    "page_id": "fabrizioromano",
    "page_name": "Fabrizio Romano",
@@ -459,6 +449,16 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/liverpool-given-green-light-for-january",
    "time": "2026-12-28T07:49:13.000Z"
+  },
+  {
+   "id": "fabrizioromano-glgro1",
+   "page_id": "fabrizioromano",
+   "page_name": "Fabrizio Romano",
+   "text": "🚨 EXCL: Arsenal and Liverpool scout \"one of the best\" Spaniards with a €60m release clause. Premier League rivals are targeting the same defender..",
+   "image": "https://substackcdn.com/image/fetch/$s_!Bp76!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa52e089a-4e9e-4428-bf3f-30cc0b0a19f7_1495x900.jpeg",
+   "credit": "",
+   "url": "https://thedailybriefing.io/p/excl-arsenal-and-liverpool-scout",
+   "time": "2026-12-27T10:06:39.000Z"
   }
  ]
 }

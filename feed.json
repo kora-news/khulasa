@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-29T14:38:21.794Z",
+ "updated_at": "2026-12-29T15:39:45.969Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,86 @@
  ],
  "posts": [
   {
+   "id": "goal-1wwv6an",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Bizarre: Premier League manager tears into his own €60m star signing.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1082136925/crop/MM5DIMBRG45DEMRWGA5G433XMU5DAORZGQ4A====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Crystal Pix",
+   "url": "https://www.goal.com/en/news/bizarre-premier-league-manager-tears-into-his-own-eur60m-star-signing/blt1c7ac8e00afefcd1",
+   "time": "2026-12-29T15:35:05.797Z"
+  },
+  {
+   "id": "goal-186wyhg",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Chelsea handed Pedro knee boost as Alonso confirms Palestra setback. Chelsea are confident Joao Pedro has avoided a serious knee injury after the striker was forced off during Sunday's victory over Coventry City. Manager Xabi Alonso has delivered a contrasting update on Marco Palestra, though, with fitness questions lingering…",
+   "image": "https://assets.goal.com/images/v3/getty-2310890127/crop/MM5DEMRQGA5DCMRTHA5G433XMU5DAORXGI======/GettyImages-2310890127.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/chelsea-joao-pedro-knee-injury-boost-marco-palestra-setback/blt263554b0fcd8f44c",
+   "time": "2026-12-29T15:30:49.880Z"
+  },
+  {
+   "id": "goal-lj3we7",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Napoli agree Lucca move to Genoa: the terms.",
+   "image": "https://assets.goal.com/images/v3/bltdbec835cf5646f87/GettyImages-2294533521(1).jpg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/napoli-agree-lucca-move-to-genoa-the-terms/blt39ffb0311cf94e71",
+   "time": "2026-12-29T15:27:22.103Z"
+  },
+  {
+   "id": "goal-7z7vwe",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Not Schlotterbeck: Real Madrid target Borussia Dortmund star. Real Madrid are continuing their search for defensive reinforcements ahead of next season, with the board keen to make changes at the back and the futures of several current squad members unclear. This time, however, the spotlight is not on Nico Schlotterbeck, who…",
+   "image": "https://assets.goal.com/images/v3/blt91f361ef0405e078/Joane%20Gadou-bellingham-dortmund-20260809.jpg",
+   "credit": "الصورة: (C)Getty Images",
+   "url": "https://www.goal.com/en/news/not-schlotterbeck-real-madrid-target-borussia-dortmund-star/blt44317e385af749dd",
+   "time": "2026-12-29T15:19:22.501Z"
+  },
+  {
+   "id": "goal-ksrm0k",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Palestra suffers new injury: Xabi Alonso reveals how long he will be out. Marco Palestra has suffered another setback. The Italy full-back, who was at Cagliari last season, was injured after the match against Manchester City and will be out for a few weeks.",
+   "image": "https://assets.goal.com/images/v3/getty-2307174862/crop/MM5DGNBYGI5DCOJVHE5G433XMU5DAORSGA4A====/GettyImages-2307174862.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/marco-palestra-suffers-new-injury-difficult-start-to-chelsea-season-continues-as-xabi-alonso-reveals-how-long-he-will-be-out/blt5ffe702bb1194702",
+   "time": "2026-12-29T14:57:44.000Z"
+  },
+  {
+   "id": "goal-1iiv6ql",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"I'm at a club everyone dreams of\": Konate on Liverpool exit, \"It's not what you think\". Ibrahima Konate has opened the door to a different version of his departure from Liverpool, hinting that there are details fans do not know about how his time at the English club came to an end. The defender insisted that what happened was…",
+   "image": "https://assets.goal.com/images/v3/getty-2300587932/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2300587932.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/i-m-at-a-club-everyone-dreams-of-konate-on-liverpool-exit-it-s-not-what-you-think/blt2f3bc0e3c6956a3a",
+   "time": "2026-12-29T14:48:42.877Z"
+  },
+  {
+   "id": "goal-7e7dim",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Blatter launches scathing attack on Real Madrid over 2030 World Cup final. Former FIFA president Joseph Blatter has launched a scathing attack on Real Madrid over reports that the club are insisting on hosting the 2030 World Cup final at their stadium and threatening to withdraw from the list of host venues for the tournament…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1060748653/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / justpictures.ch",
+   "url": "https://www.goal.com/en/news/blatter-launches-scathing-attack-on-real-madrid-over-2030-world-cup-final/blt02fbaa73fe188a11",
+   "time": "2026-12-29T14:42:53.243Z"
+  },
+  {
+   "id": "goal-q11euf",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Inter chase Donnarumma but Manchester City pose the biggest obstacle: has he agreed to betray Milan?. The city of Milan is once again on Gianluigi Donnarumma's trail, at a time when the Manchester City goalkeeper is going through a difficult spell in England, amid growing questions about his future and the possibility of a…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087527842/crop/MM5DENRXGI5DCNJQGM5G433XMU5DAORRGM4Q====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Action Plus",
+   "url": "https://www.goal.com/en/news/inter-chase-donnarumma-but-manchester-city-pose-the-biggest-obstacle-has-he-agreed-to-betray-milan/blta1f469832adf8901",
+   "time": "2026-12-29T14:40:31.251Z"
+  },
+  {
    "id": "goal-74lr0",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -69,16 +149,6 @@
    "credit": "الصورة: IMAGO / LaPresse",
    "url": "https://www.goal.com/en/news/barcelona-burning-from-within-earthquake-rocks-the-club-and-threatens-laporta-s-project/blt39a073d38626d5d9",
    "time": "2026-12-29T14:37:12.023Z"
-  },
-  {
-   "id": "goal-xgcqtq",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Roma revive Garnacho interest after Emery exit admission. AS Roma are reviving their summer interest in unsettled Chelsea winger Alejandro Garnacho, according to Sky in Italy. Aston Villa boss Unai Emery confirmed last week that the loanee wants to depart in January, but ending his spell in the Midlands requires agreement…",
-   "image": "https://assets.goal.com/images/v3/blt8581cfa268441601/crop/MM5DIOJUGQ5DENZYGE5G433XMU5DAORQ/GettyImages-2301369931.jpg",
-   "credit": "الصورة: Getty",
-   "url": "https://www.goal.com/en/news/as-roma-revive-interest-transfer-alejandro-garnacho-aston-villa-exit/blt64c8e6a313b3ecca",
-   "time": "2026-12-29T14:35:04.491Z"
   },
   {
    "id": "bbc-1g9hut2",
@@ -91,26 +161,6 @@
    "time": "2026-12-29T14:17:07.000Z"
   },
   {
-   "id": "goal-wciiyl",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "André to Napoli: Italy arrival today, player to pocket €5m from deal. At last, the deal is done. Napoli have made their first signing of the winter transfer window as they look to finalise departures, particularly those of Rrahmani, De Bruyne and Lucca.",
-   "image": "https://assets.goal.com/images/v3/blta06f64593bc67e9a/andre%20milan.png",
-   "credit": "",
-   "url": "https://www.goal.com/en/news/napoli-seal-first-january-signing-andre-arrives-in-italy-today-for-medical-tomorrow-with-player-to-pocket-eur5m-from-deal/bltf100c9307316252f",
-   "time": "2026-12-29T14:16:15.843Z"
-  },
-  {
-   "id": "goal-1uhydsp",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Utd go all in! Pochettino sees January transfer budget TRIPLED. Manchester United are reportedly preparing to back Mauricio Pochettino with a significantly larger transfer budget than originally anticipated as the January window approaches. While initial figures suggested a modest sum, the Old Trafford hierarchy appears ready…",
-   "image": "https://assets.goal.com/images/v3/getty-2311913258/crop/MM5DEOJRGI5DCNRTHA5G433XMU5DONRYHI4DC===/GettyImages-2311913258.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/manchester-united-transfer-budget-150m-mauricio-pochettino/blt06885b8b0bc463c8",
-   "time": "2026-12-29T14:12:15.959Z"
-  },
-  {
    "id": "bbc-1y65imw",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -121,16 +171,6 @@
    "time": "2026-12-29T14:03:29.000Z"
   },
   {
-   "id": "goal-n52fzq",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Three messages from inside Barcelona before the first derby of 2027. Barcelona defender Eric Garcia has put the derby against Espanyol at the top of his team's goals as 2027 begins, saying that playing a game of this size is the best way to start the new year, as the Catalan side prepare for a tough test away from home.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087295757/crop/MM5DIOJRHE5DENZWG45G433XMU5DAORSGU3Q====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ZUMA Press Wire",
-   "url": "https://www.goal.com/en/news/three-messages-from-inside-barcelona-before-the-first-derby-of-2027/blt468cd0cbe32b5283",
-   "time": "2026-12-29T14:01:45.768Z"
-  },
-  {
    "id": "bbc-h440wi",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -139,66 +179,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o",
    "time": "2026-12-29T14:00:33.000Z"
-  },
-  {
-   "id": "skysports-duz3u9",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Balogun controversy had negative impact on USA's World Cup, admits Pochettino.",
-   "image": "https://e2.365dm.com/26/09/1920x1080/skysports-mauricio-pochettino_7346130.jpg?20260909143007",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
-   "time": "2026-12-29T14:00:00.000Z"
-  },
-  {
-   "id": "goal-4i3uyp",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Lo Monaco again: \"Mourinho is an ass, he did nothing but harm in Italy\".",
-   "image": "https://assets.goal.com/images/v3/bltff3c720586aac097/crop/MM5DINBRGY5DENBYGQ5G433XMU5DOORQ/GettyImages-2310898798.jpg",
-   "credit": "الصورة: Getty Images",
-   "url": "https://www.goal.com/en/news/lo-monaco-again-mourinho-is-an-ass-he-did-nothing-but-harm-in-italy/bltbab4a33e1ba552eb",
-   "time": "2026-12-29T13:53:57.183Z"
-  },
-  {
-   "id": "goal-1yfx7p4",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "No ordinary return: Mourinho prepares surprise test for Real Madrid stars. Real Madrid's players will not simply be resuming training for the second half of the season when they return from the Christmas break. Jose Mourinho is awaiting his stars' first test after the holiday, a measure that will reveal how closely each player…",
-   "image": "https://assets.goal.com/images/v3/getty-2310990184/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2310990184.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/no-ordinary-return-mourinho-prepares-surprise-test-for-real-madrid-stars/bltca1a3ed82e973feb",
-   "time": "2026-12-29T13:53:21.511Z"
-  },
-  {
-   "id": "goal-awrl54",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Chelsea: Marco Palestra suffers another injury, out for \"a few weeks\". Another setback for Marco Palestra. The Italian full-back, who was at Cagliari last year, was injured after the match against Manchester City and will be out for several weeks.",
-   "image": "https://assets.goal.com/images/v3/getty-2308415824/crop/MM5DGNRQGA5DEMBSGU5G433XMU5DINJWHIYA====/GettyImages-2308415824.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/chelsea-marco-palestra-suffers-another-injury-out-for-a-few-weeks/blt5ffe702bb1194702",
-   "time": "2026-12-29T13:51:44.451Z"
-  },
-  {
-   "id": "goal-1td9qkf",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Struggling to breathe and see: will Joan Garcia make the derby?. Barcelona goalkeeper Joan Garcia ran into difficulties in his first trial of the protective mask he is expected to wear in the coming matches. He showed signs of discomfort during the training session, raising doubts over whether he will be able to play in the…",
-   "image": "https://assets.goal.com/images/v3/getty-2310019622/crop/MM5DEOBRGY5DCNJYGQ5G433XMU5DGMBSHIYA====/GettyImages-2310019622.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/struggling-to-breathe-and-see-will-joan-garcia-make-the-derby/bltb8a42531bcf59102",
-   "time": "2026-12-29T13:48:14.259Z"
-  },
-  {
-   "id": "skysports-dcxa5n",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Liverpool latest: Impossible to say who will be fit to face Villa, says Iraola.",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2026-12-29T13:40:00.000Z"
   },
   {
    "id": "skysports-1ohkxz9",
@@ -249,16 +229,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/products-kit/one-of-the-most-successful-teams-of-70s-french-football-would-also-don-one-of-the-most-emblematic-football-shirts-of-the-decade-nantes-home-1978-the-shirts-a-bit-special-11",
    "time": "2026-12-29T11:00:00.000Z"
-  },
-  {
-   "id": "skysports-1frz04o",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Everton latest: LaLiga striker added to shortlist for January.",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "time": "2026-12-29T10:23:00.000Z"
   },
   {
    "id": "bbc-jaiwep",
@@ -361,16 +331,6 @@
    "time": "2026-12-29T07:00:00.000Z"
   },
   {
-   "id": "skysports-1sb5nc6",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Papers: Cherki considering his Man City future. The top stories and transfer rumours from Tuesday's newspapers...",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13628206/rayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk",
-   "time": "2026-12-28T22:15:00.000Z"
-  },
-  {
    "id": "skysports-17j25vr",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -389,6 +349,26 @@
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13627892/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-sunderland-aston-villa-vs-liverpool-and-more",
    "time": "2026-12-28T18:00:00.000Z"
+  },
+  {
+   "id": "skysports-58tzmx",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Arsenal latest: French club want to sign highly-rated academy player.",
+   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2026-12-28T17:49:00.000Z"
+  },
+  {
+   "id": "skysports-1dmi94v",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Should players be sent off for feigning injury?. After a spicy encounter between Manchester United and Nottingham Forest, is it time for red cards to be handed out for players trying to feign injury?",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-mount-man-utd_7443265.jpg?20261228175038",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13628176/should-players-get-a-red-card-for-feigning-injury-after-mason-mount-and-ousmane-diomande-went-down-in-man-utd-vs-nottingham-forest",
+   "time": "2026-12-28T17:48:00.000Z"
   },
   {
    "id": "fourfourtwo-1p0iebg",
@@ -411,6 +391,16 @@
    "time": "2026-12-28T15:35:38.000Z"
   },
   {
+   "id": "skysports-1sr1kes",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "PL talking points: Spurs attack face tough test as pressure ramps up on Moyes.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-talking-points_7443132.jpg?20261228142936",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+   "time": "2026-12-28T15:30:00.000Z"
+  },
+  {
    "id": "fourfourtwo-1hsgdde",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -419,6 +409,16 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/tactic/why-arsenal-need-to-be-more-like-hull-city-to-save-their-premier-league-title-defence",
    "time": "2026-12-28T15:12:41.000Z"
+  },
+  {
+   "id": "skysports-rv7ho2",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "The most eye-catching sports images of 2026.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-best-sports-pics_7442985.jpg?20261228113159",
+   "credit": "",
+   "url": "https://www.skysports.com/football/story-telling/11095/13628055/the-most-eye-catching-sports-images-of-2026",
+   "time": "2026-12-28T13:00:00.000Z"
   },
   {
    "id": "fourfourtwo-xgcxpg",

@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-29T12:35:53.091Z",
+ "updated_at": "2026-12-29T13:37:09.427Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,106 @@
  ],
  "posts": [
   {
+   "id": "goal-1djoyhg",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Alaba criticised by his own manager. David Alaba is enduring a difficult spell late in his career after joining Udinese Calcio around two months ago. Now his own manager has sent him a clear message.",
+   "image": "https://assets.goal.com/images/v3/blte27ab302c13bf538/1600.jpg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/david-alaba-criticised-by-his-own-manager-the-team-is-more-important-than-the-individual/blt0e719dae8d1cc279",
+   "time": "2026-12-29T13:32:39.047Z"
+  },
+  {
+   "id": "skysports-1ohkxz9",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "'My message was wrong': Fofana apologises to Chelsea fans over interview. Wesley Fofana has apologised to Chelsea fans for his controversial interview with a YouTuber.",
+   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-chelsea-wesley-fofana_7414745.jpg?20261123193045",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13628325/wesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview",
+   "time": "2026-12-29T13:30:00.000Z"
+  },
+  {
+   "id": "goal-19j76c",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Barcelona duo return: major boost for Flick's side ahead of the derby. Lamine Yamal and Joan Garcia are close to being fit to play for Barcelona against Espanyol next Saturday, after the former took part in team training and the latter appeared wearing the mask he will use in upcoming matches.",
+   "image": "https://assets.goal.com/images/v3/getty-2308349941/crop/MM5DIOBUHA5DENZSG45G433XMU5DCNJXHIYA====/GettyImages-2308349941.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/barcelona-duo-return-major-boost-for-flick-s-side-ahead-of-the-derby/bltd362bdef98d9fc77",
+   "time": "2026-12-29T13:25:29.963Z"
+  },
+  {
+   "id": "goal-4dm9z7",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Infantino 'overwhelmed' by Saudi Arabia's 2034 World Cup stadium. FIFA President Gianni Infantino travelled to Al Khobar to inspect the Aramco Stadium, the first newly-built 2034 World Cup ground to become fully operational. His Eastern Province visit also took in Aramco headquarters and a cultural hub in Dhahran, yet the…",
+   "image": "https://assets.goal.com/images/v3/getty-2309555218/crop/MM5DIMJUGQ5DEMZTGE5G433XMU5DQOB2GA======/GettyImages-2309555218.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/fifa-gianni-infantino-saudi-arabia-2034-world-cup-stadium/blt245d1c0c9df108a7",
+   "time": "2026-12-29T13:25:19.556Z"
+  },
+  {
+   "id": "goal-cu2lv6",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Is Richarlison fit or injured? Inside Trabzonspor's medical checks. Turkish journalist Serkan Genç has settled the debate over the fitness of Brazilian striker Richarlison, who recently joined Trabzonspor.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1083103802/crop/MM5DIMZVGI5DENBUHA5G433XMU5DAORQ/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Mark Pain",
+   "url": "https://www.goal.com/en/news/is-richarlison-fit-or-injured-inside-trabzonspor-s-medical-checks/blt391672a9d88c7334",
+   "time": "2026-12-29T13:20:16.010Z"
+  },
+  {
+   "id": "goal-1a3c7xt",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Most significant since 2001: revolutionary changes to player contracts with clubs. Global football will enter a new phase at the start of 2027 after FIFA approved sweeping amendments to the Regulations on the Status and Transfer of Players. The changes aim to reorganise the contractual relationship between players and clubs…",
+   "image": "https://assets.goal.com/images/v3/blt48ceb6812ad8bff2/crop/MM5DCNBUGA5DQMJQHJXG653FHIYTMMB2GA======/1600.jpg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/most-significant-since-2001-revolutionary-changes-to-player-contracts-with-clubs/blt0e8210a9e2694c22",
+   "time": "2026-12-29T13:10:54.457Z"
+  },
+  {
+   "id": "fourfourtwo-c9a5gv",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "\"Saudi stadiums need to be fuller - and I have no idea where viral bulldog story came from!\" Fabinho reveals what the Saudi Pro League is still missing and sets the record straight on his bulldogs.",
+   "image": "https://cdn.mos.cms.futurecdn.net/2CJeoCrwHo5EBHLHQ5UkxA-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/player/saudi-stadiums-need-to-be-fuller-and-i-have-no-idea-where-viral-bulldog-story-came-from-fabinho-reveals-what-the-saudi-pro-league-is-still-missing-and-sets-the-record-straight-on-his-bulldogs",
+   "time": "2026-12-29T13:00:00.000Z"
+  },
+  {
+   "id": "goal-1fpfn3v",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Transfer news LIVE: Cagliari overhaul, Liverani joins Vicenza. The winter transfer window in Italy officially opens on Monday 28 December 2026, a few days earlier than usual. Deals must be completed by 8pm on 1 February 2017.",
+   "image": "https://assets.goal.com/images/v3/bltfdf85c10e96b41ea/cm%20grafica%20calciomercato%20zhegrova%20varela%20chiesa%202026%2027%2016%209.jpg",
+   "credit": "الصورة: Getty Images / Calciomercato",
+   "url": "https://www.goal.com/en/news/transfer-news-live-all-the-updates-from-28-december-to-3-january/blt6e9da7c5f456ee27",
+   "time": "2026-12-29T12:55:57.000Z"
+  },
+  {
+   "id": "goal-ib9k08",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Arsenal tipped to axe Gyokeres in SHOCK January transfer. Gabby Agbonlahor has tipped Arsenal to cut ties with Viktor Gyokeres in the January transfer window, insisting the striker's spell at the Emirates has failed to work. Despite sitting clear at the top of the Premier League, Mikel Arteta's side face growing scrutiny over a…",
+   "image": "https://assets.goal.com/images/v3/getty-2306715699/crop/MM5DGNJXG45DEMBRGI5G433XMU5DAORRHA3A====/GettyImages-2306715699.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/gabby-agbonlahor-arsenal-viktor-gyokeres-january-transfer/blt8d305ca7cf75a579",
+   "time": "2026-12-29T12:54:40.854Z"
+  },
+  {
+   "id": "goal-15hmq6j",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Milan's defensive puzzle: Ganiou costs too much, Sylla is non-EU and Palma moves up the list. The Udinese Italy international, born in 2008, appeals to both Krosche and Amorim and could move up the list.",
+   "image": "https://assets.goal.com/images/v3/getty-2291679840/crop/MM5DINJWGA5DENJWGU5G433XMU5DENRYHIYTCOA=/GettyImages-2291679840.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/milan-s-defensive-puzzle-ganiou-costs-too-much-sylla-is-non-eu-and-palma-moves-up-the-list/bltf18917275bd25971",
+   "time": "2026-12-29T12:39:20.144Z"
+  },
+  {
    "id": "goal-1kec0iv",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -71,36 +171,6 @@
    "time": "2026-12-29T12:33:15.963Z"
   },
   {
-   "id": "goal-9ry5li",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Pogba begs Man Utd legends to stop 'killing' struggling players. Paul Pogba has reached out to Manchester United icons Roy Keane and Gary Neville, pleading with them to halt their relentless verbal attacks on the current squad. As the Red Devils find themselves in the unthinkable position of fighting for their Premier League…",
-   "image": "https://assets.goal.com/images/v3/blt1e95b6443c85e455/crop/MM5DCNJQGA5DQNBUHJXG653FHIYDUMA=/roypogba.jpg",
-   "credit": "الصورة: Getty Images",
-   "url": "https://www.goal.com/en/news/paul-pogba-roy-keane-man-utd-killing-players-relegation/blta108b9aa9cf506c0",
-   "time": "2026-12-29T12:23:04.619Z"
-  },
-  {
-   "id": "goal-3fpckd",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Former team-mate: Rice must move to Real Madrid and play alongside Bellingham. Marko Arnautovic, a former team-mate of Declan Rice, has insisted that the Arsenal midfielder needs to move to Real Madrid or Barcelona to continue his career at one of the biggest clubs in the world.",
-   "image": "https://assets.goal.com/images/v3/getty-2310861382/crop/MM5DIOJXGI5DENZZG45G433XMU5DAORSHAYQ====/GettyImages-2310861382.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/former-team-mate-rice-must-move-to-real-madrid-and-play-alongside-bellingham/bltc6ba9a38ed49491a",
-   "time": "2026-12-29T12:22:52.320Z"
-  },
-  {
-   "id": "goal-wdgfxw",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "'It borders on nonsense!' - Ex-referee chief slams officials after Palace-Arsenal controversy. Former PGMOL chief Keith Hackett has hit out at Premier League officials after Crystal Palace were denied a penalty in their 1-1 draw with Arsenal. With Anan Khalaili appearing to be dragged down by Mikel Merino, the ex-FIFA referee…",
-   "image": "https://assets.goal.com/images/v3/getty-2311922684/crop/MM5DGMRUHA5DCOBSG45G433XMU5DMORUGE======/GettyImages-2311922684.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/keith-hackett-arsenal-penalty-crystal-palace-premier-league/blt7ac275cd44b08ed2",
-   "time": "2026-12-29T12:21:50.797Z"
-  },
-  {
    "id": "skysports-wstbwe",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -109,56 +179,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "time": "2026-12-29T12:19:00.000Z"
-  },
-  {
-   "id": "goal-11fipmd",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Ausilio set for Tottenham sporting director role: what remains. Only the customary official announcements remain, with Piero Ausilio on the verge of a new role as Tottenham's sporting director.",
-   "image": "https://assets.goal.com/images/v3/blt70a20dc0eae7670f/ausilio.jpg",
-   "credit": "",
-   "url": "https://www.goal.com/en/news/tottenham-agree-deal-for-piero-ausilio-what-is-holding-up-official-announcement-of-former-inter-sporting-director/bltf4a05f68b3e3fd18",
-   "time": "2026-12-29T12:15:57.499Z"
-  },
-  {
-   "id": "goal-xgs9zx",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Boost for Morocco: key issue weakens the Bernabeu's chances in the race to host the World Cup final. Morocco's bid to host the 2030 World Cup final has received a fresh boost, with the Hassan II Grand Stadium in Casablanca boasting attributes that make it a strong contender to stage the showpiece, amid competition from Real…",
-   "image": "https://assets.goal.com/images/v3/blt500b18235717c707/crop/MM5DCOBVGY5DCMBUGQ5G433XMU5DEOJ2HE======/General%20view%20inside%20the%20stadium%20before%20the%20LaLiga%20EA%20Sports%202026_27%20match%20between%20Real%20Madrid%20and%20Sevilla%20FC%20at%20Estadio%20Santiago%20Bernabeu%20-%20Getty%20Images.png",
-   "credit": "الصورة: Getty Images",
-   "url": "https://www.goal.com/en/news/boost-for-morocco-key-issue-weakens-the-bernabeu-s-chances-in-the-race-to-host-the-world-cup-final/blt56818d18a96508ce",
-   "time": "2026-12-29T12:03:10.485Z"
-  },
-  {
-   "id": "goal-x0f3nu",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Pogba: \"They shouted at me to go back to Africa in Italy. I named my camel Evra\". The French midfielder opens up at the World Sports Summit in Dubai: \"I'll keep playing, but to enjoy football.\"",
-   "image": "https://assets.goal.com/images/v3/blt1e1f24c49ea1c683/Pogba.png",
-   "credit": "الصورة: Getty Images ",
-   "url": "https://www.goal.com/en/news/pogba-they-shouted-at-me-to-go-back-to-africa-in-italy-i-named-my-camel-evra/blt213be8de0309001a",
-   "time": "2026-12-29T12:02:55.680Z"
-  },
-  {
-   "id": "goal-1338gx6",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Pogba's painful message to Manchester United legends: 'We heard you and it hurt'. Former Manchester United midfielder Paul Pogba has urged the club's legends to stop publicly criticising the current squad, arguing that repeated attacks from former stars only add to the players' suffering at a difficult time, with United…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1011365580/crop/MM5DENJSHA5DCNBSGI5G433XMU5DQNJ2HA2A====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Pro Sports Images",
-   "url": "https://www.goal.com/en/news/pogba-s-painful-message-to-manchester-united-legends-we-heard-you-and-it-hurt/blt6242715670917a7a",
-   "time": "2026-12-29T11:58:50.519Z"
-  },
-  {
-   "id": "goal-ie34j",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Georgina sets date for Cristiano Ronaldo's retirement!. Cristiano Ronaldo is closing in on an extraordinary milestone that could be one of the final landmarks of his career, now just eight goals away from his 1,000th. Meanwhile, his partner Georgina Rodriguez has joined the speculation over when he will retire, with a striking…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087572715/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / LaPresse",
-   "url": "https://www.goal.com/en/news/georgina-sets-date-for-cristiano-ronaldo-s-retirement/blt4d902db73302d631",
-   "time": "2026-12-29T11:55:05.041Z"
   },
   {
    "id": "bbc-ylplho",
@@ -334,7 +354,7 @@
    "id": "skysports-17j25vr",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Transfer Centre LIVE! Retire after 1,000 goals? Ronaldo gives update on future.",
+   "text": "Transfer Centre LIVE! Ronaldo, Rashford and more.",
    "image": "https://e0.365dm.com/26/12/1920x1080/skysports-cristiano-ronaldo_7434899.jpg?20261216195014",
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
@@ -369,16 +389,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13628176/should-players-get-a-red-card-for-feigning-injury-after-mason-mount-and-ousmane-diomande-went-down-in-man-utd-vs-nottingham-forest",
    "time": "2026-12-28T17:48:00.000Z"
-  },
-  {
-   "id": "skysports-yfdceq",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Forest latest: Glasner warns Forest after Man Utd performance.",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-nottingham-forest_7331923.jpg?20260826154014",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "time": "2026-12-28T17:45:00.000Z"
   },
   {
    "id": "fourfourtwo-1p0iebg",
@@ -439,16 +449,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/why-arsenals-dominance-on-the-ball",
    "time": "2026-12-28T10:48:36.000Z"
-  },
-  {
-   "id": "fourfourtwo-q6igfu",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "HENRY WINTER: Everton fans are losing patience but sacking David Moyes now would be a mistake.",
-   "image": "https://cdn.mos.cms.futurecdn.net/vy8pE7RMy23bynskQpFXjG-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/person/coaches-managers/henry-winter-everton-fans-are-losing-patience-but-sacking-david-moyes-now-would-be-a-mistake",
-   "time": "2026-12-28T10:00:29.000Z"
   },
   {
    "id": "fabrizioromano-jqphts",

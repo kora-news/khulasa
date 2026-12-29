@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-29T15:39:45.969Z",
+ "updated_at": "2026-12-29T16:40:55.811Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,94 +61,124 @@
  ],
  "posts": [
   {
-   "id": "goal-1wwv6an",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Bizarre: Premier League manager tears into his own €60m star signing.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1082136925/crop/MM5DIMBRG45DEMRWGA5G433XMU5DAORZGQ4A====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Crystal Pix",
-   "url": "https://www.goal.com/en/news/bizarre-premier-league-manager-tears-into-his-own-eur60m-star-signing/blt1c7ac8e00afefcd1",
-   "time": "2026-12-29T15:35:05.797Z"
+   "id": "skysports-1ph74lx",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Wrexham vs Blackburn team news LIVE!.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-efl-championship_7439191.jpg?20261221105314",
+   "credit": "",
+   "url": "https://www.skysports.com/football/wrexham-vs-blackburn-rovers/live/560785",
+   "time": "2026-12-29T16:30:00.000Z"
   },
   {
-   "id": "goal-186wyhg",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Chelsea handed Pedro knee boost as Alonso confirms Palestra setback. Chelsea are confident Joao Pedro has avoided a serious knee injury after the striker was forced off during Sunday's victory over Coventry City. Manager Xabi Alonso has delivered a contrasting update on Marco Palestra, though, with fitness questions lingering…",
-   "image": "https://assets.goal.com/images/v3/getty-2310890127/crop/MM5DEMRQGA5DCMRTHA5G433XMU5DAORXGI======/GettyImages-2310890127.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/chelsea-joao-pedro-knee-injury-boost-marco-palestra-setback/blt263554b0fcd8f44c",
-   "time": "2026-12-29T15:30:49.880Z"
+   "id": "fourfourtwo-ddb9av",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "How to watch Tottenham Hotspur vs Brighton: Live streams.",
+   "image": "https://cdn.mos.cms.futurecdn.net/bNT9yrcTfdTnsTQg2Q2SA5-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-brighton-premier-league-2026-27",
+   "time": "2026-12-29T16:30:00.000Z"
   },
   {
-   "id": "goal-lj3we7",
+   "id": "goal-7nac6s",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Napoli agree Lucca move to Genoa: the terms.",
-   "image": "https://assets.goal.com/images/v3/bltdbec835cf5646f87/GettyImages-2294533521(1).jpg",
-   "credit": "الصورة: Getty Images",
-   "url": "https://www.goal.com/en/news/napoli-agree-lucca-move-to-genoa-the-terms/blt39ffb0311cf94e71",
-   "time": "2026-12-29T15:27:22.103Z"
-  },
-  {
-   "id": "goal-7z7vwe",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Not Schlotterbeck: Real Madrid target Borussia Dortmund star. Real Madrid are continuing their search for defensive reinforcements ahead of next season, with the board keen to make changes at the back and the futures of several current squad members unclear. This time, however, the spotlight is not on Nico Schlotterbeck, who…",
-   "image": "https://assets.goal.com/images/v3/blt91f361ef0405e078/Joane%20Gadou-bellingham-dortmund-20260809.jpg",
-   "credit": "الصورة: (C)Getty Images",
-   "url": "https://www.goal.com/en/news/not-schlotterbeck-real-madrid-target-borussia-dortmund-star/blt44317e385af749dd",
-   "time": "2026-12-29T15:19:22.501Z"
-  },
-  {
-   "id": "goal-ksrm0k",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Palestra suffers new injury: Xabi Alonso reveals how long he will be out. Marco Palestra has suffered another setback. The Italy full-back, who was at Cagliari last season, was injured after the match against Manchester City and will be out for a few weeks.",
-   "image": "https://assets.goal.com/images/v3/getty-2307174862/crop/MM5DGNBYGI5DCOJVHE5G433XMU5DAORSGA4A====/GettyImages-2307174862.jpg",
+   "text": "Official announcement turns out to be a hoax: what's the truth behind Messi's new deal?. Reports that Lionel Messi had struck a new deal to buy a Spanish club turned into one of the biggest media hoaxes of the past few hours. A futsal club announced that the Argentine legend had become their owner, before later revealing that…",
+   "image": "https://assets.goal.com/images/v3/getty-2307190891/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DKNZSHIYA====/GettyImages-2307190891.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/marco-palestra-suffers-new-injury-difficult-start-to-chelsea-season-continues-as-xabi-alonso-reveals-how-long-he-will-be-out/blt5ffe702bb1194702",
-   "time": "2026-12-29T14:57:44.000Z"
+   "url": "https://www.goal.com/en/news/official-announcement-turns-out-to-be-a-hoax-what-s-the-truth-behind-messi-s-new-deal/bltab1577350c3bf543",
+   "time": "2026-12-29T16:27:26.386Z"
   },
   {
-   "id": "goal-1iiv6ql",
+   "id": "goal-vtxcaq",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "\"I'm at a club everyone dreams of\": Konate on Liverpool exit, \"It's not what you think\". Ibrahima Konate has opened the door to a different version of his departure from Liverpool, hinting that there are details fans do not know about how his time at the English club came to an end. The defender insisted that what happened was…",
-   "image": "https://assets.goal.com/images/v3/getty-2300587932/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2300587932.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/i-m-at-a-club-everyone-dreams-of-konate-on-liverpool-exit-it-s-not-what-you-think/blt2f3bc0e3c6956a3a",
-   "time": "2026-12-29T14:48:42.877Z"
+   "text": "Verdict reached on Inzaghi's availability for Al-Nassr showdown. Al-Hilal's preparations for their eagerly awaited clash with Al-Nassr have reached a key turning point, after the health scare suffered by Italian head coach Simone Inzaghi raised questions over whether he would be able to stand in the technical area for the…",
+   "image": "https://assets.goal.com/images/v3/blt310d3ed70d00a535/crop/MM5DCNZRGI5DSNRTHJXG653FHIYTAMZ2G4======/inzaghi%20(5).jpg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/verdict-reached-on-inzaghi-s-availability-for-al-nassr-showdown/blt7568f9c646acc177",
+   "time": "2026-12-29T16:27:18.482Z"
   },
   {
-   "id": "goal-7e7dim",
+   "id": "goal-1x2je2p",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Blatter launches scathing attack on Real Madrid over 2030 World Cup final. Former FIFA president Joseph Blatter has launched a scathing attack on Real Madrid over reports that the club are insisting on hosting the 2030 World Cup final at their stadium and threatening to withdraw from the list of host venues for the tournament…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1060748653/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / justpictures.ch",
-   "url": "https://www.goal.com/en/news/blatter-launches-scathing-attack-on-real-madrid-over-2030-world-cup-final/blt02fbaa73fe188a11",
-   "time": "2026-12-29T14:42:53.243Z"
+   "text": "'Feyenoord close in on Hadj Moussa deal: this is the transfer fee'.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1084529077/crop/MM5DGMJQGM5DCNZUGU5G433XMU5DAORRGYZA====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Box to Box Pictures",
+   "url": "https://www.goal.com/en/news/feyenoord-close-in-on-hadj-moussa-deal-this-is-the-transfer-fee/bltced06bffaedab352",
+   "time": "2026-12-29T16:19:06.708Z"
   },
   {
-   "id": "goal-q11euf",
+   "id": "goal-mqejhy",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Inter chase Donnarumma but Manchester City pose the biggest obstacle: has he agreed to betray Milan?. The city of Milan is once again on Gianluigi Donnarumma's trail, at a time when the Manchester City goalkeeper is going through a difficult spell in England, amid growing questions about his future and the possibility of a…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087527842/crop/MM5DENRXGI5DCNJQGM5G433XMU5DAORRGM4Q====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Action Plus",
-   "url": "https://www.goal.com/en/news/inter-chase-donnarumma-but-manchester-city-pose-the-biggest-obstacle-has-he-agreed-to-betray-milan/blta1f469832adf8901",
-   "time": "2026-12-29T14:40:31.251Z"
+   "text": "'It was a mistake' - Fofana apologises to Chelsea fans. Wesley Fofana has apologised to Chelsea supporters after taking Xabi Alonso's advice following Sunday's win over Coventry City. Greeted by loud boos on his late appearance off the bench, the defender has now addressed last month's interview and delivered a direct message…",
+   "image": "https://assets.goal.com/images/v3/getty-2302445313/crop/MM5DEMRVGY5DCMRWHE5G433XMU5DAORUGA======/GettyImages-2302445313.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/wesley-fofana-apologises-chelsea-fans-interview-mistake-xabi-alonso/bltfad2a7482dc34758",
+   "time": "2026-12-29T16:17:15.579Z"
   },
   {
-   "id": "goal-74lr0",
+   "id": "goal-11hybya",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Barcelona burning from within: earthquake rocks the club and threatens Laporta's project. Nobody expected that a season meant to celebrate a long history of success would turn into one of the most turbulent periods.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087208951/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / LaPresse",
-   "url": "https://www.goal.com/en/news/barcelona-burning-from-within-earthquake-rocks-the-club-and-threatens-laporta-s-project/blt39a073d38626d5d9",
-   "time": "2026-12-29T14:37:12.023Z"
+   "text": "Jobe Bellingham is Dortmund's treasure: English giants move to avoid a Real Madrid repeat. Jobe Bellingham, the younger brother of Real Madrid star Jude Bellingham, appears to be preparing for a new chapter in his professional career, with his future at Borussia Dortmund now in doubt amid growing interest from a number of the…",
+   "image": "https://assets.goal.com/images/v3/getty-2309517226/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2309517226.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/jobe-bellingham-is-dortmund-s-treasure-english-giants-move-to-avoid-a-real-madrid-repeat/blt971369b7cf019d02",
+   "time": "2026-12-29T16:15:31.636Z"
+  },
+  {
+   "id": "goal-1c865sa",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Konate: Real Madrid move \"a dream\". Ibrahima Konate has opened up on his high-profile move from Liverpool to Real Madrid, suggesting that the narrative surrounding his Anfield exit is inaccurate. The Frenchman is now focused on reaching the pinnacle of the game at the Santiago Bernabeu under the guidance of Jose Mourinho.",
+   "image": "https://assets.goal.com/images/v3/getty-2306794735/crop/MM5DEOBUHA5DCNRQGI5G433XMU5DGOJWHIYTCNA=/GettyImages-2306794735.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/ibrahima-konate-reveals-truth-behind-liverpool-exit-real-madrid/blt6b82ec60f48528b3",
+   "time": "2026-12-29T16:13:28.727Z"
+  },
+  {
+   "id": "goal-kaet1",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"I'm not crazy\": Del Piero proposes reducing the number of players in football!. Italian football legend Alessandro Del Piero has put forward a proposal to reduce the number of players in football matches to 10 against 10 instead of 11. His aim is to create more space and give the game more freedom and enjoyment, as he objects…",
+   "image": "https://assets.goal.com/images/v3/getty-2308513896/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/GettyImages-2308513896.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/i-m-not-crazy-del-piero-proposes-reducing-the-number-of-players-in-football/bltcaf2d8c6be19b0cc",
+   "time": "2026-12-29T15:55:56.429Z"
+  },
+  {
+   "id": "goal-qknnza",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Pochettino breaks his silence: FIFA decision behind USA's World Cup exit. Mauricio Pochettino, the former head coach of the United States and current Manchester United manager, has lifted the lid on the controversy surrounding FIFA's decision to suspend United States striker Folarin Balogun's ban. He insisted the affair had a…",
+   "image": "https://assets.goal.com/images/v3/getty-2304965932/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2304965932.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/pochettino-breaks-his-silence-fifa-decision-behind-usa-s-world-cup-exit/bltc3fc66523f416697",
+   "time": "2026-12-29T15:52:39.835Z"
+  },
+  {
+   "id": "goal-ct20tq",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Record transfer looms! SC Paderborn in line for huge windfall. Stefano Marino has been one of the discoveries of the Bundesliga season so far. The 22-year-old is SC Paderborn's top scorer and has reportedly attracted interest from clubs in Italy and the national team.",
+   "image": "https://assets.goal.com/images/v3/getty-2307347296/crop/MM5DINZVGU5DENRXGU5G433XMU5DAORSGQ4A====/GettyImages-2307347296.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/record-transfer-looms-sc-paderborn-in-line-for-huge-windfall-as-juergen-klopp-faces-another-talent-exit/blt7bfb864736911b8e",
+   "time": "2026-12-29T15:48:55.603Z"
+  },
+  {
+   "id": "skysports-1qy4i3d",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Forrest: Celtic have proven 'dig deep' qualities for title race. James Forrest insists Celtic have shown the ability to \"dig in deep\" as they again find themselves the chasers in the Scottish Premiership title race.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-james-forrest-celtic_7443731.jpg?20261229144754",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13628364/james-forrest-celtic-have-proven-dig-in-deep-qualities-for-scottish-premiership-title-race",
+   "time": "2026-12-29T15:13:00.000Z"
   },
   {
    "id": "bbc-1g9hut2",
@@ -184,7 +214,7 @@
    "id": "skysports-1ohkxz9",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "'My message was wrong': Fofana apologises to Chelsea fans over interview. Wesley Fofana has apologised to Chelsea fans for his controversial interview with a YouTuber.",
+   "text": "'My message was wrong' - Fofana apologises to Chelsea fans over interview. Wesley Fofana has apologised to Chelsea fans for his controversial interview with a YouTuber.",
    "image": "https://e1.365dm.com/26/11/1920x1080/skysports-chelsea-wesley-fofana_7414745.jpg?20261123193045",
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13628325/wesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview",
@@ -391,16 +421,6 @@
    "time": "2026-12-28T15:35:38.000Z"
   },
   {
-   "id": "skysports-1sr1kes",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "PL talking points: Spurs attack face tough test as pressure ramps up on Moyes.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-talking-points_7443132.jpg?20261228142936",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
-   "time": "2026-12-28T15:30:00.000Z"
-  },
-  {
    "id": "fourfourtwo-1hsgdde",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -411,16 +431,6 @@
    "time": "2026-12-28T15:12:41.000Z"
   },
   {
-   "id": "skysports-rv7ho2",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "The most eye-catching sports images of 2026.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-best-sports-pics_7442985.jpg?20261228113159",
-   "credit": "",
-   "url": "https://www.skysports.com/football/story-telling/11095/13628055/the-most-eye-catching-sports-images-of-2026",
-   "time": "2026-12-28T13:00:00.000Z"
-  },
-  {
    "id": "fourfourtwo-xgcxpg",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -429,16 +439,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/player/i-want-to-help-fulham-produce-more-england-internationals-tom-cairney-on-mentoring-josh-king-eyeing-a-testimonial-and-one-last-wembley-dream",
    "time": "2026-12-28T13:00:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-1fm2isc",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "\"The origin of this shirt starts in mid-19th century South America, moves to Italy, then to Nottingham, before heading to South London, then jumps across the river to north London\" Arsenal Home 2005-06 – The Shirt's A Bit Special #10.",
-   "image": "https://cdn.mos.cms.futurecdn.net/f8DB65XVSWknfLaLjzDPN5-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/products-kit/the-origin-of-this-shirt-starts-in-mid-19th-century-south-america-moves-to-italy-then-to-nottingham-before-heading-to-south-london-then-jumps-across-the-river-to-north-london-arsenal-home-2005-06-the-shirts-a-bit-special-10",
-   "time": "2026-12-28T11:00:00.000Z"
   },
   {
    "id": "fabrizioromano-wbcoot",

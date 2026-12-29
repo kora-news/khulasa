@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-29T21:47:11.948Z",
+ "updated_at": "2026-12-29T22:48:21.018Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,124 +61,244 @@
  ],
  "posts": [
   {
-   "id": "goal-kmqqee",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Picture: Premier League refereeing row grows. Did Haaland deserve to be sent off against Everton?. Manchester City's clash with hosts Everton on Tuesday evening, in the 18th round of the Premier League, produced a controversial refereeing incident when City's Norwegian striker Erling Haaland caught Everton defender James…",
-   "image": "https://assets.goal.com/images/v3/getty-2312166895/crop/MM5DGOJSGE5DEMRQGY5G433XMU5DAORSGA2A====/GettyImages-2312166895.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/picture-premier-league-refereeing-row-grows-did-haaland-deserve-to-be-sent-off-against-everton/blta86bbd855c55e6ee",
-   "time": "2026-12-29T21:30:20.437Z"
+   "id": "bbc-1pb1q9a",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Chelsea open to selling Fofana - Wednesday's gossip. Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/537d/live/36c53180-03ba-11f2-94e4-85c06d6c7043.png",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo",
+   "time": "2026-12-29T22:32:54.000Z"
   },
   {
-   "id": "skysports-155demk",
+   "id": "bbc-91xs8n",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Arsenal must use 'special talent' Dowman - Arteta. Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/bcda/live/c0f91dc0-03a7-11f2-a41a-23ad6c33c3a9.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo",
+   "time": "2026-12-29T22:31:51.000Z"
+  },
+  {
+   "id": "skysports-116lfze",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Marmoush scores but wasteful Spurs draw with Brighton. Omar Marmoush scored on his return to the Spurs side but then missed a sitter in an entertaining 1-1 draw with high-flying Brighton in north London, which also saw Pedro Porro strike a post when clean through on goal in the final minutes.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-omar-marmoush-premier-league_7443852.jpg?20261229193733",
+   "text": "Hull latest: Defender Mendy facing four weeks out with hamstring injury.",
+   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-hull-city-club-blog_7326699.jpg?20260820165339",
    "credit": "",
-   "url": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/report/559623",
-   "time": "2026-12-29T21:30:00.000Z"
+   "url": "https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "time": "2026-12-29T22:30:00.000Z"
   },
   {
-   "id": "goal-r2wf24",
+   "id": "bbc-1va82g",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Five star Leeds thrash Hull to move into top four. Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4759/live/e4a9fe50-03d5-11f2-857b-116d6e26972c.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo",
+   "time": "2026-12-29T22:29:08.000Z"
+  },
+  {
+   "id": "bbc-rwyfqv",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Marmoush scores but Tottenham held at home by Brighton. Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/27c9/live/d7ce2fa0-03d8-11f2-857b-116d6e26972c.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo",
+   "time": "2026-12-29T22:29:05.000Z"
+  },
+  {
+   "id": "goal-s3lwt1",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Video: Marmoush leaves his mark as Tottenham throw away lead against Brighton. Brighton held hosts Tottenham to a 1-1 draw at the Tottenham Hotspur Stadium on Tuesday evening in round 18 of the Premier League. The two sides traded goals in the first half and failed to make the most of the chances that came their way after the…",
-   "image": "https://assets.goal.com/images/v3/getty-2311233552/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORSGA4A====/GettyImages-2311233552.jpg",
+   "text": "Juventus: Yildiz has not asked to leave, PSG fax on its way. The No.10 is not putting pressure on Juventus and, like the club, is waiting to see whether an offer too good to refuse arrives before they decide together what to do. PSG's official offer is on its way.",
+   "image": "https://assets.goal.com/images/v3/blt2dd5bad9b230d4c4/yildiz.jpg",
+   "credit": "",
+   "url": "https://www.goal.com/en/news/juventus-yildiz-has-not-asked-to-leave-but-psg-s-fax-is-on-its-way/blta17b1d9d5290eeff",
+   "time": "2026-12-29T22:28:20.000Z"
+  },
+  {
+   "id": "goal-1x8qai1",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Transfer news in Italy: Napoli land André, Lucca nears Genoa. It has been a particularly busy day in the Italian transfer market, with several deals entering their decisive stages.",
+   "image": "https://assets.goal.com/images/v3/bltdbec835cf5646f87/GettyImages-2294533521(1).jpg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/transfer-news-in-italy-29-december-napoli-land-andre-lucca-nears-genoa-cagliari-overhaul-and-abraham-joins-frosinone/bltdf70d4b34540699f",
+   "time": "2026-12-29T22:26:10.626Z"
+  },
+  {
+   "id": "goal-1r7vuy",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Man City player ratings: Marc Guehi shines in Everton draw. Manchester City were held to a goalless draw by a resilient Everton side at the Hill Dickinson Stadium. Despite dominating possession, Enzo Maresca's side struggled to break down a compact Toffees defence in a game of few clear-cut chances.",
+   "image": "https://assets.goal.com/images/v3/getty-2312175903/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DKMBQHIYTQMY=/GettyImages-2312175903.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/man-city-player-ratings-vs-everton-marc-guehi-shines-erling-haaland-frustrated/blt30979bcce54d39f3",
+   "time": "2026-12-29T22:25:46.675Z"
+  },
+  {
+   "id": "skysports-lrqm3q",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Everton earn deserved point as Rulli saves Man City. FREE TO WATCH: Highlights from Everton’s match against Manchester City in the Premier League.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-man-city-everton_7444074.jpg?20261229222756",
+   "credit": "",
+   "url": "https://www.skysports.com/watch/video/13628520/everton-0-0-man-city-premier-league-highlights",
+   "time": "2026-12-29T22:23:00.000Z"
+  },
+  {
+   "id": "goal-wffuh1",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Donnarumma's replacement the only positive as Manchester City go missing and escape with a point against Everton. Manchester City dropped two valuable points in the Premier League title race after a goalless draw away to Everton at the Hill Dickinson Stadium on Tuesday evening, in the competition's 18th round of fixtures.",
+   "image": "https://assets.goal.com/images/v3/getty-2311251941/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2311251941.jpg",
    "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/video-marmoush-leaves-his-mark-as-tottenham-throw-away-lead-against-brighton/bltbd69e9b441f5efc5",
-   "time": "2026-12-29T21:27:33.713Z"
+   "url": "https://www.goal.com/en/news/donnarumma-s-replacement-the-only-positive-as-manchester-city-go-missing-and-escape-with-a-point-against-everton/blt27cfc063013f83d7",
+   "time": "2026-12-29T22:22:24.669Z"
   },
   {
-   "id": "skysports-vr1gmr",
+   "id": "skysports-1wse496",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Brighton claim point at Spurs as Marmoush scores then misses sitter. FREE TO WATCH: Highlights from Tottenham’s match against Brighton in the Premier League.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-spurs-brighton_7443960.jpg?20261229213218",
+   "text": "Rulli earns Man City draw with Everton after replacing Donnarumma. Everton were the better team as they drew 0-0 with a lacklustre Manchester City side who had Geronimo Rulli to thank for the point having replaced Gianluigi Donnarumma.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-geronimo-rulli-premier-league_7444044.jpg?20261229221416",
    "credit": "",
-   "url": "https://www.skysports.com/watch/video/13628436/spurs-1-1-brighton-premier-league-highlights",
-   "time": "2026-12-29T21:27:00.000Z"
+   "url": "https://www.skysports.com/football/everton-vs-manchester-city/report/559617",
+   "time": "2026-12-29T22:15:00.000Z"
   },
   {
-   "id": "goal-17nwns5",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Marmoush matches Zidan's record while Salah stays far clear at the top. Omar Marmoush rediscovered his scoring touch for Tottenham Hotspur, finding the net against Brighton on Tuesday evening in a 1-1 Premier League draw. The goal ended a long drought and brought up a notable record that puts him in a special comparison with…",
-   "image": "https://assets.goal.com/images/v3/getty-2312163535/crop/MM5DGOJVGI5DEMRSGM5G433XMU5DKOBYHIYA====/GettyImages-2312163535.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/marmoush-matches-zidan-s-record-while-salah-stays-far-clear-at-the-top/bltb0cb7af97163f898",
-   "time": "2026-12-29T21:26:13.278Z"
+   "id": "bbc-1r03673",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "'Class act' Garner, Cherki struggles - player ratings for Everton v Man City. How Everton and Man City players rated following their Premier League match.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1992/live/e7b82580-03d1-11f2-9789-d34d7df2383c.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do",
+   "time": "2026-12-29T22:12:39.000Z"
   },
   {
-   "id": "goal-7kdes",
+   "id": "goal-1wcn52r",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Aluko to lead Ipswich against Chelsea and Arsenal. Ipswich Town are set to stick with interim boss Sone Aluko for their daunting upcoming fixtures against Chelsea and Arsenal. The former Nigeria international is holding the fort at Portman Road as the club continues its difficult search for a permanent successor to Gary O'Neil.",
-   "image": "https://assets.goal.com/images/v3/getty-2311801465/crop/MM5DGOJVGI5DEMRSGM5G433XMU5DSOJWHIYTAMI=/GettyImages-2311801465.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/sone-aluko-to-lead-ipswich-town-against-chelsea-and-arsenal/bltda9604bc70ea06f6",
-   "time": "2026-12-29T21:18:55.576Z"
+   "text": "Manchester City finally keep clean sheet without Donnarumma but fail to beat Everton.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087601880/crop/MM5DGNZUGU5DEMJQG45G433XMU5DAORRHE2Q====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / News Images",
+   "url": "https://www.goal.com/en/news/manchester-city-finally-keep-clean-sheet-without-donnarumma-but-fail-to-beat-everton/bltf9956dfcc4fcee24",
+   "time": "2026-12-29T22:11:48.823Z"
   },
   {
-   "id": "goal-ck2ws6",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Juve: Crystal Palace and Sunderland also interested in Kelly.",
-   "image": "https://assets.goal.com/images/v3/getty-2306008841/crop/MM5DGNJUGM5DCOJZGM5G433XMU5DAORRHA3Q====/GettyImages-2306008841.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/juventus-crystal-palace-and-sunderland-also-interested-in-kelly/blt05a5a9d10da97881",
-   "time": "2026-12-29T21:18:40.553Z"
+   "id": "bbc-sn359s",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Key questions for Wednesday's Scottish Premiership. What should we look out for in Wednesday's six Scottish Premiership fixtures?",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0b3b/live/b72fb800-03d2-11f2-b462-6bbda1ac84cb.png",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq200gxy4r3jo",
+   "time": "2026-12-29T22:01:57.000Z"
   },
   {
-   "id": "goal-5clavh",
+   "id": "skysports-ywf6ao",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Spurs latest: 'Never seen a ref involved in a set-piece routine!' - Robertson.",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2026-12-29T22:00:00.000Z"
+  },
+  {
+   "id": "goal-1e8h1px",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Official word: Barcelona make their stance on winter signings clear. Rafa Yuste, Barcelona's vice-president for sporting affairs, has outlined the club's plans for the upcoming winter transfer window, confirming that January will not bring major changes to the squad despite a packed fixture list in the coming period. He also…",
-   "image": "https://assets.goal.com/images/v3/getty-2310016282/crop/MM5DGNBWGQ5DCOJUHE5G433XMU5DAORRHAYQ====/GettyImages-2310016282.jpg",
+   "text": "De Bruyne makes stance clear to PSV amid serious interest from super-rich club.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087178608/crop/MM5DIMBZGY5DEMZQGQ5G433XMU5DAORQ/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / IPA Sport",
+   "url": "https://www.goal.com/en/news/de-bruyne-makes-stance-clear-to-psv-amid-serious-interest-from-super-rich-club/bltaecc8bc2562e2b73",
+   "time": "2026-12-29T21:57:36.225Z"
+  },
+  {
+   "id": "goal-udboxb",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Tottenham Hotspur player ratings: Omar Marmoush shines in Brighton draw. Tottenham Hotspur and Brighton shared the spoils in a hard-fought 1-1 draw at the Tottenham Hotspur Stadium. An early goal from Omar Marmoush and a later equaliser from Charalampos Kostoulas defined a match where tactical discipline outweighed attacking…",
+   "image": "https://assets.goal.com/images/v3/getty-2311233552/crop/MM5DGMRQGA5DCOBQGA5G433XMU5DGNJZHIZDGNA=/GettyImages-2311233552.jpg",
    "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/official-word-barcelona-make-their-stance-on-winter-signings-clear/blt471f61c37b98c6dd",
-   "time": "2026-12-29T21:16:16.859Z"
+   "url": "https://www.goal.com/en/news/tottenham-player-ratings-vs-brighton-omar-marmoush-impresses-in-draw/blt22c9655c0f4feb63",
+   "time": "2026-12-29T21:46:53.009Z"
   },
   {
-   "id": "goal-1ydmixq",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Ozil's record is history: Brighton star extends historic Premier League feat. German midfielder Pascal Gross continued his fine form in the Premier League, making another decisive contribution in front of goal for his side against Tottenham on Tuesday evening in round 18 of the Premier League.",
-   "image": "https://assets.goal.com/images/v3/getty-2312163696/crop/MM5DIMBQGQ5DEMRVGI5G433XMU5DAORRHE2A====/GettyImages-2312163696.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/ozil-s-record-is-history-brighton-star-extends-historic-premier-league-feat/bltadcbe093c098d9c5",
-   "time": "2026-12-29T21:08:15.698Z"
-  },
-  {
-   "id": "goal-ywmgy5",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Ajax 'almost certain' to lose young star for just €5m.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087403928/crop/MM5DGNJUGM5DCOJZGM5G433XMU5DAORRHA2Q====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Pro Shots",
-   "url": "https://www.goal.com/en/news/ajax-almost-certain-to-lose-young-star-for-just-eur5m/blt361055e5ca1c4cd5",
-   "time": "2026-12-29T20:52:11.122Z"
-  },
-  {
-   "id": "goal-1pxxjcx",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Varela: \"I'm staying at Monza\". Why Inter, Juve and Napoli still have hope. Despite transfer speculation, Varela has reportedly reassured fans that he wants to stay at Monza. Inter, Napoli and Juventus remain interested in the Portuguese forward.",
-   "image": "https://assets.goal.com/images/v3/blt0eb0e38f17b7252f/crop/MM5DCNZQG45DSNRQHJXG653FHIYTANZ2GA======/varela%202_1.png",
-   "credit": "",
-   "url": "https://www.goal.com/en/news/varela-i-m-staying-at-monza-why-inter-juventus-and-napoli-still-have-hope-who-has-the-edge/bltb8e89a5f709d1332",
-   "time": "2026-12-29T20:42:57.386Z"
-  },
-  {
-   "id": "skysports-13g36lm",
+   "id": "skysports-1ls6zf",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "EFL latest: Appleton set for Oxford return, Ramsey close to Bristol City move.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ramsey-oxford_7441578.jpg?20261226102857",
+   "text": "Leeds put FIVE past Hull as Stach scores twice in rout. FREE TO WATCH: Highlights from the Premier League match between Hull City and Leeds United.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-football-premier-league_7443959.jpg?20261229213202",
    "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-   "time": "2026-12-29T20:42:00.000Z"
+   "url": "https://www.skysports.com/watch/video/13628451/hull-city-0-5-leeds-united-premier-league-highlights",
+   "time": "2026-12-29T21:46:00.000Z"
+  },
+  {
+   "id": "skysports-qyfhu9",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Burnley finally win their first home game of 2026 at the last time of asking. Max Alleyne ended Burnley's 437-day wait for a home league victory as they overcame the sending off of captain Josh Cullen to beat Lincoln 1-0.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-efl-championship_7443994.jpg?20261229214918",
+   "credit": "",
+   "url": "https://www.skysports.com/football/burnley-vs-lincoln-city/report/560776",
+   "time": "2026-12-29T21:45:00.000Z"
+  },
+  {
+   "id": "skysports-1oowr17",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Stoke rise to second after win at Bristol City. Stoke strengthened their bid for automatic promotion from the Sky Bet Championship as second-half goals from Bae Jun-ho, Bosun Lawal and Justin Devenny earned a 3-0 victory over relegation candidates Bristol City at Ashton Gate.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-bristol-city-stoke_7443936.jpg?20261229211343",
+   "credit": "",
+   "url": "https://www.skysports.com/football/bristol-city-vs-stoke-city/report/560775",
+   "time": "2026-12-29T21:45:00.000Z"
+  },
+  {
+   "id": "skysports-1jjh71m",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Boro see off Bolton to end year top. Middlesbrough will end the year sitting pretty at the top of the Sky Bet Championship after narrowly beating in-form Bolton 3-2 at the Riverside Stadium.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-middlesbrough-bolton_7443935.jpg?20261229211322",
+   "credit": "",
+   "url": "https://www.skysports.com/football/middlesbrough-vs-bolton-wanderers/report/560778",
+   "time": "2026-12-29T21:45:00.000Z"
+  },
+  {
+   "id": "skysports-9nk04n",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Millwall hit back to beat Portsmouth in thriller. Two late goals from Tairyk Arconte completed a dramatic comeback as Millwall stunned Portsmouth 4-2 in a thrilling Championship clash at The Den.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-efl-millwall-portsmouth_7443978.jpg?20261229214618",
+   "credit": "",
+   "url": "https://www.skysports.com/football/millwall-vs-portsmouth/report/560779",
+   "time": "2026-12-29T21:45:00.000Z"
+  },
+  {
+   "id": "goal-a3f2kd",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Tottenham: De Zerbi's side concede bizarre goal.",
+   "image": "https://assets.goal.com/images/v3/getty-2312163831/crop/MM5DIOBYHA5DENZVGA5G433XMU5DAORRGQ4Q====/GettyImages-2312163831.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/tottenham-de-zerbi-s-side-concede-bizarre-goal/bltb1de28ec98d47bc4",
+   "time": "2026-12-29T21:43:44.965Z"
+  },
+  {
+   "id": "goal-1m70rd",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Endrick must wait: European obstacle complicates Milan's winter plans. Milan face an unexpected obstacle in the winter transfer window as the club look to strengthen their squad, whether by trying to sign Real Madrid striker Endrick or bringing in a new centre-back to cover for Mario Gila's injury-enforced absence.",
+   "image": "https://assets.goal.com/images/v3/getty-2300847911/crop/MM5DIOBQGA5DENZQGA5G433XMU5DCNJZHIYA====/GettyImages-2300847911.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/endrick-must-wait-european-obstacle-complicates-milan-s-winter-plans/blt51aa84baa87534f3",
+   "time": "2026-12-29T21:40:50.640Z"
   },
   {
    "id": "bbc-feqqj3",
@@ -191,26 +311,6 @@
    "time": "2026-12-29T20:00:14.000Z"
   },
   {
-   "id": "skysports-1oek21t",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Gudjohnsen fires Blackburn past Wrexham. Andri Gudjohnsen put Wrexham to the sword once again as Blackburn ended a five-match winless run with a 1-0 Sky Bet Championship victory that halted the Red Dragons' play-off charge.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-blackb-blackburn_7443847.jpg?20261229192759",
-   "credit": "",
-   "url": "https://www.skysports.com/football/wrexham-vs-blackburn-rovers/report/560785",
-   "time": "2026-12-29T19:45:00.000Z"
-  },
-  {
-   "id": "bbc-1pb1q9a",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Chelsea open to selling Fofana - Wednesday's gossip. Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/537d/live/36c53180-03ba-11f2-94e4-85c06d6c7043.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo",
-   "time": "2026-12-29T19:21:32.000Z"
-  },
-  {
    "id": "bbc-18ksxp",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -221,46 +321,6 @@
    "time": "2026-12-29T19:18:47.000Z"
   },
   {
-   "id": "skysports-1o731i6",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Man Utd latest: Juventus defender on January transfer shortlist.",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2026-12-29T18:42:00.000Z"
-  },
-  {
-   "id": "skysports-1jxbx79",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Leeds score FIVE at Hull to climb into top four LIVE!.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-anton-stach_7443951.jpg?20261229212327",
-   "credit": "",
-   "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/live/559619",
-   "time": "2026-12-29T18:16:00.000Z"
-  },
-  {
-   "id": "skysports-ghgk4y",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Everton hit crossbar as they test Rulli in Man City goal LIVE!.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-geronimo-rulli-premier-league_7443927.jpg?20261229210404",
-   "credit": "",
-   "url": "https://www.skysports.com/football/everton-vs-manchester-city/live/559617",
-   "time": "2026-12-29T18:00:00.000Z"
-  },
-  {
-   "id": "skysports-wuyd88",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Brighton hold on for a point at improved Spurs LIVE!.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-spurs_7443933.jpg?20261229211146",
-   "credit": "",
-   "url": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/live/559623",
-   "time": "2026-12-29T18:00:00.000Z"
-  },
-  {
    "id": "bbc-b8qh0h",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -269,16 +329,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/news/articles/cq700ejlgdl8o",
    "time": "2026-12-29T17:30:56.000Z"
-  },
-  {
-   "id": "bbc-715xn5",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Aluko likely to lead Ipswich in next two games. Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d367/live/9b04ead0-03a3-11f2-9391-51c9875fea60.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do",
-   "time": "2026-12-29T17:20:53.000Z"
   },
   {
    "id": "fourfourtwo-c51tmy",
@@ -301,16 +351,6 @@
    "time": "2026-12-29T17:00:00.000Z"
   },
   {
-   "id": "bbc-srqumh",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Celtic not in 'bad shape' for title run-in - Forrest. Celtic are not in the \"bad shape\" they were at this time last season before going on to win the Scottish title, winger James Forrest has insisted despite falling further behind Rangers.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3d7c/live/70233ed0-03a2-11f2-9391-51c9875fea60.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cxj00q7r03rlo",
-   "time": "2026-12-29T16:47:20.000Z"
-  },
-  {
    "id": "fourfourtwo-1gtkpv2",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -321,16 +361,6 @@
    "time": "2026-12-29T16:45:00.000Z"
   },
   {
-   "id": "skysports-180tl71",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Soucek pen puts West Ham ahead at Southampton LIVE!.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-tomas-soucek-efl_7443903.jpg?20261229203312",
-   "credit": "",
-   "url": "https://www.skysports.com/football/southampton-vs-west-ham-united/live/560781",
-   "time": "2026-12-29T16:30:00.000Z"
-  },
-  {
    "id": "fourfourtwo-ddb9av",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -339,26 +369,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-brighton-premier-league-2026-27",
    "time": "2026-12-29T16:30:00.000Z"
-  },
-  {
-   "id": "bbc-1g9hut2",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans. Chelsea defender Wesley Fofana apologises to fans, saying it was a \"mistake to stay quiet\" following a controversial interview with a YouTuber last month.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a113/live/5eb52350-0390-11f2-961e-b970dd85c568.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o",
-   "time": "2026-12-29T14:17:07.000Z"
-  },
-  {
-   "id": "bbc-1y65imw",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "McInnes warns of Dundee threat to Premiership leaders. Derek McInnes tells his Rangers players that their 2-2 draw at Dens Park in October means the Scottish Premiership leaders cannot take victory for granted when Dundee visit on Wednesday.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1ff3/live/81b20c10-0390-11f2-961e-b970dd85c568.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c68xx4revy8no",
-   "time": "2026-12-29T14:03:29.000Z"
   },
   {
    "id": "fourfourtwo-c9a5gv",
@@ -449,16 +459,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/liverpool-given-green-light-for-january",
    "time": "2026-12-28T07:49:13.000Z"
-  },
-  {
-   "id": "fabrizioromano-glgro1",
-   "page_id": "fabrizioromano",
-   "page_name": "Fabrizio Romano",
-   "text": "🚨 EXCL: Arsenal and Liverpool scout \"one of the best\" Spaniards with a €60m release clause. Premier League rivals are targeting the same defender..",
-   "image": "https://substackcdn.com/image/fetch/$s_!Bp76!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa52e089a-4e9e-4428-bf3f-30cc0b0a19f7_1495x900.jpeg",
-   "credit": "",
-   "url": "https://thedailybriefing.io/p/excl-arsenal-and-liverpool-scout",
-   "time": "2026-12-27T10:06:39.000Z"
   }
  ]
 }

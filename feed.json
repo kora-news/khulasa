@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-29T00:51:06.258Z",
+ "updated_at": "2026-12-29T05:57:26.302Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,56 @@
  ],
  "posts": [
   {
+   "id": "goal-12dkc7g",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Stuttgart: Stiller makes key decision on his future. Stuttgart midfielder Angelo Stiller has found new representation after parting ways with his previous agency.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087388029/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Eibner",
+   "url": "https://www.goal.com/en/news/stuttgart-s-angelo-stiller-makes-key-decision-on-his-future/blt00e082c3f11fa239",
+   "time": "2026-12-29T05:54:26.581Z"
+  },
+  {
+   "id": "goal-r4hbw1",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Hurzeler relishes touchline clash with 'incredible' Spurs boss De Zerbi. Brighton & Hove Albion boss Fabian Hurzeler has urged his side to be \"very annoying\" when they visit Tottenham Hotspur on Tuesday to face \"incredible\" predecessor Roberto De Zerbi. Chasing a fourth straight Premier League victory, the high-flying Seagulls…",
+   "image": "https://assets.goal.com/images/v3/getty-2311779758/crop/MM5DINRYGA5DENRTGM5G433XMU5DAORRGAZA====/GettyImages-2311779758.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/brighton-fabian-hurzeler-relishes-tottenham-roberto-de-zerbi-battle/bltebcccbb629007e78",
+   "time": "2026-12-29T05:50:11.567Z"
+  },
+  {
+   "id": "goal-1dvdk6m",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "End of an era! Ex-PL & Wrexham star McClean hangs up boots after 796 games. Former Premier League and Wrexham winger James McClean has announced his retirement from professional football after 796 appearances across a career spanning more than 15 years. The 37-year-old ex-Republic of Ireland international confirmed the news on…",
+   "image": "https://assets.goal.com/images/v3/getty-2237116096/crop/MM5DEOJRGI5DCNRTHA5G433XMU5DAORSGIZQ====/GettyImages-2237116096.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/former-premier-league-wrexham-james-mcclean-retires-football/bltc53aab7d1d51e8e1",
+   "time": "2026-12-29T05:30:36.360Z"
+  },
+  {
+   "id": "goal-1kcnmen",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Matthäus has doubts over Bayern target: \"Could be dangerous\". Will Marcus Rashford join Bayern Munich? Lothar Matthäus sees huge potential but has reservations. Tuesday's Bayern news and rumours.",
+   "image": "https://assets.goal.com/images/v3/getty-2306532597/crop/MM5DGNRYGA5DEMBXGA5G433XMU5DOMRTHIZDCNY=/GettyImages-2306532597.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/could-be-dangerous-for-bayern-lothar-matthaeus-has-doubts-over-bayern-target-bayern-munich-news-and-rumours/bltb090d8a2a8e3c267",
+   "time": "2026-12-29T05:11:52.063Z"
+  },
+  {
+   "id": "goal-pafchz",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Mexico star Quinones in mourning as Al Qadsiah confirm wife's death. Mexico international Julian Quinones is mourning the tragic death of his wife, Ana Gabriela, after Saudi Pro League side Al Qadsiah confirmed the news on Monday. The club released an official statement offering their deepest condolences to the forward while…",
+   "image": "https://assets.goal.com/images/v3/getty-2292765945/crop/MM5DCNBXGI5DQMRYHJXG653FHIYTCNBRHIZDEOA=/GettyImages-2292765945.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/mexico-julian-quinones-mourning-al-qadsiah-wife-ana-gabriela/bltbc9671fefa0099eb",
+   "time": "2026-12-29T05:10:10.677Z"
+  },
+  {
    "id": "goal-wpw7f6",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -99,56 +149,6 @@
    "credit": "الصورة: AFP",
    "url": "https://www.goal.com/en/news/tragedy-rocks-al-qadsiah-julian-quinones-suffers-devastating-bereavement/blt8f3085f8e3923c60",
    "time": "2026-12-28T23:06:36.923Z"
-  },
-  {
-   "id": "goal-6puom6",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Fofana reportedly refuses to apologise as Chelsea explore January loan exit. Wesley Fofana has reportedly refused to apologise to Chelsea supporters despite Xabi Alonso's public demand, and the club are now exploring a January loan exit for the defender. The France international was loudly booed by the travelling fans at…",
-   "image": "https://assets.goal.com/images/v3/getty-2303010817/crop/MM5DINBXGE5DENJRGU5G433XMU5DAORTGE3Q====/GettyImages-2303010817.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/wesley-fofana-reportedly-refuses-apologise-chelsea-fans-blues-explore-january-loan-exit-xabi-alonso-demand/blt66878c3e8480186d",
-   "time": "2026-12-28T23:02:25.244Z"
-  },
-  {
-   "id": "goal-13onv9y",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"Real pride\": Araujo hints at his choice between Liverpool and Barcelona with new comments. Uruguayan Ronald Araujo, the Liverpool defender on loan from Barcelona, has spoken of his great happiness with his current spell at the English club and said he feels proud to wear the Liverpool shirt. His comments come amid growing…",
-   "image": "https://assets.goal.com/images/v3/getty-2310322253/crop/MM5DINZZGA5DENRZGQ5G433XMU5DAORSGUYA====/GettyImages-2310322253.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/real-pride-araujo-hints-at-his-choice-between-liverpool-and-barcelona-with-new-comments/blt43929b33afca10f9",
-   "time": "2026-12-28T22:47:34.134Z"
-  },
-  {
-   "id": "goal-12lmrdt",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"Arsenal need an A-lister\" - Carragher gives Arteta transfer advice. Mikel Arteta has reached a crossroads at Arsenal as he looks to transform his Premier League champions into a dominant European force. Despite their domestic success, the Gunners boss is still searching for the final piece of the puzzle to conquer the…",
-   "image": "https://assets.goal.com/images/v3/getty-2299662714/crop/MM5DIMZYGQ5DENBWGY5G433XMU5DEORZGU======/GettyImages-2299662714.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/arsenal-jamie-carragher-mikel-arteta-attacking-signing-champions-league-/blt93ec566ce1dcb01c",
-   "time": "2026-12-28T22:47:22.000Z"
-  },
-  {
-   "id": "goal-wf18kr",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "The ghost of the Alonso days: a new problem threatens Vinicius's place at Real Madrid. Vinicius Junior enters the new year in a far from simple situation after losing his starting place in the Real Madrid line-up. His form has dipped and Ivorian Yan Diomande has clearly taken the left-wing spot from him, becoming coach Jose…",
-   "image": "https://assets.goal.com/images/v3/getty-2310990209/crop/MM5DGMRXGM5DCOBUGE5G433XMU5DAORRG4YA====/GettyImages-2310990209.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/the-ghost-of-the-alonso-days-a-new-problem-threatens-vinicius-s-place-at-real-madrid/blta60f892be2161ace",
-   "time": "2026-12-28T22:44:12.799Z"
-  },
-  {
-   "id": "goal-wq0qa9",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "'If I were Hadj Moussa, I wouldn't go to that club'.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087397854/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DMMZ2GEYDK===/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Box to Box Pictures",
-   "url": "https://www.goal.com/en/news/if-i-were-hadj-moussa-i-wouldn-t-go-to-that-club/blt25fcfcb7a1c434cd",
-   "time": "2026-12-28T22:38:08.547Z"
   },
   {
    "id": "skysports-1sb5nc6",

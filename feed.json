@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-29T13:37:09.427Z",
+ "updated_at": "2026-12-29T14:38:21.794Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,14 +61,144 @@
  ],
  "posts": [
   {
-   "id": "goal-1djoyhg",
+   "id": "goal-74lr0",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Alaba criticised by his own manager. David Alaba is enduring a difficult spell late in his career after joining Udinese Calcio around two months ago. Now his own manager has sent him a clear message.",
-   "image": "https://assets.goal.com/images/v3/blte27ab302c13bf538/1600.jpg",
+   "text": "Barcelona burning from within: earthquake rocks the club and threatens Laporta's project. Nobody expected that a season meant to celebrate a long history of success would turn into one of the most turbulent periods.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087208951/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / LaPresse",
+   "url": "https://www.goal.com/en/news/barcelona-burning-from-within-earthquake-rocks-the-club-and-threatens-laporta-s-project/blt39a073d38626d5d9",
+   "time": "2026-12-29T14:37:12.023Z"
+  },
+  {
+   "id": "goal-xgcqtq",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Roma revive Garnacho interest after Emery exit admission. AS Roma are reviving their summer interest in unsettled Chelsea winger Alejandro Garnacho, according to Sky in Italy. Aston Villa boss Unai Emery confirmed last week that the loanee wants to depart in January, but ending his spell in the Midlands requires agreement…",
+   "image": "https://assets.goal.com/images/v3/blt8581cfa268441601/crop/MM5DIOJUGQ5DENZYGE5G433XMU5DAORQ/GettyImages-2301369931.jpg",
+   "credit": "الصورة: Getty",
+   "url": "https://www.goal.com/en/news/as-roma-revive-interest-transfer-alejandro-garnacho-aston-villa-exit/blt64c8e6a313b3ecca",
+   "time": "2026-12-29T14:35:04.491Z"
+  },
+  {
+   "id": "bbc-1g9hut2",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans. Chelsea defender Wesley Fofana apologises to fans, saying it was a \"mistake to stay quiet\" following a controversial interview with a YouTuber last month.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a113/live/5eb52350-0390-11f2-961e-b970dd85c568.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o",
+   "time": "2026-12-29T14:17:07.000Z"
+  },
+  {
+   "id": "goal-wciiyl",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "André to Napoli: Italy arrival today, player to pocket €5m from deal. At last, the deal is done. Napoli have made their first signing of the winter transfer window as they look to finalise departures, particularly those of Rrahmani, De Bruyne and Lucca.",
+   "image": "https://assets.goal.com/images/v3/blta06f64593bc67e9a/andre%20milan.png",
+   "credit": "",
+   "url": "https://www.goal.com/en/news/napoli-seal-first-january-signing-andre-arrives-in-italy-today-for-medical-tomorrow-with-player-to-pocket-eur5m-from-deal/bltf100c9307316252f",
+   "time": "2026-12-29T14:16:15.843Z"
+  },
+  {
+   "id": "goal-1uhydsp",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Utd go all in! Pochettino sees January transfer budget TRIPLED. Manchester United are reportedly preparing to back Mauricio Pochettino with a significantly larger transfer budget than originally anticipated as the January window approaches. While initial figures suggested a modest sum, the Old Trafford hierarchy appears ready…",
+   "image": "https://assets.goal.com/images/v3/getty-2311913258/crop/MM5DEOJRGI5DCNRTHA5G433XMU5DONRYHI4DC===/GettyImages-2311913258.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/manchester-united-transfer-budget-150m-mauricio-pochettino/blt06885b8b0bc463c8",
+   "time": "2026-12-29T14:12:15.959Z"
+  },
+  {
+   "id": "bbc-1y65imw",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "McInnes warns of Dundee threat to Premiership leaders. Derek McInnes tells his Rangers players that their 2-2 draw at Dens Park in October means the Scottish Premiership leaders cannot take victory for granted when Dundee visit on Wednesday.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1ff3/live/81b20c10-0390-11f2-961e-b970dd85c568.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c68xx4revy8no",
+   "time": "2026-12-29T14:03:29.000Z"
+  },
+  {
+   "id": "goal-n52fzq",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Three messages from inside Barcelona before the first derby of 2027. Barcelona defender Eric Garcia has put the derby against Espanyol at the top of his team's goals as 2027 begins, saying that playing a game of this size is the best way to start the new year, as the Catalan side prepare for a tough test away from home.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087295757/crop/MM5DIOJRHE5DENZWG45G433XMU5DAORSGU3Q====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ZUMA Press Wire",
+   "url": "https://www.goal.com/en/news/three-messages-from-inside-barcelona-before-the-first-derby-of-2027/blt468cd0cbe32b5283",
+   "time": "2026-12-29T14:01:45.768Z"
+  },
+  {
+   "id": "bbc-h440wi",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Balogun World Cup ban row backfired on USA - Pochettino. Former USA coach Mauricio Pochettino says the row that led to Folarin Balogun's World Cup ban being overturned had a major impact on his side's elimination from the competition",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e60f/live/a5085e40-0376-11f2-83aa-1be806eb3ef7.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o",
+   "time": "2026-12-29T14:00:33.000Z"
+  },
+  {
+   "id": "skysports-duz3u9",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Balogun controversy had negative impact on USA's World Cup, admits Pochettino.",
+   "image": "https://e2.365dm.com/26/09/1920x1080/skysports-mauricio-pochettino_7346130.jpg?20260909143007",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
+   "time": "2026-12-29T14:00:00.000Z"
+  },
+  {
+   "id": "goal-4i3uyp",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Lo Monaco again: \"Mourinho is an ass, he did nothing but harm in Italy\".",
+   "image": "https://assets.goal.com/images/v3/bltff3c720586aac097/crop/MM5DINBRGY5DENBYGQ5G433XMU5DOORQ/GettyImages-2310898798.jpg",
    "credit": "الصورة: Getty Images",
-   "url": "https://www.goal.com/en/news/david-alaba-criticised-by-his-own-manager-the-team-is-more-important-than-the-individual/blt0e719dae8d1cc279",
-   "time": "2026-12-29T13:32:39.047Z"
+   "url": "https://www.goal.com/en/news/lo-monaco-again-mourinho-is-an-ass-he-did-nothing-but-harm-in-italy/bltbab4a33e1ba552eb",
+   "time": "2026-12-29T13:53:57.183Z"
+  },
+  {
+   "id": "goal-1yfx7p4",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "No ordinary return: Mourinho prepares surprise test for Real Madrid stars. Real Madrid's players will not simply be resuming training for the second half of the season when they return from the Christmas break. Jose Mourinho is awaiting his stars' first test after the holiday, a measure that will reveal how closely each player…",
+   "image": "https://assets.goal.com/images/v3/getty-2310990184/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2310990184.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/no-ordinary-return-mourinho-prepares-surprise-test-for-real-madrid-stars/bltca1a3ed82e973feb",
+   "time": "2026-12-29T13:53:21.511Z"
+  },
+  {
+   "id": "goal-awrl54",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Chelsea: Marco Palestra suffers another injury, out for \"a few weeks\". Another setback for Marco Palestra. The Italian full-back, who was at Cagliari last year, was injured after the match against Manchester City and will be out for several weeks.",
+   "image": "https://assets.goal.com/images/v3/getty-2308415824/crop/MM5DGNRQGA5DEMBSGU5G433XMU5DINJWHIYA====/GettyImages-2308415824.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/chelsea-marco-palestra-suffers-another-injury-out-for-a-few-weeks/blt5ffe702bb1194702",
+   "time": "2026-12-29T13:51:44.451Z"
+  },
+  {
+   "id": "goal-1td9qkf",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Struggling to breathe and see: will Joan Garcia make the derby?. Barcelona goalkeeper Joan Garcia ran into difficulties in his first trial of the protective mask he is expected to wear in the coming matches. He showed signs of discomfort during the training session, raising doubts over whether he will be able to play in the…",
+   "image": "https://assets.goal.com/images/v3/getty-2310019622/crop/MM5DEOBRGY5DCNJYGQ5G433XMU5DGMBSHIYA====/GettyImages-2310019622.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/struggling-to-breathe-and-see-will-joan-garcia-make-the-derby/bltb8a42531bcf59102",
+   "time": "2026-12-29T13:48:14.259Z"
+  },
+  {
+   "id": "skysports-dcxa5n",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Liverpool latest: Impossible to say who will be fit to face Villa, says Iraola.",
+   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2026-12-29T13:40:00.000Z"
   },
   {
    "id": "skysports-1ohkxz9",
@@ -81,46 +211,6 @@
    "time": "2026-12-29T13:30:00.000Z"
   },
   {
-   "id": "goal-19j76c",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Barcelona duo return: major boost for Flick's side ahead of the derby. Lamine Yamal and Joan Garcia are close to being fit to play for Barcelona against Espanyol next Saturday, after the former took part in team training and the latter appeared wearing the mask he will use in upcoming matches.",
-   "image": "https://assets.goal.com/images/v3/getty-2308349941/crop/MM5DIOBUHA5DENZSG45G433XMU5DCNJXHIYA====/GettyImages-2308349941.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/barcelona-duo-return-major-boost-for-flick-s-side-ahead-of-the-derby/bltd362bdef98d9fc77",
-   "time": "2026-12-29T13:25:29.963Z"
-  },
-  {
-   "id": "goal-4dm9z7",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Infantino 'overwhelmed' by Saudi Arabia's 2034 World Cup stadium. FIFA President Gianni Infantino travelled to Al Khobar to inspect the Aramco Stadium, the first newly-built 2034 World Cup ground to become fully operational. His Eastern Province visit also took in Aramco headquarters and a cultural hub in Dhahran, yet the…",
-   "image": "https://assets.goal.com/images/v3/getty-2309555218/crop/MM5DIMJUGQ5DEMZTGE5G433XMU5DQOB2GA======/GettyImages-2309555218.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/fifa-gianni-infantino-saudi-arabia-2034-world-cup-stadium/blt245d1c0c9df108a7",
-   "time": "2026-12-29T13:25:19.556Z"
-  },
-  {
-   "id": "goal-cu2lv6",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Is Richarlison fit or injured? Inside Trabzonspor's medical checks. Turkish journalist Serkan Genç has settled the debate over the fitness of Brazilian striker Richarlison, who recently joined Trabzonspor.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1083103802/crop/MM5DIMZVGI5DENBUHA5G433XMU5DAORQ/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Mark Pain",
-   "url": "https://www.goal.com/en/news/is-richarlison-fit-or-injured-inside-trabzonspor-s-medical-checks/blt391672a9d88c7334",
-   "time": "2026-12-29T13:20:16.010Z"
-  },
-  {
-   "id": "goal-1a3c7xt",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Most significant since 2001: revolutionary changes to player contracts with clubs. Global football will enter a new phase at the start of 2027 after FIFA approved sweeping amendments to the Regulations on the Status and Transfer of Players. The changes aim to reorganise the contractual relationship between players and clubs…",
-   "image": "https://assets.goal.com/images/v3/blt48ceb6812ad8bff2/crop/MM5DCNBUGA5DQMJQHJXG653FHIYTMMB2GA======/1600.jpg",
-   "credit": "الصورة: Getty Images",
-   "url": "https://www.goal.com/en/news/most-significant-since-2001-revolutionary-changes-to-player-contracts-with-clubs/blt0e8210a9e2694c22",
-   "time": "2026-12-29T13:10:54.457Z"
-  },
-  {
    "id": "fourfourtwo-c9a5gv",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -129,46 +219,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/player/saudi-stadiums-need-to-be-fuller-and-i-have-no-idea-where-viral-bulldog-story-came-from-fabinho-reveals-what-the-saudi-pro-league-is-still-missing-and-sets-the-record-straight-on-his-bulldogs",
    "time": "2026-12-29T13:00:00.000Z"
-  },
-  {
-   "id": "goal-1fpfn3v",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Transfer news LIVE: Cagliari overhaul, Liverani joins Vicenza. The winter transfer window in Italy officially opens on Monday 28 December 2026, a few days earlier than usual. Deals must be completed by 8pm on 1 February 2017.",
-   "image": "https://assets.goal.com/images/v3/bltfdf85c10e96b41ea/cm%20grafica%20calciomercato%20zhegrova%20varela%20chiesa%202026%2027%2016%209.jpg",
-   "credit": "الصورة: Getty Images / Calciomercato",
-   "url": "https://www.goal.com/en/news/transfer-news-live-all-the-updates-from-28-december-to-3-january/blt6e9da7c5f456ee27",
-   "time": "2026-12-29T12:55:57.000Z"
-  },
-  {
-   "id": "goal-ib9k08",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Arsenal tipped to axe Gyokeres in SHOCK January transfer. Gabby Agbonlahor has tipped Arsenal to cut ties with Viktor Gyokeres in the January transfer window, insisting the striker's spell at the Emirates has failed to work. Despite sitting clear at the top of the Premier League, Mikel Arteta's side face growing scrutiny over a…",
-   "image": "https://assets.goal.com/images/v3/getty-2306715699/crop/MM5DGNJXG45DEMBRGI5G433XMU5DAORRHA3A====/GettyImages-2306715699.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/gabby-agbonlahor-arsenal-viktor-gyokeres-january-transfer/blt8d305ca7cf75a579",
-   "time": "2026-12-29T12:54:40.854Z"
-  },
-  {
-   "id": "goal-15hmq6j",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Milan's defensive puzzle: Ganiou costs too much, Sylla is non-EU and Palma moves up the list. The Udinese Italy international, born in 2008, appeals to both Krosche and Amorim and could move up the list.",
-   "image": "https://assets.goal.com/images/v3/getty-2291679840/crop/MM5DINJWGA5DENJWGU5G433XMU5DENRYHIYTCOA=/GettyImages-2291679840.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/milan-s-defensive-puzzle-ganiou-costs-too-much-sylla-is-non-eu-and-palma-moves-up-the-list/bltf18917275bd25971",
-   "time": "2026-12-29T12:39:20.144Z"
-  },
-  {
-   "id": "goal-1kec0iv",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Curious overlap with Barca! Will Bayern sign Rashford?. Bayern are reportedly trying to sign Marcus Rashford, another player who has caught Barcelona's eye.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087209159/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Sportfoto Rudel",
-   "url": "https://www.goal.com/en/originals/curious-overlap-with-barcelona-will-bayern-now-sign-marcus-rashford/bltc058114a2480fddc",
-   "time": "2026-12-29T12:33:15.963Z"
   },
   {
    "id": "skysports-wstbwe",
@@ -311,26 +361,6 @@
    "time": "2026-12-29T07:00:00.000Z"
   },
   {
-   "id": "bbc-1opb975",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas. BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7565/live/354d9440-02cb-11f2-abcf-c1c05d62fe1b.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o",
-   "time": "2026-12-29T06:53:11.000Z"
-  },
-  {
-   "id": "bbc-j5ltvf",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "The Welshman trying to improve world's second-worst team. After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9c45/live/e30bee70-e8e9-11f1-8808-1d4222955d7e.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo",
-   "time": "2026-12-29T04:45:25.000Z"
-  },
-  {
    "id": "skysports-1sb5nc6",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -339,16 +369,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13628206/rayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk",
    "time": "2026-12-28T22:15:00.000Z"
-  },
-  {
-   "id": "bbc-1012yya",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Football Daily. David Moyes is getting booed by Everton fans, but should the complaints go elsewhere?",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pwgdss.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sounds/play/p0pwgdry",
-   "time": "2026-12-28T21:55:00.000Z"
   },
   {
    "id": "skysports-17j25vr",
@@ -369,26 +389,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13627892/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-sunderland-aston-villa-vs-liverpool-and-more",
    "time": "2026-12-28T18:00:00.000Z"
-  },
-  {
-   "id": "skysports-58tzmx",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Arsenal latest: French club want to sign highly-rated academy player.",
-   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2026-12-28T17:49:00.000Z"
-  },
-  {
-   "id": "skysports-1dmi94v",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Should players be sent off for feigning injury?. After a spicy encounter between Manchester United and Nottingham Forest, is it time for red cards to be handed out for players trying to feign injury?",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-mount-man-utd_7443265.jpg?20261228175038",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13628176/should-players-get-a-red-card-for-feigning-injury-after-mason-mount-and-ousmane-diomande-went-down-in-man-utd-vs-nottingham-forest",
-   "time": "2026-12-28T17:48:00.000Z"
   },
   {
    "id": "fourfourtwo-1p0iebg",

@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-29T06:58:42.334Z",
+ "updated_at": "2026-12-29T08:00:00.177Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,94 +61,144 @@
  ],
  "posts": [
   {
-   "id": "goal-10fg5d1",
+   "id": "goal-zqybzv",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Fabregas 'can reach the top' as Como chief Roberts hails 'obsessed' boss. Como head of development Osian Roberts has tipped Cesc Fabregas to reach the summit of football management, hailing the \"obsessed\" Spaniard's rapid rise. Now in his third season in charge, the former midfielder has steered the Italian club into Serie A's…",
-   "image": "https://assets.goal.com/images/v3/getty-2309639862/crop/MM5DIMBUHA5DEMRXG45G433XMU5DAORQ/GettyImages-2309639862.jpg",
+   "text": "Real Madrid star leaves the door ajar for an exit but banks on his relationship with Mourinho. Antonio Rüdiger wants to stay at Real Madrid for one more season, but he is not ruling out considering offers from elsewhere that would give him a two- or three-year contract, with his deal at the Spanish giants expiring next summer.",
+   "image": "https://assets.goal.com/images/v3/getty-2292210429/crop/MM5DGMRYGA5DCOBUGU5G433XMU5DENRVHI3DO===/GettyImages-2292210429.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/real-madrid-star-leaves-the-door-ajar-for-an-exit-but-banks-on-his-relationship-with-mourinho/blt4acecbed404a9cb8",
+   "time": "2026-12-29T07:43:20.251Z"
+  },
+  {
+   "id": "goal-1379ciy",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Arteta explains Lewis-Skelly absence as Arsenal boss faces 'hardest part' of management. Mikel Arteta has opened up on the difficult selection dilemma that saw Myles Lewis-Skelly omitted from the Arsenal squad for the second consecutive Premier League fixture. The versatile 20-year-old was a notable absentee from the team sheet…",
+   "image": "https://assets.goal.com/images/v3/getty-2306700066/crop/MM5DGNRWGE5DEMBVHE5G433XMU5DAORRHEYQ====/GettyImages-2306700066.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/cesc-fabregas-can-reach-top-como-osian-roberts-serie-a-champions-league/blt97336cc4187e80ff",
-   "time": "2026-12-29T06:45:05.921Z"
+   "url": "https://www.goal.com/en/news/mikel-arteta-myles-lewis-skelly-arsenal-crystal-palace-draw/blt14823aa6683d952e",
+   "time": "2026-12-29T07:40:47.869Z"
   },
   {
-   "id": "goal-1pkjtxz",
+   "id": "goal-2mqnhs",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Despite worrying statistics, Bayern's first \"winter signing\" offers hope. After a 2026 disrupted by absences, Serge Gnabry made another comeback for Bayern Munich shortly before the winter break. Can he stand in for Harry Kane?",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087334346/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Eibner",
-   "url": "https://www.goal.com/en/news/despite-worrying-statistics-bayern-munich-s-first-winter-signing-offers-hope/bltf7f128c23fcf9da8",
-   "time": "2026-12-29T06:42:23.885Z"
+   "text": "\"Get me to Portugal\": Ronaldo makes Jesus' dream come true, and the coach repays the favour by pushing him towards retirement!. The relationship between Portuguese coach Jorge Jesus and his compatriot Cristiano Ronaldo carries a striking irony. The coach's appointment to lead his national team has been linked to an account…",
+   "image": "https://assets.goal.com/images/v3/getty-2230331035/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3A====/GettyImages-2230331035.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/get-me-to-portugal-ronaldo-makes-jesus-dream-come-true-and-the-coach-repays-the-favour-by-pushing-him-towards-retirement/blt905d780016718759",
+   "time": "2026-12-29T07:40:31.831Z"
   },
   {
-   "id": "goal-sxk4av",
+   "id": "goal-1asrsbo",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Maresca eyes Man City rotation and warns of 'upset' Everton. Manchester City head coach Enzo Maresca has signalled plans to rotate his squad for Tuesday's Premier League trip to Everton while warning his players to expect an \"upset\" opponent. Chasing leaders Arsenal ahead of Wednesday's fixtures, the Italian is bracing for a…",
-   "image": "https://assets.goal.com/images/v3/getty-2311819061/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORTGA3A====/GettyImages-2311819061.jpg",
+   "text": "Flick's change of heart and a new tactical role: four factors keeping Balde at Barcelona. Several factors have settled Alejandro Balde's future at Barcelona for the winter transfer window. The player's agent, Jorge Mendes, has confirmed that his client will stay with the Catalan club in January, backed by a decisive stance from…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087363910/crop/MM5DIMZQHE5DENBSGQ5G433XMU5DAORSGI2Q====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / AgenciaLOF",
+   "url": "https://www.goal.com/en/news/flick-s-change-of-heart-and-a-new-tactical-role-four-factors-keeping-balde-at-barcelona/blt6418d8e0dccf305e",
+   "time": "2026-12-29T07:39:56.826Z"
+  },
+  {
+   "id": "bbc-ar8ckv",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "The amateur goalkeepers with millions of online fans. In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8037/live/e17b1940-ed9f-11f1-99a1-253766e7ad8b.png",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o",
+   "time": "2026-12-29T07:32:00.000Z"
+  },
+  {
+   "id": "goal-164op5u",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Lookman to Roma remains a possibility: Atlético set the terms. The Nigerian is a top target for the manager who coached him at Atalanta, and D'Amico is working to bring him in immediately.",
+   "image": "https://assets.goal.com/images/v3/bltcc0e196b5b1b0154/WhatsApp%20Image%202026-02-13%20at%2010.34.57.jpeg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/lookman-to-roma-remains-a-possibility-gasperini-wants-him-atletico-set-the-terms/blt52bc63e818edce1b",
+   "time": "2026-12-29T07:30:25.000Z"
+  },
+  {
+   "id": "goal-d90c57",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Hurzeler hails 'special' Vuskovic ahead of Tottenham reunion. Brighton boss Fabian Hurzeler has hailed \"special\" defender Luka Vuskovic as \"a joy to work with\" ahead of Tuesday's Premier League reunion with his former club Tottenham Hotspur. Signed for an initial £46m in the summer, the Croatian centre-back has helped build the…",
+   "image": "https://assets.goal.com/images/v3/getty-2311824817/crop/MM5DGOBUHE5DEMJWGU5G433XMU5DAORYGY======/GettyImages-2311824817.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/man-city-enzo-maresca-squad-rotation-warns-upset-everton/blt74fd1a0f823a2b12",
-   "time": "2026-12-29T06:30:18.206Z"
+   "url": "https://www.goal.com/en/news/fabian-hurzeler-hails-luka-vuskovic-brighton-tottenham-premier-league/bltb8b5a4c9652fecaf",
+   "time": "2026-12-29T07:30:08.450Z"
   },
   {
-   "id": "goal-1oph3t8",
+   "id": "goal-1d4ant8",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Donnarumma 'needs a rest' as Rooney slams City keeper over 'terrible' error. Former England and Manchester United striker Wayne Rooney has slammed Manchester City goalkeeper Gianluigi Donnarumma over his \"terrible\" error against Newcastle United, insisting the Italian \"needs a rest\". Having now committed six costly blunders…",
-   "image": "https://assets.goal.com/images/v3/getty-2311822277/crop/MM5DGMRSGM5DCOBRGM5G433XMU5DAORRGY4A====/GettyImages-2311822277.jpg",
+   "text": "Juve, what next for Licina? Yildiz could give him a helping hand. The 'new Yildiz' could see his story change if the Turkish star ends up at Bayern Munich. Juve's strategy and their agreement with Cremonese.",
+   "image": "https://assets.goal.com/images/v3/bltaadedafbf08e2242/GettyImages-2293036234(1).jpg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/juve-what-next-for-licina-yildiz-could-give-him-a-helping-hand/bltcadeafe2973b6de1",
+   "time": "2026-12-29T07:25:58.000Z"
+  },
+  {
+   "id": "goal-1eq6610",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Mount slammed for 'absolutely embarrassing' antics in Man Utd win. Manchester United managed to secure a vital victory over Nottingham Forest to move away from the foot of the Premier League table, but the performance of Mason Mount has come under heavy fire. Despite the positive result, club legend Gary Neville was left fuming…",
+   "image": "https://assets.goal.com/images/v3/getty-2311907320/crop/MM5DGNJSHE5DCOJYGU5G433XMU5DAORRGI2Q====/GettyImages-2311907320.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/gianluigi-donnarumma-needs-rest-wayne-rooney-slams-man-city-keeper/blt8c19f8d32b8f39d9",
-   "time": "2026-12-29T06:10:17.219Z"
+   "url": "https://www.goal.com/en/news/gary-neville-mason-mount-manchester-united-nottingham-forest/bltf32ab597d5243344",
+   "time": "2026-12-29T07:18:36.296Z"
   },
   {
-   "id": "goal-r4hbw1",
+   "id": "goal-u36v2c",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Hurzeler relishes touchline clash with 'incredible' Spurs boss De Zerbi. Brighton & Hove Albion boss Fabian Hurzeler has urged his side to be \"very annoying\" when they visit Tottenham Hotspur on Tuesday to face \"incredible\" predecessor Roberto De Zerbi. Chasing a fourth straight Premier League victory, the high-flying Seagulls…",
-   "image": "https://assets.goal.com/images/v3/getty-2311779758/crop/MM5DINRYGA5DENRTGM5G433XMU5DAORRGAZA====/GettyImages-2311779758.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/brighton-fabian-hurzeler-relishes-tottenham-roberto-de-zerbi-battle/bltebcccbb629007e78",
-   "time": "2026-12-29T05:50:11.567Z"
+   "text": "Transfer news LIVE: Dovbyk bid, Frosinone ready to sell. The winter transfer window in Italy officially opens on Monday 28 December 2026, a few days earlier than usual. Deals must be completed by 8pm on 1 February 2017.",
+   "image": "https://assets.goal.com/images/v3/bltfdf85c10e96b41ea/cm%20grafica%20calciomercato%20zhegrova%20varela%20chiesa%202026%2027%2016%209.jpg",
+   "credit": "الصورة: Getty Images / Calciomercato",
+   "url": "https://www.goal.com/en/news/transfer-news-live-all-the-latest-from-28-december-to-3-january/blt6e9da7c5f456ee27",
+   "time": "2026-12-29T07:00:57.000Z"
   },
   {
-   "id": "goal-163nsd2",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Stuttgart: Stiller makes major decision on his future. Stuttgart midfielder Angelo Stiller has found new representation after parting ways with his previous agency.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087388029/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Eibner",
-   "url": "https://www.goal.com/en/news/stuttgart-s-angelo-stiller-makes-major-decision-on-his-future/blt00e082c3f11fa239",
-   "time": "2026-12-29T05:46:48.897Z"
+   "id": "skysports-579mw5",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "How to watch every midweek PL game on Sky Sports this week. The festive football continues with a full midweek round of Premier League fixtures on December 29 and 30 – and you can watch every match on Sky Sports.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-city_7421293.jpg?20261201115559",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13628095/premier-league-watch-every-game-of-midweek-matchweek-18-festive-fixtures-on-sky-sports-and-stream-with-no-contract-on-now",
+   "time": "2026-12-29T07:00:00.000Z"
   },
   {
-   "id": "goal-1dvdk6m",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "End of an era! Ex-PL & Wrexham star McClean hangs up boots after 796 games. Former Premier League and Wrexham winger James McClean has announced his retirement from professional football after 796 appearances across a career spanning more than 15 years. The 37-year-old ex-Republic of Ireland international confirmed the news on…",
-   "image": "https://assets.goal.com/images/v3/getty-2237116096/crop/MM5DEOJRGI5DCNRTHA5G433XMU5DAORSGIZQ====/GettyImages-2237116096.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/former-premier-league-wrexham-james-mcclean-retires-football/bltc53aab7d1d51e8e1",
-   "time": "2026-12-29T05:30:36.360Z"
+   "id": "fourfourtwo-1hcszy3",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Stop talking: What modern football commentary can learn from Barry Davies’ silent Euro 96 masterclass.",
+   "image": "https://cdn.mos.cms.futurecdn.net/gHFSKLsx5Sauz35dvaAZcK-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/stop-talking-what-modern-football-commentary-can-learn-from-barry-davies-silent-euro-96-masterclass",
+   "time": "2026-12-29T07:00:00.000Z"
   },
   {
-   "id": "goal-1kcnmen",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Matthäus has doubts over Bayern target: \"Could be dangerous\". Will Marcus Rashford join Bayern Munich? Lothar Matthäus sees huge potential but has reservations. Tuesday's Bayern news and rumours.",
-   "image": "https://assets.goal.com/images/v3/getty-2306532597/crop/MM5DGNRYGA5DEMBXGA5G433XMU5DOMRTHIZDCNY=/GettyImages-2306532597.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/could-be-dangerous-for-bayern-lothar-matthaeus-has-doubts-over-bayern-target-bayern-munich-news-and-rumours/bltb090d8a2a8e3c267",
-   "time": "2026-12-29T05:11:52.063Z"
+   "id": "bbc-1opb975",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas. BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7565/live/354d9440-02cb-11f2-abcf-c1c05d62fe1b.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o",
+   "time": "2026-12-29T06:53:11.000Z"
   },
   {
-   "id": "goal-pafchz",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Mexico star Quinones in mourning as Al Qadsiah confirm wife's death. Mexico international Julian Quinones is mourning the tragic death of his wife, Ana Gabriela, after Saudi Pro League side Al Qadsiah confirmed the news on Monday. The club released an official statement offering their deepest condolences to the forward while…",
-   "image": "https://assets.goal.com/images/v3/getty-2292765945/crop/MM5DCNBXGI5DQMRYHJXG653FHIYTCNBRHIZDEOA=/GettyImages-2292765945.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/mexico-julian-quinones-mourning-al-qadsiah-wife-ana-gabriela/bltbc9671fefa0099eb",
-   "time": "2026-12-29T05:10:10.677Z"
+   "id": "bbc-j5ltvf",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "The Welshman trying to improve world's second-worst team. After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9c45/live/e30bee70-e8e9-11f1-8808-1d4222955d7e.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo",
+   "time": "2026-12-29T04:45:25.000Z"
   },
   {
    "id": "skysports-1sb5nc6",
@@ -261,16 +311,6 @@
    "time": "2026-12-28T17:40:29.000Z"
   },
   {
-   "id": "bbc-1bx3j71",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Man Utd transfer stance could open door to Amad exit. Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/359b/live/42006d70-02e4-11f2-93fb-ad5532332e86.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo",
-   "time": "2026-12-28T17:25:57.000Z"
-  },
-  {
    "id": "fourfourtwo-1p0iebg",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -279,26 +319,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/player/juventus-signed-me-and-immediately-said-i-had-to-go-to-lazio-or-catania-michael-laudrup-on-his-culture-shock-move-to-italy-learning-the-language-from-sylvester-stallone-and-why-he-was-forced-to-spend-two-years-at-lazio",
    "time": "2026-12-28T17:00:00.000Z"
-  },
-  {
-   "id": "bbc-nnpm04",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Sutton's predictions v superstar DJ Paul Oakenfold. BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9367/live/5dfd51a0-02b7-11f2-b462-6bbda1ac84cb.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o",
-   "time": "2026-12-28T16:21:26.000Z"
-  },
-  {
-   "id": "bbc-1khk7tv",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Tomasson will not 'throw away' Clement's Norwich work. Norwich City head coach Jon Dahl Tomasson pledges not to \"throw anything away\" from the \"great fundamental\" he has inherited from Philippe Clement.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/86a0/live/d9f02b50-02d2-11f2-abcf-c1c05d62fe1b.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmrllky4k6k2o",
-   "time": "2026-12-28T16:11:30.000Z"
   },
   {
    "id": "fourfourtwo-6x7odb",
@@ -349,16 +369,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/player/i-want-to-help-fulham-produce-more-england-internationals-tom-cairney-on-mentoring-josh-king-eyeing-a-testimonial-and-one-last-wembley-dream",
    "time": "2026-12-28T13:00:00.000Z"
-  },
-  {
-   "id": "skysports-1o731i6",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Man Utd latest: Tielemans backs Rashford to play 'massive' role after ending goal drought.",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2026-12-28T12:00:00.000Z"
   },
   {
    "id": "fourfourtwo-1fm2isc",
@@ -419,16 +429,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/liverpool-given-green-light-for-january",
    "time": "2026-12-28T07:49:13.000Z"
-  },
-  {
-   "id": "fourfourtwo-16fdm2z",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "The Premier League is as exciting as ever - this is why.",
-   "image": "https://cdn.mos.cms.futurecdn.net/7bm3sRTNvjMmMDN2CZrBEn-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/dont-listen-to-the-naysayers-the-premier-league-is-as-exciting-as-ever",
-   "time": "2026-12-28T07:00:00.000Z"
   },
   {
    "id": "fabrizioromano-glgro1",

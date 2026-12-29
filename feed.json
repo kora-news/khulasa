@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-29T10:02:34.053Z",
+ "updated_at": "2026-12-29T11:03:58.001Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,94 +61,124 @@
  ],
  "posts": [
   {
-   "id": "goal-o0oryt",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Biggest capacity, furthest from completion: where does Morocco's bid really stand against the Bernabeu and Camp Nou in the race for the 2030 final?. The battle between Morocco and Spain to host the 2030 World Cup final is heating up. It is a race that will not be settled by footballing tradition alone, nor by the size of a…",
-   "image": "https://assets.goal.com/images/v3/blt896e3f54ad4df9d2/1920%201080.png",
+   "id": "fourfourtwo-5s46y8",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "\"One of the most successful teams of 70s French football would also don one of the most emblematic football shirts of the decade\" Nantes Home 1978 – The Shirt's A Bit Special #11.",
+   "image": "https://cdn.mos.cms.futurecdn.net/X5ETMXhiw8wyTa6mddWhn5-1920-80.jpg",
    "credit": "",
-   "url": "https://www.goal.com/en/news/biggest-capacity-furthest-from-completion-where-does-morocco-s-bid-really-stand-against-the-bernabeu-and-camp-nou-in-the-race-for-the-2030-final/bltc4305b4ce03f7811",
-   "time": "2026-12-29T09:59:30.780Z"
+   "url": "https://www.fourfourtwo.com/products-kit/one-of-the-most-successful-teams-of-70s-french-football-would-also-don-one-of-the-most-emblematic-football-shirts-of-the-decade-nantes-home-1978-the-shirts-a-bit-special-11",
+   "time": "2026-12-29T11:00:00.000Z"
   },
   {
-   "id": "goal-1htxv7l",
+   "id": "goal-kozixn",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Lautaro: \"We've thrown away too many points. There's a reason I say what I do\". Inter captain Lautaro Martinez has spoken out again to rally his team ahead of the league's return next weekend, days after their Supercoppa Italiana defeat to Lazio.",
-   "image": "https://assets.goal.com/images/v3/bltd553b395413f5c63/cm%20grafica%20lautaro%20martinez%20inter%202025%2026%2016%209.jpg",
+   "text": "Much sooner than expected? BVB could pocket huge transfer fee. With Yan Couto thriving at Como, a permanent move had recently looked highly likely. But BVB may not have to wait much longer for the €22 million transfer fee.",
+   "image": "https://assets.goal.com/images/v3/blt96948c5ec5b9c5fc/1600.jpg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/much-sooner-than-expected-bvb-could-pocket-huge-transfer-fee/blt5a26f6d203bd5419",
+   "time": "2026-12-29T10:54:29.188Z"
+  },
+  {
+   "id": "goal-1t2s8h3",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Fofana for sale? Chelsea set transfer stance as Alonso demands public apology. Wesley Fofana faces an increasingly uncertain future at Stamford Bridge as Chelsea prepare for the opening of the January transfer window. The French centre-back has struggled for consistency and minutes under Xabi Alonso, leading to intense…",
+   "image": "https://assets.goal.com/images/v3/getty-2302445313/crop/MM5DEMRVGY5DCMRWHE5G433XMU5DAORUGA======/GettyImages-2302445313.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/wesley-fofana-chelsea-transfer-xabi-alonso-apology/blta95d33fa7c2a5b3f",
+   "time": "2026-12-29T10:52:27.929Z"
+  },
+  {
+   "id": "goal-16kcuzs",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Inter's interest in Rrahmani gathers momentum: the latest. Inter are still looking for the right solution to strengthen their defence. John Stones could leave soon, with a new player potentially coming in.",
+   "image": "https://assets.goal.com/images/v3/getty-2292839253/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2292839253.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/libero-rrahmani-leads-inter-s-defensive-search-as-napoli-set-asking-price-and-le-normand-simakan-deals-prove-difficult/blt68b33db6e7d2beb9",
+   "time": "2026-12-29T10:51:17.925Z"
+  },
+  {
+   "id": "goal-6u6odd",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Mastantuono set for January transfer tug-of-war as Napoli and Como eye Fiorentina exit. Real Madrid talent Franco Mastantuono could cut his Fiorentina loan short in January after falling out of favour in Florence. Serie A rivals Napoli and Como are both understood to be tracking the Argentine, though one suitor holds an early…",
+   "image": "https://assets.goal.com/images/v3/getty-2294829546/crop/MM5DGMBYHA5DCNZTG45G433XMU5DAORXGY4A====/GettyImages-2294829546.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/napoli-como-january-loan-race-real-madrid-franco-mastantuono-fiorentina/blt9217108c0bbb16a4",
+   "time": "2026-12-29T10:45:41.811Z"
+  },
+  {
+   "id": "goal-nu6ean",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Shobeir reveals Abo Rida's Qatar predicament after Al Ahly pull out of the Super Cup. Al Ahly's withdrawal from the Egyptian Super Cup has left the Egyptian Football Association facing a sudden crisis. The 2025-2026 edition had been scheduled to take place in Qatar next January with four teams, but the absence of Al Ahly has…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087437653/crop/MM5DINJWHA5DENJXGA5G433XMU5DAORVGQZQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Middle East Images",
+   "url": "https://www.goal.com/en/news/shobeir-reveals-abo-rida-s-qatar-predicament-after-al-ahly-pull-out-of-the-super-cup/blt1f581b4e33086fd6",
+   "time": "2026-12-29T10:45:20.882Z"
+  },
+  {
+   "id": "goal-7b3gqg",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Corinthians chief slams Depay over music video showing club badge on fire. Corinthians acting president Armando Mendonca has slammed Memphis Depay over an \"unacceptable\" music video showing the club's badge on fire, insisting he would have sacked the Dutchman. The interim chief also criticised the forward's poor goalscoring…",
+   "image": "https://assets.goal.com/images/v3/getty-2298636421/crop/MM5DENBQGA5DCMZVGA5G433XMU5DIMBQHIYTANI=/GettyImages-2298636421.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/corinthians-chief-slams-memphis-depay-unacceptable-music-video/blt58f91474318a7732",
+   "time": "2026-12-29T10:30:09.259Z"
+  },
+  {
+   "id": "goal-1h8z6y9",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Former Arsenal star: Manchester City won their titles on the pitch, and Mbappe missing out saddened me. Frenchman Bacary Sagna, the former Arsenal, Manchester City and France star, has predicted that Arsenal will dominate the Premier League in the coming period, and said he was saddened that his compatriot Kylian Mbappe did not…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1075935583/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / PRESSE SPORTS",
+   "url": "https://www.goal.com/en/news/former-arsenal-star-manchester-city-won-their-titles-on-the-pitch-and-mbappe-missing-out-saddened-me/blt69f4d0b2499cd58b",
+   "time": "2026-12-29T10:29:59.853Z"
+  },
+  {
+   "id": "skysports-1frz04o",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Everton latest: LaLiga striker added to shortlist for January.",
+   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259",
    "credit": "",
-   "url": "https://www.goal.com/en/news/inter-lautaro-martinez-speaks-out-there-s-a-reason-i-say-what-i-do-we-ve-dropped-too-many-points-on-chivu-stones-spence-and-jones/bltdbb08c45affcbb85",
-   "time": "2026-12-29T09:58:52.834Z"
+   "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "time": "2026-12-29T10:23:00.000Z"
   },
   {
-   "id": "goal-1fb293d",
+   "id": "goal-12gmtiu",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Mourinho prepares a surprise and picks Pitarch's replacement. The possible departure of Thiago Pitarch from Real Madrid may not simply mean a bigger opportunity for the young player.",
-   "image": "https://assets.goal.com/images/v3/getty-2309810357/crop/MM5DGNJQGA5DCOJWHE5G433XMU5DAORRHAZA====/GettyImages-2309810357.jpg",
+   "text": "Chivu under pressure? Lautaro: \"We'll always be on board with him\". Lautaro Martinez gave a lengthy interview to Il Corriere della Sera, discussing the current situation at Inter.",
+   "image": "https://assets.goal.com/images/v3/getty-2309811263/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORSGA2Q====/GettyImages-2309811263.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/mourinho-prepares-a-surprise-and-picks-pitarch-s-replacement/blt575cdedfa63c7bbc",
-   "time": "2026-12-29T09:55:09.301Z"
+   "url": "https://www.goal.com/en/news/lautaro-martinez-explains-why-inter-back-chivu-he-makes-everyone-smile-we-ll-always-be-on-board-with-him/blt17c8515d6372403d",
+   "time": "2026-12-29T10:20:05.000Z"
   },
   {
-   "id": "goal-1qaxlw",
+   "id": "goal-154zx25",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "'We are in the Premier League!' - De Zerbi demands more 'combat' from Marmoush. Roberto De Zerbi has explained why Omar Marmoush was left out of Tottenham Hotspur's squad against Bournemouth on 26 December. Speaking ahead of Tuesday's meeting with Brighton & Hove Albion, the manager stressed attitude is not the issue while…",
-   "image": "https://assets.goal.com/images/v3/blt7f73e68fab760e2a/GOAL%20-%20Blank%20WEB%20-%20Facebook%20-%202026-09-18T132420.233.png",
-   "credit": "الصورة: Getty",
-   "url": "https://www.goal.com/en/news/roberto-de-zerbi-omar-marmoush-tottenham/blt5591b5281013934c",
-   "time": "2026-12-29T09:51:56.854Z"
-  },
-  {
-   "id": "goal-7z0rx8",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Tragedy for Quinones as wife Ana Gabriela Amato dies. Mexico international Julian Quinones, now at Al-Qadsiah in Saudi Arabia, has suffered a tragic loss following the death of his wife, Ana Gabriela Amato.",
-   "image": "https://assets.goal.com/images/v3/getty-2284951027/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DINBVHIYA====/GettyImages-2284951027.jpg",
+   "text": "'Exasperated by tactical theories!' - Zoff defends Donnarumma after Man City howlers. Italy legend Dino Zoff has backed Manchester City goalkeeper Gianluigi Donnarumma following another costly Premier League error. Instead of blaming form or concentration, the 1982 World Cup winner argued that new tactical theories are…",
+   "image": "https://assets.goal.com/images/v3/getty-2311822267/crop/MM5DIMJXGY5DEMZUHE5G433XMU5DMORRGUZA====/GettyImages-2311822267.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/tragedy-for-quinones-as-wife-ana-gabriela-amato-dies/blt79088699f98d1010",
-   "time": "2026-12-29T09:50:59.709Z"
+   "url": "https://www.goal.com/en/news/dino-zoff-defends-gianluigi-donnarumma-man-city-howler/bltf19d626733d0a503",
+   "time": "2026-12-29T10:18:11.692Z"
   },
   {
-   "id": "goal-8c3h7p",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Arteta admits set-piece strength has dipped and warns of Premier League trap. Arsenal manager Mikel Arteta has insisted that the Premier League has become tougher and harsher on attack-minded players than it was in the past.",
-   "image": "https://assets.goal.com/images/v3/getty-2311925294/crop/MM5DIMZWHA5DENBVG45G433XMU5DENZTHI2DQ===/GettyImages-2311925294.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/arteta-admits-set-piece-strength-has-dipped-and-warns-of-premier-league-trap/blt266aa22b9c4c51ca",
-   "time": "2026-12-29T09:50:41.914Z"
-  },
-  {
-   "id": "goal-iukxb8",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Cherki considering SHOCK Man City exit after Maresca's comment. Rayan Cherki is reportedly contemplating a stunning departure from Manchester City just eighteen months after arriving at the Etihad Stadium. The French playmaker, who previously had no intention of moving mid-season, has now grown increasingly frustrated with his…",
-   "image": "https://assets.goal.com/images/v3/getty-2310704872/crop/MM5DCMJSGA5DMMZQHJXG653FHI2TEMB2GI3TS===/GettyImages-2310704872.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/rayan-cherki-manchester-city-exit-enzo-maresca/blt8e83303aab3f9809",
-   "time": "2026-12-29T09:46:35.872Z"
-  },
-  {
-   "id": "goal-zuzhfq",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Milan decide Christian Comotto's future: midfielder set to join Genoa. An update on the 2008-born midfielder's future: Milan will send him to play in Serie A.",
-   "image": "https://assets.goal.com/images/v3/getty-2307048922/crop/MM5DGOJTGY5DEMRRGQ5G433XMU5DQNJXHIYTCOA=/GettyImages-2307048922.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/milan-decide-christian-comotto-s-future-midfielder-set-to-join-genoa/blt9935dac68b037732",
-   "time": "2026-12-29T09:42:21.316Z"
-  },
-  {
-   "id": "goal-qpe9bi",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "PSG in a hurry to make Yildiz offer by tomorrow. The transfer saga surrounding Juventus' No.10 Kenan Yildiz, a leading target for Paris Saint-Germain, is becoming increasingly intriguing.",
-   "image": "https://assets.goal.com/images/v3/bltf022cae342c51675/yildiz.jpg",
+   "id": "bbc-jaiwep",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Konate on Liverpool exit and wanting to become best in the world. Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3eb7/live/db854f30-035f-11f2-a3f2-9da47e927ae1.jpg",
    "credit": "",
-   "url": "https://www.goal.com/en/news/juventus-expect-psg-offer-for-yildiz-by-tomorrow-the-figures-jorge-mendes-role-and-the-french-club-s-alternatives/blted2396a9bd9a6f87",
-   "time": "2026-12-29T09:30:03.133Z"
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o",
+   "time": "2026-12-29T10:11:39.000Z"
   },
   {
    "id": "fabrizioromano-101czio",
@@ -169,16 +199,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/c8r44225gzzro",
    "time": "2026-12-29T09:12:12.000Z"
-  },
-  {
-   "id": "skysports-cdt7xf",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Bournemouth latest: Rose calls for 'energy' ahead of Palace.",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-bournemouth-club_7326690.jpg?20260820165020",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13279286/bournemouth-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "time": "2026-12-29T09:10:00.000Z"
   },
   {
    "id": "fourfourtwo-ax98ma",
@@ -299,16 +319,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o",
    "time": "2026-12-28T20:08:37.000Z"
-  },
-  {
-   "id": "bbc-177fzef",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Everton owners at heart of crisis - but Moyes must also take blame. Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5338/live/0ee6d650-02fc-11f2-996e-cb8d17a9da07.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o",
-   "time": "2026-12-28T19:25:37.000Z"
   },
   {
    "id": "skysports-17j25vr",
@@ -439,16 +449,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/coaches-managers/henry-winter-everton-fans-are-losing-patience-but-sacking-david-moyes-now-would-be-a-mistake",
    "time": "2026-12-28T10:00:29.000Z"
-  },
-  {
-   "id": "fourfourtwo-1fztpst",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Frank Lampard has no delusions about Coventry City’s reality, but turning positives into points is paramount.",
-   "image": "https://cdn.mos.cms.futurecdn.net/wcxBkc5Hj5zh4TWDTeeb57-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/person/coaches-managers/frank-lampard-has-no-delusions-about-coventry-citys-reality-but-turning-positives-into-points-is-paramount",
-   "time": "2026-12-28T09:48:05.000Z"
   },
   {
    "id": "fabrizioromano-jqphts",

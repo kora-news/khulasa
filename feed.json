@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-29T17:58:22.298Z",
+ "updated_at": "2026-12-29T18:43:29.154Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,76 @@
  ],
  "posts": [
   {
+   "id": "goal-1jz42ff",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "After Blatter's accusations, did Real Madrid threaten to pull out of hosting the 2030 World Cup?. Spanish press reports have revealed the truth behind claims that Real Madrid threatened to withdraw from hosting the 2030 World Cup if their stadium, the Santiago Bernabeu, was not given the honour of staging the final. FIFA's…",
+   "image": "https://assets.goal.com/images/v3/getty-2300846912/crop/MM5DENRYHA5DCNJRGI5G433XMU5DAORWHA======/GettyImages-2300846912.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/after-blatter-s-accusations-did-real-madrid-threaten-to-pull-out-of-hosting-the-2030-world-cup/bltc1fdf0dd8ed7ebe8",
+   "time": "2026-12-29T18:23:43.245Z"
+  },
+  {
+   "id": "goal-49xyts",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Illness hits Liverpool without let-up: Iraola says 'every day a player comes in with a high temperature!'. Liverpool face uncertainty ahead of their eagerly awaited clash with Aston Villa on Wednesday evening in the 18th round of the Premier League, after injuries and illness ruled several of their players out over recent days…",
+   "image": "https://assets.goal.com/images/v3/getty-2310817105/crop/MM5DIOBTGI5DENZRHA5G433XMU5DAORSGUYQ====/GettyImages-2310817105.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/illness-hits-liverpool-without-let-up-iraola-says-every-day-a-player-comes-in-with-a-high-temperature/blt79222b5eb53b3d21",
+   "time": "2026-12-29T18:17:28.830Z"
+  },
+  {
+   "id": "goal-1xbzrcg",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Pochettino ignored PL table during Man Utd crisis. Manchester United manager Mauricio Pochettino has admitted that the club's recent struggles forced him to look away from the Premier League standings. Despite a crucial win at the weekend, the Argentine coach remains grounded as he prepares his squad for a pivotal clash against…",
+   "image": "https://assets.goal.com/images/v3/getty-2311907524/crop/MM5DGNRZGY5DEMBXHE5G433XMU5DKMZXHIZDONI=/GettyImages-2311907524.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/mauricio-pochettino-man-utd-relegation-battle-sunderland-clash/bltd6347459dd098e75",
+   "time": "2026-12-29T18:16:09.317Z"
+  },
+  {
+   "id": "skysports-1jxbx79",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Okafor and Rodon start for Leeds at Hull LIVE!.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-hull_7439119.jpg?20261221092238",
+   "credit": "",
+   "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/live/559619",
+   "time": "2026-12-29T18:16:00.000Z"
+  },
+  {
+   "id": "goal-1pwdc9k",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "NEC 'blindsided' by Schreuder exit: 'We had no indication'.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087383560/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ANP",
+   "url": "https://www.goal.com/en/news/nec-blindsided-by-schreuder-exit-we-had-no-indication/blt10a33637ac9e054b",
+   "time": "2026-12-29T18:10:15.019Z"
+  },
+  {
+   "id": "goal-185h2p1",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "From Turkey: Juve eye Greenwood to replace Yildiz. If Yildiz is sold to Paris Saint-Germain, Turkish sources say Englishman Greenwood could be among Juve's targets.",
+   "image": "https://assets.goal.com/images/v3/getty-2309906233/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2309906233.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/from-turkey-juventus-eye-greenwood-as-yildiz-replacement/blt0ed71e2fb8b74c72",
+   "time": "2026-12-29T18:09:56.333Z"
+  },
+  {
+   "id": "skysports-wuyd88",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Maddison benched, Marmoush starts for Spurs vs Brighton LIVE!.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-spurs_7439113.jpg?20261221091958",
+   "credit": "",
+   "url": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/live/559623",
+   "time": "2026-12-29T18:00:00.000Z"
+  },
+  {
    "id": "goal-81u7gt",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -101,36 +171,6 @@
    "time": "2026-12-29T17:37:14.579Z"
   },
   {
-   "id": "goal-lo6wng",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Last chance at the old price: will Everton snatch Arsenal and Manchester United's target?. Interest in one of Espanyol's stars is growing among English and Italian clubs on the back of his performances for his side this season. His form has made him one of the names in the frame to strengthen the attack of several clubs looking…",
-   "image": "https://assets.goal.com/images/v3/getty-2310207767/crop/MM5DGMZQGA5DCOBVGY5G433XMU5DAORRG4ZA====/GettyImages-2310207767.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/last-chance-at-the-old-price-will-everton-snatch-arsenal-and-manchester-united-s-target/blt2f8de04fcd3b196d",
-   "time": "2026-12-29T17:31:39.133Z"
-  },
-  {
-   "id": "goal-u36v2c",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Transfer news LIVE: Abraham joins Frosinone, André heads to Napoli, Lucca set for Genoa. The winter transfer window in Italy officially opens on Monday 28 December 2026, a few days earlier than usual. The deadline for deals is 8pm on 1 February 2017.",
-   "image": "https://assets.goal.com/images/v3/bltfdf85c10e96b41ea/cm%20grafica%20calciomercato%20zhegrova%20varela%20chiesa%202026%2027%2016%209.jpg",
-   "credit": "الصورة: Getty Images / Calciomercato",
-   "url": "https://www.goal.com/en/news/transfer-news-live-all-the-latest-from-28-december-to-3-january/blt6e9da7c5f456ee27",
-   "time": "2026-12-29T17:25:57.000Z"
-  },
-  {
-   "id": "goal-t9opeg",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Arbeloa defiant despite Fulham sack chants. Alvaro Arbeloa is refusing to back down despite the mounting pressure at Craven Cottage following a disastrous run of form. The Spaniard believes he retains the backing of the board and possesses the necessary tools to navigate the club away from the Premier League's bottom three.",
-   "image": "https://assets.goal.com/images/v3/getty-2311803387/crop/MM5DGNZUGQ5DEMJQGY5G433XMU5DKMZUHI2DE===/GettyImages-2311803387.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/alvaro-arbeloa-insists-he-can-save-fulham-from-relegation/blt330f29851e736189",
-   "time": "2026-12-29T17:21:51.158Z"
-  },
-  {
    "id": "bbc-715xn5",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -141,16 +181,6 @@
    "time": "2026-12-29T17:20:53.000Z"
   },
   {
-   "id": "goal-1o6hsv2",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Manchester United revolution: Rooney calls for three players to leave in the winter window. Manchester United legend Wayne Rooney has called for major changes to the squad during the upcoming winter transfer window, naming three players he believes must be offloaded to help manager Mauricio Pochettino rebuild the team and get…",
-   "image": "https://assets.goal.com/images/v3/getty-2303360201/crop/MM5DKMBUGY5DEOBTHA5G433XMU5DAORSGM2Q====/GettyImages-2303360201.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/manchester-united-revolution-rooney-calls-for-three-players-to-leave-in-the-winter-window/blteffe18c05b9ec4ed",
-   "time": "2026-12-29T17:17:04.388Z"
-  },
-  {
    "id": "fourfourtwo-c51tmy",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -159,16 +189,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/competition/watch-everton-vs-manchester-city-premier-league-2026-27-free",
    "time": "2026-12-29T17:15:00.000Z"
-  },
-  {
-   "id": "goal-1im235t",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Roma: Wesley and Pellegrini fitness updates ahead of Frosinone clash.",
-   "image": "https://assets.goal.com/images/v3/blte94e473e2ee61555/Wesley%20Roma.jpg",
-   "credit": "الصورة: Getty Images",
-   "url": "https://www.goal.com/en/news/roma-wesley-and-pellegrini-fitness-updates-ahead-of-frosinone-clash/blt65ec0cf976b4fedb",
-   "time": "2026-12-29T17:07:56.820Z"
   },
   {
    "id": "fourfourtwo-3flwto",
@@ -204,8 +224,8 @@
    "id": "skysports-1ph74lx",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Wrexham vs Blackburn LIVE!.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-efl-championship_7439191.jpg?20261221105314",
+   "text": "Wrexham and Blackburn searching for opener LIVE!.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-wrexham-blackburn_7443816.jpg?20261229181852",
    "credit": "",
    "url": "https://www.skysports.com/football/wrexham-vs-blackburn-rovers/live/560785",
    "time": "2026-12-29T16:30:00.000Z"
@@ -219,16 +239,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-brighton-premier-league-2026-27",
    "time": "2026-12-29T16:30:00.000Z"
-  },
-  {
-   "id": "skysports-1qy4i3d",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Forrest: Celtic have proven 'dig deep' qualities for title race. James Forrest insists Celtic have shown the ability to \"dig in deep\" as they again find themselves the chasers in the Scottish Premiership title race.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-james-forrest-celtic_7443731.jpg?20261229144754",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13628364/james-forrest-celtic-have-proven-dig-in-deep-qualities-for-scottish-premiership-title-race",
-   "time": "2026-12-29T15:13:00.000Z"
   },
   {
    "id": "bbc-1g9hut2",
@@ -409,16 +419,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "time": "2026-12-28T17:49:00.000Z"
-  },
-  {
-   "id": "skysports-1dmi94v",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Should players be sent off for feigning injury?. After a spicy encounter between Manchester United and Nottingham Forest, is it time for red cards to be handed out for players trying to feign injury?",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-mount-man-utd_7443265.jpg?20261228175038",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13628176/should-players-get-a-red-card-for-feigning-injury-after-mason-mount-and-ousmane-diomande-went-down-in-man-utd-vs-nottingham-forest",
-   "time": "2026-12-28T17:48:00.000Z"
   },
   {
    "id": "fourfourtwo-1p0iebg",

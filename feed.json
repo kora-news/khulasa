@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-30T18:12:56.770Z",
+ "updated_at": "2026-12-30T18:38:54.574Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,66 @@
  ],
  "posts": [
   {
+   "id": "goal-xs29td",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Mario Hermoso signs new Roma deal to end Inter transfer talk. Mario Hermoso has signed a new contract with Roma that runs until 2028, ending speculation over a free transfer next summer. The Spanish defender's previous deal was due to expire at the end of the season, but he has become a key figure under Gian Piero Gasperini…",
+   "image": "https://assets.goal.com/images/v3/getty-2307512860/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORSGA4Q====/GettyImages-2307512860.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/mario-hermoso-new-roma-contract-2028-end-free-transfer-talk-inter-gasperini/blt7ff28ccd1637c38e",
+   "time": "2026-12-30T18:35:02.497Z"
+  },
+  {
+   "id": "goal-16n60ni",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Not Toney or Simakan: Manchester United begin their revolution with a deal from the Saudi Pro League. Manchester United have begun their rebuilding revolution during the upcoming winter transfer window by turning to the Saudi Pro League.",
+   "image": "https://assets.goal.com/images/v3/getty-2311913307/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/GettyImages-2311913307.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/not-toney-or-simakan-manchester-united-begin-their-revolution-with-a-deal-from-the-saudi-pro-league/blt8d5d1fb9fc42a9bc",
+   "time": "2026-12-30T18:29:49.269Z"
+  },
+  {
+   "id": "skysports-w50b51",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Sinisalo back in goal for Celtic, Penrice back for Rangers LIVE!.",
+   "image": "https://e2.365dm.com/26/07/1920x1080/skysports-scottish-premiership_7298844.jpg?20260811102546",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13628098/scottish-premiership-live-rangers-and-celtic-in-action-as-part-of-full-midweek-card",
+   "time": "2026-12-30T18:25:00.000Z"
+  },
+  {
+   "id": "skysports-1itchce",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Willock starts for Newcastle as Forest make three changes LIVE!.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-newcastle_7439143.jpg?20261221100127",
+   "credit": "",
+   "url": "https://www.skysports.com/football/newcastle-united-vs-nottingham-forest/live/559622",
+   "time": "2026-12-30T18:16:00.000Z"
+  },
+  {
+   "id": "goal-1poor9g",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Mourinho's mind is made up: inside Manchester United's talks with Real Madrid over three players. Renowned Italian journalist Fabrizio Romano, an expert on player and coach transfers in Europe, has revealed surprise talks between Real Madrid and Manchester United in recent days and weeks over a number of the Madrid club's…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087433097/crop/MM5DIOJWGA5DENZZGA5G433XMU5DCOJ2GA======/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Photo Players Images",
+   "url": "https://www.goal.com/en/news/mourinho-s-mind-is-made-up-inside-manchester-united-s-talks-with-real-madrid-over-three-players/bltf31bcd796a846764",
+   "time": "2026-12-30T18:10:39.512Z"
+  },
+  {
+   "id": "goal-1be2qqd",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Aaron Ramsey named Bristol City head coach after leaving Oxford United. Aaron Ramsey has been appointed Bristol City head coach after leaving Oxford United, with the former Arsenal midfielder admitting he departs with a \"genuine sense of unfinished business\". The 36-year-old takes over at Ashton Gate with the club in the…",
+   "image": "https://assets.goal.com/images/v3/getty-2310171022/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/GettyImages-2310171022.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/aaron-ramsey-named-bristol-city-head-coach-leaving-oxford-united-unfinished-business/blt7c26a41d430afa7b",
+   "time": "2026-12-30T18:09:29.470Z"
+  },
+  {
    "id": "goal-17dz9aa",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -74,7 +134,7 @@
    "id": "skysports-rhn7ds",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Man Utd vs Sunderland team news LIVE!.",
+   "text": "Mount out for Man Utd vs Sunderland LIVE!.",
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7439144.jpg?20261221100155",
    "credit": "",
    "url": "https://www.skysports.com/football/manchester-united-vs-sunderland/live/559621",
@@ -84,7 +144,7 @@
    "id": "skysports-1mdc09d",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Coventry vs Brentford team news LIVE!.",
+   "text": "Kelleher returns in goal for Brentford at Coventry LIVE!.",
    "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-coventry_7439148.jpg?20261221100308",
    "credit": "",
    "url": "https://www.skysports.com/football/coventry-city-vs-brentford/live/559615",
@@ -94,7 +154,7 @@
    "id": "skysports-idzysd",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Crystal Palace vs Bournemouth team news LIVE!.",
+   "text": "Strand Larsen starts for Crystal Palace vs Bournemouth LIVE!.",
    "image": "https://e1.365dm.com/26/12/1920x1080/skysports-axel-disasi-crystal-palace_7442682.jpg?20261227204739",
    "credit": "",
    "url": "https://www.skysports.com/football/crystal-palace-vs-bournemouth/live/559616",
@@ -144,7 +204,7 @@
    "id": "skysports-11nwrff",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Fulham vs Arsenal build-up LIVE!.",
+   "text": "No Saka or Lewis-Skelly - Fulham vs Arsenal team news LIVE!.",
    "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-fulham_7439146.jpg?20261221100216",
    "credit": "",
    "url": "https://www.skysports.com/football/fulham-vs-arsenal/live/559618",
@@ -171,26 +231,6 @@
    "time": "2026-12-30T17:15:00.000Z"
   },
   {
-   "id": "goal-1x2sp86",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Pitarch breaks his silence after Real Madrid exit: The best decision for everyone. Racing Santander have completed the loan signing of young Real Madrid midfielder Thiago Pitarch until the end of the season, a move that reflects the Cantabrian club's ambition to strengthen their squad before the winter transfer window…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087323324/crop/MM5DIOJWGA5DENZZGA5G433XMU5DCOJ2GA======/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ZUMA Press Wire",
-   "url": "https://www.goal.com/en/news/pitarch-breaks-his-silence-after-real-madrid-exit-the-best-decision-for-everyone/bltbca87cbe3cff312b",
-   "time": "2026-12-30T17:12:49.701Z"
-  },
-  {
-   "id": "goal-1xxuvmy",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Bruno reveals how Man Utd have adapted to Pochettino. Manchester United captain Bruno Fernandes has voiced his absolute conviction in the club's current direction under Mauricio Pochettino, despite a period of significant upheaval at Old Trafford. The Portuguese international emphasized that the squad has successfully adapted…",
-   "image": "https://assets.goal.com/images/v3/getty-2311931886/crop/MM5DINRVGE5DENRRGY5G433XMU5DAORRGIZA====/GettyImages-2311931886.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/-bruno-fernandes-manchester-united-mauricio-pochettino-/bltb0cc996c2aa20372",
-   "time": "2026-12-30T17:12:23.000Z"
-  },
-  {
    "id": "fourfourtwo-15q171p",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -209,16 +249,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo",
    "time": "2026-12-30T17:07:32.000Z"
-  },
-  {
-   "id": "goal-pb4gty",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"Number 10\": Barcelona enter fierce battle with Chelsea for Argentine star. Barcelona have set their sights on an Argentine talent who has caught the eye in recent months, in a serious attempt to secure the services of the standout player.",
-   "image": "https://assets.goal.com/images/v3/blt19b6bececb7c141b/crop/MM5DGNBVGA5DCOJUGE5G433XMU5DAORRHAYA====/GettyImages-2266296467.jpg",
-   "credit": "الصورة: Getty Imagegs",
-   "url": "https://www.goal.com/en/news/number-10-barcelona-enter-fierce-battle-with-chelsea-for-argentine-star/blt159a3b147f953c2f",
-   "time": "2026-12-30T17:02:28.508Z"
   },
   {
    "id": "bbc-opv19q",
@@ -259,16 +289,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/player/before-matches-hed-say-confidence-play-with-freedom-and-dont-worry-about-anything-that-stuck-with-me-felipe-anderson-on-the-ex-manchester-city-and-west-ham-united-boss-he-considers-the-best-manager-he-ever-had",
    "time": "2026-12-30T17:00:00.000Z"
-  },
-  {
-   "id": "goal-1q2onxn",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Derby tactics ready: how did Al-Hilal prepare for Al-Nassr without Inzaghi?. Press reports have revealed how Al-Hilal prepared for the derby in the Saudi capital, Riyadh, against traditional rivals Al-Nassr without their Italian head coach Simone Inzaghi.",
-   "image": "https://assets.goal.com/images/v3/getty-2309670500/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORSGA4Q====/GettyImages-2309670500.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/derby-tactics-ready-how-did-al-hilal-prepare-for-al-nassr-without-inzaghi/blt767851ad0f3c9a14",
-   "time": "2026-12-30T16:53:22.923Z"
   },
   {
    "id": "fourfourtwo-5vdhcl",
@@ -329,26 +349,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/story-telling/11095/13625469/womens-world-cup-british-irish-lions-womens-tour-and-the-womens-ashes-the-unmissable-womens-sporting-events-in-2027",
    "time": "2026-12-30T16:00:00.000Z"
-  },
-  {
-   "id": "skysports-1tybg0x",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Fulham latest: Last chance for Arbeloa? Why he is under big pressure.",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-fulham-news-rumours_7331920.jpg?20260826153855",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "time": "2026-12-30T15:34:00.000Z"
-  },
-  {
-   "id": "skysports-17j25vr",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Transfer Centre LIVE! 'Bellingham signs Real Madrid contract extension'.",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-jude-bellingham-real-madrid_7415775.jpg?20261124223221",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "time": "2026-12-30T15:29:00.000Z"
   },
   {
    "id": "fourfourtwo-1d514bb",

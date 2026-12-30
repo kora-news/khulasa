@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-30T19:44:40.675Z",
+ "updated_at": "2026-12-30T20:46:05.157Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,96 @@
  ],
  "posts": [
   {
+   "id": "goal-pck1xe",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Cyber attack hits Spanish Football Federation: new breach raises fears of data leak. The Spanish Football Federation announced on Wednesday that it had been hit by a cyber attack targeting its platform for managing licences and memberships. The attack disrupted services and prompted the federation to warn users of possible…",
+   "image": "https://assets.goal.com/images/v3/getty-2189715971/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/GettyImages-2189715971.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/cyber-attack-hits-spanish-football-federation-new-breach-raises-fears-of-data-leak/blt5f6c00bd5eceb6d3",
+   "time": "2026-12-30T20:44:44.040Z"
+  },
+  {
+   "id": "goal-7b2jk",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Kompany reunion? Bayern eye move for Man City star. Phil Foden finds himself at a career crossroads as the Manchester City academy graduate continues to struggle for game time under Enzo Maresca. With the England international slipping down the pecking order at the Etihad Stadium, a potential escape route to the Bundesliga has…",
+   "image": "https://assets.goal.com/images/v3/getty-2310563529/crop/MM5DIMZYGQ5DENBWGY5G433XMU5DAORSG44A====/GettyImages-2310563529.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/kompany-bayern-munich-phil-foden-man-city-star-struggles-continue-/blt4a80e682a1664ac8",
+   "time": "2026-12-30T20:30:04.000Z"
+  },
+  {
+   "id": "goal-9xdcxe",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "'The hunger is the hardest part': Cristiano Ronaldo reveals what his son needs to succeed in football. Portuguese star Cristiano Ronaldo has spoken about the development of his eldest son, Cristiano Jr, who plays in the youth ranks at Saudi club Al-Nassr and is taking his first steps towards a professional football career.",
+   "image": "https://assets.goal.com/images/v3/getty-1870878079/crop/MM5DGNZRGI5DEMBYHA5G433XMU5DKNBYHI2DK===/GettyImages-1870878079.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/the-hunger-is-the-hardest-part-cristiano-ronaldo-reveals-what-his-son-needs-to-succeed-in-football/blta3f94284440d454e",
+   "time": "2026-12-30T20:28:45.949Z"
+  },
+  {
+   "id": "goal-jcu9rr",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Video: Wydad win Moroccan Clasico with hard-fought victory over AS FAR as Raja stumble again. Wydad earned a valuable 1-0 win over visitors AS FAR on Wednesday in their rearranged eighth-round fixture in the Moroccan league.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1063199578/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Nicolo Campo",
+   "url": "https://www.goal.com/en/news/video-wydad-win-moroccan-clasico-with-hard-fought-victory-over-as-far-as-raja-stumble-again/blt491db904f88fb8f3",
+   "time": "2026-12-30T20:22:28.913Z"
+  },
+  {
+   "id": "goal-1vomhdh",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Ruben van Bommel fuels rumours with visit to English giants.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087420052/crop/MM5DEOBTGI5DCNJZGM5G433XMU5DAORTHA======/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Pro Shots",
+   "url": "https://www.goal.com/en/news/ruben-van-bommel-fuels-rumours-with-visit-to-english-giants/blte3195db99451ffd5",
+   "time": "2026-12-30T20:16:29.979Z"
+  },
+  {
+   "id": "bbc-my5uty",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?. With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso has turned to?",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5bc1/live/a1407cf0-048b-11f2-8bbd-1fb17f04c9ed.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o",
+   "time": "2026-12-30T20:08:01.000Z"
+  },
+  {
+   "id": "goal-1gwyjca",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Mason Mount out 'for a few weeks' in Man Utd injury blow. Manchester United will be without Mason Mount for several weeks after Mauricio Pochettino confirmed the midfielder picked up an injury in the weekend win over Nottingham Forest. Mount was left out of the squad to face Sunderland at Old Trafford and now looks set to miss…",
+   "image": "https://assets.goal.com/images/v3/getty-2311931901/crop/MM5DIOJVHA5DENZYHE5G433XMU5DAORSHA4Q====/GettyImages-2311931901.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/mason-mount-ruled-out-few-weeks-man-utd-injury-blow-miss-fa-cup-reunion-chelsea/blt682491666aba138a",
+   "time": "2026-12-30T20:02:02.699Z"
+  },
+  {
+   "id": "goal-10nn39c",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Video: inside the Ronaldo speech that fired up Al-Nassr's players before the Super Cup final. Al-Nassr captain Cristiano Ronaldo played a major role in his side's Saudi Super Cup triumph, not only on the pitch but off it too.",
+   "image": "https://assets.goal.com/images/v3/getty-2310618832/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2310618832.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/video-inside-the-ronaldo-speech-that-fired-up-al-nassr-s-players-before-the-super-cup-final/blt3a6dd59a42147e3c",
+   "time": "2026-12-30T19:52:18.958Z"
+  },
+  {
+   "id": "goal-1q2y4jb",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "€35 million! Arsenal reportedly want Bundesliga captain. Augsburg could face another painful departure just weeks after Jeffrey Gouweleeuuw's surprise retirement. Arsenal have apparently set their sights on captain Fabian Rieder.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087360675/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Lucca Fundel",
+   "url": "https://www.goal.com/en/news/eur35-million-could-augsburg-even-lose-their-second-captain-of-the-season-in-january/blt3d55d733abd3ba82",
+   "time": "2026-12-30T19:47:49.547Z"
+  },
+  {
    "id": "goal-602l13",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -69,26 +159,6 @@
    "credit": "الصورة: AFP",
    "url": "https://www.goal.com/en/news/is-that-enough-flick-s-small-concession-to-his-players-for-new-year-s-eve-revealed/blt00c92e72245fbc09",
    "time": "2026-12-30T19:40:22.481Z"
-  },
-  {
-   "id": "skysports-ceqmta",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "100 seconds on the clock - Rashford fires Man Utd into early lead!. Marcus Rashford fires one into the top corner to give Manchester United an early lead over Sunderland.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/image_7444539.jpg?20261230193714",
-   "credit": "",
-   "url": "https://www.skysports.com/watch/video/13628681/goal-m-rashford-2-manchester-utd-1-0-sunderland",
-   "time": "2026-12-30T19:37:00.000Z"
-  },
-  {
-   "id": "goal-1l5utn1",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"They don't accept criticism\": Sneijder and Van der Vaart spark controversy with comments about Moroccans. Rafael van der Vaart and Wesley Sneijder have sparked fresh controversy over dual-national players of Moroccan heritage in the Netherlands.",
-   "image": "https://assets.goal.com/images/v3/getty-2297455544/crop/MM5DEOBQGA5DCNJXGU5G433XMU5DINJXHIYA====/GettyImages-2297455544.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/they-don-t-accept-criticism-sneijder-and-van-der-vaart-spark-controversy-with-comments-about-moroccans/bltced4b97778ab7e02",
-   "time": "2026-12-30T19:34:33.143Z"
   },
   {
    "id": "skysports-wstbwe",
@@ -101,66 +171,6 @@
    "time": "2026-12-30T19:33:00.000Z"
   },
   {
-   "id": "goal-1blml4h",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Could line up alongside Manchester United star: Al-Hilal outcast on new English club's radar. An Al-Hilal outcast has emerged on the radar of a Premier League club, who are looking to sign him in the upcoming January transfer window.",
-   "image": "https://assets.goal.com/images/v3/getty-2310372379/crop/MM5DINRTHA5DENRQHE5G433XMU5DAORSGQZA====/GettyImages-2310372379.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/could-line-up-alongside-manchester-united-star-al-hilal-outcast-on-new-english-club-s-radar/bltdb1ead5368c7003b",
-   "time": "2026-12-30T19:29:57.368Z"
-  },
-  {
-   "id": "goal-106vxlb",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Youssef En-Nesyri's battle with Ilenikhena settled by Al-Ittihad coach's decision. Al-Ittihad's German coach Jens Fissing has confirmed that defender Hassan Kadesh will miss the clash with Al-Taawoun on Thursday at the Prince Abdullah Al-Faisal Sports City Stadium in Jeddah, in matchday 17 of the Roshn Saudi League, because he…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1083353105/crop/MM5DGNRTGI5DEMBUGM5G433XMU5DMORSGQ4A====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Naushad",
-   "url": "https://www.goal.com/en/news/youssef-en-nesyri-s-battle-with-ilenikhena-settled-by-al-ittihad-coach-s-decision/bltbe8dce9c8d0c45ba",
-   "time": "2026-12-30T19:26:53.093Z"
-  },
-  {
-   "id": "goal-5y9thn",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Van der Vaart scathing about Ajax: 'Of 100 people, you could...'.",
-   "image": "https://assets.goal.com/images/v3/blt628845f2337d0d38/VS--YouTube-17VANDERVAARTonthultPSV-fantezijngeweestdoorROMRIOVriendenLoterijEredivisieTop1000-YouTube-2%E2%80%9950%E2%80%9D.jpg",
-   "credit": "الصورة: ESPN",
-   "url": "https://www.goal.com/en/news/van-der-vaart-scathing-about-ajax-of-100-people-you-could/bltab8da74d248086bb",
-   "time": "2026-12-30T19:25:00.000Z"
-  },
-  {
-   "id": "goal-u69xjz",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Nottingham Forest push to beat Man Utd to Dougie Freedman. Nottingham Forest are stepping up their efforts to land Dougie Freedman ahead of Manchester United after the former Crystal Palace sporting director left his role in Saudi Arabia. United are searching for a new director of football following Jason Wilcox's departure…",
-   "image": "https://assets.goal.com/images/v3/getty-504157864/crop/MM5DIMJWGA5DEMZUGA5G433XMU5DAORSGI3A====/GettyImages-504157864.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/nottingham-forest-push-beat-man-utd-dougie-freedman-leaves-al-diriyah/bltd4405304802809ea",
-   "time": "2026-12-30T19:24:08.978Z"
-  },
-  {
-   "id": "goal-18wf12l",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "FC Volendam add former Barcelona goalkeeper to coaching staff with immediate effect.",
-   "image": "https://assets.goal.com/images/v3/bltaced7bb2ba5e4803/crop/MM5DGNJTGY5DCOJYHE5G433XMU5DAORRHA4Q====/imago1087210613h.jpg",
-   "credit": "الصورة: Imago",
-   "url": "https://www.goal.com/en/news/fc-volendam-add-former-barcelona-goalkeeper-to-coaching-staff-with-immediate-effect/blt6f31fe45ebd3b067",
-   "time": "2026-12-30T19:17:50.417Z"
-  },
-  {
-   "id": "goal-cma281",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "No let-up and no excuses: Mourinho lays down the law in Real Madrid training. A Spanish press report has said that Real Madrid returned to training on Wednesday, with head coach José Mourinho fully focused.",
-   "image": "https://assets.goal.com/images/v3/getty-2308303584/crop/MM5DGMBQGY5DCNRZGE5G433XMU5DAORRGU4A====/GettyImages-2308303584.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/no-let-up-and-no-excuses-mourinho-lays-down-the-law-in-real-madrid-training/blta26eb104b21bdb62",
-   "time": "2026-12-30T19:12:51.366Z"
-  },
-  {
    "id": "bbc-12133cq",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -171,21 +181,11 @@
    "time": "2026-12-30T19:11:08.000Z"
   },
   {
-   "id": "goal-xxljvo",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Trabzonspor president promises an 'impossible' signing as another global star closes in. Trabzonspor president Ertugrul Dogan has promised the Turkish club's supporters a blockbuster signing during the current transfer window. He insisted the club are in talks with big names and are focusing in particular on strengthening…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1045561355/crop/MM5DCOJVGI5DCMBZHA5G433XMU5DAORRGU3Q====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Seskim Photo TR",
-   "url": "https://www.goal.com/en/news/trabzonspor-president-promises-an-impossible-signing-as-another-global-star-closes-in/bltefe7179640ef0c14",
-   "time": "2026-12-30T19:06:55.666Z"
-  },
-  {
    "id": "skysports-1d2bhf0",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Aston Villa vs Liverpool team news as Barcola and Wirtz start LIVE!.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-aston-villa_7439141.jpg?20261221100056",
+   "text": "McGinn doubles Villa's lead over Liverpool from the spot LIVE!.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-kostas-tsimikas-johan-manzambi_7444608.jpg?20261230202350",
    "credit": "",
    "url": "https://www.skysports.com/football/aston-villa-vs-liverpool/live/559614",
    "time": "2026-12-30T18:45:00.000Z"
@@ -194,8 +194,8 @@
    "id": "skysports-w50b51",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Sinisalo back in goal for Celtic, Penrice back for Rangers LIVE!.",
-   "image": "https://e2.365dm.com/26/07/1920x1080/skysports-scottish-premiership_7298844.jpg?20260811102546",
+   "text": "Dundee Utd equalise vs Celtic, Rangers two up vs 10-man Dundee LIVE!.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-celtic-dundee-united_7444615.jpg?20261230203922",
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13628098/scottish-premiership-live-rangers-and-celtic-in-action-as-part-of-full-midweek-card",
    "time": "2026-12-30T18:25:00.000Z"
@@ -204,8 +204,8 @@
    "id": "skysports-1itchce",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Barnes gives Newcastle early lead against Forest LIVE!.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-dan-burn-nikola-milenkovic_7444545.jpg?20261230194000",
+   "text": "Delap pulls one back for Forest at Newcastle LIVE!.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-harvey-barnes-newcastle-united_7444565.jpg?20261230195108",
    "credit": "",
    "url": "https://www.skysports.com/football/newcastle-united-vs-nottingham-forest/live/559622",
    "time": "2026-12-30T18:16:00.000Z"
@@ -224,41 +224,51 @@
    "id": "skysports-rhn7ds",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Rashford stuns Sunderland to give Man Utd early lead LIVE!.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-marcus-rashford-manchester-united_7444537.jpg?20261230193644",
+   "text": "Man Utd lead Sunderland but Fernandes misses penalty LIVE!.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-man-utd_7444593.jpg?20261230200704",
    "credit": "",
    "url": "https://www.skysports.com/football/manchester-united-vs-sunderland/live/559621",
-   "time": "2026-12-30T18:00:00.000Z"
-  },
-  {
-   "id": "skysports-1mdc09d",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Brentford ahead inside five minutes at Coventry LIVE!.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-brandon-thomas-asante_7444540.jpg?20261230193902",
-   "credit": "",
-   "url": "https://www.skysports.com/football/coventry-city-vs-brentford/live/559615",
    "time": "2026-12-30T18:00:00.000Z"
   },
   {
    "id": "skysports-1pxh7my",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Teenage striker starts for Chelsea with Joao Pedro on bench vs Ipswich LIVE!.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-chizaram-ezenwata_7444532.jpg?20261230192333",
+   "text": "Palmer, Rogers miss chances for Chelsea at Ipswich LIVE!.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-cole-palmer-chelsea_7444616.jpg?20261230204057",
    "credit": "",
    "url": "https://www.skysports.com/football/ipswich-town-vs-chelsea/live/559620",
+   "time": "2026-12-30T18:00:00.000Z"
+  },
+  {
+   "id": "skysports-1mdc09d",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Thiago penalty restores Brentford's lead at Coventry LIVE!.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-igor-thiago-brentford_7444606.jpg?20261230202003",
+   "credit": "",
+   "url": "https://www.skysports.com/football/coventry-city-vs-brentford/live/559615",
    "time": "2026-12-30T18:00:00.000Z"
   },
   {
    "id": "skysports-idzysd",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Henderson denies Rayan early on in Palace vs Bournemouth LIVE!.",
+   "text": "Bournemouth on top at Palace but still goalless LIVE!.",
    "image": "https://e0.365dm.com/26/12/1920x1080/skysports-rayan-axel-disasi_7444542.jpg?20261230193930",
    "credit": "",
    "url": "https://www.skysports.com/football/crystal-palace-vs-bournemouth/live/559616",
    "time": "2026-12-30T17:59:00.000Z"
+  },
+  {
+   "id": "skysports-11nwrff",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Tzolis gives Arsenal lead at Fulham LIVE!.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-christos-tzolis-arsenal_7444607.jpg?20261230202040",
+   "credit": "",
+   "url": "https://www.skysports.com/football/fulham-vs-arsenal/live/559618",
+   "time": "2026-12-30T17:30:00.000Z"
   },
   {
    "id": "fourfourtwo-1pjbaul",
@@ -409,16 +419,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o",
    "time": "2026-12-30T11:16:57.000Z"
-  },
-  {
-   "id": "bbc-w5k9k3",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Cardiff's Moylan living the dream amid transfer talk. Jack Moylan says he is \"living the dream\" at Cardiff City amid suggestions he will attract transfer interest from Premier League clubs.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/33cd/live/dfce0fd0-0438-11f2-867a-3f6d23f2a099.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o",
-   "time": "2026-12-30T11:15:08.000Z"
   },
   {
    "id": "fabrizioromano-jz5sk",

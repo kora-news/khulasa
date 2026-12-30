@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-30T17:11:22.274Z",
+ "updated_at": "2026-12-30T18:12:56.770Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,146 @@
  ],
  "posts": [
   {
+   "id": "goal-17dz9aa",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Eredivisie return beckons for Feyenoord academy graduate.",
+   "image": "https://assets.goal.com/images/v3/getty-2302429971/crop/MM5DGMRUHA5DCOBSG45G433XMU5DMOBTHIYTAMA=/GettyImages-2302429971.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/eredivisie-return-beckons-for-feyenoord-academy-graduate/blte1767c8b91774bbe",
+   "time": "2026-12-30T18:00:54.421Z"
+  },
+  {
+   "id": "skysports-rhn7ds",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Man Utd vs Sunderland team news LIVE!.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7439144.jpg?20261221100155",
+   "credit": "",
+   "url": "https://www.skysports.com/football/manchester-united-vs-sunderland/live/559621",
+   "time": "2026-12-30T18:00:00.000Z"
+  },
+  {
+   "id": "skysports-1mdc09d",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Coventry vs Brentford team news LIVE!.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-coventry_7439148.jpg?20261221100308",
+   "credit": "",
+   "url": "https://www.skysports.com/football/coventry-city-vs-brentford/live/559615",
+   "time": "2026-12-30T18:00:00.000Z"
+  },
+  {
+   "id": "skysports-idzysd",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Crystal Palace vs Bournemouth team news LIVE!.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-axel-disasi-crystal-palace_7442682.jpg?20261227204739",
+   "credit": "",
+   "url": "https://www.skysports.com/football/crystal-palace-vs-bournemouth/live/559616",
+   "time": "2026-12-30T17:59:00.000Z"
+  },
+  {
+   "id": "goal-idk668",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "From top to bottom: Ben Zekri begins rescue mission with Al-Ahli and Al-Ittihad's victims. Algerian coach Noureddine Ben Zekri, head coach of Abha, has decided to start the winter transfer window by snapping up the victims of Dutch coach Marino Pusic at Al-Ahli and his German counterpart Jens Wissing at Al-Ittihad.",
+   "image": "https://assets.goal.com/images/v3/getty-2309670520/crop/MM5DGMJTGM5DCNZWGI5G433XMU5DAORRGYZQ====/GettyImages-2309670520.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/from-top-to-bottom-ben-zekri-begins-rescue-mission-with-al-ahli-and-al-ittihad-s-victims/blted94daecf12a6015",
+   "time": "2026-12-30T17:51:33.589Z"
+  },
+  {
+   "id": "goal-ei1lfe",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "'They get paid before they play!' - Schmeichel slams modern football. Manchester United icons Patrice Evra and Peter Schmeichel have delivered a blistering assessment of the current state of professional football, highlighting a perceived lack of discipline among the new generation. Speaking at a major summit in Dubai, the…",
+   "image": "https://assets.goal.com/images/v3/getty-2312092975/crop/MM5DKMBSHE5DEOBSHE5G433XMU5DAORSGQ3A====/GettyImages-2312092975.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/-manchester-united-legends-evra-peter-schmeichel-modern-football-culture-/blt712f683a3eb21bca",
+   "time": "2026-12-30T17:45:03.000Z"
+  },
+  {
+   "id": "goal-1lbnqji",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "U-turn in Hamza Abdelkarim saga: Ajax change stance as Endrick scenario looms. Uncertainty is growing over the future of Barcelona's Egyptian player Hamza Abdelkarim after developments over the past few hours.",
+   "image": "https://assets.goal.com/images/v3/getty-2299569967/crop/MM5DINBWGQ5DENJRGE5G433XMU5DCNZ2GA======/GettyImages-2299569967.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/u-turn-in-hamza-abdelkarim-saga-ajax-change-stance-as-endrick-scenario-looms/blte99dd763e1c1771c",
+   "time": "2026-12-30T17:40:20.850Z"
+  },
+  {
+   "id": "goal-16utlh3",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Thiago Pitarch reveals Jose Mourinho's parting message after Real Madrid exit. Thiago Pitarch has revealed that Jose Mourinho was a little sad to see him leave Real Madrid, but backed his loan move to Racing Santander as the best option for his development. The young midfielder thanked the coach and his staff for everything he…",
+   "image": "https://assets.goal.com/images/v3/getty-2307272281/crop/MM5DIOJRGM5DENZWGQ5G433XMU5DAORSHA2Q====/GettyImages-2307272281.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/thiago-pitarch-reveals-jose-mourinho-message-real-madrid-loan-exit-racing-santander/blt86ca183c739c955d",
+   "time": "2026-12-30T17:35:26.128Z"
+  },
+  {
+   "id": "skysports-11nwrff",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Fulham vs Arsenal build-up LIVE!.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-fulham_7439146.jpg?20261221100216",
+   "credit": "",
+   "url": "https://www.skysports.com/football/fulham-vs-arsenal/live/559618",
+   "time": "2026-12-30T17:30:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-1pjbaul",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Watch Aston Villa vs Liverpool: FREE streams and TV channels.",
+   "image": "https://cdn.mos.cms.futurecdn.net/Z4QFmK7rsmomHWdSw5UvwK-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-aston-villa-vs-liverpool-premier-league-2026-27-free",
+   "time": "2026-12-30T17:15:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-1rm4zsz",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Watch Ipswich Town vs Chelsea: Live streams and TV channels.",
+   "image": "https://cdn.mos.cms.futurecdn.net/of8bS2iQLYDVBzxEGcisbJ-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-ipswich-town-vs-chelsea-premier-league-2026-27",
+   "time": "2026-12-30T17:15:00.000Z"
+  },
+  {
+   "id": "goal-1x2sp86",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Pitarch breaks his silence after Real Madrid exit: The best decision for everyone. Racing Santander have completed the loan signing of young Real Madrid midfielder Thiago Pitarch until the end of the season, a move that reflects the Cantabrian club's ambition to strengthen their squad before the winter transfer window…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087323324/crop/MM5DIOJWGA5DENZZGA5G433XMU5DCOJ2GA======/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ZUMA Press Wire",
+   "url": "https://www.goal.com/en/news/pitarch-breaks-his-silence-after-real-madrid-exit-the-best-decision-for-everyone/bltbca87cbe3cff312b",
+   "time": "2026-12-30T17:12:49.701Z"
+  },
+  {
+   "id": "goal-1xxuvmy",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Bruno reveals how Man Utd have adapted to Pochettino. Manchester United captain Bruno Fernandes has voiced his absolute conviction in the club's current direction under Mauricio Pochettino, despite a period of significant upheaval at Old Trafford. The Portuguese international emphasized that the squad has successfully adapted…",
+   "image": "https://assets.goal.com/images/v3/getty-2311931886/crop/MM5DINRVGE5DENRRGY5G433XMU5DAORRGIZA====/GettyImages-2311931886.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/-bruno-fernandes-manchester-united-mauricio-pochettino-/bltb0cc996c2aa20372",
+   "time": "2026-12-30T17:12:23.000Z"
+  },
+  {
+   "id": "fourfourtwo-15q171p",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "How to watch Crystal Palace vs Bournemouth: Live streams.",
+   "image": "https://cdn.mos.cms.futurecdn.net/7xGz7QJBTEmf6GvnKFwGna-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-crystal-palace-vs-bournemouth-premier-league-2026-27",
+   "time": "2026-12-30T17:10:00.000Z"
+  },
+  {
    "id": "bbc-390la",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -94,7 +234,7 @@
    "id": "skysports-1n44xno",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Bristol City appoint Ramsey as head coach. Oxford United boss Aaron Ramsey has been named as the new head coach of Bristol City on a three-and-a-half-year contract.",
+   "text": "Bristol City appoint Ramsey as head coach. Oxford United boss and former Wales captain Aaron Ramsey has been named as the new head coach of Bristol City on a three-and-a-half-year contract.",
    "image": "https://e1.365dm.com/26/12/1920x1080/skysports-aaron-ramsey-bristol-city_7443608.jpg?20261229113252",
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13628262/aaron-ramsey-appointed-bristol-city-head-coach-former-cardiff-city-captain-joins-robins-from-oxford-united",
@@ -121,16 +261,6 @@
    "time": "2026-12-30T17:00:00.000Z"
   },
   {
-   "id": "goal-2hzcmd",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Erik ten Hag hits out at the KNVB.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1086872788/crop/MM5DGNBSGQ5DCOJSGY5G433XMU5DAORQ/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Pro Shots",
-   "url": "https://www.goal.com/en/news/erik-ten-hag-hits-out-at-the-knvb/blt23983f04d2534414",
-   "time": "2026-12-30T16:56:17.510Z"
-  },
-  {
    "id": "goal-1q2onxn",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -149,26 +279,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/competition/watch-newcastle-united-vs-nottingham-forest-premier-league-2026-27",
    "time": "2026-12-30T16:50:00.000Z"
-  },
-  {
-   "id": "goal-1m4df45",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Jules Kounde slams journalist over 'fictional story' on Barcelona revival. Jules Kounde has hit back at a newspaper report on his Barcelona revival, calling it \"a fictional story invented to deceive\". The France defender accused the journalist behind the piece of publishing inaccurate information about his recent return to form…",
-   "image": "https://assets.goal.com/images/v3/getty-2307375149/crop/MM5DGMBWGA5DCNZSGE5G433XMU5DAORRGU4Q====/GettyImages-2307375149.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/fictional-story-invented-deceive-jules-kounde-blasts-report-barcelona-revival-challenges-journalist-sources/bltc83494eb8c3472ec",
-   "time": "2026-12-30T16:42:10.723Z"
-  },
-  {
-   "id": "goal-1im17lh",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Funny clip: Alphonso Davies takes on a sumo wrestler. Bayern Munich's left-back has been entertaining fans for days with amusing photos and videos from his holiday in Japan. Now he has topped them all.",
-   "image": "https://assets.goal.com/images/v3/blt7eac73c848c62af7/crop/MM5DCMJZGY5DMNZTHJXG653FHIZDUMA=/sumo2.jpg",
-   "credit": "الصورة: instagram.com/alphonsodavies",
-   "url": "https://www.goal.com/en/news/funny-clip-alphonso-davies-takes-on-a-sumo-wrestler/bltab7150f6856c07f7",
-   "time": "2026-12-30T16:35:01.460Z"
   },
   {
    "id": "fourfourtwo-163tus2",
@@ -191,50 +301,10 @@
    "time": "2026-12-30T16:30:00.000Z"
   },
   {
-   "id": "goal-1ijcjnd",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "From 'unfortunate situation' to a glimmer of hope: when will Christensen play for Barcelona?. Barcelona defender Andreas Christensen, 30, has begun to see a glimmer of hope after his latest physical setback.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1086696326/crop/MM5DINJWGA5DENJWGU5G433XMU5DINBVHIYTSNA=/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / NurPhoto",
-   "url": "https://www.goal.com/en/news/from-unfortunate-situation-to-a-glimmer-of-hope-when-will-christensen-play-for-barcelona/blt3b7198ac0bac35d6",
-   "time": "2026-12-30T16:24:39.122Z"
-  },
-  {
-   "id": "goal-18xrtn1",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Pochettino makes 2027 promise to Man Utd fans. Mauricio Pochettino has issued a rallying cry to the Manchester United faithful, promising that the club is working tirelessly to turn their fortunes around as they prepare for the new year. Ahead of Wednesday’s Premier League clash with Sunderland, the Argentine manager expressed…",
-   "image": "https://assets.goal.com/images/v3/getty-2311932286/crop/MM5DGMBZHA5DCNZUGM5G433XMU5DAORRGE3Q====/GettyImages-2311932286.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/-mauricio-pochettino-promise-manchester-united-fans-red-devils-major-improvements-/blt9a8782658d9917f9",
-   "time": "2026-12-30T16:22:11.000Z"
-  },
-  {
-   "id": "goal-j98m6n",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "After many years, Ronaldo's trusted right-hand man leaves him for his successor. Al-Nassr captain Cristiano Ronaldo has been dealt a blow by his trusted right-hand man, who has decided to leave him to work with his successor.",
-   "image": "https://assets.goal.com/images/v3/getty-2310607847/crop/MM5DINJTG45DENJVGI5G433XMU5DAORQ/GettyImages-2310607847.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/after-many-years-ronaldo-s-trusted-right-hand-man-leaves-him-for-his-successor/blt682a44edcf4c080c",
-   "time": "2026-12-30T16:17:24.193Z"
-  },
-  {
-   "id": "goal-yt103t",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Chelsea have multiple bids rejected for Arsenal target Mo Missanga. Chelsea have had more than one bid rejected for Oxford United winger Mo Missanga as they push to beat Arsenal and Leeds to the 18-year-old. Talks between the two clubs are now continuing, with the teenager's breakout campaign in League One putting him firmly on…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087239602/crop/MM5DENZQGA5DCNJRHE5G433XMU5DAORRGQYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / NurPhoto",
-   "url": "https://www.goal.com/en/news/chelsea-multiple-bids-rejected-oxford-united-wonderkid-mo-missanga-blues-battle-arsenal-leeds/bltb91ec80acb753366",
-   "time": "2026-12-30T16:12:13.597Z"
-  },
-  {
    "id": "bbc-gqpzg8",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
-   "text": "72+: The EFL Podcast. What was the greatest EFL story of the year?",
+   "text": "Is Ramsey right for Bristol City & biggest moment of 2026. What was the greatest EFL story of the year?",
    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0p3n9ks.jpg",
    "credit": "",
    "url": "https://www.bbc.co.uk/sounds/play/p0pwp7q4",
@@ -244,7 +314,7 @@
    "id": "skysports-1o731i6",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Man Utd latest: Squad arrives hours early for Sunderland match.",
+   "text": "Man Utd latest: Poch can't risk Rashford exit without replacement, says Neville.",
    "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
@@ -281,16 +351,6 @@
    "time": "2026-12-30T15:29:00.000Z"
   },
   {
-   "id": "skysports-1qifa60",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Santos goalkeeper dies after boating accident. Brazilian club Santos have announced the death of goalkeeper Diogenes Vinicius da Silva following a boating accident.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-diogenes-santos_7444427.jpg?20261230141832",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13628638/santos-goalkeeper-diogenes-vinicius-da-silva-dies-following-boating-accident-in-brazil",
-   "time": "2026-12-30T14:03:00.000Z"
-  },
-  {
    "id": "fourfourtwo-1d514bb",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -311,16 +371,6 @@
    "time": "2026-12-30T12:27:57.000Z"
   },
   {
-   "id": "skysports-1frz04o",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Everton latest: 'Be careful what you wish for,' Moyes tells fans.",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "time": "2026-12-30T12:00:00.000Z"
-  },
-  {
    "id": "bbc-egg2ge",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -329,16 +379,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o",
    "time": "2026-12-30T11:47:56.000Z"
-  },
-  {
-   "id": "skysports-16sp0qy",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Meet the ex-Barnet coach now one of football's most exciting tacticians. NEC Nijmegen had re-established themselves as a respectable Eredivisie side but it took Dick Schreuder’s arrival at the start of last season to propel the club to a new level, while playing some of the most innovative and entertaining football in Europe.",
-   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-dick-schreuder-nec-nijmegen_7420503.jpg?20261130124427",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13618362/dick-schreuder-interview-nec-nijmegen-tactics-explained-and-the-journey-from-barnet-to-mls-with-sporting-kansas-city",
-   "time": "2026-12-30T11:30:00.000Z"
   },
   {
    "id": "bbc-1swmtms",
@@ -371,36 +411,6 @@
    "time": "2026-12-30T11:15:08.000Z"
   },
   {
-   "id": "skysports-414em7",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Ipswich latest: Aluko set to take charge for Arsenal visit.",
-   "image": "https://e0.365dm.com/26/06/1920x1080/skysports-ipswich-news-club_7270599.jpg?20260611095123",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "time": "2026-12-30T11:00:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-1fkjhwz",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "\"In 1993, Pony trotted onto the scene and proceeded to obliterate the rule book – how did they get away with using a tick!?\" Southampton Home 1993-95 – The Shirt's A Bit Special #12.",
-   "image": "https://cdn.mos.cms.futurecdn.net/C79jNpjYLifoe5kyCLjLAM-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/products-kit/in-1993-pony-trotted-onto-the-scene-and-proceeded-to-obliterate-the-rule-book-how-did-they-get-away-with-using-a-tick-southampton-home-1993-95-the-shirts-a-bit-special-12",
-   "time": "2026-12-30T11:00:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-tahrou",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Neil Sullivan reveals what life was really like in Wimbledon's Crazy Gang.",
-   "image": "https://cdn.mos.cms.futurecdn.net/QsPUpbXq8crPDQjrCfjj4c-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/person/youd-be-getting-dressed-and-someones-cut-your-gear-up-you-never-went-into-work-with-your-best-gear-neil-sullivan-on-the-chaos-of-wimbledons-crazy-gang",
-   "time": "2026-12-30T09:00:00.000Z"
-  },
-  {
    "id": "fabrizioromano-jz5sk",
    "page_id": "fabrizioromano",
    "page_name": "Fabrizio Romano",
@@ -409,16 +419,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/man-city-star-exploring-exit-fresh",
    "time": "2026-12-30T08:01:16.000Z"
-  },
-  {
-   "id": "fourfourtwo-1iku44w",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "RANKED! The 10 most exciting storylines in world football for 2027.",
-   "image": "https://cdn.mos.cms.futurecdn.net/XBmQmJZyJetyZZVQcaPfcD-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/ranked-the-10-most-exciting-storylines-in-world-football-for-2027",
-   "time": "2026-12-30T07:00:00.000Z"
   },
   {
    "id": "fabrizioromano-101czio",

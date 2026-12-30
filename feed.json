@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-30T01:21:46.330Z",
+ "updated_at": "2026-12-30T05:26:33.277Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -60,6 +60,16 @@
   }
  ],
  "posts": [
+  {
+   "id": "goal-44wkkr",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Santos keeper Diogenes missing after fatal Brazil boat capsize. Santos have confirmed that goalkeeper Diogenes Vinicius is missing after a speedboat capsized in Buzios, Rio de Janeiro, killing three people during his Brazil holiday. The 25-year-old was spending time with relatives on Tuesday when the tragedy unfolded, prompting…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087607224/crop/MM5DEMRUGA5DCMRWGA5G433XMU5DCORRHA4Q====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / TheNews2",
+   "url": "https://www.goal.com/en/news/santos-goalkeeper-diogenes-missing-fatal-buzios-speedboat-capsize/blt0ee22e0e4132bbea",
+   "time": "2026-12-30T05:10:09.030Z"
+  },
   {
    "id": "bbc-157zq9i",
    "page_id": "bbc",
@@ -249,16 +259,6 @@
    "credit": "الصورة: Getty Images",
    "url": "https://www.goal.com/en/news/transfer-news-in-italy-29-december-napoli-land-andre-lucca-nears-genoa-cagliari-overhaul-and-abraham-joins-frosinone/bltdf70d4b34540699f",
    "time": "2026-12-29T22:26:10.626Z"
-  },
-  {
-   "id": "goal-1r7vuy",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Man City player ratings: Marc Guehi shines in Everton draw. Manchester City were held to a goalless draw by a resilient Everton side at the Hill Dickinson Stadium. Despite dominating possession, Enzo Maresca's side struggled to break down a compact Toffees defence in a game of few clear-cut chances.",
-   "image": "https://assets.goal.com/images/v3/getty-2312175903/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DKMBQHIYTQMY=/GettyImages-2312175903.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/man-city-player-ratings-vs-everton-marc-guehi-shines-erling-haaland-frustrated/blt30979bcce54d39f3",
-   "time": "2026-12-29T22:25:46.675Z"
   },
   {
    "id": "skysports-lrqm3q",

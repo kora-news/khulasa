@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-30T12:05:00.314Z",
+ "updated_at": "2026-12-30T13:06:13.146Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,116 @@
  ],
  "posts": [
   {
+   "id": "fourfourtwo-1d514bb",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "“The army came with our bus for away matches and fans were banned from the grounds. After a while I said, 'I can't do this anymore'” Alex McLeish recalls his bizarre 2016 stint at Egyptian club Zamalek.",
+   "image": "https://cdn.mos.cms.futurecdn.net/VwFK8MPi8ps5X4V6m9XeC-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/coaches-managers/the-army-came-with-our-bus-for-away-matches-and-fans-were-banned-from-the-grounds-after-a-while-i-said-i-cant-do-this-anymore-alex-mcleish-recalls-his-bizarre-2016-stint-at-egyptian-club-zamalek",
+   "time": "2026-12-30T13:00:00.000Z"
+  },
+  {
+   "id": "goal-16xzoob",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Doku lifts lid on Maresca and vows more in 2027. Jeremy Doku has opened up on his adaptation under Enzo Maresca, his improved decision-making in the final third and why Manchester City's title race with Arsenal will be decided in spring. At 24, the Belgian winger insists his best football is still firmly ahead of him.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1083662194/crop/MM5DGMBQHA5DCNRZGI5G433XMU5DCMRWHIYA====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / APL",
+   "url": "https://www.goal.com/en/news/manchester-city-jeremy-doku-enzo-maresca-end-product-title-race/blt556776f56204ed79",
+   "time": "2026-12-30T12:48:59.402Z"
+  },
+  {
+   "id": "goal-1djsi5v",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Huge blow for Man Utd! PL rivals open £40m talks for Pochettino target. Manchester United face the prospect of missing out on one of their primary transfer targets as Nottingham Forest have reportedly moved ahead in the race for Maxi Araujo. The Sporting star has been high on the shortlist at Old Trafford, but a Premier League…",
+   "image": "https://assets.goal.com/images/v3/getty-2310172858/crop/MM5DEMJXGY5DCMRSGQ5G433XMU5DAORTGEYQ====/GettyImages-2310172858.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/man-utd-maxi-araujo-nottingham-forest-mauricio-pochettino/blt7bc803b11ddc1ef3",
+   "time": "2026-12-30T12:47:23.564Z"
+  },
+  {
+   "id": "goal-ftqk1q",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Barcelona launch €100 million technological revolution at Camp Nou. Barcelona are continuing work to modernise their new stadium, the \"Spotify Camp Nou\", having completed the infrastructure for a fifth-generation (5G) communications network. The move aims to turn the ground into one of the most advanced sporting and…",
+   "image": "https://assets.goal.com/images/v3/getty-2303501666/crop/MM5DEMJXHA5DCMRSGU5G433XMU5DEMBQHIYA====/GettyImages-2303501666.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/barcelona-launch-eur100-million-technological-revolution-at-camp-nou/blt536403957ccd893e",
+   "time": "2026-12-30T12:34:46.091Z"
+  },
+  {
+   "id": "bbc-kwj3pl",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Highs, lows & controversy - Scottish sport 2026 in pictures. From Scotland's World Cup return to the Commonwealth Games in Glasgow, here are the pictures that tell the story of 2026 in Scottish sport.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/071d/live/2c65bf90-03e0-11f2-857b-116d6e26972c.png",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/articles/c8qlqq9wk60eo",
+   "time": "2026-12-30T12:27:57.000Z"
+  },
+  {
+   "id": "goal-16slwvx",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Video: question sparks Postecoglou's anger in derby press conference sideshow, plus a message to Inzaghi. Al-Nassr coach Ange Postecoglou has said Friday's eagerly awaited clash with Al-Hilal, in the race for top spot in the Roshn Saudi League, is a big test for both teams. The Australian added that it will not decide the…",
+   "image": "https://assets.goal.com/images/v3/getty-2275860139/crop/MM5DGNZYGU5DEMJSHE5G433XMU5DAORRHE3Q====/GettyImages-2275860139.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/video-question-sparks-postecoglou-s-anger-in-derby-press-conference-sideshow-plus-a-message-to-inzaghi/bltbf348f95730c70c1",
+   "time": "2026-12-30T12:15:58.201Z"
+  },
+  {
+   "id": "goal-sihbxz",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Juve cannot rebuild with €100m from Yildiz. Juventus appear to be weighing up Kenan Yildiz's future. For €100 million, perhaps a little more, their No. 10 could leave.",
+   "image": "https://assets.goal.com/images/v3/bltaf3d1e338f973071/Eterno%20Yildiz%2016%209.jpg",
+   "credit": "الصورة: Getty Images ",
+   "url": "https://www.goal.com/en/news/juventus-cannot-rebuild-a-team-with-eur100m-from-yildiz-in-today-s-market/bltc70c723cfb05f609",
+   "time": "2026-12-30T12:15:09.677Z"
+  },
+  {
+   "id": "goal-6ewvbv",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Quick Fenerbahce exit? Lukaku reportedly eyeing Spain move. Romelu Lukaku could reportedly leave Fenerbahce after just a few months and look to score goals in Spain's LaLiga in the new year.",
+   "image": "https://assets.goal.com/images/v3/getty-2306867141/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGQ4A====/GettyImages-2306867141.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/is-he-leaving-fenerbahce-after-just-a-few-months-romelu-lukaku-reportedly-set-to-join-surprise-club/blt0d8cb846e4bd0df9",
+   "time": "2026-12-30T12:10:31.374Z"
+  },
+  {
+   "id": "goal-u36v2c",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Transfer news LIVE: Napoli eye Gouiri, Lucca has medical, Sorloth linked with Fenerbahce. The winter transfer window in Italy officially opened on Monday 28 December 2026, a few days earlier than usual. Deals are due to close at 8pm on 1 February 2017.",
+   "image": "https://assets.goal.com/images/v3/bltfdf85c10e96b41ea/cm%20grafica%20calciomercato%20zhegrova%20varela%20chiesa%202026%2027%2016%209.jpg",
+   "credit": "الصورة: Getty Images / Calciomercato",
+   "url": "https://www.goal.com/en/news/transfer-news-live-all-the-latest-from-28-december-to-3-january/blt6e9da7c5f456ee27",
+   "time": "2026-12-30T12:00:01.000Z"
+  },
+  {
+   "id": "skysports-1frz04o",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Everton latest: 'Be careful what you wish for,' Moyes tells fans.",
+   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "time": "2026-12-30T12:00:00.000Z"
+  },
+  {
+   "id": "skysports-iq3lde",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Brighton latest: Hurzeler happy with 'incredible' set-piece prowess.",
+   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-brighton-club-blog_7326693.jpg?20260820165121",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "time": "2026-12-30T12:00:00.000Z"
+  },
+  {
    "id": "goal-g2farr",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -81,26 +191,6 @@
    "time": "2026-12-30T11:57:59.852Z"
   },
   {
-   "id": "goal-63twzp",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "O'Reilly reflects on Everton draw and dream 2026. Nico O'Reilly believes Manchester City can take plenty of encouragement from their hard-fought 0-0 draw away to Everton at Hill Dickinson Stadium. The 21-year-old academy graduate also opened up on his free role alongside Erling Haaland, his standout 2026 moments and his hunger…",
-   "image": "https://assets.goal.com/images/v3/getty-2312173559/crop/MM5DIMRSGQ5DEMZXGY5G433XMU5DAORSGA2Q====/GettyImages-2312173559.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/manchester-city-nico-oreilly-everton-draw-versatility-2026/blt729c2b4a3a2a67d4",
-   "time": "2026-12-30T11:51:36.955Z"
-  },
-  {
-   "id": "goal-ina4tp",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Gigi Cagni: \"Adani really insulted me. But we pay the TV licence fee\".",
-   "image": "https://assets.goal.com/images/v3/blt14469ebf2cfde658/crop/MM5DCOJRHE5DCMBXHE5G433XMU5DAORQ/adani.jpg",
-   "credit": "",
-   "url": "https://www.goal.com/en/news/gigi-cagni-adani-really-insulted-me-but-we-pay-the-tv-licence-fee/blte52e49076d5143b5",
-   "time": "2026-12-30T11:49:13.752Z"
-  },
-  {
    "id": "bbc-egg2ge",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -111,26 +201,6 @@
    "time": "2026-12-30T11:47:56.000Z"
   },
   {
-   "id": "goal-1eb3rix",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "By the numbers: Flick's decision changes the course of a Barcelona star. The tactical changes Hansi Flick has made at Barcelona have created a new reality for some of his players. They reshuffled roles, particularly at the back, and opened the door for one defender to win back his place in the starting line-up, as his…",
-   "image": "https://assets.goal.com/images/v3/getty-2308987147/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2308987147.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/by-the-numbers-flick-s-decision-changes-the-course-of-a-barcelona-star/blt3d0a4e39abdc84b1",
-   "time": "2026-12-30T11:44:13.789Z"
-  },
-  {
-   "id": "goal-fpra5y",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "From top spot to turnaround: the historic shifts in the Al-Nassr v Al-Hilal derby. All eyes are on Friday's eagerly awaited Riyadh derby between Al-Hilal and Al-Nassr, a meeting that goes beyond the battle for points. The two giants share a long history of rivalry, and the balance of power between them has shifted over more…",
-   "image": "https://assets.goal.com/images/v3/getty-2275867590/crop/MM5DEOJWG45DCNRWHE5G433XMU5DAORRGU2Q====/GettyImages-2275867590.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/from-top-spot-to-turnaround-the-historic-shifts-in-the-al-nassr-v-al-hilal-derby/blt65791c14fcbb7415",
-   "time": "2026-12-30T11:31:02.885Z"
-  },
-  {
    "id": "skysports-16sp0qy",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -139,26 +209,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13618362/dick-schreuder-interview-nec-nijmegen-tactics-explained-and-the-journey-from-barnet-to-mls-with-sporting-kansas-city",
    "time": "2026-12-30T11:30:00.000Z"
-  },
-  {
-   "id": "goal-14074i4",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Not Mbappe, Yamal or Kane: AI picks the best player of 2026. Brazilian Barcelona star Raphinha has earned fresh recognition of his place among football's elite after an artificial intelligence model from the company Olocip named him the best player in the world in 2026. He finished ahead of a host of leading names, headed by…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1080163697/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / AFLOSPORT",
-   "url": "https://www.goal.com/en/news/not-mbappe-yamal-or-kane-ai-picks-the-best-player-of-2026/blt2267a26738afe01b",
-   "time": "2026-12-30T11:26:39.034Z"
-  },
-  {
-   "id": "goal-v149nf",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Buffon: \"My mind is in existential turmoil, I study 6-7 hours a day\".",
-   "image": "https://assets.goal.com/images/v3/blt09c87ac8d7258795/GettyImages-2241034571(1).jpg",
-   "credit": "الصورة: Getty Images",
-   "url": "https://www.goal.com/en/news/buffon-my-mind-is-in-existential-turmoil-i-study-6-7-hours-a-day/blte6611ac6186c53e3",
-   "time": "2026-12-30T11:24:53.885Z"
   },
   {
    "id": "bbc-1swmtms",
@@ -189,16 +239,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o",
    "time": "2026-12-30T11:15:08.000Z"
-  },
-  {
-   "id": "goal-1covs07",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Man Utd ready to battle Bayern for spectacular £67m Bundesliga striker. Manchester United are reportedly preparing to lock horns with Bayern Munich in a high-stakes pursuit of Freiburg sensation Igor Matanovic. The Croatian international has emerged as one of the most prolific marksmen in the Bundesliga, sparking a frantic…",
-   "image": "https://assets.goal.com/images/v3/getty-2311907524/crop/MM5DINRRGE5DENJZGQ5G433XMU5DAORSGQYA====/GettyImages-2311907524.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/manchester-united-bayern-munich-igor-matanovic-67m-bundesliga-striker/bltde549bec63c3bcbb",
-   "time": "2026-12-30T11:13:22.005Z"
   },
   {
    "id": "skysports-414em7",
@@ -301,16 +341,6 @@
    "time": "2026-12-30T08:01:16.000Z"
   },
   {
-   "id": "bbc-envdem",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Listen: Relegation roulette and Premiership predictions for 2027. Six teams, three points and some bold Premiership predictions for 2027.",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pwm90n.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sounds/play/p0pwm908",
-   "time": "2026-12-30T08:00:00.000Z"
-  },
-  {
    "id": "fourfourtwo-1iku44w",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -339,26 +369,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
    "time": "2026-12-29T23:16:00.000Z"
-  },
-  {
-   "id": "skysports-1frz04o",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Everton latest: 'Proud' players determined to turn form, says Moyes.",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "time": "2026-12-29T23:09:00.000Z"
-  },
-  {
-   "id": "skysports-116lfze",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Hull latest: Defender Mendy facing four weeks out with hamstring injury.",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-hull-city-club-blog_7326699.jpg?20260820165339",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "time": "2026-12-29T22:30:00.000Z"
   },
   {
    "id": "fourfourtwo-c51tmy",
@@ -409,16 +419,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/player/saudi-stadiums-need-to-be-fuller-and-i-have-no-idea-where-viral-bulldog-story-came-from-fabinho-reveals-what-the-saudi-pro-league-is-still-missing-and-sets-the-record-straight-on-his-bulldogs",
    "time": "2026-12-29T13:00:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-5s46y8",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "\"One of the most successful teams of 70s French football would also don one of the most emblematic football shirts of the decade\" Nantes Home 1978 – The Shirt's A Bit Special #11.",
-   "image": "https://cdn.mos.cms.futurecdn.net/X5ETMXhiw8wyTa6mddWhn5-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/products-kit/one-of-the-most-successful-teams-of-70s-french-football-would-also-don-one-of-the-most-emblematic-football-shirts-of-the-decade-nantes-home-1978-the-shirts-a-bit-special-11",
-   "time": "2026-12-29T11:00:00.000Z"
   },
   {
    "id": "fabrizioromano-101czio",

@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-30T00:20:16.075Z",
+ "updated_at": "2026-12-30T01:21:46.330Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -201,6 +201,16 @@
    "time": "2026-12-29T22:32:54.000Z"
   },
   {
+   "id": "bbc-17olmrd",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Wrexham didn't need to lose our cool - Parkinson on Blackburn defeat. Phil Parkinson is disappointed that Wrexham lost their cool in a narrow 1-0 defeat to Blackburn Rovers that ends their six-game home unbeaten run.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/55ab/live/267991a0-03d7-11f2-987f-918cf10ebde9.png",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm9wwpnj72r0o",
+   "time": "2026-12-29T22:32:16.000Z"
+  },
+  {
    "id": "bbc-91xs8n",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -214,21 +224,11 @@
    "id": "bbc-1va82g",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
-   "text": "Five star Leeds thrash Hull to move into top four. Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
+   "text": "Five-star Leeds thrash Hull to move into top four. Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4759/live/e4a9fe50-03d5-11f2-857b-116d6e26972c.jpg",
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo",
    "time": "2026-12-29T22:29:08.000Z"
-  },
-  {
-   "id": "bbc-rwyfqv",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Marmoush scores but Tottenham held at home by Brighton. Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/27c9/live/d7ce2fa0-03d8-11f2-857b-116d6e26972c.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo",
-   "time": "2026-12-29T22:29:05.000Z"
   },
   {
    "id": "goal-s3lwt1",

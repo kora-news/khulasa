@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-30T16:09:59.279Z",
+ "updated_at": "2026-12-30T17:11:22.274Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,186 @@
  ],
  "posts": [
   {
+   "id": "bbc-390la",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Manager ins and outs - 2026-27. BBC Sport tracks all the manager ins and outs in the Premier League, Scottish Premiership, Women's Super League, English Football League and National League.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/379d/live/d9deae90-d832-11f1-87c3-29e1cdce63c6.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo",
+   "time": "2026-12-30T17:07:32.000Z"
+  },
+  {
+   "id": "goal-pb4gty",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"Number 10\": Barcelona enter fierce battle with Chelsea for Argentine star. Barcelona have set their sights on an Argentine talent who has caught the eye in recent months, in a serious attempt to secure the services of the standout player.",
+   "image": "https://assets.goal.com/images/v3/blt19b6bececb7c141b/crop/MM5DGNBVGA5DCOJUGE5G433XMU5DAORRHAYA====/GettyImages-2266296467.jpg",
+   "credit": "الصورة: Getty Imagegs",
+   "url": "https://www.goal.com/en/news/number-10-barcelona-enter-fierce-battle-with-chelsea-for-argentine-star/blt159a3b147f953c2f",
+   "time": "2026-12-30T17:02:28.508Z"
+  },
+  {
+   "id": "bbc-opv19q",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Bristol City appoint Oxford's Ramsey as head coach. Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5d03/live/7fb9f990-02b4-11f2-8f7a-674c63c71558.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo",
+   "time": "2026-12-30T17:00:58.000Z"
+  },
+  {
+   "id": "skysports-1n44xno",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Bristol City appoint Ramsey as head coach. Oxford United boss Aaron Ramsey has been named as the new head coach of Bristol City on a three-and-a-half-year contract.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-aaron-ramsey-bristol-city_7443608.jpg?20261229113252",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13628262/aaron-ramsey-appointed-bristol-city-head-coach-former-cardiff-city-captain-joins-robins-from-oxford-united",
+   "time": "2026-12-30T17:00:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-ts5gpa",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "How to watch Coventry City vs Brentford: Live streams.",
+   "image": "https://cdn.mos.cms.futurecdn.net/nNehCUsGRyMHZb4HYve3tA-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-coventry-city-vs-brentford-premier-league-2026-27",
+   "time": "2026-12-30T17:00:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-b7dao8",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "“Before matches he'd say, ‘Confidence! Play with freedom and don’t worry about anything’ That stuck with me” Felipe Anderson on the ex-Manchester City and West Ham United boss he considers the best manager he ever had.",
+   "image": "https://cdn.mos.cms.futurecdn.net/jzPaFtgJfFErT3zLybgW46-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/player/before-matches-hed-say-confidence-play-with-freedom-and-dont-worry-about-anything-that-stuck-with-me-felipe-anderson-on-the-ex-manchester-city-and-west-ham-united-boss-he-considers-the-best-manager-he-ever-had",
+   "time": "2026-12-30T17:00:00.000Z"
+  },
+  {
+   "id": "goal-2hzcmd",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Erik ten Hag hits out at the KNVB.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1086872788/crop/MM5DGNBSGQ5DCOJSGY5G433XMU5DAORQ/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Pro Shots",
+   "url": "https://www.goal.com/en/news/erik-ten-hag-hits-out-at-the-knvb/blt23983f04d2534414",
+   "time": "2026-12-30T16:56:17.510Z"
+  },
+  {
+   "id": "goal-1q2onxn",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Derby tactics ready: how did Al-Hilal prepare for Al-Nassr without Inzaghi?. Press reports have revealed how Al-Hilal prepared for the derby in the Saudi capital, Riyadh, against traditional rivals Al-Nassr without their Italian head coach Simone Inzaghi.",
+   "image": "https://assets.goal.com/images/v3/getty-2309670500/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORSGA4Q====/GettyImages-2309670500.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/derby-tactics-ready-how-did-al-hilal-prepare-for-al-nassr-without-inzaghi/blt767851ad0f3c9a14",
+   "time": "2026-12-30T16:53:22.923Z"
+  },
+  {
+   "id": "fourfourtwo-5vdhcl",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Watch Newcastle United vs Nottingham Forest: Live streams.",
+   "image": "https://cdn.mos.cms.futurecdn.net/bFRcKPYcJP6x6arZRexFiH-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-newcastle-united-vs-nottingham-forest-premier-league-2026-27",
+   "time": "2026-12-30T16:50:00.000Z"
+  },
+  {
+   "id": "goal-1m4df45",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Jules Kounde slams journalist over 'fictional story' on Barcelona revival. Jules Kounde has hit back at a newspaper report on his Barcelona revival, calling it \"a fictional story invented to deceive\". The France defender accused the journalist behind the piece of publishing inaccurate information about his recent return to form…",
+   "image": "https://assets.goal.com/images/v3/getty-2307375149/crop/MM5DGMBWGA5DCNZSGE5G433XMU5DAORRGU4Q====/GettyImages-2307375149.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/fictional-story-invented-deceive-jules-kounde-blasts-report-barcelona-revival-challenges-journalist-sources/bltc83494eb8c3472ec",
+   "time": "2026-12-30T16:42:10.723Z"
+  },
+  {
+   "id": "goal-1im17lh",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Funny clip: Alphonso Davies takes on a sumo wrestler. Bayern Munich's left-back has been entertaining fans for days with amusing photos and videos from his holiday in Japan. Now he has topped them all.",
+   "image": "https://assets.goal.com/images/v3/blt7eac73c848c62af7/crop/MM5DCMJZGY5DMNZTHJXG653FHIZDUMA=/sumo2.jpg",
+   "credit": "الصورة: instagram.com/alphonsodavies",
+   "url": "https://www.goal.com/en/news/funny-clip-alphonso-davies-takes-on-a-sumo-wrestler/bltab7150f6856c07f7",
+   "time": "2026-12-30T16:35:01.460Z"
+  },
+  {
+   "id": "fourfourtwo-163tus2",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Watch Fulham vs Arsenal for FREE: Live streams and TV guide.",
+   "image": "https://cdn.mos.cms.futurecdn.net/756MqyNUFPX7vt2h484pAU-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-fulham-vs-arsenal-premier-league-2026-27-free",
+   "time": "2026-12-30T16:30:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-1ryy0x4",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "How to watch Manchester United vs Sunderland: Live streams.",
+   "image": "https://cdn.mos.cms.futurecdn.net/Q9bthw7DptGKCGdhoMHfAZ-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-manchester-united-vs-sunderland-premier-league-2026-27",
+   "time": "2026-12-30T16:30:00.000Z"
+  },
+  {
+   "id": "goal-1ijcjnd",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "From 'unfortunate situation' to a glimmer of hope: when will Christensen play for Barcelona?. Barcelona defender Andreas Christensen, 30, has begun to see a glimmer of hope after his latest physical setback.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1086696326/crop/MM5DINJWGA5DENJWGU5G433XMU5DINBVHIYTSNA=/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / NurPhoto",
+   "url": "https://www.goal.com/en/news/from-unfortunate-situation-to-a-glimmer-of-hope-when-will-christensen-play-for-barcelona/blt3b7198ac0bac35d6",
+   "time": "2026-12-30T16:24:39.122Z"
+  },
+  {
+   "id": "goal-18xrtn1",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Pochettino makes 2027 promise to Man Utd fans. Mauricio Pochettino has issued a rallying cry to the Manchester United faithful, promising that the club is working tirelessly to turn their fortunes around as they prepare for the new year. Ahead of Wednesday’s Premier League clash with Sunderland, the Argentine manager expressed…",
+   "image": "https://assets.goal.com/images/v3/getty-2311932286/crop/MM5DGMBZHA5DCNZUGM5G433XMU5DAORRGE3Q====/GettyImages-2311932286.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/-mauricio-pochettino-promise-manchester-united-fans-red-devils-major-improvements-/blt9a8782658d9917f9",
+   "time": "2026-12-30T16:22:11.000Z"
+  },
+  {
+   "id": "goal-j98m6n",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "After many years, Ronaldo's trusted right-hand man leaves him for his successor. Al-Nassr captain Cristiano Ronaldo has been dealt a blow by his trusted right-hand man, who has decided to leave him to work with his successor.",
+   "image": "https://assets.goal.com/images/v3/getty-2310607847/crop/MM5DINJTG45DENJVGI5G433XMU5DAORQ/GettyImages-2310607847.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/after-many-years-ronaldo-s-trusted-right-hand-man-leaves-him-for-his-successor/blt682a44edcf4c080c",
+   "time": "2026-12-30T16:17:24.193Z"
+  },
+  {
+   "id": "goal-yt103t",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Chelsea have multiple bids rejected for Arsenal target Mo Missanga. Chelsea have had more than one bid rejected for Oxford United winger Mo Missanga as they push to beat Arsenal and Leeds to the 18-year-old. Talks between the two clubs are now continuing, with the teenager's breakout campaign in League One putting him firmly on…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087239602/crop/MM5DENZQGA5DCNJRHE5G433XMU5DAORRGQYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / NurPhoto",
+   "url": "https://www.goal.com/en/news/chelsea-multiple-bids-rejected-oxford-united-wonderkid-mo-missanga-blues-battle-arsenal-leeds/bltb91ec80acb753366",
+   "time": "2026-12-30T16:12:13.597Z"
+  },
+  {
+   "id": "bbc-gqpzg8",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "72+: The EFL Podcast. What was the greatest EFL story of the year?",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0p3n9ks.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sounds/play/p0pwp7q4",
+   "time": "2026-12-30T16:07:00.000Z"
+  },
+  {
    "id": "skysports-1o731i6",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -69,16 +249,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "time": "2026-12-30T16:01:00.000Z"
-  },
-  {
-   "id": "goal-15a8cyn",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Ferdinand urges Arsenal to look beyond the \"expected deal\": Vinicius could change everything!. Former Manchester United star Rio Ferdinand has offered Arsenal's hierarchy some bold advice on strengthening the squad in the winter transfer window. He wants the London club to take a risk and sign Real Madrid star Vinicius Junior…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087325671/crop/MM5DENBRGY5DCMZVHE5G433XMU5DSORQ/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Alterphotos",
-   "url": "https://www.goal.com/en/news/ferdinand-urges-arsenal-to-look-beyond-the-expected-deal-vinicius-could-change-everything/bltef56b437322252a4",
-   "time": "2026-12-30T16:00:36.897Z"
   },
   {
    "id": "skysports-qiopun",
@@ -91,26 +261,6 @@
    "time": "2026-12-30T16:00:00.000Z"
   },
   {
-   "id": "goal-1gxpshq",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Body of Santos goalkeeper found: boat driver in police custody. A press report on Wednesday revealed a new development in the tragic deaths of Brazilian side Santos' goalkeeper Diógenes Vinícius, his 11-month-old son Miguel Vinícius, his mother Vilma Maria Silva and the child's nanny, Kátia Regina Nunes.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1085198430/crop/MM5DGMZVGQ5DCOBYG45G433XMU5DAORRG42Q====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Avalon.red",
-   "url": "https://www.goal.com/en/news/body-of-santos-goalkeeper-found-boat-driver-in-police-custody/blt7c20489cb929ec1c",
-   "time": "2026-12-30T15:51:36.280Z"
-  },
-  {
-   "id": "goal-wbrwvg",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Van der Vaart gets call from son Damián live on air: 'Mate, what did I tell you?'.",
-   "image": "https://assets.goal.com/images/v3/blt2a3e923710cb827c/crop/MM5DEMBRGI5DCMJTGI5G433XMU5DCMBWHIYA====/Scherm%C2%ADafbeelding%202026-12-30%20om%2016.26.16.png",
-   "credit": "الصورة: Ziggo",
-   "url": "https://www.goal.com/en/news/van-der-vaart-gets-call-from-son-damian-live-on-air-mate-what-did-i-tell-you/blt397103ce8408aced",
-   "time": "2026-12-30T15:38:35.511Z"
-  },
-  {
    "id": "skysports-1tybg0x",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -121,26 +271,6 @@
    "time": "2026-12-30T15:34:00.000Z"
   },
   {
-   "id": "goal-hr1hdo",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Neymar plotting shock Brazil return for 2030 World Cup. Neymar may not have laced up his boots for Brazil for the final time after all, despite his emotional farewell to the national team earlier this year. Reports suggest the legendary forward is privately planning a sensational return to the global stage for the 2030 FIFA…",
-   "image": "https://assets.goal.com/images/v3/getty-2284921655/crop/MM5DENZYGQ5DCNJWGY5G433XMU5DMORSGMYQ====/GettyImages-2284921655.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/-world-cup-brazilian-legend-craque-neto-bombshell-neymar-future-santos-star-brazil-comeback-/blte5b01a1ac6ae4673",
-   "time": "2026-12-30T15:33:32.000Z"
-  },
-  {
-   "id": "goal-1tp1ddc",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Last chance: Vinicius faces a difficult equation at Real Madrid. Vinicius Junior is going through one of the toughest spells of his Real Madrid career. Once an indispensable star, he is now a player fighting for a place in the starting line-up, amid growing questions about his future at the club and whether he can rediscover…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087424419/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORRGE3A====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ZUMA Press Wire",
-   "url": "https://www.goal.com/en/news/last-chance-vinicius-faces-a-difficult-equation-at-real-madrid/blte5c69c8fba5b0d59",
-   "time": "2026-12-30T15:32:31.973Z"
-  },
-  {
    "id": "skysports-17j25vr",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -149,46 +279,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
    "time": "2026-12-30T15:29:00.000Z"
-  },
-  {
-   "id": "goal-u36v2c",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Transfer news LIVE: André and Lucca set for medicals. Lukaku-Celta Vigo, Sorloth-Fenerbahce. The winter transfer window in Italy officially opened on Monday 28 December 2026, a few days earlier than usual. Deals are due to close at 8pm on 1 February 2017.",
-   "image": "https://assets.goal.com/images/v3/bltfdf85c10e96b41ea/cm%20grafica%20calciomercato%20zhegrova%20varela%20chiesa%202026%2027%2016%209.jpg",
-   "credit": "الصورة: Getty Images / Calciomercato",
-   "url": "https://www.goal.com/en/news/transfer-news-live-all-the-latest-from-28-december-to-3-january/blt6e9da7c5f456ee27",
-   "time": "2026-12-30T15:27:01.000Z"
-  },
-  {
-   "id": "goal-12p8ehi",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Vinicius and Arsenal: final decision made on January transfer window. Arsenal have not closed the door on bolstering their attack with a blockbuster signing in the upcoming winter transfer window, which has put speculation about Real Madrid's Brazilian winger Vinicius Junior back in the spotlight.",
-   "image": "https://assets.goal.com/images/v3/getty-2310935707/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2310935707.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/vinicius-and-arsenal-final-decision-made-on-january-transfer-window/blta50fe78eef7adddf",
-   "time": "2026-12-30T15:03:56.889Z"
-  },
-  {
-   "id": "goal-j9phj8",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Four options: the unknown position in Barcelona's line-up for the Catalan derby. Barcelona head coach Hansi Flick faces a dilemma over who will play at left-back against Espanyol in the Catalan derby, after Gerard Martin's absence through suspension was confirmed.",
-   "image": "https://assets.goal.com/images/v3/blt934daaff8adb4039/crop/MM5DCNBUGA5DQMJQHJXG653FHIYTMMB2GA======/1600.jpg",
-   "credit": "الصورة: Getty Images",
-   "url": "https://www.goal.com/en/news/four-options-the-unknown-position-in-barcelona-s-line-up-for-the-catalan-derby/blt5d89f4add0accfbf",
-   "time": "2026-12-30T14:51:28.063Z"
-  },
-  {
-   "id": "goal-1voh9fi",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "'The Moroccans weren't happy with me, but I don't give a shit'.",
-   "image": "https://assets.goal.com/images/v3/blt953eeed524be8f62/crop/MM5DEMJYG45DCMRTGA5G433XMU5DCOJ2GA======/Scherm%C2%ADafbeelding%202026-12-30%20om%2015.36.46.png",
-   "credit": "الصورة: Ziggo",
-   "url": "https://www.goal.com/en/news/the-moroccans-weren-t-happy-with-me-but-i-don-t-give-a-shit/bltf19663d05bee5881",
-   "time": "2026-12-30T14:38:10.225Z"
   },
   {
    "id": "skysports-1qifa60",
@@ -228,16 +318,6 @@
    "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259",
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "time": "2026-12-30T12:00:00.000Z"
-  },
-  {
-   "id": "skysports-iq3lde",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Brighton latest: Hurzeler happy with 'incredible' set-piece prowess.",
-   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-brighton-club-blog_7326693.jpg?20260820165121",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
    "time": "2026-12-30T12:00:00.000Z"
   },
   {
@@ -311,26 +391,6 @@
    "time": "2026-12-30T11:00:00.000Z"
   },
   {
-   "id": "bbc-1qqkeho",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Fifa said NI players needed British passport in 2006. Fifa, world football's governing body, told the Irish Football Association that only players with a British passport could play for Northern Ireland in 2006.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/97ce/live/5e56fdc0-0390-11f2-961e-b970dd85c568.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c8wyydpyw7gqo",
-   "time": "2026-12-30T10:31:39.000Z"
-  },
-  {
-   "id": "bbc-1883cl7",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Rangers set to offer Raskin new deal - Gossip. Rangers to discuss new contract with Nicolas Raskin, while Gornik Zabrze aim to secure on-loan Celtic midfielder Paulo Bernardo on permanent deal.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/47ef/live/1c55a7a0-0435-11f2-b462-6bbda1ac84cb.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c3n00j4wlq51o",
-   "time": "2026-12-30T09:43:08.000Z"
-  },
-  {
    "id": "fourfourtwo-tahrou",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -339,16 +399,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/youd-be-getting-dressed-and-someones-cut-your-gear-up-you-never-went-into-work-with-your-best-gear-neil-sullivan-on-the-chaos-of-wimbledons-crazy-gang",
    "time": "2026-12-30T09:00:00.000Z"
-  },
-  {
-   "id": "bbc-x8jsve",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Santos goalkeeper and baby son die in speedboat accident. Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b28d/live/6749b9e0-0426-11f2-9be4-255d8ae9759a.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego",
-   "time": "2026-12-30T08:23:09.000Z"
   },
   {
    "id": "fabrizioromano-jz5sk",
@@ -369,56 +419,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/competition/ranked-the-10-most-exciting-storylines-in-world-football-for-2027",
    "time": "2026-12-30T07:00:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-c51tmy",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Watch Everton vs Manchester City for FREE: Live streams.",
-   "image": "https://cdn.mos.cms.futurecdn.net/9Nvrfmum6AL6ouc54pF8Am-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/watch-everton-vs-manchester-city-premier-league-2026-27-free",
-   "time": "2026-12-29T17:15:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-3flwto",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "“I was at the highest moment of my career and then it came crashing down” Lewis Ferguson remembers devastating ACL injury before the Euros with Scotland and the comeback that followed.",
-   "image": "https://cdn.mos.cms.futurecdn.net/Mqe3ZDFNqDKsSWzqdBVA5E-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/person/player/i-was-at-the-highest-moment-of-my-career-and-then-it-came-crashing-down-lewis-ferguson-remembers-devastating-acl-injury-before-the-euros-with-scotland-and-the-comeback-that-followed",
-   "time": "2026-12-29T17:00:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-1gtkpv2",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Watch Hull City vs Leeds United: Live streams and TV details.",
-   "image": "https://cdn.mos.cms.futurecdn.net/txS5mBDjGGZaZEXNK3mjoV-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/watch-hull-city-vs-leeds-united-premier-league-2026-27",
-   "time": "2026-12-29T16:45:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-ddb9av",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "How to watch Tottenham Hotspur vs Brighton: Live streams.",
-   "image": "https://cdn.mos.cms.futurecdn.net/bNT9yrcTfdTnsTQg2Q2SA5-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-brighton-premier-league-2026-27",
-   "time": "2026-12-29T16:30:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-c9a5gv",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "\"Saudi stadiums need to be fuller - and I have no idea where viral bulldog story came from!\" Fabinho reveals what the Saudi Pro League is still missing and sets the record straight on his bulldogs.",
-   "image": "https://cdn.mos.cms.futurecdn.net/2CJeoCrwHo5EBHLHQ5UkxA-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/person/player/saudi-stadiums-need-to-be-fuller-and-i-have-no-idea-where-viral-bulldog-story-came-from-fabinho-reveals-what-the-saudi-pro-league-is-still-missing-and-sets-the-record-straight-on-his-bulldogs",
-   "time": "2026-12-29T13:00:00.000Z"
   },
   {
    "id": "fabrizioromano-101czio",

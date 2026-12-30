@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-30T09:31:54.078Z",
+ "updated_at": "2026-12-30T10:33:10.777Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,24 +61,114 @@
  ],
  "posts": [
   {
-   "id": "goal-vo28t",
+   "id": "goal-2n8no6",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "What did Premier League clubs buy in 2026? Marmoush gone, Enzo stumbles and Isak struggles. In a season now told more as a financial legend than a sporting contest, Premier League clubs spent sums unprecedented in the history of the game. Hundreds of millions poured into deals hailed as \"the perfect signing\" and \"the star who…",
-   "image": "https://assets.goal.com/images/v3/getty-2310793785/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2310793785.jpg",
+   "text": "\"I had something similar with Undav\": Woltemade hails Juve team-mate. After a difficult start at Juventus, Nick Woltemade has become the talk of Italy. He has struck up a particularly strong understanding with one team-mate.",
+   "image": "https://assets.goal.com/images/v3/getty-2309297953/crop/MM5DGNRZGA5DEMBXGY5G433XMU5DAORRHEYQ====/GettyImages-2309297953.jpg",
    "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/what-did-premier-league-clubs-buy-in-2026-marmoush-gone-enzo-stumbles-and-isak-struggles/blt7c8fcc265d6fccc9",
-   "time": "2026-12-30T09:18:31.988Z"
+   "url": "https://www.goal.com/en/news/i-had-something-similar-with-deniz-undav-nick-woltemade-hails-juventus-team-mate-and-makes-his-critics-look-foolish/blt0d59f8facf9d5d40",
+   "time": "2026-12-30T10:20:47.569Z"
   },
   {
-   "id": "goal-39slpz",
+   "id": "goal-9hwx2u",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Del Piero proposes radical 10-vs-10 rule change to fix 'boring' modern football. Italian football icon Alessandro Del Piero has sparked a massive debate by suggesting a radical structural change to the beautiful game. The Juventus legend believes that reducing the number of players on the pitch could be the key to unlocking…",
-   "image": "https://assets.goal.com/images/v3/bltc4fd659fef648346/crop/MM5DCOJRHA5DCMBXHE5G433XMU5DCORQ/del%20piero.jpg",
+   "text": "Yerry Mina offered to Inter after being left out of Cagliari squad. Yerry Mina will leave Cagliari before the transfer window closes. The Colombian centre-back, who is no longer part of their plans, has been offered to Inter.",
+   "image": "https://assets.goal.com/images/v3/getty-2302285038/crop/MM5DENRYGI5DCNJQHE5G433XMU5DAORRGQ3Q====/GettyImages-2302285038.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/yerry-mina-offered-to-inter-after-being-left-out-of-cagliari-squad/blt7cb49a758b1df583",
+   "time": "2026-12-30T10:07:14.164Z"
+  },
+  {
+   "id": "goal-w0zh6s",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "'Suffering on his face': Real Madrid legend urges fans to back Vinicius, says everything could change if he shines. Pedja Mijatovic, the former Real Madrid legend who scored the goal that won the club's seventh European title, has defended Vinicius Junior. He urged the fans to give the Brazilian their support and trust during…",
+   "image": "https://assets.goal.com/images/v3/blta0dd203dd7306eee/crop/MM5DCNBUGA5DQMJQHJXG653FHI4DAORQ/1600.jpg",
    "credit": "الصورة: Getty Images",
-   "url": "https://www.goal.com/en/news/alessandro-del-piero-juventus-10-vs-10-football/blt42f1247ed1f65a12",
-   "time": "2026-12-30T09:13:20.061Z"
+   "url": "https://www.goal.com/en/news/suffering-on-his-face-real-madrid-legend-urges-fans-to-back-vinicius-says-everything-could-change-if-he-shines/blt48736328080148d0",
+   "time": "2026-12-30T10:03:32.281Z"
+  },
+  {
+   "id": "skysports-1mrzl6j",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Man City latest: Maresca coy on 'keeper choice - Should Rulli keep his place?.",
+   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2026-12-30T10:00:00.000Z"
+  },
+  {
+   "id": "goal-b1dv5o",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Madrid rejects free transfer offer for surprise Liverpool defender. Real Madrid have reportedly turned down the chance to secure Liverpool defender Joe Gomez on a free transfer next summer. Despite the England international’s wealth of experience and impending contract expiry, the Spanish giants are looking in a different…",
+   "image": "https://assets.goal.com/images/v3/getty-2309724506/crop/MM5DKMBXGY5DEOBVGU5G433XMU5DAORSGE3Q====/GettyImages-2309724506.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/real-madrid-liverpool-jose-mourinho-free-transfer-joe-gomez/blt25fac2578f51431b",
+   "time": "2026-12-30T09:49:06.735Z"
+  },
+  {
+   "id": "goal-1tddzp1",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Del Piero: \"Football is boring, better to play 10 against 10\".",
+   "image": "https://assets.goal.com/images/v3/blt675cb78140c5ae83/getty-2252238928.jpg",
+   "credit": "الصورة: (C)Getty Images",
+   "url": "https://www.goal.com/en/news/del-piero-football-is-boring-better-to-play-10-against-10/bltda9ad7a21d3a57e5",
+   "time": "2026-12-30T09:45:57.021Z"
+  },
+  {
+   "id": "goal-19nnkiv",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "After Manchester United, Carrick in the frame for new Premier League challenge. Former Manchester United manager Michael Carrick has emerged as a candidate for a swift return to management with Fulham, should the London club's hierarchy decide to sack Spaniard Álvaro Arbeloa after a slump in results that has dragged the team…",
+   "image": "https://assets.goal.com/images/v3/getty-2303713661/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2303713661.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/after-manchester-united-carrick-in-the-frame-for-new-premier-league-challenge/bltebc77dc15bc04603",
+   "time": "2026-12-30T09:44:17.020Z"
+  },
+  {
+   "id": "bbc-1883cl7",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Rangers set to offer Raskin new deal - Gossip. Rangers to discuss new contract with Nicolas Raskin, while Gornik Zabrze aim to secure on-loan Celtic midfielder Paulo Bernardo on permanent deal.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/47ef/live/1c55a7a0-0435-11f2-b462-6bbda1ac84cb.png",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c3n00j4wlq51o",
+   "time": "2026-12-30T09:43:08.000Z"
+  },
+  {
+   "id": "goal-1fpfn3v",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Transfer news LIVE: Parma eye Vitinha, Forest track Ederson, Galatasaray consider Lang. The winter transfer window in Italy officially opens on Monday 28 December 2026, a few days earlier than usual. Deals must be completed by 8pm on 1 February 2017.",
+   "image": "https://assets.goal.com/images/v3/bltfdf85c10e96b41ea/cm%20grafica%20calciomercato%20zhegrova%20varela%20chiesa%202026%2027%2016%209.jpg",
+   "credit": "الصورة: Getty Images / Calciomercato",
+   "url": "https://www.goal.com/en/news/transfer-news-live-all-the-updates-from-28-december-to-3-january/blt6e9da7c5f456ee27",
+   "time": "2026-12-30T09:39:57.000Z"
+  },
+  {
+   "id": "goal-11n6wjd",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Juve: Spalletti calls Giuntoli about Bernasconi. Juventus are looking for a left-back, and their manager has contacted Atalanta's sporting director, with whom he has been close since their time at Napoli.",
+   "image": "https://assets.goal.com/images/v3/blt9864a0723ea2e65b/bernasconi%20juve.jpg",
+   "credit": "",
+   "url": "https://www.goal.com/en/news/juventus-spalletti-calls-giuntoli-about-bernasconi-as-transfer-talks-emerge/blt4047beebe2bd00e2",
+   "time": "2026-12-30T09:38:47.918Z"
+  },
+  {
+   "id": "goal-vdh8l0",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "New development in talks: Lukaku one step away from La Liga. Negotiations over Belgian forward Romelu Lukaku's move to La Liga have entered a new phase, in a development that boosts the chances of completing a deal the Spanish press have described as potentially the bombshell of La Liga's winter transfer window.",
+   "image": "https://assets.goal.com/images/v3/getty-2303033720/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2303033720.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/new-development-in-talks-lukaku-one-step-away-from-la-liga/blt0ab30bce0939f9dc",
+   "time": "2026-12-30T09:32:57.885Z"
   },
   {
    "id": "skysports-579mw5",
@@ -91,46 +181,6 @@
    "time": "2026-12-30T09:10:00.000Z"
   },
   {
-   "id": "goal-1n7fuuy",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Inter's Thuram wants pay rise as Tottenham watch. These are important weeks for Marcus Thuram's future. The French striker's contract expires in 2028 and he has yet to agree an extension.",
-   "image": "https://assets.goal.com/images/v3/blt174ea42adb79e8e9/WhatsApp%20Image%202026-10-27%20at%2012.00.19.jpeg",
-   "credit": "الصورة: Getty Images",
-   "url": "https://www.goal.com/en/news/gazzetta-inter-talks-with-marcus-thuram-stall-as-striker-seeks-major-pay-rise-tottenham-watching/blt3267f20d9ac22e0d",
-   "time": "2026-12-30T09:06:20.876Z"
-  },
-  {
-   "id": "goal-12m376i",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Remontada required: Raphinha puts Mbappe in an unprecedented position. Kylian Mbappe faces an exceptional challenge as 2027 begins. Raphinha has created an unusual situation in La Liga's scoring race, leaving the French star needing a historic remontada if he wants to keep the Pichichi trophy for a third season in a row and…",
-   "image": "https://assets.goal.com/images/v3/bltb334794a3f135f8b/crop/MM5DKMBQGA5DEOBRGM5G433XMU5DAORSGYYA====/GettyImages-2308740029.jpg",
-   "credit": "الصورة: (C)Getty Images",
-   "url": "https://www.goal.com/en/news/remontada-required-raphinha-puts-mbappe-in-an-unprecedented-position/blt17fa46151b938970",
-   "time": "2026-12-30T09:04:26.985Z"
-  },
-  {
-   "id": "goal-1xgsak1",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Iraola explains post-match approach with Isak. Liverpool head coach Andoni Iraola revealed why he held off speaking directly to Alexander Isak straight after the 1-1 draw with Hull City. Instead of rushing post-match conversations, the Spaniard outlined how his staff handle striker feedback ahead of Wednesday's clash at Aston…",
-   "image": "https://assets.goal.com/images/v3/getty-2311812039/crop/MM5DGMBSGU5DCNZQGI5G433XMU5DAORRHE4Q====/GettyImages-2311812039.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/liverpool-andoni-iraola-alexander-isak-hull-city-talks/bltcfaea08ba0b268a1",
-   "time": "2026-12-30T09:02:06.806Z"
-  },
-  {
-   "id": "goal-1pkyyla",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Soucek hails 'big statement' on 300th West Ham appearance. Tomas Soucek hailed West Ham United's 3-0 win at Southampton as a \"big statement\" after marking his 300th appearance with a second-half brace. The Czech midfielder's double and a Valentin Castellanos strike lifted Scott Parker's side into sixth place in the…",
-   "image": "https://assets.goal.com/images/v3/getty-2312176270/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORQ/GettyImages-2312176270.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/tomas-soucek-hails-big-statement-west-ham-sixth-300th-appearance/bltf17964d8274684f2",
-   "time": "2026-12-30T09:00:09.304Z"
-  },
-  {
    "id": "fourfourtwo-tahrou",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -139,36 +189,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/youd-be-getting-dressed-and-someones-cut-your-gear-up-you-never-went-into-work-with-your-best-gear-neil-sullivan-on-the-chaos-of-wimbledons-crazy-gang",
    "time": "2026-12-30T09:00:00.000Z"
-  },
-  {
-   "id": "goal-1j1zlhi",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"Real will be there\": Bayern face crucial months. Bayern Munich have reportedly already opened talks with Michael Olise over an early contract extension.",
-   "image": "https://assets.goal.com/images/v3/getty-2307760183/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2307760183.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/real-madrid-will-definitely-be-there-bayern-face-crucial-months-over-michael-olise/blt4bc88a7dff7d6861",
-   "time": "2026-12-30T08:59:42.760Z"
-  },
-  {
-   "id": "goal-1f8k44e",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Maresca: If we don't win, we don't lose, and here's what needs to be done with Haaland. Everton ended Manchester City's winning run after holding them to a goalless draw (0-0) at the Hill Dickinson Stadium on Tuesday in the Premier League.",
-   "image": "https://assets.goal.com/images/v3/getty-2311260206/crop/MM5DENRUGA5DCNBYGU5G433XMU5DMNRQHIYA====/GettyImages-2311260206.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/maresca-if-we-don-t-win-we-don-t-lose-and-here-s-what-needs-to-be-done-with-haaland/bltd6b6f663dc9cc91a",
-   "time": "2026-12-30T08:55:55.075Z"
-  },
-  {
-   "id": "goal-1dtvyh3",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Juve, Yildiz has doubts: PSG offer 6 million a season but he wants 10 million.",
-   "image": "https://assets.goal.com/images/v3/bltba292d753eea7410/grafica.calciomercato.yildiz.psg.2026.16.9.jpg",
-   "credit": "الصورة: Calciomercato/Getty Images",
-   "url": "https://www.goal.com/en/news/corriere-dello-sport-yildiz-has-doubts-as-psg-offer-6-million-a-season-but-he-wants-10-million/blt73a85dcce66e3931",
-   "time": "2026-12-30T08:53:40.930Z"
   },
   {
    "id": "bbc-x8jsve",
@@ -255,19 +275,9 @@
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
    "text": "PL talking points: Man Utd set for six-pointer as Arbeloa faces Arsenal test.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-talking-points_7443834.jpg?20261229191022",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league_7444279.jpg?20261230103013",
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
-   "time": "2026-12-29T23:16:00.000Z"
-  },
-  {
-   "id": "skysports-1mrzl6j",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Man City latest: Maresca stays coy on goalkeeper choice.",
-   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "time": "2026-12-29T23:16:00.000Z"
   },
   {
@@ -311,14 +321,14 @@
    "time": "2026-12-29T22:58:30.000Z"
   },
   {
-   "id": "bbc-1pb1q9a",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Chelsea open to selling Fofana - Wednesday's gossip. Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/537d/live/36c53180-03ba-11f2-94e4-85c06d6c7043.png",
+   "id": "skysports-116lfze",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Hull latest: Defender Mendy facing four weeks out with hamstring injury.",
+   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-hull-city-club-blog_7326699.jpg?20260820165339",
    "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo",
-   "time": "2026-12-29T22:32:54.000Z"
+   "url": "https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "time": "2026-12-29T22:30:00.000Z"
   },
   {
    "id": "skysports-lrqm3q",
@@ -349,16 +359,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "time": "2026-12-29T22:17:00.000Z"
-  },
-  {
-   "id": "skysports-1wse496",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Rulli earns Man City draw with Everton after replacing Donnarumma. Everton were the better team as they drew 0-0 with a lacklustre Manchester City side who had Geronimo Rulli to thank for the point having replaced Gianluigi Donnarumma.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-geronimo-rulli-premier-league_7444044.jpg?20261229221416",
-   "credit": "",
-   "url": "https://www.skysports.com/football/everton-vs-manchester-city/report/559617",
-   "time": "2026-12-29T22:15:00.000Z"
   },
   {
    "id": "fourfourtwo-c51tmy",

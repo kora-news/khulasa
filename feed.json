@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-31T14:48:30.059Z",
+ "updated_at": "2026-12-31T15:38:55.327Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,96 @@
  ],
  "posts": [
   {
+   "id": "goal-1xm3gqj",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Former Barcelona and Arsenal star set for painful exit.",
+   "image": "https://assets.goal.com/images/v3/bltbc81f7a48418daf4/crop/MM5DIMJWGQ5DEMZUGI5G433XMU5DAORTGM4A====/imago0009783367h.jpg",
+   "credit": "",
+   "url": "https://www.goal.com/en/news/former-barcelona-and-arsenal-star-set-for-painful-exit/bltda7325b278e38f60",
+   "time": "2026-12-31T15:38:32.740Z"
+  },
+  {
+   "id": "goal-1cqreph",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Laporta sets out three fiery wishes for Barcelona in 2027. As the curtain comes down on 2026, Barcelona president Joan Laporta has revealed his three wishes for the new year, 2027.",
+   "image": "https://assets.goal.com/images/v3/getty-2291170517/crop/MM5DCOJTGY5DCMBYHE5G433XMU5DKNJ2GEYTC===/GettyImages-2291170517.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/laporta-sets-out-three-fiery-wishes-for-barcelona-in-2027/blt14ec4af627507c14",
+   "time": "2026-12-31T15:37:19.115Z"
+  },
+  {
+   "id": "goal-cwwczq",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Courtois sends message to Real Madrid fans after injury and reveals return date. Real Madrid's open training session on Thursday turned into moments of worry and anxious waiting when Belgian goalkeeper Thibaut Courtois sprained his right ankle at the Alfredo Di Stéfano Stadium. The injury leaves Los Blancos facing a significant…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087639606/crop/MM5DIMBZGY5DEMZQGQ5G433XMU5DAORRGEZQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ABACAPRESS",
+   "url": "https://www.goal.com/en/news/courtois-sends-message-to-real-madrid-fans-after-injury-and-reveals-return-date/bltd611fde81da31716",
+   "time": "2026-12-31T15:33:25.535Z"
+  },
+  {
+   "id": "goal-1gjt9ck",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Farke signs new Leeds deal until 2029. Leeds United have moved decisively to secure the long-term future of Daniel Farke by handing the German manager a lucrative new contract extension. The 50-year-old has committed his future to the Elland Road project until 2029 as the club continues its remarkable ascent towards the…",
+   "image": "https://assets.goal.com/images/v3/getty-2308516709/crop/MM5DGNJTGY5DCOJYHE5G433XMU5DGOBVHIZDONQ=/GettyImages-2308516709.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/daniel-farke-signs-new-leeds-united-contract-until-2029/blt1bddb7e1bb77349b",
+   "time": "2026-12-31T15:33:12.164Z"
+  },
+  {
+   "id": "bbc-ic8ibu",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Sutton's predictions v singer-songwriter & Spurs fan Nippa. BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b16b/live/44cdb5d0-03b6-11f2-857b-116d6e26972c.png",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do",
+   "time": "2026-12-31T15:32:45.000Z"
+  },
+  {
+   "id": "goal-r7ukco",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Sharkia Enppi stun Zamalek to knock them out of the Egypt Cup. Sharkia Enppi pulled off a resounding upset on Thursday, knocking Zamalek out of the Egypt Cup with a 1-0 win.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087368981/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / JNA Press",
+   "url": "https://www.goal.com/en/news/sharkia-enppi-stun-zamalek-to-knock-them-out-of-the-egypt-cup/blt9cc93d7f328dfdb3",
+   "time": "2026-12-31T15:13:49.951Z"
+  },
+  {
+   "id": "bbc-uc40jo",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "EFL preview: New year, new beginnings?. BBC Sport highlights five things to look out for in the first round of EFL fixtures in 2027.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/56d3/live/5e0680c0-0525-11f2-83aa-1be806eb3ef7.png",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cjn55xl17nl4o",
+   "time": "2026-12-31T15:05:56.000Z"
+  },
+  {
+   "id": "goal-dck742",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Al-Fateh put the finishing touches to Wijnaldum deal. The Al-Ahsa club's board are completing the required procedures ahead of a strong push in the winter transfer window, amid moves to sign Al-Ittihad's Dutch player until the end of the season.",
+   "image": "https://assets.goal.com/images/v3/getty-2306593442/crop/MM5DCNRUHA5DSMRXHJXG653FHIYTQNZ2GU4TG===/GettyImages-2306593442.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/al-fateh-put-the-finishing-touches-to-wijnaldum-deal/blt7f7d2b7d082bd397",
+   "time": "2026-12-31T15:03:45.847Z"
+  },
+  {
+   "id": "skysports-1o731i6",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Gary Neville Podcast: Man Utd have turned a corner after wins.",
+   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2026-12-31T15:00:00.000Z"
+  },
+  {
    "id": "goal-us0e0k",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -101,16 +191,6 @@
    "time": "2026-12-31T14:21:20.713Z"
   },
   {
-   "id": "goal-je9pjk",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Milan, Endrick did not train with Real Madrid. With Endrick at the centre of transfer speculation and Milan ready to make another offer, the Brazilian missed Real Madrid training today.",
-   "image": "https://assets.goal.com/images/v3/blt894a6d5113161616/endrick.jpg",
-   "credit": "",
-   "url": "https://www.goal.com/en/news/milan-endrick-did-not-train-with-real-madrid/bltcf6cf9b756941c42",
-   "time": "2026-12-31T14:11:44.386Z"
-  },
-  {
    "id": "skysports-1frz04o",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -119,16 +199,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
    "time": "2026-12-31T14:10:00.000Z"
-  },
-  {
-   "id": "goal-1mxc15l",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Lewandowski returns to train at Barcelona: what's the story?. A report on Thursday has revealed why Polish striker Robert Lewandowski, who plays for Chicago Fire, was seen at the Ciutat Esportiva Joan Gamper.",
-   "image": "https://assets.goal.com/images/v3/getty-2306419870/crop/MM5DGMZRGI5DCOBWGM5G433XMU5DGNRQHIZDI===/GettyImages-2306419870.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/lewandowski-returns-to-train-at-barcelona-what-s-the-story/blt9105af8a357b7063",
-   "time": "2026-12-31T14:02:15.199Z"
   },
   {
    "id": "skysports-21g1im",
@@ -161,26 +231,6 @@
    "time": "2026-12-31T13:59:50.000Z"
   },
   {
-   "id": "goal-mplu3o",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"Like Messi\": Arsenal secure record-breaker's future with long-term contract. Arsenal have announced that young talent Max Dowman has signed the first long-term professional contract of his career after celebrating his 17th birthday on Thursday. The deal secures the future of one of the brightest rising talents in English…",
-   "image": "https://assets.goal.com/images/v3/getty-2307399577/crop/MM5DGMBVG45DCNZSGA5G433XMU5DAORRGU4Q====/GettyImages-2307399577.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/like-messi-arsenal-secure-record-breaker-s-future-with-long-term-contract/blt024dc98b0a8739f4",
-   "time": "2026-12-31T13:38:00.023Z"
-  },
-  {
-   "id": "goal-fb8331",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Dowman signs first pro Arsenal contract as wonderkid celebrates 17th birthday. Arsenal have officially secured the future of their most exciting young prospect, confirming that Max Dowman has signed his first professional contract with the club. The announcement comes on the player's 17th birthday, marking a significant…",
-   "image": "https://assets.goal.com/images/v3/getty-2311969942/crop/MM5DGMZRGI5DCOBWGM5G433XMU5DIORRGAYA====/GettyImages-2311969942.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/max-dowman-signs-first-arsenal-contract-17th-birthday/blte36c7d0a9175434d",
-   "time": "2026-12-31T13:26:29.040Z"
-  },
-  {
    "id": "bbc-11im9nj",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -189,26 +239,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/c6gmm84yxd83o",
    "time": "2026-12-31T13:25:23.000Z"
-  },
-  {
-   "id": "goal-1c35on8",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Inzaghi's agent shuts down Atletico Madrid speculation with fiery response. Federico Pastorello, the agent of Italian coach Simone Inzaghi, Al-Hilal's head coach, has put an end to speculation linking his client with a move to Spanish side Atletico Madrid, insisting that talk of a switch to the capital club is not based on any…",
-   "image": "https://assets.goal.com/images/v3/getty-2310372066/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DCNBUHIYA====/GettyImages-2310372066.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/inzaghi-s-agent-shuts-down-atletico-madrid-speculation-with-fiery-response/bltf936c3ce328068d2",
-   "time": "2026-12-31T13:19:15.761Z"
-  },
-  {
-   "id": "goal-1glq8k4",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Old injury site? Real Madrid issue official statement after worrying Courtois fall. Real Madrid were dealt a major blow at the end of 2026 after it was confirmed that their Belgian goalkeeper Thibaut Courtois will be out for several weeks, having picked up an injury during the team's open training session on Thursday at the…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087639382/crop/MM5DGNRQGA5DEMBSGU5G433XMU5DINBWHIZTS===/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Alberto Gardin",
-   "url": "https://www.goal.com/en/news/old-injury-site-real-madrid-issue-official-statement-after-worrying-courtois-fall/blt156627a79d135e03",
-   "time": "2026-12-31T13:12:20.458Z"
   },
   {
    "id": "fourfourtwo-3uxeko",
@@ -239,16 +269,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o",
    "time": "2026-12-31T12:49:00.000Z"
-  },
-  {
-   "id": "skysports-1o731i6",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Man Utd latest: Mainoo focused on playing his part in United improvement.",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2026-12-31T12:48:00.000Z"
   },
   {
    "id": "skysports-upo9tm",
@@ -349,26 +369,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/the-story-of-2026-in-fourfourtwo-covers",
    "time": "2026-12-31T11:00:00.000Z"
-  },
-  {
-   "id": "bbc-1cois09",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Maguire penalty award at Arsenal was incorrect - panel. Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c51c/live/6bc40eb0-0437-11f2-867a-3f6d23f2a099.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo",
-   "time": "2026-12-31T10:02:13.000Z"
-  },
-  {
-   "id": "bbc-kek60x",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Oxford appoint Appleton as interim head coach. Oxford United appoint former boss Michael Appleton as their interim head coach.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c5b2/live/81d40f00-03bc-11f2-a841-eb6a387cfc73.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6899g1g44zpo",
-   "time": "2026-12-31T09:37:39.000Z"
   },
   {
    "id": "fabrizioromano-8ebv6r",

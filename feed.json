@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-31T01:52:00.266Z",
+ "updated_at": "2026-12-31T05:56:58.170Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -60,6 +60,36 @@
   }
  ],
  "posts": [
+  {
+   "id": "goal-1q764an",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Arteta warns 'more to come' as Arsenal beat Fulham 2-1. Mikel Arteta warned Arsenal's title rivals that \"there's a lot more to come\" after his side fought back to beat Fulham 2-1 at Craven Cottage on Wednesday. Capitalising on Manchester City's goalless draw at Everton, the Gunners secured their first away win since…",
+   "image": "https://assets.goal.com/images/v3/getty-2312314387/crop/MM5DGNBYHA5DCOJWGI5G433XMU5DENJZHIYA====/GettyImages-2312314387.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/mikel-arteta-warns-arsenal-fight-back-beat-fulham-craven-cottage/blt122bc5d2d6a3dacd",
+   "time": "2026-12-31T05:50:32.083Z"
+  },
+  {
+   "id": "goal-zot3bo",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Pochettino hails Rashford's revival after 2-0 win over Sunderland. Manchester United boss Mauricio Pochettino has hailed Marcus Rashford's resurgence as \"the best reward\" after the forward starred in a 2-0 Premier League win over Sunderland. Linked with a January exit, the England international struck inside two minutes and set…",
+   "image": "https://assets.goal.com/images/v3/getty-2312301745/crop/MM5DEMRVGY5DCMRWHE5G433XMU5DIORRGE3A====/GettyImages-2312301745.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/mauricio-pochettino-marcus-rashford-resurgence-best-reward-man-utd-sunderland/bltd480c5e30d29b255",
+   "time": "2026-12-31T05:30:05.317Z"
+  },
+  {
+   "id": "goal-jlayz7",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Napoli outcast Lucca joins Genoa on loan with €30m option. Napoli outcast Lorenzo Lucca has been handed a Serie A lifeline after joining Daniele De Rossi's Genoa on loan until the end of the season, with a reported €30m summer purchase option included. Having struggled for minutes under Massimiliano Allegri, the Italian striker…",
+   "image": "https://assets.goal.com/images/v3/getty-2294533520/crop/MM5DENRUGA5DCNBYGU5G433XMU5DCMRRGQ5DEMZS/GettyImages-2294533520.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/napoli-outcast-lorenzo-lucca-joins-genoa-loan-purchase-option/blt8d3f3f4b60427daf",
+   "time": "2026-12-31T05:10:07.379Z"
+  },
   {
    "id": "bbc-alsw95",
    "page_id": "bbc",
@@ -271,16 +301,6 @@
    "time": "2026-12-30T22:58:00.000Z"
   },
   {
-   "id": "goal-y3rgbr",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "In numbers: Pochettino rescues Manchester United's sinking ship. Manchester United continued their Premier League revival with a 2-0 win over visitors Sunderland at Old Trafford on Wednesday, in the 18th round of the competition.",
-   "image": "https://assets.goal.com/images/v3/getty-2311933171/crop/MM5DGNRZGU5DEMBXHA5G433XMU5DAORRGI3A====/GettyImages-2311933171.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/in-numbers-pochettino-rescues-manchester-united-s-sinking-ship/blt699e4a9f1ff0a64d",
-   "time": "2026-12-30T22:53:53.931Z"
-  },
-  {
    "id": "fabrizioromano-1folvh5",
    "page_id": "fabrizioromano",
    "page_name": "Fabrizio Romano",
@@ -289,26 +309,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/marcus-rashford-sunderland-stats-gary-neville-man-united-transfer",
    "time": "2026-12-30T22:52:29.000Z"
-  },
-  {
-   "id": "goal-1ddbzdz",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "More than just a goalkeeper: why does Szczęsny hold such a special place in the hearts of Barcelona's players?. Barcelona's Polish goalkeeper Wojciech Szczęsny, 36, enjoys a special status in the Barca dressing room, despite his diminished role in the team.",
-   "image": "https://assets.goal.com/images/v3/getty-2277859050/crop/MM5DIMZWHA5DENBVG45G433XMU5DAORZG4======/GettyImages-2277859050.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/more-than-just-a-goalkeeper-why-does-szczesny-hold-such-a-special-place-in-the-hearts-of-barcelona-s-players/blte41b87cb6fa322d6",
-   "time": "2026-12-30T22:40:33.346Z"
-  },
-  {
-   "id": "goal-1agzn0l",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Arbeloa awaits the sack as Fulham weigh up four candidates to succeed him. Alvaro Arbeloa's future at Fulham now looks all but settled after his side lost to Premier League leaders Arsenal and dropped into the relegation zone. The Spaniard is nearing a surprising and premature end to his first coaching spell outside his home…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087522422/crop/MM5DIOJWGA5DENZZGA5G433XMU5DEMB2GA======/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Pro Sports Images",
-   "url": "https://www.goal.com/en/news/arbeloa-awaits-the-sack-as-fulham-weigh-up-four-candidates-to-succeed-him/bltdf18b44ea7920fdf",
-   "time": "2026-12-30T22:40:26.350Z"
   },
   {
    "id": "skysports-71x0vs",

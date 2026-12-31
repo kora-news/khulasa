@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-31T19:43:46.104Z",
+ "updated_at": "2026-12-31T20:44:54.427Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,96 @@
  ],
  "posts": [
   {
+   "id": "bbc-mod1ue",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Arsenal to rival Chelsea for Scott - Friday's gossip. Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1656/live/4ad72940-053f-11f2-b462-6bbda1ac84cb.png",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o",
+   "time": "2026-12-31T20:39:11.000Z"
+  },
+  {
+   "id": "goal-ygtqml",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Catalan poll shocks Real Madrid amid Barcelona dominance. With Joan Laporta receiving a positive rating from Barcelona fans, the results of a poll by Sport reveal a sense of satisfaction with his leadership, despite some lingering areas of concern, chief among them the club's financial situation and rising ticket and…",
+   "image": "https://assets.goal.com/images/v3/getty-2147989097/crop/MM5DEOJRGI5DCNRTHA5G433XMU5DKMBWHIYA====/GettyImages-2147989097.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/catalan-poll-shocks-real-madrid-amid-barcelona-dominance/blt5ce48d4e8ec6904e",
+   "time": "2026-12-31T20:38:28.096Z"
+  },
+  {
+   "id": "goal-v45wgf",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Fresh gift for En-Nesyri as Fissing opens fire on Ilenikhena: 'You're not Messi!'. Al-Ittihad head coach Jens Fissing, a German, has opened fire on his Nigerian striker George Ilenikhena, handing a fresh gift to Moroccan rival Youssef En-Nesyri, who is competing with him for the striker's spot in the starting line-up.",
+   "image": "https://assets.goal.com/images/v3/getty-2293694245/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORQ/GettyImages-2293694245.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/fresh-gift-for-en-nesyri-as-fissing-opens-fire-on-ilenikhena-you-re-not-messi/blt324289ff994277c2",
+   "time": "2026-12-31T20:35:57.902Z"
+  },
+  {
+   "id": "goal-1i3fxis",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Video: Hamdallah shows off special shirt and reveals why he did not celebrate becoming all-time top scorer. Al-Taawoun's Moroccan striker Abderrazak Hamdallah has revealed why he did not celebrate the goal against his former club Al-Ittihad that made him the all-time top scorer in the Roshn Saudi League.",
+   "image": "https://assets.goal.com/images/v3/getty-2311749416/crop/MM5DGOBWGI5DEMJXGI5G433XMU5DAORSGAYQ====/GettyImages-2311749416.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/video-hamdallah-shows-off-special-shirt-and-reveals-why-he-did-not-celebrate-becoming-all-time-top-scorer/blte2f0712dad582d66",
+   "time": "2026-12-31T20:14:01.766Z"
+  },
+  {
+   "id": "goal-dyqtns",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Parkinson to join LMA 1,000 Club. Wrexham manager Phil Parkinson is preparing for a landmark moment in his career as he reaches a significant coaching milestone on New Year's Day. The experienced tactician will oversee his 1,000th competitive match when the Red Dragons travel to face his former club, Bolton Wanderers.",
+   "image": "https://assets.goal.com/images/v3/getty-2312153019/crop/MM5DEOJSHA5DCNRUG45G433XMU5DGOBTHIZDEMQ=/GettyImages-2312153019.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/phil-parkinson-joins-lma-hall-of-fame-1000-club/blt0848be407e452cef",
+   "time": "2026-12-31T20:12:27.849Z"
+  },
+  {
+   "id": "bbc-1d2s73f",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Everton to open talks with Espanyol striker Fernandez. Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0b8b/live/77556910-0552-11f2-83aa-1be806eb3ef7.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o",
+   "time": "2026-12-31T20:03:49.000Z"
+  },
+  {
+   "id": "goal-qkylqv",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "The truth about Hamdallah and Majed Abdullah's numbers: who is the Saudi league's all-time top scorer?. Moroccan striker Abderrazak Hamdallah has sparked widespread debate in Saudi Arabia after scoring the equaliser for his side Al-Taawoun against Al-Ittihad in the Roshn Saudi League, writing his name in bold letters in the…",
+   "image": "https://assets.goal.com/images/v3/getty-2311749416/crop/MM5DGOBWGI5DEMJXGI5G433XMU5DAORSGAYQ====/GettyImages-2311749416.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/the-truth-about-hamdallah-and-majed-abdullah-s-numbers-who-is-the-saudi-league-s-all-time-top-scorer/blt1a890ef860e85a7a",
+   "time": "2026-12-31T19:58:14.342Z"
+  },
+  {
+   "id": "goal-1q464yz",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Official: Al-Hilal confirm Inzaghi's status for Al-Nassr clash. Al-Hilal have settled whether their Italian coach Simone Inzaghi will take charge of the team in the Riyadh derby against neighbours and arch-rivals Al-Nassr.",
+   "image": "https://assets.goal.com/images/v3/getty-2310372273/crop/MM5DGMZTG45DCOBXG45G433XMU5DAORRGMZTQ===/GettyImages-2310372273.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/official-al-hilal-confirm-inzaghi-s-status-for-al-nassr-clash/bltdb0b2343afbc0eff",
+   "time": "2026-12-31T19:56:44.688Z"
+  },
+  {
+   "id": "bbc-1v2uhg4",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Black football pioneer Stacey dies aged 82. Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3a5e/live/1f6473f0-0556-11f2-b5a2-f7416d5255fa.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo",
+   "time": "2026-12-31T19:48:17.000Z"
+  },
+  {
    "id": "goal-1q2feyj",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -91,36 +181,6 @@
    "time": "2026-12-31T19:26:49.869Z"
   },
   {
-   "id": "goal-ugywaj",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "After a long wait, Real Madrid complete a new signing. Real Madrid announced on Thursday evening that they had signed young player JJ Gabriel from Manchester United.",
-   "image": "https://assets.goal.com/images/v3/getty-2300846936/crop/MM5DENJXGY5DCNBUHE5G433XMU5DCNRRGY5DK===/GettyImages-2300846936.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/after-a-long-wait-real-madrid-complete-a-new-signing/bltb1e772fa3b064c82",
-   "time": "2026-12-31T19:17:50.932Z"
-  },
-  {
-   "id": "goal-1am7oj",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Messi trains with Argentine club. With Major League Soccer on a break, Lionel Messi has returned to Argentina to spend his holiday and keep up his training.",
-   "image": "https://assets.goal.com/images/v3/getty-2310245528/crop/MM5DEOBSHE5DCNJZGE5G433XMU5DAORRGQ3Q====/GettyImages-2310245528.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/messi-trains-with-argentine-club/blt0ab78a58acb66f90",
-   "time": "2026-12-31T19:14:36.680Z"
-  },
-  {
-   "id": "goal-fi0ilh",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "AS FAR officially part ways with coach as 'interim' replacement steps in. Morocco's AS FAR announced on Thursday that they have parted ways by mutual consent with Portuguese coach Pedro Gonçalves, ending his spell in charge of the military club's technical staff. The decision came a day after the team lost to Wydad AC in the…",
-   "image": "https://assets.goal.com/images/v3/getty-1665416496/crop/MM5DGNJQGQ5DCOJXGE5G433XMU5DAORRHAZQ====/GettyImages-1665416496.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/as-far-officially-part-ways-with-coach-as-interim-replacement-steps-in/blt4a5544dd92c09083",
-   "time": "2026-12-31T19:09:23.162Z"
-  },
-  {
    "id": "bbc-18slvey",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -131,34 +191,14 @@
    "time": "2026-12-31T19:07:30.000Z"
   },
   {
-   "id": "goal-1hj89al",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Endrick sidelined for five months after foot fracture. Real Madrid's attacking options have been dealt a significant blow on the final day of the year, with Brazilian sensation Endrick confirmed to be facing a long spell on the sidelines. The young forward has suffered a serious foot injury that will not only keep him out of…",
-   "image": "https://assets.goal.com/images/v3/getty-2309810934/crop/MM5DEOBQGA5DCNJXGU5G433XMU5DAORSGUZQ====/GettyImages-2309810934.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/endrick-real-madrid-injury-fractured-foot/bltb0202182aaf12c06",
-   "time": "2026-12-31T18:46:05.068Z"
-  },
-  {
-   "id": "goal-pu9z1s",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "What have Barcelona got to do with it? Alvarez bids farewell to 2026 with cryptic message. Argentine player Julian Alvarez is bidding farewell to a difficult year full of ups and downs, having gone from a star who enjoyed the trust of Atletico Madrid fans to a player facing a major challenge to restore his standing at the club…",
-   "image": "https://assets.goal.com/images/v3/getty-2307268380/crop/MM5DCNZRGI5DSNRTHJXG653FHI2DQMB2GE4DO===/GettyImages-2307268380.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/what-have-barcelona-got-to-do-with-it-alvarez-bids-farewell-to-2026-with-cryptic-message/blt59bc628307efea3f",
-   "time": "2026-12-31T18:29:11.429Z"
-  },
-  {
-   "id": "goal-znfkh7",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Video: Hamdallah's \"greatest love\" Al-Ittihad crown him Roshn Saudi League's all-time top scorer. Al-Ittihad have crowned their former Moroccan striker Abderrazak Hamdallah as the all-time top scorer in the Roshn Saudi League, after conceding the most important goal of his career to him.",
-   "image": "https://assets.goal.com/images/v3/getty-2299198479/crop/MM5DEMRSGQ5DCMRVGE5G433XMU5DAORSGEZQ====/GettyImages-2299198479.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/video-hamdallah-s-greatest-love-al-ittihad-crown-him-roshn-saudi-league-s-all-time-top-scorer/bltf05e04a60afc14be",
-   "time": "2026-12-31T18:22:24.538Z"
+   "id": "bbc-1qgcrzr",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Football Daily. Rick & Lloyd ask an ex-player, a journalist, and a tactics analyst for their predictions.",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pv9s53.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sounds/play/m0035ynj",
+   "time": "2026-12-31T17:26:00.000Z"
   },
   {
    "id": "skysports-1o731i6",
@@ -301,26 +341,6 @@
    "time": "2026-12-31T15:53:48.000Z"
   },
   {
-   "id": "bbc-ic8ibu",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Sutton's predictions v singer-songwriter & Spurs fan Nippa. BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b16b/live/44cdb5d0-03b6-11f2-857b-116d6e26972c.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do",
-   "time": "2026-12-31T15:32:45.000Z"
-  },
-  {
-   "id": "bbc-uc40jo",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "EFL preview: New year, new beginnings?. BBC Sport highlights five things to look out for in the first round of EFL fixtures in 2027.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/56d3/live/5e0680c0-0525-11f2-83aa-1be806eb3ef7.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cjn55xl17nl4o",
-   "time": "2026-12-31T15:05:56.000Z"
-  },
-  {
    "id": "fourfourtwo-1vshcgo",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -349,26 +369,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/player/im-fit-and-training-for-the-next-step-whether-that-means-playing-for-france-winning-the-champions-league-or-just-enjoying-the-game-former-manchester-united-star-paul-pogba-outlines-future-plans-at-summit",
    "time": "2026-12-31T14:00:00.000Z"
-  },
-  {
-   "id": "bbc-dqk1d2",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Farke signs new Leeds deal until 2029. Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/96ea/live/2441be00-051f-11f2-8926-5b8e201ee494.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o",
-   "time": "2026-12-31T13:59:50.000Z"
-  },
-  {
-   "id": "bbc-11im9nj",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Mackay brought belief back to Blackburn. BBC Radio Lancashire's Andy Bayes reflects on the life of ex-Blackburn Rovers manager Don Mackay, who has died aged 86.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/df5c/live/f4ddccf0-0517-11f2-8c99-63d4bb1b0bbe.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6gmm84yxd83o",
-   "time": "2026-12-31T13:25:23.000Z"
   },
   {
    "id": "fourfourtwo-3uxeko",

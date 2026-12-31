@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-31T05:56:58.170Z",
+ "updated_at": "2026-12-31T06:16:19.527Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -60,6 +60,26 @@
   }
  ],
  "posts": [
+  {
+   "id": "goal-dlac4v",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "'We believe in him!' - Bassey backs Arbeloa as Fulham end 2026 in drop zone. Fulham goalscorer Calvin Bassey has rallied behind under-pressure boss Alvaro Arbeloa despite the club ending 2026 in the Premier League relegation zone after a 2-1 loss to Arsenal. The defender gave his side an early lead at Craven Cottage before…",
+   "image": "https://assets.goal.com/images/v3/getty-2312301655/crop/MM5DGNBUGA5DCOJTGU5G433XMU5DMORTHAZQ====/GettyImages-2312301655.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/calvin-bassey-rallies-behind-alvaro-arbeloa-fulham-relegation-zone/blt00c1974d4b3e1142",
+   "time": "2026-12-31T06:10:10.731Z"
+  },
+  {
+   "id": "goal-1bbpvsx",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Karl had to surrender driving licence. Lennart Karl once failed his driving theory test twice. Now he has had to surrender his licence. Despite Champions League struggles, Bayern top UEFA's five-year club rankings. Bayern news and rumours.",
+   "image": "https://assets.goal.com/images/v3/getty-2308908443/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2308908443.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/things-aren-t-going-well-for-lennart-karl-18-year-old-had-to-surrender-driving-licence-or-bayern-munich-news-and-rumours/bltc4dfbe07f7d741c8",
+   "time": "2026-12-31T06:07:52.977Z"
+  },
   {
    "id": "goal-1q764an",
    "page_id": "goal",
@@ -269,26 +289,6 @@
    "credit": "الصورة: Getty Images Sport",
    "url": "https://www.goal.com/en/news/from-stars-to-youngsters-new-injury-rocks-al-nassr-ahead-of-al-hilal-derby/blt729735eebf0341bc",
    "time": "2026-12-30T23:12:46.952Z"
-  },
-  {
-   "id": "goal-l59nxg",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Video: \"Worst penalty ever\" as Bruno Fernandes miss sparks fan fury. English fans described the penalty missed by Manchester United's Bruno Fernandes against Sunderland on Wednesday as \"the worst ever\".",
-   "image": "https://assets.goal.com/images/v3/getty-2311456515/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2311456515.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/video-worst-penalty-ever-as-bruno-fernandes-miss-sparks-fan-fury/blt7c2a9ee3676fbd41",
-   "time": "2026-12-30T23:07:57.114Z"
-  },
-  {
-   "id": "goal-g0t3xd",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "'Hadj Moussa puts Feyenoord under pressure as club give ground in Besiktas talks'.",
-   "image": "https://assets.goal.com/images/v3/blta16337fc05537ff1/crop/MM5DKMBQGI5DEOBRGQ5G433XMU5DAORQ/imago1087398020h.jpg",
-   "credit": "الصورة: Imago",
-   "url": "https://www.goal.com/en/news/anis-hadj-moussa-puts-feyenoord-under-pressure-as-club-give-ground-in-besiktas-talks/blt8c6f2a8f5437280d",
-   "time": "2026-12-30T23:00:44.803Z"
   },
   {
    "id": "skysports-1phj4ys",

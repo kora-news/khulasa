@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-31T11:33:57.294Z",
+ "updated_at": "2026-12-31T12:35:26.101Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,24 +61,164 @@
  ],
  "posts": [
   {
-   "id": "goal-14kpxfn",
+   "id": "goal-13lwr3o",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Chiesa opens up on 'difficult' Liverpool spell after scoring in historic Villa win. Federico Chiesa has opened up on the \"difficult\" period he has endured at Anfield after marking his return to the scoresheet with a remarkable impact against Aston Villa. The Italian forward, who has struggled for consistency and fitness since…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087632707/crop/MM5DIMRUGA5DEMZYGU5G433XMU5DCORQ/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Propaganda Photo",
-   "url": "https://www.goal.com/en/news/federico-chiesa-liverpool-aston-villa-comeback/blt13553ecdfe3f3d2c",
-   "time": "2026-12-31T11:19:55.330Z"
+   "text": "Awaiting official announcement: Barcelona reach 'almost complete' agreement on Moroccan deal. Barcelona have moved a step closer to signing a Moroccan talent who has caught the eye recently, despite negotiations stalling in previous days.",
+   "image": "https://assets.goal.com/images/v3/getty-2193300218/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DIMJVHI4Q====/GettyImages-2193300218.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/awaiting-official-announcement-barcelona-reach-almost-complete-agreement-on-moroccan-deal/blt266ba4bafea6d973",
+   "time": "2026-12-31T12:27:36.713Z"
   },
   {
-   "id": "goal-1ega15l",
+   "id": "skysports-17j25vr",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Transfer Centre LIVE! 'Arsenal to rival Chelsea for Bournemouth's Scott'.",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-alex-scott-bournemouth_7334758.jpg?20260829154710",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "time": "2026-12-31T12:14:00.000Z"
+  },
+  {
+   "id": "bbc-5qyf7v",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Arsenal's Dowman signs first professional contract. Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e9bd/live/13a2e400-044a-11f2-b2f2-99ab563de293.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo",
+   "time": "2026-12-31T12:01:21.000Z"
+  },
+  {
+   "id": "goal-1f2lovs",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "\"Their arrogance is on show again\": Catalan broadside at Real Madrid over 2030 World Cup final. Real Madrid have come under fresh fire over their insistence on hosting the 2030 World Cup final at the Santiago Bernabeu, just hours after former FIFA president Joseph Blatter launched scathing criticism of the club.",
-   "image": "https://assets.goal.com/images/v3/blt946efd56830d92b9/crop/MM5DGOBUGA5DEMJWGA5G433XMU5DMNJTHIYTENI=/GettyImages-2280393419.jpg",
-   "credit": "الصورة: Getty Imges",
-   "url": "https://www.goal.com/en/news/their-arrogance-is-on-show-again-catalan-broadside-at-real-madrid-over-2030-world-cup-final/bltf88df5453fadea85",
-   "time": "2026-12-31T11:09:28.243Z"
+   "text": "Milan: Lecce have lowered their asking price for Tiago Gabriel. The search for a defensive reinforcement to replace the injured Mario Gila continues.",
+   "image": "https://assets.goal.com/images/v3/bltac7b91f40393a5ce/tiagogabriel.png",
+   "credit": "",
+   "url": "https://www.goal.com/en/news/milan-lecce-have-lowered-their-asking-price-for-tiago-gabriel/blt2fc4689dc65bfdbb",
+   "time": "2026-12-31T12:00:40.695Z"
+  },
+  {
+   "id": "bbc-zz0an6",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Man Utd have clicked under Pochettino - Mainoo. It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7cb3/live/a972b8f0-0505-11f2-857b-116d6e26972c.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o",
+   "time": "2026-12-31T12:00:37.000Z"
+  },
+  {
+   "id": "skysports-1feqj30",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Dowman signs first professional Arsenal contract after turning 17. Max Dowman has signed a long-term professional contract with Arsenal after turning 17.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-max-dowman-arsenal_7445036.jpg?20261231121424",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17",
+   "time": "2026-12-31T12:00:00.000Z"
+  },
+  {
+   "id": "skysports-vwegt0",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "How Pochettino has reawakened Man Utd's difference-makers. Manchester United lurching from one extreme to the other was a rather fitting end to a troubled 2026. Rock bottom on Christmas Day. Two wins and two clean sheets later, such a sudden rise up the standings is arguably just as confounding.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-marcus-rashford-man-utd_7445003.jpg?20261231110451",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13628859/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears",
+   "time": "2026-12-31T12:00:00.000Z"
+  },
+  {
+   "id": "skysports-1tybg0x",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Fulham latest: Arbeloa expected to be in charge for Forest clash.",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-fulham-news-rumours_7331920.jpg?20260826153855",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "time": "2026-12-31T12:00:00.000Z"
+  },
+  {
+   "id": "goal-13yizdh",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "January tug-of-war! Brighton rival RB Leipzig for 10-goal Serbian wonderkid. Brighton & Hove Albion and RB Leipzig have emerged as the leading contenders to sign 10-goal Anderlecht striker Mihajlo Cvetkovic in the January transfer window. With the Belgian club bracing for bids for the 19-year-old Serbian international, Fabian…",
+   "image": "https://assets.goal.com/images/v3/getty-2309096852/crop/MM5DKMBYGU5DEOBWGA5G433XMU5DAORQ/GettyImages-2309096852.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/brighton-rival-rb-leipzig-serbian-wonderkid-mihajlo-cvetkovic-anderlecht/bltb29f2b9acd75d754",
+   "time": "2026-12-31T11:59:35.452Z"
+  },
+  {
+   "id": "goal-1ybw40e",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "An open road to the top: how Flick has changed the game for Barcelona's young talents. A press report on Thursday praised Barcelona coach Hansi Flick's policy of giving young talents their chance.",
+   "image": "https://assets.goal.com/images/v3/getty-2311144127/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/GettyImages-2311144127.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/an-open-road-to-the-top-how-flick-has-changed-the-game-for-barcelona-s-young-talents/blt29c7e9aa57f20f31",
+   "time": "2026-12-31T11:47:58.069Z"
+  },
+  {
+   "id": "goal-1skc109",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Leoni is back! Inter rumours and Liverpool's plan. One of Italy's most promising defenders has finally returned from a knee injury. Transfer interest in him never went away, but Liverpool have a clear plan.",
+   "image": "https://assets.goal.com/images/v3/bltf5eb0fa67017aa26/cm%20grafica%20leoni%20liverpool%202025%2026%2016%209.jpg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/leoni-is-back-inter-rumours-and-liverpool-s-plan/bltdac482a8504b4817",
+   "time": "2026-12-31T11:43:01.030Z"
+  },
+  {
+   "id": "goal-38y2hi",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Are Bayern lining up a major summer signing?. Could the battle to sign Nick Woltemade resume this summer?",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087306338/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DONBQHI2DAMI=/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Eibner",
+   "url": "https://www.goal.com/en/news/also-in-the-running-could-bayern-munich-pull-off-a-major-summer-signing/blt285427d6a5ccde93",
+   "time": "2026-12-31T11:42:15.082Z"
+  },
+  {
+   "id": "goal-18q5hx4",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Salem Al-Dawsari's status for the Al-Hilal v Al-Nassr derby: a surprise in the final training match!. Al-Hilal captain Salem Al-Dawsari has raised questions over whether he will feature in the Riyadh derby against Al-Nassr after lining up with the substitutes' group during the team's training match, as they prepared for the…",
+   "image": "https://assets.goal.com/images/v3/getty-2309667450/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2309667450.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/salem-al-dawsari-s-status-for-the-al-hilal-v-al-nassr-derby-a-surprise-in-the-final-training-match/blt1f3c8d0b7a80f5fa",
+   "time": "2026-12-31T11:40:03.295Z"
+  },
+  {
+   "id": "skysports-yfdceq",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Forest latest: Glasner reveals Ndoye set to miss a 'couple of games'.",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-nottingham-forest_7331923.jpg?20260826154014",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "time": "2026-12-31T11:37:00.000Z"
+  },
+  {
+   "id": "goal-1gk1sxo",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Real Madrid duo miss festive training session through injury. Brazilian Endrick and Englishman Trent Alexander-Arnold missed Real Madrid's open training session at the Alfredo Di Stefano stadium on Thursday morning, as the club prepare for Sunday's La Liga match against Getafe.",
+   "image": "https://assets.goal.com/images/v3/getty-2301371323/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2301371323.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/real-madrid-duo-miss-festive-training-session-through-injury/blt1c03336bc57614d1",
+   "time": "2026-12-31T11:34:06.137Z"
+  },
+  {
+   "id": "goal-d9oijj",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Real Madrid pull off major coup but deliberately keep news under wraps.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1084351149/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORQ/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / PsnewZ",
+   "url": "https://www.goal.com/en/news/real-madrid-pull-off-major-coup-but-deliberately-keep-news-under-wraps/bltb82704d934f8e6e9",
+   "time": "2026-12-31T11:26:51.320Z"
   },
   {
    "id": "bbc-3vktvr",
@@ -91,14 +231,14 @@
    "time": "2026-12-31T11:04:13.000Z"
   },
   {
-   "id": "goal-1kwha3t",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Al-Nassr talent a doubt for Al-Hilal derby after sudden injury. Al-Nassr have suffered a worrying blow ahead of the eagerly awaited Riyadh derby against Al-Hilal. Young player Rakan Al-Ghamdi is now a doubt after picking up a muscle injury during final preparations for the 17th-round Saudi Pro League showdown.",
-   "image": "https://assets.goal.com/images/v3/getty-2310906191/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/GettyImages-2310906191.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/al-nassr-talent-a-doubt-for-al-hilal-derby-after-sudden-injury/blt15f59114ea6f7fe6",
-   "time": "2026-12-31T11:03:12.727Z"
+   "id": "skysports-dcxa5n",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Liverpool latest: 'Iraola needs more midfield control' - Camara can provide it.",
+   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2026-12-31T11:00:00.000Z"
   },
   {
    "id": "fourfourtwo-1h7lr8y",
@@ -121,74 +261,14 @@
    "time": "2026-12-31T11:00:00.000Z"
   },
   {
-   "id": "goal-ecolzd",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Where is Estevao? Alonso explains why Chelsea starlet was axed from squad. Chelsea manager Xabi Alonso has addressed the growing speculation surrounding Estevao after the teenage sensation was a surprise omission from the matchday squad on Wednesday. Despite the Blues cruising to a dominant victory over Ipswich, the absence of…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1085709224/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORUGQ======/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Action Plus",
-   "url": "https://www.goal.com/en/news/xabi-alonso-estevao-omission-chelsea-ipswich-technical-decision/blte2c8e0e7355ad4b1",
-   "time": "2026-12-31T10:46:32.253Z"
-  },
-  {
    "id": "skysports-g9qw08",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Ref Watch LIVE! Another Maguire penalty and much more analysed.",
-   "image": "https://e2.365dm.com/23/09/1920x1080/skysports-ref-watch-ssn-sky-sports-news_6276512.jpg?20230906161154",
+   "text": "Ref Watch: 'Maguire incident a penalty - he's pulled him around the neck'.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-harry-maguire-manchester-united_7445033.jpg?20261231115826",
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
    "time": "2026-12-31T10:45:00.000Z"
-  },
-  {
-   "id": "goal-bswkgl",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Everton and Villa battle Chelsea and City owners for Boca prodigy. Everton and Aston Villa are battling Chelsea's owners BlueCo and the City Football Group for $20m-rated Boca Juniors midfielder Milton Delgado. Bournemouth are also tracking the 21-year-old Argentina youth international, whose rapid rise at La Bombonera has…",
-   "image": "https://assets.goal.com/images/v3/getty-2289618150/crop/MM5DGNBVGY5DCOJUGQ5G433XMU5DQNZSHIYA====/GettyImages-2289618150.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/everton-aston-villa-battle-chelsea-man-city-owners-milton-delgado/bltda960c8faf157e7e",
-   "time": "2026-12-31T10:32:07.526Z"
-  },
-  {
-   "id": "goal-azd7k",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Internal war divides Atlético Madrid: could it push Simeone towards an exit to Al Hilal?. Atlético Madrid appear to be going through a very difficult spell. Amid inconsistent results, new reports have emerged of a major split among the club's officials.",
-   "image": "https://assets.goal.com/images/v3/getty-2309102398/crop/MM5DGNRQGA5DEMBSGU5G433XMU5DGMZYHIYTAMA=/GettyImages-2309102398.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/internal-war-divides-atletico-madrid-could-it-push-simeone-towards-an-exit-to-al-hilal/blt4dd8068080403255",
-   "time": "2026-12-31T10:15:35.897Z"
-  },
-  {
-   "id": "goal-1t2zzji",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Wait or pay? Leipzig set new condition for Nusa transfer as Arsenal face dilemma. Arsenal’s pursuit of Antonio Nusa has hit a significant roadblock as RB Leipzig look to dictate the terms of any potential deal for their star winger. The Bundesliga side are reportedly desperate to keep hold of the Norwegian sensation until the…",
-   "image": "https://assets.goal.com/images/v3/blt6070b1dba56477e8/GOAL%20-%20Blank%20WEB%20-%20Facebook%20-%202026-12-16T110224.638.png",
-   "credit": "الصورة: Getty/GOAL",
-   "url": "https://www.goal.com/en/news/arsenal-rb-leipzig-antonio-nusa-transfer-new-condition/blt19f8511f11d995a6",
-   "time": "2026-12-31T10:09:28.177Z"
-  },
-  {
-   "id": "goal-102q5wa",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Video: Sudden injury as Courtois leaves Real Madrid training amid fan concern. Real Madrid's Belgian goalkeeper Thibaut Courtois suffered a sudden injury during the team's open training session on Thursday morning at the Alfredo Di Stefano stadium. He fell to the ground in severe pain in his right ankle, a scene that worried…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087639376/crop/MM5DINJQGA5DENJTGE5G433XMU5DAORSGM2A====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Alberto Gardin",
-   "url": "https://www.goal.com/en/news/video-sudden-injury-as-courtois-leaves-real-madrid-training-amid-fan-concern/blt83edd02dcd08a99f",
-   "time": "2026-12-31T10:08:00.665Z"
-  },
-  {
-   "id": "goal-19wsiwq",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Rashford complicates Manchester United's plans as his future shapes January window. Marcus Rashford has reshuffled Manchester United's priorities ahead of the winter transfer window after a striking return to attacking form in recent matches. That leaves the club's hierarchy and head coach Mauricio Pochettino facing a complex…",
-   "image": "https://assets.goal.com/images/v3/getty-2311909570/crop/MM5DGNRTGM5DEMBUGQ5G433XMU5DAORRHA4Q====/GettyImages-2311909570.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/rashford-complicates-manchester-united-s-plans-as-his-future-shapes-january-window/blt82d127f4f2390dc3",
-   "time": "2026-12-31T10:02:58.465Z"
   },
   {
    "id": "bbc-1cois09",
@@ -241,16 +321,6 @@
    "time": "2026-12-31T09:27:00.000Z"
   },
   {
-   "id": "skysports-ig2aa4",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "'He's part of my plans' - Arteta will not let Lewis-Skelly leave Arsenal. Mikel Arteta has defiantly said Myles Lewis-Skelly will not be sold despite leaving the England international out of his squad for a third consecutive match as Arsenal won 2-1 at Fulham.",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-myles-lewis-skelly_7320098.jpg?20260812215814",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13628846/myles-lewis-skelly-arsenal-boss-mikel-arteta-will-not-let-england-midfielder-go-in-january-despite-lack-of-action",
-   "time": "2026-12-31T09:25:00.000Z"
-  },
-  {
    "id": "bbc-18ndtmi",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -259,36 +329,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cqy00xgp9l0zo",
    "time": "2026-12-31T09:18:11.000Z"
-  },
-  {
-   "id": "skysports-13g36lm",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "EFL latest: Oxford confirm Appleton return after Ramsey departure.",
-   "image": "https://e2.365dm.com/25/03/1920x1080/skysports-michael-appleton_6868040.jpg?20250326221958",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-   "time": "2026-12-31T09:12:00.000Z"
-  },
-  {
-   "id": "skysports-1oc6tec",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "'Not acceptable' - Carra critical of Liverpool despite comeback at Villa. Jamie Carragher says he is still worried about Liverpool despite their 5-2 comeback win at Aston Villa .",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-liverpool-carragher_7444944.jpg?20261231084156",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13628842/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side",
-   "time": "2026-12-31T09:10:00.000Z"
-  },
-  {
-   "id": "skysports-dcxa5n",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Liverpool latest: Iraola hopes Villa comeback win can be key moment.",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2026-12-31T09:00:00.000Z"
   },
   {
    "id": "fourfourtwo-ku03v0",
@@ -359,46 +399,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/liverpools-attacking-performance",
    "time": "2026-12-31T00:46:25.000Z"
-  },
-  {
-   "id": "bbc-ct24pz",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Who has made Troy's Premier League team of the week?. After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/929c/live/e78eb460-04a9-11f2-a004-aba7af5787ba.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo",
-   "time": "2026-12-31T00:09:06.000Z"
-  },
-  {
-   "id": "bbc-62gxzz",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Why Man Utd's January agenda hangs on Rashford's future. Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e46a/live/75f34240-04a8-11f2-9322-abe92da59890.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo",
-   "time": "2026-12-31T00:08:49.000Z"
-  },
-  {
-   "id": "skysports-1kj353y",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Confusion at Ibrox! Dundee goalkeeper dismissed after drop-ball incident!. Dundee's goalkeeper Owen Goodman was dismissed after this drop-ball incident in the game against Rangers.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-football-dundee_7444845.jpg?20261230230734",
-   "credit": "",
-   "url": "https://www.skysports.com/watch/video/13628796/rangers-vs-dundee-confusion-at-ibrox-dundee-goalkeeper-owen-goodman-dismissed-after-drop-ball-incident",
-   "time": "2026-12-31T00:00:00.000Z"
-  },
-  {
-   "id": "skysports-1o731i6",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Man Utd latest: Mainoo among best midfielders in the world - Poch.",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2026-12-30T23:40:00.000Z"
   },
   {
    "id": "fabrizioromano-1folvh5",

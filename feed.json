@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-31T13:36:23.539Z",
+ "updated_at": "2026-12-31T14:37:38.706Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,106 @@
  ],
  "posts": [
   {
+   "id": "goal-us0e0k",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"Imminent betrayal\": Donnarumma offers big sacrifice to leave Manchester City. A report has claimed that Gianluigi Donnarumma is ready to make a sacrifice to leave Manchester City in the upcoming winter transfer window or next summer.",
+   "image": "https://assets.goal.com/images/v3/getty-2312162280/crop/MM5DGNBSHE5DCOJSHE5G433XMU5DAORRG44Q====/GettyImages-2312162280.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/imminent-betrayal-donnarumma-offers-big-sacrifice-to-leave-manchester-city/blt65314f62dd763636",
+   "time": "2026-12-31T14:37:30.416Z"
+  },
+  {
+   "id": "goal-1h9gxfj",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Napoli confirm André signing: all the details. Napoli's first signing of their revolution is official: meet André",
+   "image": "https://assets.goal.com/images/v3/blta32eebf9983f8305/andre.png",
+   "credit": "",
+   "url": "https://www.goal.com/en/news/napoli-confirm-andre-signing-all-the-details-his-first-words-i-want-to-leave-an-important-legacy/bltbe3aa5266b6b94cc",
+   "time": "2026-12-31T14:33:28.826Z"
+  },
+  {
+   "id": "goal-11mo045",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Al-Nassr lose their star ahead of the eagerly awaited derby. Al-Nassr have been dealt a significant blow just hours before their eagerly awaited clash with rivals Al-Hilal, after it was confirmed that French winger Kingsley Coman, of the first team, will miss Friday's Riyadh derby in the 17th round of the Roshn Saudi League…",
+   "image": "https://assets.goal.com/images/v3/getty-2310910187/crop/MM5DGMBSGM5DCNZQGA5G433XMU5DAORRGU3Q====/GettyImages-2310910187.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/al-nassr-lose-their-star-ahead-of-the-eagerly-awaited-derby/blt25c958260dbff5c0",
+   "time": "2026-12-31T14:21:20.713Z"
+  },
+  {
+   "id": "goal-je9pjk",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Milan, Endrick did not train with Real Madrid. With Endrick at the centre of transfer speculation and Milan ready to make another offer, the Brazilian missed Real Madrid training today.",
+   "image": "https://assets.goal.com/images/v3/blt894a6d5113161616/endrick.jpg",
+   "credit": "",
+   "url": "https://www.goal.com/en/news/milan-endrick-did-not-train-with-real-madrid/bltcf6cf9b756941c42",
+   "time": "2026-12-31T14:11:44.386Z"
+  },
+  {
+   "id": "skysports-1frz04o",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Everton latest: Moyes keen to get January business done early.",
+   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "time": "2026-12-31T14:10:00.000Z"
+  },
+  {
+   "id": "goal-1mxc15l",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Lewandowski returns to train at Barcelona: what's the story?. A report on Thursday has revealed why Polish striker Robert Lewandowski, who plays for Chicago Fire, was seen at the Ciutat Esportiva Joan Gamper.",
+   "image": "https://assets.goal.com/images/v3/getty-2306419870/crop/MM5DGMZRGI5DCOBWGM5G433XMU5DGNRQHIZDI===/GettyImages-2306419870.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/lewandowski-returns-to-train-at-barcelona-what-s-the-story/blt9105af8a357b7063",
+   "time": "2026-12-31T14:02:15.199Z"
+  },
+  {
+   "id": "skysports-21g1im",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Farke signs new Leeds contract. Leeds manager Daniel Farke has signed a new deal with the club until the summer of 2029.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-daniel-farke-leeds_7445090.jpg?20261231133336",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
+   "time": "2026-12-31T14:00:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-1b3x9jp",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "‘I’m fit and training for the next step, whether that means playing for France, winning the Champions League or just enjoying the game’ Former Manchester United star Paul Pogba outlines future plans at summit.",
+   "image": "https://cdn.mos.cms.futurecdn.net/ZQ4N8w5Pp3bDJ4NZYGiFzY-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/player/im-fit-and-training-for-the-next-step-whether-that-means-playing-for-france-winning-the-champions-league-or-just-enjoying-the-game-former-manchester-united-star-paul-pogba-outlines-future-plans-at-summit",
+   "time": "2026-12-31T14:00:00.000Z"
+  },
+  {
+   "id": "bbc-dqk1d2",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Farke signs new Leeds deal until 2029. Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/96ea/live/2441be00-051f-11f2-8926-5b8e201ee494.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o",
+   "time": "2026-12-31T13:59:50.000Z"
+  },
+  {
+   "id": "goal-mplu3o",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"Like Messi\": Arsenal secure record-breaker's future with long-term contract. Arsenal have announced that young talent Max Dowman has signed the first long-term professional contract of his career after celebrating his 17th birthday on Thursday. The deal secures the future of one of the brightest rising talents in English…",
+   "image": "https://assets.goal.com/images/v3/getty-2307399577/crop/MM5DGMBVG45DCNZSGA5G433XMU5DAORRGU4Q====/GettyImages-2307399577.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/like-messi-arsenal-secure-record-breaker-s-future-with-long-term-contract/blt024dc98b0a8739f4",
+   "time": "2026-12-31T13:38:00.023Z"
+  },
+  {
    "id": "goal-fb8331",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -91,44 +191,14 @@
    "time": "2026-12-31T13:19:15.761Z"
   },
   {
-   "id": "goal-h7pxh8",
+   "id": "goal-1glq8k4",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "The old injury site? Real Madrid issue official statement after Courtois's worrying fall. Real Madrid were dealt a heavy blow at the end of 2026 after it was confirmed that their Belgian goalkeeper Thibaut Courtois will be out for several weeks, having picked up an injury during the team's open training session on Thursday at…",
+   "text": "Old injury site? Real Madrid issue official statement after worrying Courtois fall. Real Madrid were dealt a major blow at the end of 2026 after it was confirmed that their Belgian goalkeeper Thibaut Courtois will be out for several weeks, having picked up an injury during the team's open training session on Thursday at the…",
    "image": "https://assets.goal.com/images/v3/imago-sport-1087639382/crop/MM5DGNRQGA5DEMBSGU5G433XMU5DINBWHIZTS===/imago-image.jpeg",
    "credit": "الصورة: IMAGO / Alberto Gardin",
-   "url": "https://www.goal.com/en/news/the-old-injury-site-real-madrid-issue-official-statement-after-courtois-s-worrying-fall/blt156627a79d135e03",
+   "url": "https://www.goal.com/en/news/old-injury-site-real-madrid-issue-official-statement-after-worrying-courtois-fall/blt156627a79d135e03",
    "time": "2026-12-31T13:12:20.458Z"
-  },
-  {
-   "id": "goal-1pwbsuo",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Roma agree new deal and pay rise for Malen. Roma have no intention of selling Donyell Malen and have instead reached an agreement to extend his contract.",
-   "image": "https://assets.goal.com/images/v3/blt0557b1829947193f/malen.jpg",
-   "credit": "",
-   "url": "https://www.goal.com/en/news/roma-agree-new-deal-and-pay-rise-for-donyell-malen/bltb6c36e17e89f84b5",
-   "time": "2026-12-31T13:06:59.361Z"
-  },
-  {
-   "id": "goal-1frk3cd",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"That's the most important thing\": Real Madrid stars reveal their wishes for 2027. Real Madrid's players closed out 2026 with messages of optimism and big ambitions at the open training session the club held for their fans on Thursday at the Alfredo Di Stefano stadium. The festive occasion drew a striking crowd and saw lively…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087640451/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / AgenciaLOF",
-   "url": "https://www.goal.com/en/news/that-s-the-most-important-thing-real-madrid-stars-reveal-their-wishes-for-2027/bltfba319129e37b08f",
-   "time": "2026-12-31T13:00:51.184Z"
-  },
-  {
-   "id": "goal-xg6zqy",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Legendary guest turns up at Barcelona as Flick receives good news before the derby. Barcelona continued their preparations for the derby against Espanyol, which takes place next Saturday in La Liga's 18th round of fixtures.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087593041/crop/MM5DIOJXGY5DENZZHE5G433XMU5DENZ2GA======/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / NurPhoto",
-   "url": "https://www.goal.com/en/news/legendary-guest-turns-up-at-barcelona-as-flick-receives-good-news-before-the-derby/blt988c705e543a0100",
-   "time": "2026-12-31T13:00:21.782Z"
   },
   {
    "id": "fourfourtwo-3uxeko",
@@ -181,16 +251,6 @@
    "time": "2026-12-31T12:42:00.000Z"
   },
   {
-   "id": "goal-1lw1run",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Yildiz move: PSG offer Juventus Kolo Muani discount. Paris Saint-Germain are exploring several ways to move for Kenan Yildiz, including a deal involving Kolo Muani.",
-   "image": "https://assets.goal.com/images/v3/blt9dcfe2d5b7eb0978/yldiz%20kolo.jpg",
-   "credit": "",
-   "url": "https://www.goal.com/en/news/sportmediaset-psg-ready-to-discount-kolo-muani-deal-for-juventus-to-reduce-yildiz-cost/bltef915f5487a4c353",
-   "time": "2026-12-31T12:41:54.478Z"
-  },
-  {
    "id": "skysports-58tzmx",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -199,26 +259,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "time": "2026-12-31T12:38:00.000Z"
-  },
-  {
-   "id": "goal-190a1tj",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Blows keep coming: Al-Nassr suffer fresh setback before the derby. Al-Nassr have suffered another blow to their squad after it was confirmed that Brazilian midfielder Angelo Gabriel and right-back Nawaf Boushal will be out of action for four weeks with hamstring tears. The setback forces the coaching staff, led by Australian…",
-   "image": "https://assets.goal.com/images/v3/getty-2310909907/crop/MM5DIMRZGI5DENBRGQ5G433XMU5DAORSGIZQ====/GettyImages-2310909907.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/blows-keep-coming-al-nassr-suffer-fresh-setback-before-the-derby/blt436efa4f440249f3",
-   "time": "2026-12-31T12:35:00.081Z"
-  },
-  {
-   "id": "goal-g8ziis",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Real Madrid suffer blow at a crucial time: length of Courtois' absence revealed. Spanish press reports have revealed how long Belgian goalkeeper Thibaut Courtois will be out for Real Madrid. He injured his right ankle during the team's open training session at the Alfredo Di Stéfano stadium in Valdebebas on Thursday morning.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087639607/crop/MM5DIMBZGY5DEMZQGQ5G433XMU5DAORSGE2A====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ABACAPRESS",
-   "url": "https://www.goal.com/en/news/real-madrid-suffer-blow-at-a-crucial-time-length-of-courtois-absence-revealed/blt61ca0cfeca08742a",
-   "time": "2026-12-31T12:33:50.368Z"
   },
   {
    "id": "skysports-16bhs0c",
@@ -268,26 +308,6 @@
    "image": "https://e1.365dm.com/26/12/1920x1080/skysports-max-dowman-arsenal_7445036.jpg?20261231121424",
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17",
-   "time": "2026-12-31T12:00:00.000Z"
-  },
-  {
-   "id": "skysports-vwegt0",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "How Pochettino has reawakened Man Utd's difference-makers. Manchester United lurching from one extreme to the other was a rather fitting end to a troubled 2026. Rock bottom on Christmas Day. Two wins and two clean sheets later, such a sudden rise up the standings is arguably just as confounding.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-marcus-rashford-man-utd_7445003.jpg?20261231110451",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13628859/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears",
-   "time": "2026-12-31T12:00:00.000Z"
-  },
-  {
-   "id": "skysports-1tybg0x",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Fulham latest: Arbeloa expected to be in charge for Forest clash.",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-fulham-news-rumours_7331920.jpg?20260826153855",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
    "time": "2026-12-31T12:00:00.000Z"
   },
   {
@@ -349,16 +369,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/excl-liverpool-and-man-united-are",
    "time": "2026-12-31T09:32:56.000Z"
-  },
-  {
-   "id": "bbc-18ndtmi",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Hibs' Elding linked with Bologna - gossip. Hibs forward linked with Italian club as Scottish Premiership clubs agree new TV deal.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/cfa2/live/b54e89c0-0473-11f2-857b-116d6e26972c.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqy00xgp9l0zo",
-   "time": "2026-12-31T09:18:11.000Z"
   },
   {
    "id": "fourfourtwo-ku03v0",
@@ -439,16 +449,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/competition/watch-crystal-palace-vs-bournemouth-premier-league-2026-27",
    "time": "2026-12-30T17:10:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-ts5gpa",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "How to watch Coventry City vs Brentford: Live streams.",
-   "image": "https://cdn.mos.cms.futurecdn.net/nNehCUsGRyMHZb4HYve3tA-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/watch-coventry-city-vs-brentford-premier-league-2026-27",
-   "time": "2026-12-30T17:00:00.000Z"
   },
   {
    "id": "fabrizioromano-jz5sk",

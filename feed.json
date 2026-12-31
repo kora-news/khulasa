@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-31T12:35:26.101Z",
+ "updated_at": "2026-12-31T13:36:23.539Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,14 +61,174 @@
  ],
  "posts": [
   {
-   "id": "goal-13lwr3o",
+   "id": "goal-fb8331",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Awaiting official announcement: Barcelona reach 'almost complete' agreement on Moroccan deal. Barcelona have moved a step closer to signing a Moroccan talent who has caught the eye recently, despite negotiations stalling in previous days.",
-   "image": "https://assets.goal.com/images/v3/getty-2193300218/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DIMJVHI4Q====/GettyImages-2193300218.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/awaiting-official-announcement-barcelona-reach-almost-complete-agreement-on-moroccan-deal/blt266ba4bafea6d973",
-   "time": "2026-12-31T12:27:36.713Z"
+   "text": "Dowman signs first pro Arsenal contract as wonderkid celebrates 17th birthday. Arsenal have officially secured the future of their most exciting young prospect, confirming that Max Dowman has signed his first professional contract with the club. The announcement comes on the player's 17th birthday, marking a significant…",
+   "image": "https://assets.goal.com/images/v3/getty-2311969942/crop/MM5DGMZRGI5DCOBWGM5G433XMU5DIORRGAYA====/GettyImages-2311969942.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/max-dowman-signs-first-arsenal-contract-17th-birthday/blte36c7d0a9175434d",
+   "time": "2026-12-31T13:26:29.040Z"
+  },
+  {
+   "id": "bbc-11im9nj",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Mackay brought belief back to Blackburn. BBC Radio Lancashire's Andy Bayes reflects on the life of ex-Blackburn Rovers manager Don Mackay, who has died aged 86.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/df5c/live/f4ddccf0-0517-11f2-8c99-63d4bb1b0bbe.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6gmm84yxd83o",
+   "time": "2026-12-31T13:25:23.000Z"
+  },
+  {
+   "id": "goal-1c35on8",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Inzaghi's agent shuts down Atletico Madrid speculation with fiery response. Federico Pastorello, the agent of Italian coach Simone Inzaghi, Al-Hilal's head coach, has put an end to speculation linking his client with a move to Spanish side Atletico Madrid, insisting that talk of a switch to the capital club is not based on any…",
+   "image": "https://assets.goal.com/images/v3/getty-2310372066/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DCNBUHIYA====/GettyImages-2310372066.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/inzaghi-s-agent-shuts-down-atletico-madrid-speculation-with-fiery-response/bltf936c3ce328068d2",
+   "time": "2026-12-31T13:19:15.761Z"
+  },
+  {
+   "id": "goal-h7pxh8",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "The old injury site? Real Madrid issue official statement after Courtois's worrying fall. Real Madrid were dealt a heavy blow at the end of 2026 after it was confirmed that their Belgian goalkeeper Thibaut Courtois will be out for several weeks, having picked up an injury during the team's open training session on Thursday at…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087639382/crop/MM5DGNRQGA5DEMBSGU5G433XMU5DINBWHIZTS===/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Alberto Gardin",
+   "url": "https://www.goal.com/en/news/the-old-injury-site-real-madrid-issue-official-statement-after-courtois-s-worrying-fall/blt156627a79d135e03",
+   "time": "2026-12-31T13:12:20.458Z"
+  },
+  {
+   "id": "goal-1pwbsuo",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Roma agree new deal and pay rise for Malen. Roma have no intention of selling Donyell Malen and have instead reached an agreement to extend his contract.",
+   "image": "https://assets.goal.com/images/v3/blt0557b1829947193f/malen.jpg",
+   "credit": "",
+   "url": "https://www.goal.com/en/news/roma-agree-new-deal-and-pay-rise-for-donyell-malen/bltb6c36e17e89f84b5",
+   "time": "2026-12-31T13:06:59.361Z"
+  },
+  {
+   "id": "goal-1frk3cd",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"That's the most important thing\": Real Madrid stars reveal their wishes for 2027. Real Madrid's players closed out 2026 with messages of optimism and big ambitions at the open training session the club held for their fans on Thursday at the Alfredo Di Stefano stadium. The festive occasion drew a striking crowd and saw lively…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087640451/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / AgenciaLOF",
+   "url": "https://www.goal.com/en/news/that-s-the-most-important-thing-real-madrid-stars-reveal-their-wishes-for-2027/bltfba319129e37b08f",
+   "time": "2026-12-31T13:00:51.184Z"
+  },
+  {
+   "id": "goal-xg6zqy",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Legendary guest turns up at Barcelona as Flick receives good news before the derby. Barcelona continued their preparations for the derby against Espanyol, which takes place next Saturday in La Liga's 18th round of fixtures.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087593041/crop/MM5DIOJXGY5DENZZHE5G433XMU5DENZ2GA======/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / NurPhoto",
+   "url": "https://www.goal.com/en/news/legendary-guest-turns-up-at-barcelona-as-flick-receives-good-news-before-the-derby/blt988c705e543a0100",
+   "time": "2026-12-31T13:00:21.782Z"
+  },
+  {
+   "id": "fourfourtwo-3uxeko",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "“It was less a game of football, and more a religious experience” Pat Nevin and Gordon Strachan on Scotland’s unforgettable Hampden Park night against Denmark.",
+   "image": "https://cdn.mos.cms.futurecdn.net/2BjPSGD3LC7iw7dCJzLf39-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/player/it-was-less-a-game-of-football-and-more-a-religious-experience-pat-nevin-and-gordon-strachan-on-scotlands-unforgettable-hampden-park-night-against-denmark",
+   "time": "2026-12-31T13:00:00.000Z"
+  },
+  {
+   "id": "skysports-wstbwe",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Chelsea latest: Colwill's contract talks on hold after agreement not reached.",
+   "image": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2026-12-31T12:58:00.000Z"
+  },
+  {
+   "id": "bbc-htxe9d",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "'Make or break' - Championship transfer window preview. BBC Sport correspondents covering all 24 clubs in the Championships discuss their hopes and fears leading into the January transfer window.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/587f/live/c13d4ca0-fd5a-11f1-bba1-1dc7aaef0ea9.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o",
+   "time": "2026-12-31T12:49:00.000Z"
+  },
+  {
+   "id": "skysports-1o731i6",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Man Utd latest: Mainoo focused on playing his part in United improvement.",
+   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2026-12-31T12:48:00.000Z"
+  },
+  {
+   "id": "skysports-upo9tm",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Referee for Old Firm revealed as RefCam set for Premiership debut.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-robertson-don_7445044.jpg?20261231124356",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
+   "time": "2026-12-31T12:42:00.000Z"
+  },
+  {
+   "id": "goal-1lw1run",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Yildiz move: PSG offer Juventus Kolo Muani discount. Paris Saint-Germain are exploring several ways to move for Kenan Yildiz, including a deal involving Kolo Muani.",
+   "image": "https://assets.goal.com/images/v3/blt9dcfe2d5b7eb0978/yldiz%20kolo.jpg",
+   "credit": "",
+   "url": "https://www.goal.com/en/news/sportmediaset-psg-ready-to-discount-kolo-muani-deal-for-juventus-to-reduce-yildiz-cost/bltef915f5487a4c353",
+   "time": "2026-12-31T12:41:54.478Z"
+  },
+  {
+   "id": "skysports-58tzmx",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Arsenal latest: Should Dowman start more for Gunners?.",
+   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2026-12-31T12:38:00.000Z"
+  },
+  {
+   "id": "goal-190a1tj",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Blows keep coming: Al-Nassr suffer fresh setback before the derby. Al-Nassr have suffered another blow to their squad after it was confirmed that Brazilian midfielder Angelo Gabriel and right-back Nawaf Boushal will be out of action for four weeks with hamstring tears. The setback forces the coaching staff, led by Australian…",
+   "image": "https://assets.goal.com/images/v3/getty-2310909907/crop/MM5DIMRZGI5DENBRGQ5G433XMU5DAORSGIZQ====/GettyImages-2310909907.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/blows-keep-coming-al-nassr-suffer-fresh-setback-before-the-derby/blt436efa4f440249f3",
+   "time": "2026-12-31T12:35:00.081Z"
+  },
+  {
+   "id": "goal-g8ziis",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Real Madrid suffer blow at a crucial time: length of Courtois' absence revealed. Spanish press reports have revealed how long Belgian goalkeeper Thibaut Courtois will be out for Real Madrid. He injured his right ankle during the team's open training session at the Alfredo Di Stéfano stadium in Valdebebas on Thursday morning.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087639607/crop/MM5DIMBZGY5DEMZQGQ5G433XMU5DAORSGE2A====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ABACAPRESS",
+   "url": "https://www.goal.com/en/news/real-madrid-suffer-blow-at-a-crucial-time-length-of-courtois-absence-revealed/blt61ca0cfeca08742a",
+   "time": "2026-12-31T12:33:50.368Z"
+  },
+  {
+   "id": "skysports-16bhs0c",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Dev's Digest: Team of the Season race heats up. The race to feature in the British South Asians in Football Team of the Season is heating up at the halfway stage of the campaign.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-vimal-yoganathan_7445034.jpg?20261231120726",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13628663/devs-digest-team-of-the-season-race-heats-up-qprs-amar-sanghrajka-joins-five-uk-based-players-in-declaring-interest-to-represent-india",
+   "time": "2026-12-31T12:30:00.000Z"
   },
   {
    "id": "skysports-17j25vr",
@@ -89,16 +249,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo",
    "time": "2026-12-31T12:01:21.000Z"
-  },
-  {
-   "id": "goal-1f2lovs",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Milan: Lecce have lowered their asking price for Tiago Gabriel. The search for a defensive reinforcement to replace the injured Mario Gila continues.",
-   "image": "https://assets.goal.com/images/v3/bltac7b91f40393a5ce/tiagogabriel.png",
-   "credit": "",
-   "url": "https://www.goal.com/en/news/milan-lecce-have-lowered-their-asking-price-for-tiago-gabriel/blt2fc4689dc65bfdbb",
-   "time": "2026-12-31T12:00:40.695Z"
   },
   {
    "id": "bbc-zz0an6",
@@ -141,86 +291,6 @@
    "time": "2026-12-31T12:00:00.000Z"
   },
   {
-   "id": "goal-13yizdh",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "January tug-of-war! Brighton rival RB Leipzig for 10-goal Serbian wonderkid. Brighton & Hove Albion and RB Leipzig have emerged as the leading contenders to sign 10-goal Anderlecht striker Mihajlo Cvetkovic in the January transfer window. With the Belgian club bracing for bids for the 19-year-old Serbian international, Fabian…",
-   "image": "https://assets.goal.com/images/v3/getty-2309096852/crop/MM5DKMBYGU5DEOBWGA5G433XMU5DAORQ/GettyImages-2309096852.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/brighton-rival-rb-leipzig-serbian-wonderkid-mihajlo-cvetkovic-anderlecht/bltb29f2b9acd75d754",
-   "time": "2026-12-31T11:59:35.452Z"
-  },
-  {
-   "id": "goal-1ybw40e",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "An open road to the top: how Flick has changed the game for Barcelona's young talents. A press report on Thursday praised Barcelona coach Hansi Flick's policy of giving young talents their chance.",
-   "image": "https://assets.goal.com/images/v3/getty-2311144127/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/GettyImages-2311144127.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/an-open-road-to-the-top-how-flick-has-changed-the-game-for-barcelona-s-young-talents/blt29c7e9aa57f20f31",
-   "time": "2026-12-31T11:47:58.069Z"
-  },
-  {
-   "id": "goal-1skc109",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Leoni is back! Inter rumours and Liverpool's plan. One of Italy's most promising defenders has finally returned from a knee injury. Transfer interest in him never went away, but Liverpool have a clear plan.",
-   "image": "https://assets.goal.com/images/v3/bltf5eb0fa67017aa26/cm%20grafica%20leoni%20liverpool%202025%2026%2016%209.jpg",
-   "credit": "الصورة: Getty Images",
-   "url": "https://www.goal.com/en/news/leoni-is-back-inter-rumours-and-liverpool-s-plan/bltdac482a8504b4817",
-   "time": "2026-12-31T11:43:01.030Z"
-  },
-  {
-   "id": "goal-38y2hi",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Are Bayern lining up a major summer signing?. Could the battle to sign Nick Woltemade resume this summer?",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087306338/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DONBQHI2DAMI=/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Eibner",
-   "url": "https://www.goal.com/en/news/also-in-the-running-could-bayern-munich-pull-off-a-major-summer-signing/blt285427d6a5ccde93",
-   "time": "2026-12-31T11:42:15.082Z"
-  },
-  {
-   "id": "goal-18q5hx4",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Salem Al-Dawsari's status for the Al-Hilal v Al-Nassr derby: a surprise in the final training match!. Al-Hilal captain Salem Al-Dawsari has raised questions over whether he will feature in the Riyadh derby against Al-Nassr after lining up with the substitutes' group during the team's training match, as they prepared for the…",
-   "image": "https://assets.goal.com/images/v3/getty-2309667450/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2309667450.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/salem-al-dawsari-s-status-for-the-al-hilal-v-al-nassr-derby-a-surprise-in-the-final-training-match/blt1f3c8d0b7a80f5fa",
-   "time": "2026-12-31T11:40:03.295Z"
-  },
-  {
-   "id": "skysports-yfdceq",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Forest latest: Glasner reveals Ndoye set to miss a 'couple of games'.",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-nottingham-forest_7331923.jpg?20260826154014",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "time": "2026-12-31T11:37:00.000Z"
-  },
-  {
-   "id": "goal-1gk1sxo",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Real Madrid duo miss festive training session through injury. Brazilian Endrick and Englishman Trent Alexander-Arnold missed Real Madrid's open training session at the Alfredo Di Stefano stadium on Thursday morning, as the club prepare for Sunday's La Liga match against Getafe.",
-   "image": "https://assets.goal.com/images/v3/getty-2301371323/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2301371323.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/real-madrid-duo-miss-festive-training-session-through-injury/blt1c03336bc57614d1",
-   "time": "2026-12-31T11:34:06.137Z"
-  },
-  {
-   "id": "goal-d9oijj",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Real Madrid pull off major coup but deliberately keep news under wraps.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1084351149/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORQ/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / PsnewZ",
-   "url": "https://www.goal.com/en/news/real-madrid-pull-off-major-coup-but-deliberately-keep-news-under-wraps/bltb82704d934f8e6e9",
-   "time": "2026-12-31T11:26:51.320Z"
-  },
-  {
    "id": "bbc-3vktvr",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -229,16 +299,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/articles/cxddd927jg13o",
    "time": "2026-12-31T11:04:13.000Z"
-  },
-  {
-   "id": "skysports-dcxa5n",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Liverpool latest: 'Iraola needs more midfield control' - Camara can provide it.",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2026-12-31T11:00:00.000Z"
   },
   {
    "id": "fourfourtwo-1h7lr8y",
@@ -261,16 +321,6 @@
    "time": "2026-12-31T11:00:00.000Z"
   },
   {
-   "id": "skysports-g9qw08",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Ref Watch: 'Maguire incident a penalty - he's pulled him around the neck'.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-harry-maguire-manchester-united_7445033.jpg?20261231115826",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
-   "time": "2026-12-31T10:45:00.000Z"
-  },
-  {
    "id": "bbc-1cois09",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -279,16 +329,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo",
    "time": "2026-12-31T10:02:13.000Z"
-  },
-  {
-   "id": "skysports-1c0ffed",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Innovative coach Rydstrom talks relationism tactics and why Man City are boring. Henrik Rydstrom was one game away from pulling off a dramatic title win in Sweden. Eleven points behind when appointed in June, victory on the final day would have been enough for Hammarby to become champions for the first time in 25 years.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-henrik-rydstrom-columbus-crew_7439576.jpg?20261221203703",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13626620/henrik-rydstrom-interview-hammarby-coach-talks-tactical-innovation-the-rise-of-relationism-and-his-columbus-crew-exit",
-   "time": "2026-12-31T10:00:00.000Z"
   },
   {
    "id": "bbc-kek60x",
@@ -311,16 +351,6 @@
    "time": "2026-12-31T09:32:56.000Z"
   },
   {
-   "id": "skysports-58tzmx",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Arsenal latest: Arteta's praise for 'unbelievable' Raya throw.",
-   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2026-12-31T09:27:00.000Z"
-  },
-  {
    "id": "bbc-18ndtmi",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -341,26 +371,6 @@
    "time": "2026-12-31T09:00:00.000Z"
   },
   {
-   "id": "bbc-14hibzp",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Transfer sagas and wonder kids - young players to watch in 2027. From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/238d/live/18d4e720-e43d-11f1-a094-5fdc692f3e33.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo",
-   "time": "2026-12-31T08:05:56.000Z"
-  },
-  {
-   "id": "bbc-1gan1o1",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights. What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2305/live/848ebaa0-0129-11f2-b23c-992667df8a33.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo",
-   "time": "2026-12-31T07:56:20.000Z"
-  },
-  {
    "id": "fabrizioromano-1r493kk",
    "page_id": "fabrizioromano",
    "page_name": "Fabrizio Romano",
@@ -379,16 +389,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/team/forgotten-manchester-united-nightmare-on-new-years-eve-changed-the-course-of-premier-league-history",
    "time": "2026-12-31T07:00:00.000Z"
-  },
-  {
-   "id": "bbc-alsw95",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "A sliding-doors moment - so will the real Liverpool now stand up?. Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/00a9/live/f399af70-04af-11f2-857b-116d6e26972c.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo",
-   "time": "2026-12-31T00:58:09.000Z"
   },
   {
    "id": "fabrizioromano-1p90ze1",
@@ -451,14 +451,14 @@
    "time": "2026-12-30T17:00:00.000Z"
   },
   {
-   "id": "fourfourtwo-b7dao8",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "“Before matches he'd say, ‘Confidence! Play with freedom and don’t worry about anything’ That stuck with me” Felipe Anderson on the ex-Manchester City and West Ham United boss he considers the best manager he ever had.",
-   "image": "https://cdn.mos.cms.futurecdn.net/jzPaFtgJfFErT3zLybgW46-1920-80.jpg",
+   "id": "fabrizioromano-jz5sk",
+   "page_id": "fabrizioromano",
+   "page_name": "Fabrizio Romano",
+   "text": "🚨 Man City star ‘exploring exit’, fresh doubt over Liverpool star’s future, Arsenal eye Premier League sensation, Man Utd star available for £50m, & more. Today’s transfer headlines and last night’s Premier League action...",
+   "image": "https://substackcdn.com/image/fetch/$s_!I_h7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d23b231-fc53-47a7-981a-5d04bf411e2d_1200x798.jpeg",
    "credit": "",
-   "url": "https://www.fourfourtwo.com/person/player/before-matches-hed-say-confidence-play-with-freedom-and-dont-worry-about-anything-that-stuck-with-me-felipe-anderson-on-the-ex-manchester-city-and-west-ham-united-boss-he-considers-the-best-manager-he-ever-had",
-   "time": "2026-12-30T17:00:00.000Z"
+   "url": "https://thedailybriefing.io/p/man-city-star-exploring-exit-fresh",
+   "time": "2026-12-30T08:01:16.000Z"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-31T10:32:43.482Z",
+ "updated_at": "2026-12-31T11:33:57.294Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,86 @@
  ],
  "posts": [
   {
+   "id": "goal-14kpxfn",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Chiesa opens up on 'difficult' Liverpool spell after scoring in historic Villa win. Federico Chiesa has opened up on the \"difficult\" period he has endured at Anfield after marking his return to the scoresheet with a remarkable impact against Aston Villa. The Italian forward, who has struggled for consistency and fitness since…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087632707/crop/MM5DIMRUGA5DEMZYGU5G433XMU5DCORQ/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Propaganda Photo",
+   "url": "https://www.goal.com/en/news/federico-chiesa-liverpool-aston-villa-comeback/blt13553ecdfe3f3d2c",
+   "time": "2026-12-31T11:19:55.330Z"
+  },
+  {
+   "id": "goal-1ega15l",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"Their arrogance is on show again\": Catalan broadside at Real Madrid over 2030 World Cup final. Real Madrid have come under fresh fire over their insistence on hosting the 2030 World Cup final at the Santiago Bernabeu, just hours after former FIFA president Joseph Blatter launched scathing criticism of the club.",
+   "image": "https://assets.goal.com/images/v3/blt946efd56830d92b9/crop/MM5DGOBUGA5DEMJWGA5G433XMU5DMNJTHIYTENI=/GettyImages-2280393419.jpg",
+   "credit": "الصورة: Getty Imges",
+   "url": "https://www.goal.com/en/news/their-arrogance-is-on-show-again-catalan-broadside-at-real-madrid-over-2030-world-cup-final/bltf88df5453fadea85",
+   "time": "2026-12-31T11:09:28.243Z"
+  },
+  {
+   "id": "bbc-3vktvr",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "What were the most-read Scottish sport stories of 2026?. With a packed year for Scottish sport coming to an end, BBC Scotland looks back at our most-read stories of 2026.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/640c/live/14336130-046b-11f2-b462-6bbda1ac84cb.png",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/articles/cxddd927jg13o",
+   "time": "2026-12-31T11:04:13.000Z"
+  },
+  {
+   "id": "goal-1kwha3t",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Al-Nassr talent a doubt for Al-Hilal derby after sudden injury. Al-Nassr have suffered a worrying blow ahead of the eagerly awaited Riyadh derby against Al-Hilal. Young player Rakan Al-Ghamdi is now a doubt after picking up a muscle injury during final preparations for the 17th-round Saudi Pro League showdown.",
+   "image": "https://assets.goal.com/images/v3/getty-2310906191/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/GettyImages-2310906191.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/al-nassr-talent-a-doubt-for-al-hilal-derby-after-sudden-injury/blt15f59114ea6f7fe6",
+   "time": "2026-12-31T11:03:12.727Z"
+  },
+  {
+   "id": "fourfourtwo-1h7lr8y",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "\"We’re six months into the project now\" Harvey Barnes keeping faith despite Newcastle United home slump.",
+   "image": "https://cdn.mos.cms.futurecdn.net/RRfr2T5rHSLRpnAM5viVvi-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/player/were-six-months-into-the-project-now-harvey-barnes-keeping-faith-despite-newcastle-united-home-slump",
+   "time": "2026-12-31T11:00:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-1iiizn7",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "The story of 2026 in FourFourTwo covers.",
+   "image": "https://cdn.mos.cms.futurecdn.net/cjDirM2uLhgconTAHcko3m-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/the-story-of-2026-in-fourfourtwo-covers",
+   "time": "2026-12-31T11:00:00.000Z"
+  },
+  {
+   "id": "goal-ecolzd",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Where is Estevao? Alonso explains why Chelsea starlet was axed from squad. Chelsea manager Xabi Alonso has addressed the growing speculation surrounding Estevao after the teenage sensation was a surprise omission from the matchday squad on Wednesday. Despite the Blues cruising to a dominant victory over Ipswich, the absence of…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1085709224/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORUGQ======/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Action Plus",
+   "url": "https://www.goal.com/en/news/xabi-alonso-estevao-omission-chelsea-ipswich-technical-decision/blte2c8e0e7355ad4b1",
+   "time": "2026-12-31T10:46:32.253Z"
+  },
+  {
+   "id": "skysports-g9qw08",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Ref Watch LIVE! Another Maguire penalty and much more analysed.",
+   "image": "https://e2.365dm.com/23/09/1920x1080/skysports-ref-watch-ssn-sky-sports-news_6276512.jpg?20230906161154",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
+   "time": "2026-12-31T10:45:00.000Z"
+  },
+  {
    "id": "goal-bswkgl",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -69,16 +149,6 @@
    "credit": "الصورة: AFP",
    "url": "https://www.goal.com/en/news/everton-aston-villa-battle-chelsea-man-city-owners-milton-delgado/bltda960c8faf157e7e",
    "time": "2026-12-31T10:32:07.526Z"
-  },
-  {
-   "id": "goal-tudl7s",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Breaking: Thibaut Courtois suffers sudden injury in Real Madrid training. Real Madrid goalkeeper Thibaut Courtois suffered a sudden injury during the team's open training session on Thursday morning at the Alfredo Di Stefano Stadium. The Belgian went down in severe pain in his right ankle, raising concern ahead of Real Madrid's…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087639376/crop/MM5DINJQGA5DENJTGE5G433XMU5DAORSGM2A====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Alberto Gardin",
-   "url": "https://www.goal.com/en/news/breaking-thibaut-courtois-suffers-sudden-injury-in-real-madrid-training/blt83edd02dcd08a99f",
-   "time": "2026-12-31T10:15:42.562Z"
   },
   {
    "id": "goal-azd7k",
@@ -99,6 +169,16 @@
    "credit": "الصورة: Getty/GOAL",
    "url": "https://www.goal.com/en/news/arsenal-rb-leipzig-antonio-nusa-transfer-new-condition/blt19f8511f11d995a6",
    "time": "2026-12-31T10:09:28.177Z"
+  },
+  {
+   "id": "goal-102q5wa",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Video: Sudden injury as Courtois leaves Real Madrid training amid fan concern. Real Madrid's Belgian goalkeeper Thibaut Courtois suffered a sudden injury during the team's open training session on Thursday morning at the Alfredo Di Stefano stadium. He fell to the ground in severe pain in his right ankle, a scene that worried…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087639376/crop/MM5DINJQGA5DENJTGE5G433XMU5DAORSGM2A====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Alberto Gardin",
+   "url": "https://www.goal.com/en/news/video-sudden-injury-as-courtois-leaves-real-madrid-training-amid-fan-concern/blt83edd02dcd08a99f",
+   "time": "2026-12-31T10:08:00.665Z"
   },
   {
    "id": "goal-19wsiwq",
@@ -129,46 +209,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13626620/henrik-rydstrom-interview-hammarby-coach-talks-tactical-innovation-the-rise-of-relationism-and-his-columbus-crew-exit",
    "time": "2026-12-31T10:00:00.000Z"
-  },
-  {
-   "id": "goal-19zvwwu",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"What business is it of theirs?\": Trabzonspor president springs a surprise over Salah's salary in Turkey!. Ertugrul Dogan, president of Turkish club Trabzonspor, has made fiery comments about the team's future and transfer plans. He insisted that the club's board are now able to attract world-class stars and hit back hard at…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087452103/crop/MM5DGNJRGY5DCOJXHA5G433XMU5DAORSGQ4A====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Anadolu Agency",
-   "url": "https://www.goal.com/en/news/what-business-is-it-of-theirs-trabzonspor-president-springs-a-surprise-over-salah-s-salary-in-turkey/blt803f5e74bbfec726",
-   "time": "2026-12-31T09:54:32.200Z"
-  },
-  {
-   "id": "goal-1ipb5po",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"A big dream\": Maza fuels transfer rumours again. Could Leverkusen's Ibrahim Maza soon join one of Europe's top clubs?",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087567486/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Laci Perenyi",
-   "url": "https://www.goal.com/en/news/a-goal-i-m-working-towards-leverkusen-star-ibrahim-maza-flirts-with-psg-move-again/bltdf20c75230de08fe",
-   "time": "2026-12-31T09:43:38.336Z"
-  },
-  {
-   "id": "goal-4816iq",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Not En-Nesyri: Al-Ittihad's foreign star closes in on January exit!. Al-Fateh have entered talks with Al-Ittihad over a move for Dutch midfielder Georginio Wijnaldum during the ongoing winter transfer window, a step that could open the door to another departure from Al-Ittihad's ranks.",
-   "image": "https://assets.goal.com/images/v3/getty-2301120698/crop/MM5DIOJWGA5DENZZGA5G433XMU5DCOJ2GA======/GettyImages-2301120698.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/not-en-nesyri-al-ittihad-s-foreign-star-closes-in-on-january-exit/blt5430461cba6c3a49",
-   "time": "2026-12-31T09:42:30.566Z"
-  },
-  {
-   "id": "goal-18uh9bl",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"97% is not enough\": Olmo begins 2027 facing a defining challenge at Barcelona. A press report said on Thursday that Barcelona's Dani Olmo will start 2027 facing a new scenario, one that presents him with a tough challenge.",
-   "image": "https://assets.goal.com/images/v3/getty-2310727239/crop/MM5DGOBVGE5DEMJWGY5G433XMU5DAORSGQ2A====/GettyImages-2310727239.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/97-is-not-enough-olmo-begins-2027-facing-a-defining-challenge-at-barcelona/blt755a539e3ef35ec3",
-   "time": "2026-12-31T09:39:50.639Z"
   },
   {
    "id": "bbc-kek60x",
@@ -304,7 +344,7 @@
    "id": "bbc-alsw95",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
-   "text": "A sliding doors moment - so will the real Liverpool now stand up?. Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
+   "text": "A sliding-doors moment - so will the real Liverpool now stand up?. Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/00a9/live/f399af70-04af-11f2-857b-116d6e26972c.jpg",
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo",
@@ -341,16 +381,6 @@
    "time": "2026-12-31T00:08:49.000Z"
   },
   {
-   "id": "bbc-ogedkf",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Coventry can't afford defensive errors - Warnock. Match of the Day pundit Stephen Warnock highlights \"error after error\" in the Coventry City defence as Frank Lampard's side suffer a 3-1 home defeat to Brentford in the Premier League.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/baba/live/cdad0120-04ac-11f2-83aa-1be806eb3ef7.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo",
-   "time": "2026-12-31T00:08:36.000Z"
-  },
-  {
    "id": "skysports-1kj353y",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -369,16 +399,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "time": "2026-12-30T23:40:00.000Z"
-  },
-  {
-   "id": "skysports-17j25vr",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Transfer Centre LIVE! Pochettino wants January signings 'as soon as possible'.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-maurico-pochettino_7425651.jpg?20261206112358",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "time": "2026-12-30T23:30:00.000Z"
   },
   {
    "id": "fabrizioromano-1folvh5",
@@ -439,26 +459,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/player/before-matches-hed-say-confidence-play-with-freedom-and-dont-worry-about-anything-that-stuck-with-me-felipe-anderson-on-the-ex-manchester-city-and-west-ham-united-boss-he-considers-the-best-manager-he-ever-had",
    "time": "2026-12-30T17:00:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-5vdhcl",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Watch Newcastle United vs Nottingham Forest: Live streams.",
-   "image": "https://cdn.mos.cms.futurecdn.net/bFRcKPYcJP6x6arZRexFiH-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/watch-newcastle-united-vs-nottingham-forest-premier-league-2026-27",
-   "time": "2026-12-30T16:50:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-1ryy0x4",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "How to watch Manchester United vs Sunderland: Live streams.",
-   "image": "https://cdn.mos.cms.futurecdn.net/Q9bthw7DptGKCGdhoMHfAZ-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/watch-manchester-united-vs-sunderland-premier-league-2026-27",
-   "time": "2026-12-30T16:30:00.000Z"
   }
  ]
 }

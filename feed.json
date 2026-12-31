@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-31T16:39:57.536Z",
+ "updated_at": "2026-12-31T17:41:23.128Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,136 @@
  ],
  "posts": [
   {
+   "id": "goal-vbmbw0",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Endrick's injury is serious: at least four months out possible as Milan rethink transfer plans. The bruise he suffered in training yesterday has proved more serious than expected and will keep the Brazilian out for a long time.",
+   "image": "https://assets.goal.com/images/v3/bltc576a3aec307eb17/crop/MM5DCNBSGI5DQMBQHJXG653FHI4DSORQ/cm%20endrick%20grafica%202%201%202026%2027.jpeg",
+   "credit": "الصورة: Calciomercato",
+   "url": "https://www.goal.com/en/news/real-madrid-endrick-s-injury-worse-than-feared-with-four-months-out-possible-as-milan-rethink-transfer-plans/bltbb3f533cffe0087e",
+   "time": "2026-12-31T17:26:26.464Z"
+  },
+  {
+   "id": "goal-1226bcd",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "World Cup curse hits the Riyadh derby: Al-Nassr v Al-Hilal tickets cost thousands of riyals. Ticket prices for the derby in the Saudi capital Riyadh between Al-Nassr and Al-Hilal have soared, with only around 24 hours to go until kick-off.",
+   "image": "https://assets.goal.com/images/v3/getty-2275868252/crop/MM5DGNRUGI5DEMBUHE5G433XMU5DAORRHA4Q====/GettyImages-2275868252.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/world-cup-curse-hits-the-riyadh-derby-al-nassr-v-al-hilal-tickets-cost-thousands-of-riyals/bltd1ad00d462a091c7",
+   "time": "2026-12-31T17:22:40.164Z"
+  },
+  {
+   "id": "skysports-1o731i6",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Man Utd latest: 'Excellent relations' helped conclude JJ Gabriel's Real move.",
+   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2026-12-31T17:18:00.000Z"
+  },
+  {
+   "id": "goal-a5d36j",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "PSG raise their ambitions for 2027: Al-Khelaifi maps out plan to push beyond limits. Paris Saint-Germain president Nasser Al-Khelaifi has outlined the French club's goals for 2027, insisting the team will keep pushing beyond the usual limits with the same ambition, determination and spirit of humility.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1084537583/crop/MM5DINRXGQ5DENRSHE5G433XMU5DAORSGQZQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / News Images",
+   "url": "https://www.goal.com/en/news/psg-raise-their-ambitions-for-2027-al-khelaifi-maps-out-plan-to-push-beyond-limits/bltd87fabcb20827c89",
+   "time": "2026-12-31T17:11:59.899Z"
+  },
+  {
+   "id": "skysports-duz3u9",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Gary Neville Podcast: Man Utd have turned a corner.",
+   "image": "https://e2.365dm.com/25/08/1920x1080/skysports-football-gary-neville_6979640.png?20250801101141",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
+   "time": "2026-12-31T17:10:00.000Z"
+  },
+  {
+   "id": "goal-1gdg2b7",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Real Madrid sign Gabriel from Man Utd. Real Madrid have completed a major recruitment coup by securing the signature of Manchester United's teenage sensation JJ Gabriel. The 16-year-old forward has agreed to a three-year contract at the Santiago Bernabeu, bringing an end to a protracted period of uncertainty regarding his…",
+   "image": "https://assets.goal.com/images/v3/getty-2290294064/crop/MM5DGNRWGQ5DEMBWGE5G433XMU5DSMJXHIYTQNY=/GettyImages-2290294064.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/real-madrid-sign-man-utd-wonderkid-jj-gabriel/bltddd9349fba03233b",
+   "time": "2026-12-31T17:08:07.588Z"
+  },
+  {
+   "id": "bbc-3rybu4",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Everton aiming to have new owners by summer 2027. Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d34f/live/e6d10740-0539-11f2-857b-116d6e26972c.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo",
+   "time": "2026-12-31T17:01:59.000Z"
+  },
+  {
+   "id": "skysports-17j25vr",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Transfer Centre LIVE! English window opens on New Year's Day.",
+   "image": "https://e2.365dm.com/26/09/1920x1080/skysports-transfer-centre-transfers_7337273.jpg?20260901100536",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "time": "2026-12-31T17:00:00.000Z"
+  },
+  {
+   "id": "skysports-1frz04o",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Everton latest: Takeover progressing with TFG to support Moyes in January.",
+   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "time": "2026-12-31T17:00:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-11kyjy6",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "“I grabbed that youth coach by the collar and said: ‘We don’t do things like that as long as I’m here’” Guus Hiddink recalls the shocking moment he had to intervene on the training pitch.",
+   "image": "https://cdn.mos.cms.futurecdn.net/UaokqRTtoPXGzZkh6mqPbg-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/team/i-grabbed-that-youth-coach-by-the-collar-and-said-we-dont-do-things-like-that-as-long-as-im-here-guus-hiddink-recalls-the-shocking-moment-he-had-to-intervene-on-the-training-pitch",
+   "time": "2026-12-31T17:00:00.000Z"
+  },
+  {
+   "id": "skysports-1m3oypn",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Villa latest: 'Club appeal against Mings' red card in Liverpool loss'.",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2026-12-31T16:57:00.000Z"
+  },
+  {
+   "id": "goal-tl4omj",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Video: Moatamed Gamal reveals the reason behind Zamalek's Egypt Cup exit. Zamalek coach Moatamed Gamal expressed his deep disappointment after his side's defeat to Sharkia Enppi and their exit from the Egypt Cup. He insisted the team had missed the chance to settle the match in the first half, before paying the price for wasted…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1086520767/crop/MM5DGNZUGQ5DEMJQGY5G433XMU5DAORRHE2Q====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / NurPhoto",
+   "url": "https://www.goal.com/en/news/video-moatamed-gamal-reveals-the-reason-behind-zamalek-s-egypt-cup-exit/blte3c98cb53013c446",
+   "time": "2026-12-31T16:54:14.531Z"
+  },
+  {
+   "id": "goal-lccj88",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Paredes named King of America ahead of Messi. Leandro Paredes has been officially crowned the best player in South American football, securing the prestigious 'King of America' title for 2026. The Boca Juniors midfield general enjoyed a trophy-laden year, seeing off stiff competition from continental heavyweights to claim the…",
+   "image": "https://assets.goal.com/images/v3/getty-2308099170/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DGNBYHI4TGOA=/GettyImages-2308099170.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/leandro-paredes-beats-lionel-messi-to-king-of-america-award/blt22bce34745ca6d23",
+   "time": "2026-12-31T16:40:16.003Z"
+  },
+  {
    "id": "goal-kllixc",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -74,7 +204,7 @@
    "id": "bbc-1wq2u5l",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
-   "text": "Real Madrid agree to sign Gabriel on three-year deal. Real Madrid agree to sign Manchester United's highly rated striker JJ Gabriel on a three-year contract.",
+   "text": "Real Madrid agree to sign Gabriel on three-year deal. Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/cfab/live/fcd5d2a0-052f-11f2-857b-116d6e26972c.jpg",
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro",
@@ -121,26 +251,6 @@
    "time": "2026-12-31T16:14:00.000Z"
   },
   {
-   "id": "goal-1sga6xb",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Mainoo: Pochettino methods 'clicked' at Man Utd. Manchester United midfielder Kobbie Mainoo believes the squad has finally embraced the tactical demands of Mauricio Pochettino following a period of inconsistency. After a difficult start to life under the Argentine, the Red Devils secured consecutive home victories for the first…",
-   "image": "https://assets.goal.com/images/v3/getty-2312309002/crop/MM5DGOJWHA5DEMRTGI5G433XMU5DOMZUHIZTMNA=/GettyImages-2312309002.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/kobbie-mainoo-mauricio-pochettino-methods-click-at-man-utd/bltbf83c46fe90bb450",
-   "time": "2026-12-31T16:09:21.968Z"
-  },
-  {
-   "id": "goal-1kpaz1i",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Zekri comes out firing before Al-Fateh clash: I fear no one and I don't know the meaning of impossible!. Algerian Noureddine Zekri, coach of Abha's first team, has stirred up debate once again with his bold comments. He delivered a rousing message ahead of the clash with Al-Fateh, insisting he fears no opponent and is used to…",
-   "image": "https://assets.goal.com/images/v3/getty-2309670520/crop/MM5DGMJTGM5DCNZWGI5G433XMU5DAORRGYZQ====/GettyImages-2309670520.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/zekri-comes-out-firing-before-al-fateh-clash-i-fear-no-one-and-i-don-t-know-the-meaning-of-impossible/bltabb4b7a2224857ce",
-   "time": "2026-12-31T16:02:26.157Z"
-  },
-  {
    "id": "fourfourtwo-kzblb6",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -151,16 +261,6 @@
    "time": "2026-12-31T16:00:00.000Z"
   },
   {
-   "id": "goal-1e9s22b",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Real Madrid settle Manchester United row over JJ Gabriel with special agreement. Real Madrid's hierarchy have wrapped up one of the most exciting young-talent deals in Europe right now, after reaching a final agreement with Manchester United to sign English striker JJ Gabriel.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1081231651/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORZHE======/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Ball Raw Images",
-   "url": "https://www.goal.com/en/news/real-madrid-settle-manchester-united-row-over-jj-gabriel-with-special-agreement/blt76fc0778dcc871fc",
-   "time": "2026-12-31T15:55:23.433Z"
-  },
-  {
    "id": "bbc-1noobcb",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -169,36 +269,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cq622g7znjrjo",
    "time": "2026-12-31T15:53:48.000Z"
-  },
-  {
-   "id": "goal-14d26bw",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Video: After converting to Islam, Coman surprises Al-Nassr fans with an eye-catching moment!. France's Kingsley Coman, the Al-Nassr first-team winger, has caught the eye once again, but this time away from the pitch. He appeared in a striking scene at the club's headquarters, joining his team-mates in congregational prayer, in…",
-   "image": "https://assets.goal.com/images/v3/getty-2310906169/crop/MM5DGOJWG45DEMRTGE5G433XMU5DAORSGA3Q====/GettyImages-2310906169.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/video-after-converting-to-islam-coman-surprises-al-nassr-fans-with-an-eye-catching-moment/bltfa788233ddb39834",
-   "time": "2026-12-31T15:46:39.313Z"
-  },
-  {
-   "id": "goal-1xm3gqj",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Former Barcelona and Arsenal star set for painful exit.",
-   "image": "https://assets.goal.com/images/v3/bltbc81f7a48418daf4/crop/MM5DIMJWGQ5DEMZUGI5G433XMU5DAORTGM4A====/imago0009783367h.jpg",
-   "credit": "",
-   "url": "https://www.goal.com/en/news/former-barcelona-and-arsenal-star-set-for-painful-exit/bltda7325b278e38f60",
-   "time": "2026-12-31T15:38:32.740Z"
-  },
-  {
-   "id": "goal-1cqreph",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Laporta sets out three fiery wishes for Barcelona in 2027. As the curtain comes down on 2026, Barcelona president Joan Laporta has revealed his three wishes for the new year, 2027.",
-   "image": "https://assets.goal.com/images/v3/getty-2291170517/crop/MM5DCOJTGY5DCMBYHE5G433XMU5DKNJ2GEYTC===/GettyImages-2291170517.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/laporta-sets-out-three-fiery-wishes-for-barcelona-in-2027/blt14ec4af627507c14",
-   "time": "2026-12-31T15:37:19.115Z"
   },
   {
    "id": "bbc-ic8ibu",
@@ -221,16 +291,6 @@
    "time": "2026-12-31T15:05:56.000Z"
   },
   {
-   "id": "skysports-1o731i6",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Gary Neville Podcast: Man Utd have turned a corner after wins.",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2026-12-31T15:00:00.000Z"
-  },
-  {
    "id": "fourfourtwo-1vshcgo",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -239,16 +299,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/tactic/why-brightons-black-box-tactics-are-breaking-premier-league-managers-brains",
    "time": "2026-12-31T14:36:35.000Z"
-  },
-  {
-   "id": "skysports-1frz04o",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Everton latest: Moyes keen to get January business done early.",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "time": "2026-12-31T14:10:00.000Z"
   },
   {
    "id": "skysports-21g1im",
@@ -319,46 +369,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o",
    "time": "2026-12-31T12:49:00.000Z"
-  },
-  {
-   "id": "skysports-upo9tm",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Referee for Old Firm revealed as RefCam set for Premiership debut.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-robertson-don_7445044.jpg?20261231124356",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
-   "time": "2026-12-31T12:42:00.000Z"
-  },
-  {
-   "id": "skysports-58tzmx",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Arsenal latest: Should Dowman start more for Gunners?.",
-   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2026-12-31T12:38:00.000Z"
-  },
-  {
-   "id": "skysports-16bhs0c",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Dev's Digest: Team of the Season race heats up. The race to feature in the British South Asians in Football Team of the Season is heating up at the halfway stage of the campaign.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-vimal-yoganathan_7445034.jpg?20261231120726",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13628663/devs-digest-team-of-the-season-race-heats-up-qprs-amar-sanghrajka-joins-five-uk-based-players-in-declaring-interest-to-represent-india",
-   "time": "2026-12-31T12:30:00.000Z"
-  },
-  {
-   "id": "bbc-35zxom",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Parkinson set for LMA Hall of Fame 1,000 Club. Wrexham's Phil Parkinson is to be inducted into the League Managers Association Hall of Fame 1,000 Club after Friday's game against Bolton.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7591/live/2996de10-0512-11f2-8c99-63d4bb1b0bbe.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmzxx1g2vnedo",
-   "time": "2026-12-31T12:12:49.000Z"
   },
   {
    "id": "fourfourtwo-1h7lr8y",
@@ -439,16 +449,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/marcus-rashford-sunderland-stats-gary-neville-man-united-transfer",
    "time": "2026-12-30T22:52:29.000Z"
-  },
-  {
-   "id": "fourfourtwo-1pjbaul",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Watch Aston Villa vs Liverpool: FREE streams and TV channels.",
-   "image": "https://cdn.mos.cms.futurecdn.net/Z4QFmK7rsmomHWdSw5UvwK-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/watch-aston-villa-vs-liverpool-premier-league-2026-27-free",
-   "time": "2026-12-30T17:15:00.000Z"
   },
   {
    "id": "fabrizioromano-jz5sk",

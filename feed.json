@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-31T22:16:50.344Z",
+ "updated_at": "2026-12-31T23:18:05.746Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -60,6 +60,26 @@
   }
  ],
  "posts": [
+  {
+   "id": "goal-1gh8v2g",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Mourinho opens door to summer exit for Real Madrid star. Alvaro Carreras is in a complicated situation at Real Madrid after losing his place in the starting line-up to Marc Cucurella, and there are growing questions about his future with the club.",
+   "image": "https://assets.goal.com/images/v3/blt2639e2944109f38a/crop/MM5DCMRYGA5DOMRQHJXG653FHIZTANR2GA======/GOAL%20-%20Blank%20WEB%20-%20Facebook%20-%202026-08-18T175212.504.png",
+   "credit": "الصورة: Getty",
+   "url": "https://www.goal.com/en/news/mourinho-opens-door-to-summer-exit-for-real-madrid-star/blt4c6fec0f04ee8f07",
+   "time": "2026-12-31T22:52:33.175Z"
+  },
+  {
+   "id": "goal-1f3rjoh",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Endrick injury opens the door to Real Madrid player's loan being cut short. Brazilian forward Endrick's injury has changed the picture at Real Madrid, with the return of one of their loanees during the winter transfer window now a strong possibility. The player is going through a difficult spell at his current club and wants to…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1086202922/crop/MM5DINJQGA5DENJTGE5G433XMU5DAORSGM2A====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Alberto Gardin",
+   "url": "https://www.goal.com/en/news/endrick-injury-opens-the-door-to-real-madrid-player-s-loan-being-cut-short/bltd5f71c8ffac00e46",
+   "time": "2026-12-31T22:04:16.731Z"
+  },
   {
    "id": "goal-efg59y",
    "page_id": "goal",
@@ -131,16 +151,6 @@
    "time": "2026-12-31T20:55:40.347Z"
   },
   {
-   "id": "goal-10t04ir",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Everton close in on Fernandez. Everton have taken a significant step towards solving their goalscoring woes by moving for Espanyol star Roberto Fernandez. The Toffees have been granted permission to discuss terms with the Spain international ahead of a potential January switch.",
-   "image": "https://assets.goal.com/images/v3/getty-2306112077/crop/MM5DEOBQGA5DCNJXGU5G433XMU5DINBRHI4Q====/GettyImages-2306112077.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/everton-transfer-talks-espanyol-striker-roberto-fernandez/bltff215a2c2e4965eb",
-   "time": "2026-12-31T20:48:54.550Z"
-  },
-  {
    "id": "bbc-mod1ue",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -149,16 +159,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o",
    "time": "2026-12-31T20:39:11.000Z"
-  },
-  {
-   "id": "goal-v45wgf",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Fresh gift for En-Nesyri as Fissing opens fire on Ilenikhena: 'You're not Messi!'. Al-Ittihad head coach Jens Fissing, a German, has opened fire on his Nigerian striker George Ilenikhena, handing a fresh gift to Moroccan rival Youssef En-Nesyri, who is competing with him for the striker's spot in the starting line-up.",
-   "image": "https://assets.goal.com/images/v3/getty-2293694245/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORQ/GettyImages-2293694245.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/fresh-gift-for-en-nesyri-as-fissing-opens-fire-on-ilenikhena-you-re-not-messi/blt324289ff994277c2",
-   "time": "2026-12-31T20:35:57.902Z"
   },
   {
    "id": "bbc-1d2s73f",

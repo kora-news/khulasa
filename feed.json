@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-31T20:44:54.427Z",
+ "updated_at": "2026-12-31T21:11:20.146Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,36 @@
  ],
  "posts": [
   {
+   "id": "goal-djadr6",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Video: Hamdallah lets rip, says he will 'have a coffee' over his haters and 'they won't let me break Majed Abdullah's record'. Moroccan forward Abderrazak Hamdallah, the Al-Taawoun striker, made some fiery remarks after becoming the all-time top scorer in the Roshn Saudi League in the professional era.",
+   "image": "https://assets.goal.com/images/v3/getty-2311749396/crop/MM5DENRUGA5DCNBYGU5G433XMU5DCMRSGI5DMMBQ/GettyImages-2311749396.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/video-hamdallah-lets-rip-says-he-will-have-a-coffee-over-his-haters-and-they-won-t-let-me-break-majed-abdullah-s-record/blt95c4f6d6b81f4b84",
+   "time": "2026-12-31T21:05:16.735Z"
+  },
+  {
+   "id": "goal-fuvug5",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Al-Taawoun coach: Al-Ittihad were better than us, and no signings are confirmed yet. Al-Taawoun coach Vuk Rašović, the Serbian, expressed satisfaction with his side's 2-2 draw against Al-Ittihad in Jeddah on Thursday evening in Round 17 of the Roshn Saudi Pro League. He said the changes he made at half-time made the difference…",
+   "image": "https://assets.goal.com/images/v3/getty-2311749247/crop/MM5DGNBWHE5DCOJVGE5G433XMU5DAORRHAYQ====/GettyImages-2311749247.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/al-taawoun-coach-al-ittihad-were-better-than-us-and-no-signings-are-confirmed-yet/bltfb3238e3c3af37ce",
+   "time": "2026-12-31T20:55:40.347Z"
+  },
+  {
+   "id": "goal-10t04ir",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Everton close in on Fernandez. Everton have taken a significant step towards solving their goalscoring woes by moving for Espanyol star Roberto Fernandez. The Toffees have been granted permission to discuss terms with the Spain international ahead of a potential January switch.",
+   "image": "https://assets.goal.com/images/v3/getty-2306112077/crop/MM5DEOBQGA5DCNJXGU5G433XMU5DINBRHI4Q====/GettyImages-2306112077.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/everton-transfer-talks-espanyol-striker-roberto-fernandez/bltff215a2c2e4965eb",
+   "time": "2026-12-31T20:48:54.550Z"
+  },
+  {
    "id": "bbc-mod1ue",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -71,16 +101,6 @@
    "time": "2026-12-31T20:39:11.000Z"
   },
   {
-   "id": "goal-ygtqml",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Catalan poll shocks Real Madrid amid Barcelona dominance. With Joan Laporta receiving a positive rating from Barcelona fans, the results of a poll by Sport reveal a sense of satisfaction with his leadership, despite some lingering areas of concern, chief among them the club's financial situation and rising ticket and…",
-   "image": "https://assets.goal.com/images/v3/getty-2147989097/crop/MM5DEOJRGI5DCNRTHA5G433XMU5DKMBWHIYA====/GettyImages-2147989097.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/catalan-poll-shocks-real-madrid-amid-barcelona-dominance/blt5ce48d4e8ec6904e",
-   "time": "2026-12-31T20:38:28.096Z"
-  },
-  {
    "id": "goal-v45wgf",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -89,6 +109,16 @@
    "credit": "الصورة: Getty Images Sport",
    "url": "https://www.goal.com/en/news/fresh-gift-for-en-nesyri-as-fissing-opens-fire-on-ilenikhena-you-re-not-messi/blt324289ff994277c2",
    "time": "2026-12-31T20:35:57.902Z"
+  },
+  {
+   "id": "goal-1j1vgdf",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Catalan poll: Real Madrid fail to impress and cannot turn the tables on Barcelona. With Joan Laporta receiving a positive assessment from Barcelona supporters, the results of a poll by the newspaper Sport reveal a sense of satisfaction with his leadership, despite some ongoing areas of concern, chief among them the club's…",
+   "image": "https://assets.goal.com/images/v3/getty-2147989097/crop/MM5DEOJRGI5DCNRTHA5G433XMU5DKMBWHIYA====/GettyImages-2147989097.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/catalan-poll-real-madrid-fail-to-impress-and-cannot-turn-the-tables-on-barcelona/blt5ce48d4e8ec6904e",
+   "time": "2026-12-31T20:30:39.371Z"
   },
   {
    "id": "goal-1i3fxis",
@@ -149,36 +179,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo",
    "time": "2026-12-31T19:48:17.000Z"
-  },
-  {
-   "id": "goal-1q2feyj",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Injury curse costs Al-Nassr a foreign-player slot for Al-Hilal derby, plus a surprise inclusion. Al-Nassr will be forced to face neighbours and arch-rivals Al-Hilal in the Riyadh derby without a full quota of foreign players, because of the injury curse currently hitting the squad.",
-   "image": "https://assets.goal.com/images/v3/getty-2310906191/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/GettyImages-2310906191.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/injury-curse-costs-al-nassr-a-foreign-player-slot-for-al-hilal-derby-plus-a-surprise-inclusion/blt38ce38f099a7581e",
-   "time": "2026-12-31T19:38:41.470Z"
-  },
-  {
-   "id": "goal-qkr4ln",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Villa appeal Mings red after Liverpool loss. Aston Villa have lodged an appeal with the Football Association to overturn the red card shown to Tyrone Mings during their dramatic defeat to Liverpool. The club is hoping to rescue the defender from a three-match suspension that would see him sidelined for crucial upcoming fixtures.",
-   "image": "https://assets.goal.com/images/v3/getty-2312311567/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DKNBSHI3TG===/GettyImages-2312311567.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/aston-villa-appeal-tyrone-mings-red-card-three-match-ban/blt61e12e361f2a2f40",
-   "time": "2026-12-31T19:33:57.456Z"
-  },
-  {
-   "id": "goal-yh8vit",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Video: Al-Taawoun snatch dramatic late draw at Al-Ittihad on Hamdallah's historic night. Al-Taawoun snatched a dramatic late draw away to hosts Al-Ittihad on a historic night for Moroccan striker Abderrazak Hamdallah against his former club.",
-   "image": "https://assets.goal.com/images/v3/getty-2311739760/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2311739760.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/video-al-taawoun-snatch-dramatic-late-draw-at-al-ittihad-on-hamdallah-s-historic-night/blt16a79ab06843afa7",
-   "time": "2026-12-31T19:26:49.869Z"
   },
   {
    "id": "bbc-18slvey",

@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-31T15:38:55.327Z",
+ "updated_at": "2026-12-31T16:39:57.536Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,126 @@
  ],
  "posts": [
   {
+   "id": "goal-kllixc",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Criminal complaint alleging falsification: serious accusations rock Real Madrid. Real Madrid have been hit with serious accusations of falsification after two law firms filed a criminal complaint against the club's Social Discipline Committee. The complaint concerns the expulsion of more than 100 members and the cancellation of…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1086500845/crop/MM5DGNBYHA5DCOJWGI5G433XMU5DAORRGY======/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Anadolu Agency",
+   "url": "https://www.goal.com/en/news/criminal-complaint-alleging-falsification-serious-accusations-rock-real-madrid/blta4ee5d40fc1d83e3",
+   "time": "2026-12-31T16:28:06.496Z"
+  },
+  {
+   "id": "bbc-1wq2u5l",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Real Madrid agree to sign Gabriel on three-year deal. Real Madrid agree to sign Manchester United's highly rated striker JJ Gabriel on a three-year contract.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/cfab/live/fcd5d2a0-052f-11f2-857b-116d6e26972c.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro",
+   "time": "2026-12-31T16:28:02.000Z"
+  },
+  {
+   "id": "goal-ezfdch",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Promise kept: Wissing backs En-Nesyri in Al-Ittihad's battle for the striker's role. Al-Ittihad's German head coach Jens Wissing kept his promise to Moroccan striker Youssef En-Nesyri, backing him in the battle for a place in attack for the Roshn Saudi League clash with Al-Taawoun.",
+   "image": "https://assets.goal.com/images/v3/getty-2308824450/crop/MM5DIOJZGU5DEOBRGA5G433XMU5DAORSGYYA====/GettyImages-2308824450.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/promise-kept-wissing-backs-en-nesyri-in-al-ittihad-s-battle-for-the-striker-s-role/blt43b52b1ac7e11144",
+   "time": "2026-12-31T16:24:58.966Z"
+  },
+  {
+   "id": "skysports-13g36lm",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Turki Alalshikh dismisses ‘fake’ confirmation of Derby takeover.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-alalshikh-turki-alalshikh_7445196.jpg?20261231162140",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+   "time": "2026-12-31T16:21:00.000Z"
+  },
+  {
+   "id": "goal-pxw7u6",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Tactical dilemma: defensive conundrum besets Flick ahead of the derby. Barcelona are preparing to open 2027 with a derby against Espanyol on Saturday, on matchday 18 of La Liga, with a wealth of options available to German coach Hansi Flick.",
+   "image": "https://assets.goal.com/images/v3/getty-2308055887/crop/MM5DEOJZGI5DCNRYGM5G433XMU5DSNJYHIZDAMQ=/GettyImages-2308055887.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/tactical-dilemma-defensive-conundrum-besets-flick-ahead-of-the-derby/blt94be697eeeb2cbec",
+   "time": "2026-12-31T16:19:48.942Z"
+  },
+  {
+   "id": "skysports-1ksn14k",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel. Real Madrid have agreed a deal with Manchester United to sign 16-year-old JJ Gabriel.",
+   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-laliga_7396670.jpg?20261104095651",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
+   "time": "2026-12-31T16:14:00.000Z"
+  },
+  {
+   "id": "goal-1sga6xb",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Mainoo: Pochettino methods 'clicked' at Man Utd. Manchester United midfielder Kobbie Mainoo believes the squad has finally embraced the tactical demands of Mauricio Pochettino following a period of inconsistency. After a difficult start to life under the Argentine, the Red Devils secured consecutive home victories for the first…",
+   "image": "https://assets.goal.com/images/v3/getty-2312309002/crop/MM5DGOJWHA5DEMRTGI5G433XMU5DOMZUHIZTMNA=/GettyImages-2312309002.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/kobbie-mainoo-mauricio-pochettino-methods-click-at-man-utd/bltbf83c46fe90bb450",
+   "time": "2026-12-31T16:09:21.968Z"
+  },
+  {
+   "id": "goal-1kpaz1i",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Zekri comes out firing before Al-Fateh clash: I fear no one and I don't know the meaning of impossible!. Algerian Noureddine Zekri, coach of Abha's first team, has stirred up debate once again with his bold comments. He delivered a rousing message ahead of the clash with Al-Fateh, insisting he fears no opponent and is used to…",
+   "image": "https://assets.goal.com/images/v3/getty-2309670520/crop/MM5DGMJTGM5DCNZWGI5G433XMU5DAORRGYZQ====/GettyImages-2309670520.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/zekri-comes-out-firing-before-al-fateh-clash-i-fear-no-one-and-i-don-t-know-the-meaning-of-impossible/bltabb4b7a2224857ce",
+   "time": "2026-12-31T16:02:26.157Z"
+  },
+  {
+   "id": "fourfourtwo-kzblb6",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "‘If I’d come into your dressing room after the 1999 Champions League final at Camp Nou to apologise for disallowing Ole Gunnar Solskjaer’s goal, you would have reacted furiously’ Pierluigi Collina and Peter Schmeichel sit down to debate VAR.",
+   "image": "https://cdn.mos.cms.futurecdn.net/CBRws4CMQGdELdennC8YMX-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/if-id-come-into-your-dressing-room-after-the-1999-champions-league-final-at-camp-nou-to-apologise-for-disallowing-ole-gunnar-solskjaers-goal-you-would-have-reacted-furiously-pierluigi-collina-and-peter-schmeichel-sit-down-to-debate-var",
+   "time": "2026-12-31T16:00:00.000Z"
+  },
+  {
+   "id": "goal-1e9s22b",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Real Madrid settle Manchester United row over JJ Gabriel with special agreement. Real Madrid's hierarchy have wrapped up one of the most exciting young-talent deals in Europe right now, after reaching a final agreement with Manchester United to sign English striker JJ Gabriel.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1081231651/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORZHE======/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Ball Raw Images",
+   "url": "https://www.goal.com/en/news/real-madrid-settle-manchester-united-row-over-jj-gabriel-with-special-agreement/blt76fc0778dcc871fc",
+   "time": "2026-12-31T15:55:23.433Z"
+  },
+  {
+   "id": "bbc-1noobcb",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "New boss Ramsey excited by quality in Bristol City ranks. New Bristol City head coach Aaron Ramsey on City's quality, reconnecting with fans and getting stuck into his challenge.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ab60/live/241f7d10-052c-11f2-99bc-6bc8f8b395ce.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq622g7znjrjo",
+   "time": "2026-12-31T15:53:48.000Z"
+  },
+  {
+   "id": "goal-14d26bw",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Video: After converting to Islam, Coman surprises Al-Nassr fans with an eye-catching moment!. France's Kingsley Coman, the Al-Nassr first-team winger, has caught the eye once again, but this time away from the pitch. He appeared in a striking scene at the club's headquarters, joining his team-mates in congregational prayer, in…",
+   "image": "https://assets.goal.com/images/v3/getty-2310906169/crop/MM5DGOJWG45DEMRTGE5G433XMU5DAORSGA3Q====/GettyImages-2310906169.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/video-after-converting-to-islam-coman-surprises-al-nassr-fans-with-an-eye-catching-moment/bltfa788233ddb39834",
+   "time": "2026-12-31T15:46:39.313Z"
+  },
+  {
    "id": "goal-1xm3gqj",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -81,26 +201,6 @@
    "time": "2026-12-31T15:37:19.115Z"
   },
   {
-   "id": "goal-cwwczq",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Courtois sends message to Real Madrid fans after injury and reveals return date. Real Madrid's open training session on Thursday turned into moments of worry and anxious waiting when Belgian goalkeeper Thibaut Courtois sprained his right ankle at the Alfredo Di Stéfano Stadium. The injury leaves Los Blancos facing a significant…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087639606/crop/MM5DIMBZGY5DEMZQGQ5G433XMU5DAORRGEZQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ABACAPRESS",
-   "url": "https://www.goal.com/en/news/courtois-sends-message-to-real-madrid-fans-after-injury-and-reveals-return-date/bltd611fde81da31716",
-   "time": "2026-12-31T15:33:25.535Z"
-  },
-  {
-   "id": "goal-1gjt9ck",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Farke signs new Leeds deal until 2029. Leeds United have moved decisively to secure the long-term future of Daniel Farke by handing the German manager a lucrative new contract extension. The 50-year-old has committed his future to the Elland Road project until 2029 as the club continues its remarkable ascent towards the…",
-   "image": "https://assets.goal.com/images/v3/getty-2308516709/crop/MM5DGNJTGY5DCOJYHE5G433XMU5DGOBVHIZDONQ=/GettyImages-2308516709.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/daniel-farke-signs-new-leeds-united-contract-until-2029/blt1bddb7e1bb77349b",
-   "time": "2026-12-31T15:33:12.164Z"
-  },
-  {
    "id": "bbc-ic8ibu",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -109,16 +209,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do",
    "time": "2026-12-31T15:32:45.000Z"
-  },
-  {
-   "id": "goal-r7ukco",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Sharkia Enppi stun Zamalek to knock them out of the Egypt Cup. Sharkia Enppi pulled off a resounding upset on Thursday, knocking Zamalek out of the Egypt Cup with a 1-0 win.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087368981/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / JNA Press",
-   "url": "https://www.goal.com/en/news/sharkia-enppi-stun-zamalek-to-knock-them-out-of-the-egypt-cup/blt9cc93d7f328dfdb3",
-   "time": "2026-12-31T15:13:49.951Z"
   },
   {
    "id": "bbc-uc40jo",
@@ -131,16 +221,6 @@
    "time": "2026-12-31T15:05:56.000Z"
   },
   {
-   "id": "goal-dck742",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Al-Fateh put the finishing touches to Wijnaldum deal. The Al-Ahsa club's board are completing the required procedures ahead of a strong push in the winter transfer window, amid moves to sign Al-Ittihad's Dutch player until the end of the season.",
-   "image": "https://assets.goal.com/images/v3/getty-2306593442/crop/MM5DCNRUHA5DSMRXHJXG653FHIYTQNZ2GU4TG===/GettyImages-2306593442.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/al-fateh-put-the-finishing-touches-to-wijnaldum-deal/blt7f7d2b7d082bd397",
-   "time": "2026-12-31T15:03:45.847Z"
-  },
-  {
    "id": "skysports-1o731i6",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -151,16 +231,6 @@
    "time": "2026-12-31T15:00:00.000Z"
   },
   {
-   "id": "goal-us0e0k",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"Imminent betrayal\": Donnarumma offers big sacrifice to leave Manchester City. A report has claimed that Gianluigi Donnarumma is ready to make a sacrifice to leave Manchester City in the upcoming winter transfer window or next summer.",
-   "image": "https://assets.goal.com/images/v3/getty-2312162280/crop/MM5DGNBSHE5DCOJSHE5G433XMU5DAORRG44Q====/GettyImages-2312162280.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/imminent-betrayal-donnarumma-offers-big-sacrifice-to-leave-manchester-city/blt65314f62dd763636",
-   "time": "2026-12-31T14:37:30.416Z"
-  },
-  {
    "id": "fourfourtwo-1vshcgo",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -169,26 +239,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/tactic/why-brightons-black-box-tactics-are-breaking-premier-league-managers-brains",
    "time": "2026-12-31T14:36:35.000Z"
-  },
-  {
-   "id": "goal-1h9gxfj",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Napoli confirm André signing: all the details. Napoli's first signing of their revolution is official: meet André",
-   "image": "https://assets.goal.com/images/v3/blta32eebf9983f8305/andre.png",
-   "credit": "",
-   "url": "https://www.goal.com/en/news/napoli-confirm-andre-signing-all-the-details-his-first-words-i-want-to-leave-an-important-legacy/bltbe3aa5266b6b94cc",
-   "time": "2026-12-31T14:33:28.826Z"
-  },
-  {
-   "id": "goal-11mo045",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Al-Nassr lose their star ahead of the eagerly awaited derby. Al-Nassr have been dealt a significant blow just hours before their eagerly awaited clash with rivals Al-Hilal, after it was confirmed that French winger Kingsley Coman, of the first team, will miss Friday's Riyadh derby in the 17th round of the Roshn Saudi League…",
-   "image": "https://assets.goal.com/images/v3/getty-2310910187/crop/MM5DGMBSGM5DCNZQGA5G433XMU5DAORRGU3Q====/GettyImages-2310910187.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/al-nassr-lose-their-star-ahead-of-the-eagerly-awaited-derby/blt25c958260dbff5c0",
-   "time": "2026-12-31T14:21:20.713Z"
   },
   {
    "id": "skysports-1frz04o",
@@ -301,54 +351,14 @@
    "time": "2026-12-31T12:30:00.000Z"
   },
   {
-   "id": "skysports-17j25vr",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Transfer Centre LIVE! 'Arsenal to rival Chelsea for Bournemouth's Scott'.",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-alex-scott-bournemouth_7334758.jpg?20260829154710",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "time": "2026-12-31T12:14:00.000Z"
-  },
-  {
-   "id": "bbc-5qyf7v",
+   "id": "bbc-35zxom",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
-   "text": "Arsenal's Dowman signs first professional contract. Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e9bd/live/13a2e400-044a-11f2-b2f2-99ab563de293.jpg",
+   "text": "Parkinson set for LMA Hall of Fame 1,000 Club. Wrexham's Phil Parkinson is to be inducted into the League Managers Association Hall of Fame 1,000 Club after Friday's game against Bolton.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7591/live/2996de10-0512-11f2-8c99-63d4bb1b0bbe.jpg",
    "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo",
-   "time": "2026-12-31T12:01:21.000Z"
-  },
-  {
-   "id": "bbc-zz0an6",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Man Utd have clicked under Pochettino - Mainoo. It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7cb3/live/a972b8f0-0505-11f2-857b-116d6e26972c.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o",
-   "time": "2026-12-31T12:00:37.000Z"
-  },
-  {
-   "id": "skysports-1feqj30",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Dowman signs first professional Arsenal contract after turning 17. Max Dowman has signed a long-term professional contract with Arsenal after turning 17.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-max-dowman-arsenal_7445036.jpg?20261231121424",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17",
-   "time": "2026-12-31T12:00:00.000Z"
-  },
-  {
-   "id": "bbc-3vktvr",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "What were the most-read Scottish sport stories of 2026?. With a packed year for Scottish sport coming to an end, BBC Scotland looks back at our most-read stories of 2026.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/640c/live/14336130-046b-11f2-b462-6bbda1ac84cb.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/articles/cxddd927jg13o",
-   "time": "2026-12-31T11:04:13.000Z"
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmzxx1g2vnedo",
+   "time": "2026-12-31T12:12:49.000Z"
   },
   {
    "id": "fourfourtwo-1h7lr8y",
@@ -438,16 +448,6 @@
    "image": "https://cdn.mos.cms.futurecdn.net/Z4QFmK7rsmomHWdSw5UvwK-1920-80.jpg",
    "credit": "",
    "url": "https://www.fourfourtwo.com/competition/watch-aston-villa-vs-liverpool-premier-league-2026-27-free",
-   "time": "2026-12-30T17:15:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-1rm4zsz",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Watch Ipswich Town vs Chelsea: Live streams and TV channels.",
-   "image": "https://cdn.mos.cms.futurecdn.net/of8bS2iQLYDVBzxEGcisbJ-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/watch-ipswich-town-vs-chelsea-premier-league-2026-27",
    "time": "2026-12-30T17:15:00.000Z"
   },
   {

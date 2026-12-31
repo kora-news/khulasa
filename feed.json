@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2026-12-31T14:37:38.706Z",
+ "updated_at": "2026-12-31T14:48:30.059Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -69,6 +69,16 @@
    "credit": "الصورة: Getty Images Sport",
    "url": "https://www.goal.com/en/news/imminent-betrayal-donnarumma-offers-big-sacrifice-to-leave-manchester-city/blt65314f62dd763636",
    "time": "2026-12-31T14:37:30.416Z"
+  },
+  {
+   "id": "fourfourtwo-1vshcgo",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Why Brighton's 'black box' tactics are breaking Premier League managers' brains.",
+   "image": "https://cdn.mos.cms.futurecdn.net/j449TcsRUzEWYBXFkzzKRN-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/tactic/why-brightons-black-box-tactics-are-breaking-premier-league-managers-brains",
+   "time": "2026-12-31T14:36:35.000Z"
   },
   {
    "id": "goal-1h9gxfj",
@@ -439,16 +449,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/competition/watch-ipswich-town-vs-chelsea-premier-league-2026-27",
    "time": "2026-12-30T17:15:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-15q171p",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "How to watch Crystal Palace vs Bournemouth: Live streams.",
-   "image": "https://cdn.mos.cms.futurecdn.net/7xGz7QJBTEmf6GvnKFwGna-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/watch-crystal-palace-vs-bournemouth-premier-league-2026-27",
-   "time": "2026-12-30T17:10:00.000Z"
   },
   {
    "id": "fabrizioromano-jz5sk",

@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2027-01-01T17:38:37.075Z",
+ "updated_at": "2027-01-01T18:41:49.813Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,44 +61,144 @@
  ],
  "posts": [
   {
-   "id": "goal-1x29euu",
+   "id": "goal-pdcliw",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Glasner wants more finesse from Delap and more goals from Gibbs-White. Oliver Glasner believes Liam Delap can become a 20-goal Premier League striker if he adds more finesse to his thunderous finishing. The Nottingham Forest boss also challenged captain Morgan Gibbs-White to be more ruthless in front of goal, claiming Forest…",
-   "image": "https://assets.goal.com/images/v3/getty-2312379447/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3A====/GettyImages-2312379447.jpg",
+   "text": "Video: refereeing expert settles debate over whether Milinkovic-Savic deserved red card in Riyadh derby. A refereeing expert has settled the debate over whether Al-Hilal's Serbian midfielder Sergej Milinkovic-Savic deserved a red card during the Riyadh derby against neighbours and traditional rivals Al-Nassr.",
+   "image": "https://assets.goal.com/images/v3/getty-2310372407/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORSGA4Q====/GettyImages-2310372407.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/oliver-glasner-liam-delap-20-goal-striker-nottingham-forest-morgan-gibbs-white/blt6ac0313652e971f1",
-   "time": "2027-01-01T17:33:19.135Z"
+   "url": "https://www.goal.com/en/news/video-refereeing-expert-settles-debate-over-whether-milinkovic-savic-deserved-red-card-in-riyadh-derby/bltd55eb2e7e24dc180",
+   "time": "2027-01-01T18:37:03.908Z"
   },
   {
-   "id": "goal-lqe0pg",
+   "id": "goal-2p5gjo",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Attacking blow for Manchester United: former Liverpool star rejects Pochettino's offer. Manchester United have suffered a blow in their bid to strengthen their attack during the January transfer window, after a former Liverpool star rejected the idea of joining them.",
-   "image": "https://assets.goal.com/images/v3/getty-2312473654/crop/MM5DINZSGE5DENRVGY5G433XMU5DAORSGQ3A====/GettyImages-2312473654.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/attacking-blow-for-manchester-united-former-liverpool-star-rejects-pochettino-s-offer/bltce31d8860c75825c",
-   "time": "2027-01-01T17:29:28.910Z"
+   "text": "Icardi proposes to pregnant partner China Suarez on New Year's Eve. Mauro Icardi has started 2027 by getting engaged to Argentine actress Eugenia \"China\" Suarez. The former Inter and Paris Saint-Germain striker proposed during a New Year's Eve trip to New York and shared the happy news with his millions of followers on social…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1062588761/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Anadolu Agency",
+   "url": "https://www.goal.com/en/news/mauro-icardi-proposes-pregnant-partner-china-suarez-cartier-ring-new-york/blt3c9915a60f8b7559",
+   "time": "2027-01-01T18:36:39.186Z"
   },
   {
-   "id": "goal-1coli9r",
+   "id": "goal-ngdaf7",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Disallowed goal, injury and an angry Inzaghi: Martinelli's extraordinary half of a half in first derby. Al-Hilal's Brazilian winger Gabriel Martinelli had an extraordinary half of a half in his first derby in the Roshn Saudi League, against neighbours and traditional rivals Al-Nassr.",
-   "image": "https://assets.goal.com/images/v3/getty-2309675346/crop/MM5DGMZTGY5DCOBXG45G433XMU5DAORXGU3A====/GettyImages-2309675346.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/disallowed-goal-injury-and-an-angry-inzaghi-martinelli-s-extraordinary-half-of-a-half-in-first-derby/bltadc5c812ca6f80f1",
-   "time": "2027-01-01T17:25:54.281Z"
+   "text": "Milan open talks with Manchester United over Diallo. The alternative to Endrick is Manchester United's former Atalanta winger.",
+   "image": "https://assets.goal.com/images/v3/blte7c36cfd8b029bd7/grafica.calciomercato.diallo.milan.2026.16.9.jpg",
+   "credit": "الصورة: Calciomercato/Getty Images",
+   "url": "https://www.goal.com/en/news/milan-make-first-official-contact-with-manchester-united-as-diallo-talks-begin/blt334ea0e2d9070679",
+   "time": "2027-01-01T18:35:22.528Z"
   },
   {
-   "id": "goal-1lwutzp",
+   "id": "skysports-17j25vr",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Transfer Centre LIVE! 'AC Milan and Man Utd begin Amad talks'.",
+   "image": "https://e1.365dm.com/27/01/1920x1080/skysports-amad-diallo-man-utd_7445858.jpg?20270101183127",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "time": "2027-01-01T18:30:00.000Z"
+  },
+  {
+   "id": "skysports-1fboqpy",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Leeds vs Everton team news LIVE!.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-leeds_7439152.jpg?20261221100508",
+   "credit": "",
+   "url": "https://www.skysports.com/football/leeds-united-vs-everton/live/559629",
+   "time": "2027-01-01T18:28:00.000Z"
+  },
+  {
+   "id": "goal-1kwqjlo",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Fiorentina fans protest against Paratici, Commisso and team outside Viola Park. Tensions are running high between Fiorentina and their fans, who have organised a protest march outside the club's training ground.",
-   "image": "https://assets.goal.com/images/v3/getty-2295641143/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU4A====/GettyImages-2295641143.jpg",
+   "text": "Will Simeone leave Atletico Madrid? Argentine coach clarifies his position. Atletico Madrid head coach Diego Simeone faced the media on Friday to discuss his side's clash with Rayo Vallecano, scheduled for Saturday evening. He also addressed his ambitions with the club in the new year, his stance on the transfer market and the…",
+   "image": "https://assets.goal.com/images/v3/getty-2307907731/crop/MM5DGNRUHA5DEMBVGI5G433XMU5DGMZUHIZTOMQ=/GettyImages-2307907731.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/fiorentina-protest-outside-viola-park-more-than-1-000-fans-rage-at-paratici-commisso-and-team/blt44988790acc0b12f",
-   "time": "2027-01-01T17:25:51.907Z"
+   "url": "https://www.goal.com/en/news/will-simeone-leave-atletico-madrid-argentine-coach-clarifies-his-position/bltaee2c98bb3d174b5",
+   "time": "2027-01-01T18:22:28.037Z"
+  },
+  {
+   "id": "goal-1xkgimj",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Another painful blow: Al-Hilal deprive Al-Nassr of João Félix. Al-Hilal have cost neighbours and fierce rivals Al-Nassr the services of their Portuguese star João Félix following the Riyadh derby in the Roshn Saudi League.",
+   "image": "https://assets.goal.com/images/v3/getty-2311893953/crop/MM5DENBZGY5DCNBQGQ5G433XMU5DAORQ/GettyImages-2311893953.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/another-painful-blow-al-hilal-deprive-al-nassr-of-joao-felix/blt8d64e88bd596ec47",
+   "time": "2027-01-01T18:15:54.152Z"
+  },
+  {
+   "id": "goal-ug9dn",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"They can't do it!\" Hoeneß tears into AfD. Bayern Munich patriarch Uli Hoeneß is alarmed by the AfD and the current mood in Germany.",
+   "image": "https://assets.goal.com/images/v3/getty-2249312638/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2249312638.jpg",
+   "credit": "الصورة: Getty Images News",
+   "url": "https://www.goal.com/en/news/they-can-t-do-it-uli-hoeness-lashes-out-at-afd-and-moaners/bltffc0e4e9bb8d2410",
+   "time": "2027-01-01T18:09:29.346Z"
+  },
+  {
+   "id": "goal-utmv2f",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Joël Zwarts set to leave record champions as top scorer for exciting Serie A move.",
+   "image": "https://assets.goal.com/images/v3/blta5541604f222f8ae/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORQ/imago1082717019h.jpg",
+   "credit": "الصورة: Imago",
+   "url": "https://www.goal.com/en/news/joel-zwarts-set-to-leave-record-champions-as-top-scorer-for-exciting-serie-a-move/blt27a16a1a3428b91b",
+   "time": "2027-01-01T18:07:14.408Z"
+  },
+  {
+   "id": "goal-1llk4p2",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Roma step up pursuit of Garnacho amid regular contact with Chelsea and his agents. Roma are making progress and growing confident of signing the attacking reinforcement Gasperini wants. Garnacho is now their top target.",
+   "image": "https://assets.goal.com/images/v3/blt07abee65df4bb1ba/garnacho.jpg",
+   "credit": "",
+   "url": "https://www.goal.com/en/news/roma-step-up-pursuit-of-garnacho-amid-regular-contact-with-chelsea-and-his-agents/bltc57dfe6502249acc",
+   "time": "2027-01-01T18:03:43.661Z"
+  },
+  {
+   "id": "goal-1ytv955",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Espanyol coach: I've caused Barcelona problems before, and we can hurt them. \"Happy new year to everyone,\" Espanyol coach Eder Sarabia said with a smile to the journalists in the press room at the RCDE Stadium on Friday.",
+   "image": "https://assets.goal.com/images/v3/getty-2308300071/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3A====/GettyImages-2308300071.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/espanyol-coach-i-ve-caused-barcelona-problems-before-and-we-can-hurt-them/blt6dcf2ea1bb9c33f6",
+   "time": "2027-01-01T17:59:36.086Z"
+  },
+  {
+   "id": "skysports-gqrmgs",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Donovan's cracking strike doubles Sheff Utd's lead at Burnley!. Romelle Donovan doubles Sheffield United's lead over Burnley.",
+   "image": "https://e1.365dm.com/27/01/1920x1080/skysports-football-sheffield-utd_7445795.jpg?20270101174710",
+   "credit": "",
+   "url": "https://www.skysports.com/watch/video/13629173/romelle-donovan-doubles-sheffield-utds-lead-with-stunner-over-burnley",
+   "time": "2027-01-01T17:44:00.000Z"
+  },
+  {
+   "id": "skysports-15t7whw",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Fifty-three seconds on the clock! Ayew fires Blades into early lead. One minute in, Jordan Ayew opens the scoring for Sheffield United over Burnley.",
+   "image": "https://e2.365dm.com/27/01/1920x1080/skysports-football-sheff-utd_7445782.jpg?20270101174111",
+   "credit": "",
+   "url": "https://www.skysports.com/watch/video/13629169/jordan-ayew-fires-sheffield-utd-into-early-lead-over-burnley",
+   "time": "2027-01-01T17:35:00.000Z"
+  },
+  {
+   "id": "skysports-116lfze",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Hull latest: Tigers interested in Liverpool's Elliott.",
+   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-hull-city-club-blog_7326699.jpg?20260820165339",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "time": "2027-01-01T17:35:00.000Z"
   },
   {
    "id": "bbc-v7ddj7",
@@ -121,46 +221,6 @@
    "time": "2027-01-01T17:17:00.000Z"
   },
   {
-   "id": "goal-1gc7qye",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Mamelodi Sundowns striker Arthur Sales dies aged 24. Mamelodi Sundowns have announced the death of Brazilian striker Arthur Sales at the age of 24. The forward had been in hospital since suffering a head injury in a collision during training on December 19, and the South African giants have asked for privacy for the player's…",
-   "image": "https://assets.goal.com/images/v3/getty-2221726448/crop/MM5DCNZXGY5DSOJZHJXG653FHIZDOOB2HE2Q====/GettyImages-2221726448.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/mamelodi-sundowns-striker-arthur-sales-dies-aged-24-head-injury-training-collision/bltbadd3a7b05d31e2d",
-   "time": "2027-01-01T17:14:38.617Z"
-  },
-  {
-   "id": "goal-10zf4jq",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Real Madrid's date with bad news: the New Year's Eve curse strikes again at the Bernabeu. 31 December has become a date for bad news at Real Madrid, and for the club's medical department it is undoubtedly a day full of tension.",
-   "image": "https://assets.goal.com/images/v3/getty-2309856997/crop/MM5DGNRUHA5DEMBVGI5G433XMU5DAORQ/GettyImages-2309856997.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/real-madrid-s-date-with-bad-news-the-new-year-s-eve-curse-strikes-again-at-the-bernabeu/bltd6025537d2a2c9ab",
-   "time": "2027-01-01T17:13:20.667Z"
-  },
-  {
-   "id": "goal-koxso6",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"Unable to make it\": Hoeneß reveals Deisler meeting fell through. Ahead of his 75th birthday, Uli Hoeneß has told tz about a planned meeting with Sebastian Deisler that never took place.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-2583661/crop/MM5DIMRYHA5DENBRGI5G433XMU5DAORSGE4A====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Plusphoto",
-   "url": "https://www.goal.com/en/news/unable-to-make-it-uli-hoeness-reveals-details-of-cancelled-meeting-with-sebastian-deisler/blt35d39973a9cbf368",
-   "time": "2027-01-01T17:10:15.626Z"
-  },
-  {
-   "id": "goal-179pmwg",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Maresca sends message to sidelined Foden. Manchester City head coach Enzo Maresca has said he understands that Phil Foden may be frustrated by his lack of game time this season, with the player dropping out of the starting line-up recently and not getting regular opportunities to feature in matches.",
-   "image": "https://assets.goal.com/images/v3/getty-2310052059/crop/MM5DGOJSGA5DEMRQGU5G433XMU5DEMJQHIYTENY=/GettyImages-2310052059.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/maresca-sends-message-to-sidelined-foden/blt24c5dc3a6b8ca625",
-   "time": "2027-01-01T17:03:52.010Z"
-  },
-  {
    "id": "skysports-nfhm14",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -168,56 +228,6 @@
    "image": "https://e1.365dm.com/27/01/1920x1080/skysports-taty-castellanos_7445670.jpg?20270101152139",
    "credit": "",
    "url": "https://www.skysports.com/football/bristol-city-vs-west-ham-united/report/560787",
-   "time": "2027-01-01T17:00:00.000Z"
-  },
-  {
-   "id": "skysports-a1uzdh",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Manning double steers Southampton past Cardiff. Southampton started 2027 by returning to winning ways with a 2-1 victory over in-form Cardiff at St Mary's.",
-   "image": "https://e2.365dm.com/27/01/1920x1080/skysports-ryan-manning-southampton_7445701.jpg?20270101161154",
-   "credit": "",
-   "url": "https://www.skysports.com/football/southampton-vs-cardiff-city/report/560793",
-   "time": "2027-01-01T17:00:00.000Z"
-  },
-  {
-   "id": "skysports-lx7lky",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Bolton win at Wrexham. Phil Parkinson's 1,000th match in management ended in a frustrating defeat to one of his former clubs as Wrexham went down 2-1 to Bolton.",
-   "image": "https://e1.365dm.com/27/01/1920x1080/skysports-wrexham-bolton_7445692.jpg?20270101160215",
-   "credit": "",
-   "url": "https://www.skysports.com/football/wrexham-vs-bolton-wanderers/report/560797",
-   "time": "2027-01-01T17:00:00.000Z"
-  },
-  {
-   "id": "skysports-1njrw9a",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Derby hold Blackburn in front of possible new owner Alalshikh. Derby's prospective new owner Turki Alalshikh saw the home side hit back to earn a 1-1 draw with Blackburn in the Championship.",
-   "image": "https://e1.365dm.com/27/01/1920x1080/skysports-oscar-fraulo-yuri-ribeiro_7445738.jpg?20270101170306",
-   "credit": "",
-   "url": "https://www.skysports.com/football/derby-county-vs-blackburn-rovers/report/560789",
-   "time": "2027-01-01T17:00:00.000Z"
-  },
-  {
-   "id": "skysports-1fabom4",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "QPR net early to win at Watford. Watford fans turned on their own players after Ilias Chair's fortuitous early goal handed QPR a deserved 1-0 win at Vicarage Road.",
-   "image": "https://e1.365dm.com/27/01/1920x1080/skysports-ilias-chair-qpr-queens-park-rangers_7445733.jpg?20270101170019",
-   "credit": "",
-   "url": "https://www.skysports.com/football/watford-vs-queens-park-rangers/report/560795",
-   "time": "2027-01-01T17:00:00.000Z"
-  },
-  {
-   "id": "skysports-zj56kz",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Birmingham turn it around to beat Portsmouth. Christoph Klarer grabbed an 80th-minute winner as Birmingham came from behind to beat Portsmouth 2-1 in the Sky Bet Championship.",
-   "image": "https://e1.365dm.com/27/01/1920x1080/skysports-christoph-klarer_7445748.jpg?20270101170835",
-   "credit": "",
-   "url": "https://www.skysports.com/football/birmingham-city-vs-portsmouth/report/560786",
    "time": "2027-01-01T17:00:00.000Z"
   },
   {
@@ -249,16 +259,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/player/i-arrived-in-newcastle-at-17-and-walked-through-the-turnstiles-with-the-fans-seeing-them-win-the-league-cup-was-special-tim-krul-on-his-geordie-connection-and-proving-the-doubters-wrong-at-norwich",
    "time": "2027-01-01T17:00:00.000Z"
-  },
-  {
-   "id": "goal-jzoplg",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Inter, Carlos Augusto returns: Dimarco out, latest ahead of Sassuolo. Inter have their Brazilian full-back back for the clash with Sassuolo. Chivu still has at least three selection decisions to make.",
-   "image": "https://assets.goal.com/images/v3/blt01f7b91bacc552ef/crop/MM5DCNZQG45DSNRQHJXG653FHIYTANZ2GA======/GOAL%20-%20Blank%20WEB%20-%20X(15).jpg",
-   "credit": "الصورة: Getty Images",
-   "url": "https://www.goal.com/en/news/inter-carlos-augusto-back-dimarco-still-out-latest-ahead-of-sassuolo/bltaa696eb7d9e196fb",
-   "time": "2027-01-01T16:58:57.530Z"
   },
   {
    "id": "bbc-rjsjil",

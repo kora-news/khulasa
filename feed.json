@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2027-01-01T16:08:46.710Z",
+ "updated_at": "2027-01-01T17:09:57.310Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,34 +61,144 @@
  ],
  "posts": [
   {
-   "id": "goal-1j4x328",
+   "id": "goal-gh1gch",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Messi in surprise position as new name claims \"King of America\" throne. 2026 brought a big surprise in South American football, as a new name won the continent's most prestigious individual award, beating a host of stars who are used to competing for it.",
-   "image": "https://assets.goal.com/images/v3/getty-2307190891/crop/MM5DKMBQGM5DEOBRGQ5G433XMU5DAORSGYYQ====/GettyImages-2307190891.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/messi-in-surprise-position-as-new-name-claims-king-of-america-throne/blt0bc9a5ab57d7da1d",
-   "time": "2027-01-01T16:00:44.769Z"
+   "text": "\"Unable to come\": Hoeneß reveals Deisler meeting that fell through. Ahead of his 75th birthday, Uli Hoeneß tells tz about a planned reunion with Sebastian Deisler that fell through.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-44076520/crop/MM5DEMZWGI5DCMZSHE5G433XMU5DAORRGIZQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Fred Joch",
+   "url": "https://www.goal.com/en/news/unable-to-come-uli-hoeness-reveals-meeting-with-sebastian-deisler-that-fell-through/blt35d39973a9cbf368",
+   "time": "2027-01-01T17:03:52.903Z"
   },
   {
-   "id": "goal-1343azx",
+   "id": "goal-179pmwg",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Pochettino hits back at Pogba over Utd legend criticism. Mauricio Pochettino has sent a clear message to his Manchester United squad, insisting they must develop a thick skin and accept harsh critiques from the club’s legendary former players. The United boss refused to back claims made by Paul Pogba that the relentless…",
-   "image": "https://assets.goal.com/images/v3/getty-2311907524/crop/MM5DINRRGE5DENJZGQ5G433XMU5DAORSGQYA====/GettyImages-2311907524.jpg",
+   "text": "Maresca sends message to sidelined Foden. Manchester City head coach Enzo Maresca has said he understands that Phil Foden may be frustrated by his lack of game time this season, with the player dropping out of the starting line-up recently and not getting regular opportunities to feature in matches.",
+   "image": "https://assets.goal.com/images/v3/getty-2310052059/crop/MM5DGOJSGA5DEMRQGU5G433XMU5DEMJQHIYTENY=/GettyImages-2310052059.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/mauricio-pochettino-paul-pogba-manchester-united-legend-criticism/bltcbdd94785279f0d5",
-   "time": "2027-01-01T16:00:01.369Z"
+   "url": "https://www.goal.com/en/news/maresca-sends-message-to-sidelined-foden/blt24c5dc3a6b8ca625",
+   "time": "2027-01-01T17:03:52.010Z"
   },
   {
-   "id": "goal-1yyr7ys",
+   "id": "skysports-1fabom4",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "QPR net early to win at Watford. Watford fans turned on their own players after Ilias Chair's fortuitous early goal handed QPR a deserved 1-0 win at Vicarage Road.",
+   "image": "https://e1.365dm.com/27/01/1920x1080/skysports-ilias-chair-qpr-queens-park-rangers_7445733.jpg?20270101170019",
+   "credit": "",
+   "url": "https://www.skysports.com/football/watford-vs-queens-park-rangers/report/560795",
+   "time": "2027-01-01T17:00:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-dghf8q",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Watch Leeds United vs Everton: FREE streams and TV channels.",
+   "image": "https://cdn.mos.cms.futurecdn.net/WtpTnutvBuXndaLAYja2TV-1920-80.png",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-leeds-united-vs-everton-premier-league-2026-27",
+   "time": "2027-01-01T17:00:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-1kjuzug",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "“I arrived in Newcastle at 17 and walked through the turnstiles with the fans. Seeing them win the League Cup was special” Tim Krul on his Geordie connection and proving the doubters wrong at Norwich.",
+   "image": "https://cdn.mos.cms.futurecdn.net/zv8Aoz3wCVkQyMwjV5u85M-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/player/i-arrived-in-newcastle-at-17-and-walked-through-the-turnstiles-with-the-fans-seeing-them-win-the-league-cup-was-special-tim-krul-on-his-geordie-connection-and-proving-the-doubters-wrong-at-norwich",
+   "time": "2027-01-01T17:00:00.000Z"
+  },
+  {
+   "id": "goal-jzoplg",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Alonso decides Fofana's future and comments on Chelsea players' Fantasy Premier League ban. Chelsea head coach Xabi Alonso has described defender Wesley Fofana's apology to the fans as \"an important step\" in his career with the club, insisting there is no intention to let the player go in the upcoming winter transfer window…",
-   "image": "https://assets.goal.com/images/v3/getty-2303010817/crop/MM5DGNJYGQ5DEMBRGY5G433XMU5DKMRVHI4TENQ=/GettyImages-2303010817.jpg",
+   "text": "Inter, Carlos Augusto returns: Dimarco out, latest ahead of Sassuolo. Inter have their Brazilian full-back back for the clash with Sassuolo. Chivu still has at least three selection decisions to make.",
+   "image": "https://assets.goal.com/images/v3/blt01f7b91bacc552ef/crop/MM5DCNZQG45DSNRQHJXG653FHIYTANZ2GA======/GOAL%20-%20Blank%20WEB%20-%20X(15).jpg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/inter-carlos-augusto-back-dimarco-still-out-latest-ahead-of-sassuolo/bltaa696eb7d9e196fb",
+   "time": "2027-01-01T16:58:57.530Z"
+  },
+  {
+   "id": "goal-szlfjy",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Pusic: I will issue a statement in response to Al-Ahli, and I don't want to talk about the Super Cup. Al-Ahli head coach Marino Pusic has confirmed that he will issue a statement in response to the Saudi club over the recent incident involving him and the fans ahead of the Saudi Pro League clash with Neom. The Dutchman made the…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1062043450/crop/MM5DIOBXGI5DENZUGE5G433XMU5DAORSGE2A====/imago-image.jpeg;%20charset=utf-8",
+   "credit": "الصورة: IMAGO / Ukrinform",
+   "url": "https://www.goal.com/en/news/pusic-i-will-issue-a-statement-in-response-to-al-ahli-and-i-don-t-want-to-talk-about-the-super-cup/blt0b7607330faaab5e",
+   "time": "2027-01-01T16:56:33.143Z"
+  },
+  {
+   "id": "goal-chyv0s",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Arthur Sales (24) dies, second Mamelodi Sundowns player to die this season.",
+   "image": "https://assets.goal.com/images/v3/blt761eab0bb781e62c/crop/MM5DEMBUHA5DCMJVGI5G433XMU5DAORRGA3Q====/Ontwerp%20zonder%20titel%20-%202027-01-01T173748.559.jpg",
+   "credit": "الصورة: IMAGO",
+   "url": "https://www.goal.com/en/news/arthur-sales-24-dies-second-mamelodi-sundowns-player-to-die-this-season/blt4b75216e7215b8f8",
+   "time": "2027-01-01T16:55:12.824Z"
+  },
+  {
+   "id": "bbc-rjsjil",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Eyeing top six & facing relegation at same time - the Premiership paradox. New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/341d/live/b9138740-0603-11f2-9482-1fe8b740ebf2.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o",
+   "time": "2027-01-01T16:52:59.000Z"
+  },
+  {
+   "id": "skysports-1mrzl6j",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Man City latest: Donnarumma aware we are 'not happy' with errors, says Maresca.",
+   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2027-01-01T16:44:00.000Z"
+  },
+  {
+   "id": "goal-pps3yo",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"He has a very good reputation\": Catalan media hail referee for Barcelona vs Espanyol derby. Referee Javier Alberola Rojas has been praised in the Catalan media ahead of taking charge of the eagerly awaited derby between Espanyol and visitors Barcelona in La Liga tomorrow, Saturday.",
+   "image": "https://assets.goal.com/images/v3/getty-2303749747/crop/MM5DIOBUHE5DENZSHA5G433XMU5DAORTGU4A====/GettyImages-2303749747.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/he-has-a-very-good-reputation-catalan-media-hail-referee-for-barcelona-vs-espanyol-derby/bltf5e8658842c146a7",
+   "time": "2027-01-01T16:37:11.293Z"
+  },
+  {
+   "id": "goal-ewm3jd",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Once coached by Mourinho: Real Madrid identify Endrick replacement. Endrick's injury was not just another blow to Real Madrid's attack. It has also brought an important question back to the fore at the club: do they need a new striker in the winter transfer window, or will they make do with the options available until the…",
+   "image": "https://assets.goal.com/images/v3/getty-2309060453/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2309060453.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/alonso-decides-fofana-s-future-and-comments-on-chelsea-players-fantasy-premier-league-ban/bltb1363c8566186ac3",
-   "time": "2027-01-01T15:46:35.121Z"
+   "url": "https://www.goal.com/en/news/once-coached-by-mourinho-real-madrid-identify-endrick-replacement/bltf183cfc4215cfc09",
+   "time": "2027-01-01T16:34:22.370Z"
+  },
+  {
+   "id": "goal-1bj959r",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Fresh tragedy: Mamelodi Sundowns striker dies. South African club Mamelodi Sundowns have announced the death of their Brazilian striker Arthur Sales at the age of 24, from a serious head injury he sustained during a team training session last month.",
+   "image": "https://assets.goal.com/images/v3/getty-2309538667/crop/MM5DGNJQGI5DCOJXGA5G433XMU5DAORRHAZQ====/GettyImages-2309538667.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/fresh-tragedy-mamelodi-sundowns-striker-dies/bltc41542d35d0dc694",
+   "time": "2027-01-01T16:33:48.225Z"
+  },
+  {
+   "id": "goal-n3awup",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Gattuso issues warning to Lazio board and reveals anger over fans' stance. Lazio head coach Gennaro Gattuso has insisted his players must keep working in the same way they have since the start of the season, unaffected by positive results or mounting pressure. He said nothing will change for them and that what is required is to…",
+   "image": "https://assets.goal.com/images/v3/getty-2309814868/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DKMRTHIYTEOA=/GettyImages-2309814868.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/gattuso-issues-warning-to-lazio-board-and-reveals-anger-over-fans-stance/blt062eec8c5083b4df",
+   "time": "2027-01-01T16:32:33.964Z"
   },
   {
    "id": "bbc-kpj93g",
@@ -101,26 +211,6 @@
    "time": "2027-01-01T15:44:39.000Z"
   },
   {
-   "id": "goal-1vg7u0s",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Liverpool duo the casualties of winter deal at Anfield. All eyes are on the future of one of Monaco's standout players, who is closing in on a new adventure in the Premier League, with Liverpool making serious moves to wrap up the deal and the player clearly keen to pull on a Liverpool shirt.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087632194/crop/MM5DGNRZGI5DEMBXG45G433XMU5DAORRHEZQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Propaganda Photo",
-   "url": "https://www.goal.com/en/news/liverpool-duo-the-casualties-of-winter-deal-at-anfield/blt9f76b48b556b7f7f",
-   "time": "2027-01-01T15:43:05.409Z"
-  },
-  {
-   "id": "goal-1nk189n",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Late arrival: could Al-Nassr be punished over the Al-Hilal derby?. Press reports have revealed that Al-Nassr could face a sanction over the Riyadh derby against their neighbours and arch-rivals Al-Hilal.",
-   "image": "https://assets.goal.com/images/v3/getty-2275868252/crop/MM5DGNRUGI5DEMBUHE5G433XMU5DAORRHA4Q====/GettyImages-2275868252.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/late-arrival-could-al-nassr-be-punished-over-the-al-hilal-derby/blt720ed1b2f9ed68bc",
-   "time": "2027-01-01T15:35:12.941Z"
-  },
-  {
    "id": "fourfourtwo-419pub",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -129,26 +219,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/competition/buy-hold-sell-or-avoid-fpl-expert-reveals-new-year-transfers-cheat-sheet",
    "time": "2027-01-01T15:17:18.000Z"
-  },
-  {
-   "id": "goal-1ehfip0",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Pochettino responds to Pogba and puts off decision on future of United duo. Manchester United manager Mauricio Pochettino has praised defenders Harry Maguire and Luke Shaw, but insisted that now is not the right time to talk about new contracts.",
-   "image": "https://assets.goal.com/images/v3/getty-2312473706/crop/MM5DEOBTGI5DCNJZGM5G433XMU5DGNJRHIZDOMA=/GettyImages-2312473706.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/pochettino-responds-to-pogba-and-puts-off-decision-on-future-of-united-duo/blt4c916dbe08057ed5",
-   "time": "2027-01-01T15:16:00.010Z"
-  },
-  {
-   "id": "goal-1gt4rmw",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Fofana's going nowhere! Alonso rules out exit after public apology. Xabi Alonso has slammed the door shut on a potential January departure for Wesley Fofana, insisting the defender remains a vital part of his Stamford Bridge project. The Frenchman had faced a fierce backlash from the Blues faithful following a controversial…",
-   "image": "https://assets.goal.com/images/v3/getty-2290624534/crop/MM5DIMRVGQ5DEMZZGM5G433XMU5DAORVGQ======/GettyImages-2290624534.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/wesley-fofana-chelsea-exit-xabi-alonso-apology/blt65fba4972f713e36",
-   "time": "2027-01-01T15:05:00.910Z"
   },
   {
    "id": "skysports-ywf6ao",
@@ -164,8 +234,8 @@
    "id": "skysports-x2xezq",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "PL Predictions: How will your team fare tonight?. Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
-   "image": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906",
+   "text": "FNF Prediction: A slow burner but Leeds to go marching on?. Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-leeds_7439152.jpg?20261221100508",
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13629103/premier-league-predictions-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football",
    "time": "2027-01-01T15:00:00.000Z"
@@ -179,26 +249,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/team/new-issue-eric-cantona-exclusive-i-regret-nothing-from-my-career-plus-alan-shearer-looks-back-on-his-goals-michael-owen-and-harry-redknapp-on-crossing-divides-on-the-road-with-non-leagues-biggest-character-also-brad-friedel-answers-your-questions",
    "time": "2027-01-01T15:00:00.000Z"
-  },
-  {
-   "id": "goal-fx55vy",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Al-Ittihad make strong move for Manchester City's Algerian defender to rescue their season. Saudi club Al-Ittihad have entered negotiations in earnest to sign Algerian Rayan Ait-Nouri, the Manchester City left-back, in the January 2027 winter transfer window. The move is aimed at strengthening their squad with an international…",
-   "image": "https://assets.goal.com/images/v3/getty-2311251941/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2311251941.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/al-ittihad-make-strong-move-for-manchester-city-s-algerian-defender-to-rescue-their-season/bltfc2831d9b27054f5",
-   "time": "2027-01-01T14:58:22.800Z"
-  },
-  {
-   "id": "goal-12d1vil",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Referees' committee ends debate over claims Zamalek were wronged against Pyramids and vindicates Al Ahly.",
-   "image": "https://assets.goal.com/images/v3/getty-2218280462/crop/MM5DEOJXGY5DCNRXGQ5G433XMU5DCNZVGI5DIOBR/GettyImages-2218280462.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/referees-committee-ends-debate-over-claims-zamalek-were-wronged-against-pyramids-and-vindicates-al-ahly/bltb1c852e18b79291c",
-   "time": "2027-01-01T14:53:27.208Z"
   },
   {
    "id": "skysports-no0t6e",
@@ -261,16 +311,6 @@
    "time": "2027-01-01T13:16:30.000Z"
   },
   {
-   "id": "skysports-wstbwe",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Chelsea latest: Alonso wants club to avoid mistakes of Fofana controversy.",
-   "image": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2027-01-01T13:04:00.000Z"
-  },
-  {
    "id": "fourfourtwo-rd0dq7",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -289,16 +329,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o",
    "time": "2027-01-01T12:50:54.000Z"
-  },
-  {
-   "id": "skysports-zlmzb4",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Nightmare start for Ramsey! West Ham lead at Bristol City LIVE!.",
-   "image": "https://e1.365dm.com/27/01/1920x1080/skysports-taty-castellanos_7445670.jpg?20270101152139",
-   "credit": "",
-   "url": "https://www.skysports.com/football/bristol-city-vs-west-ham-united/live/560787",
-   "time": "2027-01-01T12:00:00.000Z"
   },
   {
    "id": "bbc-1pg820m",
@@ -371,26 +401,6 @@
    "time": "2027-01-01T07:00:00.000Z"
   },
   {
-   "id": "bbc-mod1ue",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Arsenal to rival Chelsea for Scott - Friday's gossip. Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1656/live/4ad72940-053f-11f2-b462-6bbda1ac84cb.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o",
-   "time": "2026-12-31T20:39:11.000Z"
-  },
-  {
-   "id": "bbc-1d2s73f",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Everton to open talks with Espanyol striker Fernandez. Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0b8b/live/77556910-0552-11f2-83aa-1be806eb3ef7.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o",
-   "time": "2026-12-31T20:03:49.000Z"
-  },
-  {
    "id": "fourfourtwo-11kyjy6",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -409,26 +419,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/if-id-come-into-your-dressing-room-after-the-1999-champions-league-final-at-camp-nou-to-apologise-for-disallowing-ole-gunnar-solskjaers-goal-you-would-have-reacted-furiously-pierluigi-collina-and-peter-schmeichel-sit-down-to-debate-var",
    "time": "2026-12-31T16:00:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-1vshcgo",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Why Brighton's 'black box' tactics are breaking Premier League managers' brains.",
-   "image": "https://cdn.mos.cms.futurecdn.net/j449TcsRUzEWYBXFkzzKRN-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/tactic/why-brightons-black-box-tactics-are-breaking-premier-league-managers-brains",
-   "time": "2026-12-31T14:36:35.000Z"
-  },
-  {
-   "id": "fourfourtwo-1b3x9jp",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "‘I’m fit and training for the next step, whether that means playing for France, winning the Champions League or just enjoying the game’ Former Manchester United star Paul Pogba outlines future plans at summit.",
-   "image": "https://cdn.mos.cms.futurecdn.net/ZQ4N8w5Pp3bDJ4NZYGiFzY-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/person/player/im-fit-and-training-for-the-next-step-whether-that-means-playing-for-france-winning-the-champions-league-or-just-enjoying-the-game-former-manchester-united-star-paul-pogba-outlines-future-plans-at-summit",
-   "time": "2026-12-31T14:00:00.000Z"
   },
   {
    "id": "fabrizioromano-8ebv6r",
@@ -459,6 +449,16 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/liverpools-attacking-performance",
    "time": "2026-12-31T00:46:25.000Z"
+  },
+  {
+   "id": "fabrizioromano-1folvh5",
+   "page_id": "fabrizioromano",
+   "page_name": "Fabrizio Romano",
+   "text": "Two tackles, five duels won: Manchester United star produces masterclass vs Sunderland. A sensational display against Sunderland has strengthened the case for keeping the England international beyond January.",
+   "image": "https://substackcdn.com/image/fetch/$s_!6ANt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd7fc93f2-7c8e-4d55-98f4-9b1fa5a17165_2353x1652.png",
+   "credit": "",
+   "url": "https://thedailybriefing.io/p/marcus-rashford-sunderland-stats-gary-neville-man-united-transfer",
+   "time": "2026-12-30T22:52:29.000Z"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2027-01-01T00:19:49.479Z",
+ "updated_at": "2027-01-01T05:56:07.606Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,56 @@
  ],
  "posts": [
   {
+   "id": "goal-rrr35t",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Dowman relives his record-breaking Arsenal breakout season. Max Dowman has opened up on the standout moments from his whirlwind start to senior football, from an assured Premier League debut to a record-shattering solo goal against Everton. Speaking after marking his 17th birthday with his first professional contract, the…",
+   "image": "https://assets.goal.com/images/v3/getty-2312374962/crop/MM5DGOBUGA5DEMJWGA5G433XMU5DINBSHI3A====/GettyImages-2312374962.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/arsenal-max-dowman-reflects-on-record-breaking-rise-everton-goal/blt2c8c5c26ea6e1a71",
+   "time": "2027-01-01T05:55:44.378Z"
+  },
+  {
+   "id": "goal-qj1363",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Maguire reflects on £80m Man Utd move and longevity. Harry Maguire has looked back on his world-record £80 million switch to Manchester United, revealing he \"didn't think about it one bit\" despite the intense scrutiny. Now in his eighth season at Old Trafford, the defender spoke candidly about fulfilling a childhood dream under…",
+   "image": "https://assets.goal.com/images/v3/getty-2312304745/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3A====/GettyImages-2312304745.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/harry-maguire-manchester-united-transfer-80m-fee/blt09af81a5ab1693ae",
+   "time": "2027-01-01T05:46:47.823Z"
+  },
+  {
+   "id": "goal-s6rmjf",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Liverpool rival Chelsea for Monaco midfielder Lamine Camara. Liverpool are considering a January move for Monaco midfielder Lamine Camara as they look to strengthen their engine room. The Senegal international remains on Chelsea's shortlist after a Deadline Day switch collapsed, setting up a compelling Premier League transfer…",
+   "image": "https://assets.goal.com/images/v3/getty-2284242468/crop/MM5DGNBQGE5DCOJRGM5G433XMU5DAORRHAZQ====/GettyImages-2284242468.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/liverpool-chelsea-lamine-camara-monaco-january-transfer/bltce4ad20941f6438b",
+   "time": "2027-01-01T05:23:36.420Z"
+  },
+  {
+   "id": "goal-zui774",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Donnarumma willing to cut wages for Inter return. Gianluigi Donnarumma is prepared to accept a pay cut on his €10 million net Manchester City salary to seal a move to Inter Milan. With the Italy captain recently dropped against Everton following a run of errors, speculation over a 2027 return to Serie A continues to intensify.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1080608905/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Nexpher Images",
+   "url": "https://www.goal.com/en/news/inter-milan-gianluigi-donnarumma-salary-cut-manchester-city/blt6ffb99bdb0bb30f4",
+   "time": "2027-01-01T05:03:03.102Z"
+  },
+  {
+   "id": "goal-tlfhbo",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Bournemouth value Kroupi at £120m amid Scott interest. Bournemouth are bracing for major transfer interest in two of their brightest stars as Arsenal, Chelsea and Liverpool circle England midfielder Alex Scott. Meanwhile, clubs targeting forward Eli Junior Kroupi face a staggering £120 million price tag in the January window.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1068289806/crop/MM5DGMRQGA5DCOBQGA5G433XMU5DIMBYHIYA====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Pro Sports Images",
+   "url": "https://www.goal.com/en/news/bournemouth-eli-junior-kroupi-price-tag-alex-scott-transfer/bltc831bd234f2b8306",
+   "time": "2027-01-01T05:01:20.017Z"
+  },
+  {
    "id": "goal-8zmzqx",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -99,56 +149,6 @@
    "credit": "الصورة: Getty",
    "url": "https://www.goal.com/en/news/mourinho-opens-door-to-summer-exit-for-real-madrid-star/blt4c6fec0f04ee8f07",
    "time": "2026-12-31T22:52:33.175Z"
-  },
-  {
-   "id": "goal-1f3rjoh",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Endrick injury opens the door to Real Madrid player's loan being cut short. Brazilian forward Endrick's injury has changed the picture at Real Madrid, with the return of one of their loanees during the winter transfer window now a strong possibility. The player is going through a difficult spell at his current club and wants to…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1086202922/crop/MM5DINJQGA5DENJTGE5G433XMU5DAORSGM2A====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Alberto Gardin",
-   "url": "https://www.goal.com/en/news/endrick-injury-opens-the-door-to-real-madrid-player-s-loan-being-cut-short/bltd5f71c8ffac00e46",
-   "time": "2026-12-31T22:04:16.731Z"
-  },
-  {
-   "id": "goal-efg59y",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Como block Ramon move to Arsenal or Chelsea. Premier League giants Arsenal and Chelsea have been informed that a January move for Jacobo Ramon is off the table, as Como intend to keep their star defender until the end of the campaign. The 21-year-old has emerged as a top target for English clubs, but the Italian side are…",
-   "image": "https://assets.goal.com/images/v3/getty-2309532108/crop/MM5DENZYGQ5DCNJWGY5G433XMU5DGOBUHIYTOMY=/GettyImages-2309532108.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/arsenal-chelsea-jacobo-ramon-real-madrid-buy-back-clause-como/bltf47757f19c185d5e",
-   "time": "2026-12-31T22:04:15.945Z"
-  },
-  {
-   "id": "goal-1ni2hx0",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Surprise absences disrupt Al-Ahli's plans ahead of Neom clash. Al-Ahli have suffered a double blow ahead of Friday's clash with Neom in round 17 of the Roshn Saudi Pro League. Two of their players have been confirmed as absent for the match, one through injury and the other through suspension. It is a tough test for the…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1059790901/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ZUMA Press Wire",
-   "url": "https://www.goal.com/en/news/surprise-absences-disrupt-al-ahli-s-plans-ahead-of-neom-clash/bltb4fbdaba61b1d027",
-   "time": "2026-12-31T21:49:44.016Z"
-  },
-  {
-   "id": "goal-xfxfhy",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Raya: Yamal doesn't realise what he's achieving, and we hope Arsenal player can reach his level. David Raya, the Arsenal and Spain goalkeeper, has urged his Gunners team-mate Max Dowman to follow in the footsteps of Lamine Yamal, the young talent who has dazzled the football world, after the English player signed a contract…",
-   "image": "https://assets.goal.com/images/v3/getty-2309079011/crop/MM5DGNJZGU5DEMBSGI5G433XMU5DAORRHA3Q====/GettyImages-2309079011.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/raya-yamal-doesn-t-realise-what-he-s-achieving-and-we-hope-arsenal-player-can-reach-his-level/blt675133b47bc08dd9",
-   "time": "2026-12-31T21:37:29.985Z"
-  },
-  {
-   "id": "goal-pgp2y6",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Mourinho's decree: Real Madrid weigh an important decision after Endrick injury. The serious injury suffered by Brazilian Endrick has left his club Real Madrid facing a new dilemma ahead of the opening of the winter transfer window.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1083371572/crop/MM5DENRVGY5DCNBZGQ5G433XMU5DMNRZHI4TGNA=/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / NurPhoto",
-   "url": "https://www.goal.com/en/news/mourinho-s-decree-real-madrid-weigh-an-important-decision-after-endrick-injury/blt37fc15db1606bc4d",
-   "time": "2026-12-31T21:30:05.524Z"
   },
   {
    "id": "bbc-mod1ue",

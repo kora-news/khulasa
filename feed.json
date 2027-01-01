@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2027-01-01T05:56:07.606Z",
+ "updated_at": "2027-01-01T06:57:20.382Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -60,6 +60,26 @@
   }
  ],
  "posts": [
+  {
+   "id": "goal-1wcth2w",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Farke reflects on rebuilding Leeds to Prem stability. Daniel Farke has lifted the lid on the extraordinary transformation at Elland Road since arriving in July 2023. Speaking after signing a new deal until 2029, the German manager detailed the sleepless nights, ruthless recruitment methods and key Premier League turning points…",
+   "image": "https://assets.goal.com/images/v3/getty-2312162285/crop/MM5DKMBXGE5DEOBVGI5G433XMU5DAORSGIYA====/GettyImages-2312162285.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/leeds-united-daniel-farke-rebuild-transfer-secrets-premier-league/bltcc44dac4af9ed1b3",
+   "time": "2027-01-01T06:49:05.421Z"
+  },
+  {
+   "id": "goal-lpjv12",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Italian duo Leoni and Chiesa shine at Villa Park. Liverpool's 5-2 comeback win at Aston Villa delivered defining moments for two Italian squad members. Giovanni Leoni made an emotional Premier League debut after 15 months out with an ACL injury, while Federico Chiesa scored with his very first touch before delivering a candid…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087632311/crop/MM5DCNBVGY5DQMJZHJXG653FHIYDUMJZGY======/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Propaganda Photo",
+   "url": "https://www.goal.com/en/news/liverpool-italian-duo-giovanni-leoni-federico-chiesa-aston-villa/blteb97c8cc72a3dbb7",
+   "time": "2027-01-01T06:17:44.728Z"
+  },
   {
    "id": "goal-rrr35t",
    "page_id": "goal",
@@ -129,26 +149,6 @@
    "credit": "الصورة: AFP",
    "url": "https://www.goal.com/en/news/carlos-espi-in-2026-from-levante-s-unknown-soldier-to-real-madrid-saviour/blteaa1386d0df87ac4",
    "time": "2026-12-31T23:20:26.363Z"
-  },
-  {
-   "id": "goal-57rvwj",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Inter star admits: I'm not an exceptional talent on Yamal's level. At 21, Pio Esposito finds himself at an important stage of his career, having gone from a rising talent to one of the most prominent young faces at Inter and in the Italy national team.",
-   "image": "https://assets.goal.com/images/v3/getty-2309819321/crop/MM5DGNBQHA5DCOJRG45G433XMU5DOOJYHIYTMOI=/GettyImages-2309819321.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/inter-star-admits-i-m-not-an-exceptional-talent-on-yamal-s-level/blt1841c83b06e30aa4",
-   "time": "2026-12-31T23:10:07.087Z"
-  },
-  {
-   "id": "goal-1gh8v2g",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Mourinho opens door to summer exit for Real Madrid star. Alvaro Carreras is in a complicated situation at Real Madrid after losing his place in the starting line-up to Marc Cucurella, and there are growing questions about his future with the club.",
-   "image": "https://assets.goal.com/images/v3/blt2639e2944109f38a/crop/MM5DCMRYGA5DOMRQHJXG653FHIZTANR2GA======/GOAL%20-%20Blank%20WEB%20-%20Facebook%20-%202026-08-18T175212.504.png",
-   "credit": "الصورة: Getty",
-   "url": "https://www.goal.com/en/news/mourinho-opens-door-to-summer-exit-for-real-madrid-star/blt4c6fec0f04ee8f07",
-   "time": "2026-12-31T22:52:33.175Z"
   },
   {
    "id": "bbc-mod1ue",

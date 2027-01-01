@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2027-01-01T12:03:55.499Z",
+ "updated_at": "2027-01-01T13:04:58.542Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,24 +61,134 @@
  ],
  "posts": [
   {
+   "id": "goal-1rs1mn2",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "New Everton owners incoming?! Friedkin Group target summer 2027 for full takeover. Everton are reportedly working toward a major ownership change that could see a new regime in place at the Hill Dickinson Stadium before the 2027-28 campaign begins. After a period of transition and frustration regarding squad depth, the current…",
+   "image": "https://assets.goal.com/images/v3/getty-2311228612/crop/MM5DINRVHE5DENRSGE5G433XMU5DAORSGQZQ====/GettyImages-2311228612.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/everton-new-owners-friedkin-group-takeover/blt3c4dec5f98347e6d",
+   "time": "2027-01-01T13:02:50.320Z"
+  },
+  {
+   "id": "fourfourtwo-rd0dq7",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "'I was only relegated once - in my final year at Burnley, when I didn’t make a league appearance' Phil Bardsley looks back on over 10 years in the top flight and the Wembley final he wishes he could have played in.",
+   "image": "https://cdn.mos.cms.futurecdn.net/AFy4k2eEUqcGAsfQ4berp7-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/coaches-managers/i-was-only-relegated-once-in-my-final-year-at-burnley-when-i-didnt-make-a-league-appearance-phil-bardsley-looks-back-on-over-10-years-in-the-top-flight-and-the-wembley-final-he-wishes-he-could-have-played-in",
+   "time": "2027-01-01T13:00:00.000Z"
+  },
+  {
+   "id": "bbc-9jv65j",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "We discussed following legends - Maresca on Moyes chat. Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/19b4/live/065c36b0-05db-11f2-8a05-a59d269f810f.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o",
+   "time": "2027-01-01T12:50:54.000Z"
+  },
+  {
+   "id": "goal-17pkwoc",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Double move: PSG prepare funds to secure Luis Enrique's key men. Paris Saint-Germain are looking to secure the futures of their biggest stars as part of their project to maintain their place among Europe's elite and keep competing for the Champions League title.",
+   "image": "https://assets.goal.com/images/v3/getty-2310019386/crop/MM5DCNZXGY5DSOJZHJXG653FHI2DGMR2HA3A====/GettyImages-2310019386.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/double-move-psg-prepare-funds-to-secure-luis-enrique-s-key-men/bltcf70f230129da4b7",
+   "time": "2027-01-01T12:48:23.687Z"
+  },
+  {
+   "id": "skysports-1ir1aal",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "What a goal! Millwall open scoring with stunner vs Wolves. Mathis Servais opens the scoring for Millwall in the Championship game against Wolves.",
+   "image": "https://e2.365dm.com/27/01/1920x1080/skysports-millwall-football_7445607.jpg?20270101125135",
+   "credit": "",
+   "url": "https://www.skysports.com/watch/video/13629076/millwall-open-scoring-with-stunner-against-wolves",
+   "time": "2027-01-01T12:48:00.000Z"
+  },
+  {
+   "id": "goal-nu2dxg",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Maresca reveals Manchester City players' stance on leaving and delays goalkeeper decision. Manchester City head coach Enzo Maresca has not yet decided who will start in goal against Tottenham in the Premier League next Sunday, with the Italian weighing up a choice between Gianluigi Donnarumma and Argentine Geronimo Rulli.",
+   "image": "https://assets.goal.com/images/v3/getty-2312167711/crop/MM5DENRUGA5DCNBYGU5G433XMU5DCNJXHI2DS===/GettyImages-2312167711.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/maresca-reveals-manchester-city-players-stance-on-leaving-and-delays-goalkeeper-decision/blt63b9b91526149eb0",
+   "time": "2027-01-01T12:30:38.385Z"
+  },
+  {
+   "id": "goal-1ji85ju",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Man Utd ready to loan out Kamason as three clubs circle. Manchester United are prepared to send 20-year-old right-back Jaydan Kamason out on loan in January to gain senior experience, alerting West Brom, Charlton and Anderlecht. The highly rated academy defender has impressed for the Under-21s this season, drawing interest from…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1082266232/crop/MM5DCOBVGI5DCMBUGI5G433XMU5DAORRGU2Q====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Sportimage",
+   "url": "https://www.goal.com/en/news/man-utd-loan-jaydan-kamason-west-brom-charlton-anderlecht/blt79660442315e7de3",
+   "time": "2027-01-01T12:30:14.298Z"
+  },
+  {
+   "id": "goal-l74hd8",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Surprise absence of Barcelona player raises questions ahead of derby. Barcelona resumed training at the start of 2027 as they prepare for the eagerly awaited Catalan derby against Espanyol, scheduled for tomorrow, Saturday, amid a surprise absence from the session held at the \"Tito Vilanova\" pitch at the Joan Gamper training…",
+   "image": "https://assets.goal.com/images/v3/getty-2307387876/crop/MM5DIMRUGA5DEMZYGU5G433XMU5DGMZ2HE2Q====/GettyImages-2307387876.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/surprise-absence-of-barcelona-player-raises-questions-ahead-of-derby/blt9a671ad2d3f88478",
+   "time": "2027-01-01T12:28:51.525Z"
+  },
+  {
+   "id": "goal-o85ibd",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Blow for Al-Ittihad: Besiktas pounce on major Algerian deal. Fast-moving developments have brought the future of one of Algeria's brightest talents to a dramatic turning point, after a major Turkish club forcefully entered negotiations and submitted a new financial offer that could change the course of the deal entirely. As…",
+   "image": "https://assets.goal.com/images/v3/getty-2284425011/crop/MM5DGNZSGI5DEMBZGQ5G433XMU5DAORSGQ3A====/GettyImages-2284425011.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/blow-for-al-ittihad-besiktas-pounce-on-major-algerian-deal/bltf8d2468ffb54a90b",
+   "time": "2027-01-01T12:21:07.562Z"
+  },
+  {
+   "id": "goal-swmse8",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "New Madrid signing JJ Gabriel breaks his silence after completing his move. Teenage sensation JJ Gabriel has spoken for the first time since swapping Manchester United for Real Madrid in a high-profile January move. The 16-year-old English attacker rejected interest from several European heavyweights to join the Spanish giants…",
+   "image": "https://assets.goal.com/images/v3/blt2eafdad106be3383/crop/MM5DGNRZGY5DEMBXHE5G433XMU5DGOJVHI3TI===/GettyImages-2257997964.jpg",
+   "credit": "الصورة: Getty Images",
+   "url": "https://www.goal.com/en/news/real-madrid-jj-gabriel-breaks-silence-man-utd-transfer/bltba821803abbb825d",
+   "time": "2027-01-01T12:19:40.678Z"
+  },
+  {
+   "id": "goal-1ssfmh7",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Woltemade hails Kolo Muani bond and Juve targets. Juventus striker Nick Woltemade has hailed his instant understanding with Randal Kolo Muani ahead of the second half of the season. The German also revealed the impact of Luciano Spalletti's extra training sessions as the Bianconeri target both Champions League qualification and…",
+   "image": "https://assets.goal.com/images/v3/getty-2310734138/crop/MM5DGOBZGI5DEMJYHE5G433XMU5DAORSGAZQ====/GettyImages-2310734138.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/juventus-nick-woltemade-kolo-muani-spalletti-targets/blt9ab73c34a5c78aed",
+   "time": "2027-01-01T12:02:39.301Z"
+  },
+  {
+   "id": "goal-14u4dvn",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "The number 18 holds the key: Barcelona chase unprecedented record in the derby. Barcelona face a fresh test in the Catalan derby against Espanyol, with their sights set on extending an exceptional away run that could become an unprecedented record in the club's La Liga history.",
+   "image": "https://assets.goal.com/images/v3/getty-2254517715/crop/MM5DENBQGA5DCMZVGA5G433XMU5DGMBSHIYTI===/GettyImages-2254517715.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/the-number-18-holds-the-key-barcelona-chase-unprecedented-record-in-the-derby/blt9dcbf6257f57f4bc",
+   "time": "2027-01-01T12:00:59.813Z"
+  },
+  {
    "id": "skysports-1w2eyya",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Millwall vs Wolves LIVE!.",
+   "text": "Early Servais double puts Millwall in control vs Wolves LIVE!.",
    "image": "https://e1.365dm.com/26/12/1920x1080/skysports-efl-championship_7439186.jpg?20261221105155",
    "credit": "",
    "url": "https://www.skysports.com/football/millwall-vs-wolverhampton-wanderers/live/560791",
    "time": "2027-01-01T12:00:00.000Z"
-  },
-  {
-   "id": "goal-1tsj7cl",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Woltemade on his unique style, Klopp and future. Juventus loanee Nick Woltemade has opened up on defying physical stereotypes as a \"nine and a half\" while praising Germany boss Jurgen Klopp. The 24-year-old also discussed learning from Harry Kane and Kai Havertz alongside his wait-and-see stance ahead of next June.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1084028992/crop/MM5DEOJXGY5DCNRXGQ5G433XMU5DGNRWHIZQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Philippe Ruiz",
-   "url": "https://www.goal.com/en/news/nick-woltemade-juventus-future-jurgen-klopp-kane/bltb8fabc847f9ef814",
-   "time": "2027-01-01T11:48:36.687Z"
   },
   {
    "id": "skysports-13g36lm",
@@ -101,16 +211,6 @@
    "time": "2027-01-01T11:35:03.000Z"
   },
   {
-   "id": "goal-x5ps1d",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Will luck smile on them? Barcelona make an unusual decision for the derby. Barcelona will play their first match of 2027 in their blue and red shirt and red shorts when they visit Espanyol at Cornellà-El Prat on Saturday evening in La Liga. They are aiming to strengthen their grip on top spot and add to their points tally…",
-   "image": "https://assets.goal.com/images/v3/getty-2309539234/crop/MM5DINRXGI5DENRSHA5G433XMU5DIORQ/GettyImages-2309539234.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/will-luck-smile-on-them-barcelona-make-an-unusual-decision-for-the-derby/blt8e5b5c0ba343f796",
-   "time": "2027-01-01T11:35:02.812Z"
-  },
-  {
    "id": "skysports-1mrzl6j",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -119,76 +219,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "time": "2027-01-01T11:34:00.000Z"
-  },
-  {
-   "id": "goal-1mh4u3h",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "A year without a World Cup: the 2027 calendar has blockbuster clashes and heavyweight tournaments in store. 2027 does not need a men's World Cup to be packed with major football events. Fans can look forward to a series of continental and global tournaments, headlined by the Africa Cup of Nations in the east of the continent…",
-   "image": "https://assets.goal.com/images/v3/getty-1993543773/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-1993543773.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/a-year-without-a-world-cup-the-2027-calendar-has-blockbuster-clashes-and-heavyweight-tournaments-in-store/blt5ae86d369942e087",
-   "time": "2027-01-01T11:28:26.652Z"
-  },
-  {
-   "id": "goal-1fcoilv",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Destructive Moroccan lion: how Hamdallah claimed the Saudi Pro League throne. Al-Taawoun striker Abderrazak Hamdallah's rise to the top of the Saudi Pro League's all-time scoring charts was no passing statistical milestone. The Moroccan's record crowns an exceptional goalscoring career in which he established himself among the…",
-   "image": "https://assets.goal.com/images/v3/getty-2311749416/crop/MM5DGOBWGI5DEMJXGI5G433XMU5DAORSGAYQ====/GettyImages-2311749416.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/destructive-moroccan-lion-how-hamdallah-claimed-the-saudi-pro-league-throne/blt8e7a92426ea8df55",
-   "time": "2027-01-01T11:20:14.083Z"
-  },
-  {
-   "id": "goal-cs52mm",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"I don't know where he is\" - Hull striker goes AWOL for 13 DAYS. Hull City head coach Sergej Jakirovic has dropped a bombshell regarding the whereabouts of Robinio Vaz, revealing that the striker has been missing for nearly two weeks. The Roma loanee appears to have vanished during the busy festive period, leaving his manager…",
-   "image": "https://assets.goal.com/images/v3/getty-2302049183/crop/MM5DGMBQHA5DCNRZGI5G433XMU5DSNBZHIYTM===/GettyImages-2302049183.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/hull-city-sergej-jakirovic-robinio-vaz-awol-13-days/blt71c314f54daac08a",
-   "time": "2027-01-01T11:08:35.451Z"
-  },
-  {
-   "id": "goal-1wytii4",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Sporting dilemma: January transfer window threatens Atletico Madrid's plans. Atletico Madrid face an unusual dilemma in the winter transfer window. An early move to strengthen the squad could turn into a sporting headache because of the restrictions on registering new players in the Champions League.",
-   "image": "https://assets.goal.com/images/v3/getty-2308330123/crop/MM5DGOBYHA5DEMJYG45G433XMU5DMNRYHIZDCOA=/GettyImages-2308330123.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/sporting-dilemma-january-transfer-window-threatens-atletico-madrid-s-plans/bltd96b42aceb1516bb",
-   "time": "2027-01-01T11:03:58.223Z"
-  },
-  {
-   "id": "goal-1jm9w2y",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Moyes confirms Armstrong and Grealish are ready for Leeds test. David Moyes has confirmed Harrison Armstrong is \"fine\" and Jack Grealish will return to the Everton squad for their New Year's Day trip to Leeds United. The timely double boost arrives as the 14th-placed Toffees prepare to open 2027 by bidding to end an eight-match…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087599957/crop/MM5DCOJYGQ5DCMJRGY5G433XMU5DAORVHA======/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / News Images",
-   "url": "https://www.goal.com/en/news/david-moyes-harrison-armstrong-jack-grealish-everton-leeds-united/blta715e11b88018e16",
-   "time": "2027-01-01T11:00:27.258Z"
-  },
-  {
-   "id": "goal-1ev0xl8",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Sanchez's £3m contract terminated as ex-Arsenal star hits new career low. Alexis Sanchez has hit a new career low after reportedly seeing his lucrative contract with MLS outfit CF Montreal terminated with immediate effect. The former Arsenal and Barcelona forward, who was once the most feared attacker in the Premier League, now…",
-   "image": "https://assets.goal.com/images/v3/getty-2291230529/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/GettyImages-2291230529.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/alexis-sanchez-montreal-contract-terminated-arsenal-man-utd-mls/bltd7794fbe04dfc327",
-   "time": "2027-01-01T10:50:06.895Z"
-  },
-  {
-   "id": "goal-1r4qfwx",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"Never seen it in 50 years\": Hoeneß hits back at critics. Uli Hoeneß felt Bayern Munich's situation in autumn 2026 had been judged far too harshly. The Bayern patriarch has now hit back at the critics in typically blunt fashion.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1083396094/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Sven Simon",
-   "url": "https://www.goal.com/en/news/then-we-d-have-to-stop-playing-in-the-bundesliga-uli-hoeness-hits-back-at-bayern-munich-critics/blt9b9a00a58ffb37ba",
-   "time": "2027-01-01T10:41:48.010Z"
   },
   {
    "id": "bbc-uluaxx",
@@ -311,16 +341,6 @@
    "time": "2026-12-31T17:44:00.000Z"
   },
   {
-   "id": "bbc-1qgcrzr",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Football Daily. Rick & Lloyd ask an ex-player, a journalist, and a tactics analyst for their predictions.",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pv9s53.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sounds/play/m0035ynj",
-   "time": "2026-12-31T17:26:00.000Z"
-  },
-  {
    "id": "skysports-1o731i6",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -348,16 +368,6 @@
    "image": "https://e2.365dm.com/27/01/1920x1080/skysports-transfer-centre-tc_7445539.jpg?20270101091024",
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "time": "2026-12-31T17:00:00.000Z"
-  },
-  {
-   "id": "skysports-1frz04o",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Everton latest: Offer made for Espanyol striker.",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
    "time": "2026-12-31T17:00:00.000Z"
   },
   {
@@ -418,16 +428,6 @@
    "image": "https://cdn.mos.cms.futurecdn.net/RRfr2T5rHSLRpnAM5viVvi-1920-80.jpg",
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/player/were-six-months-into-the-project-now-harvey-barnes-keeping-faith-despite-newcastle-united-home-slump",
-   "time": "2026-12-31T11:00:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-1iiizn7",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "The story of 2026 in FourFourTwo covers.",
-   "image": "https://cdn.mos.cms.futurecdn.net/cjDirM2uLhgconTAHcko3m-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/person/the-story-of-2026-in-fourfourtwo-covers",
    "time": "2026-12-31T11:00:00.000Z"
   },
   {

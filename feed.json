@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2027-01-01T22:46:42.842Z",
+ "updated_at": "2027-01-01T23:48:15.730Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,14 +61,34 @@
  ],
  "posts": [
   {
-   "id": "goal-1pf5yla",
+   "id": "goal-1vyuaoy",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Leeds continue to impress and climb to fourth in the Premier League. Leeds United continued their strong showings in the Premier League with a deserved 3-1 win over Everton in the opening match of the 19th round, moving up to fourth place for now with 33 points and confirming their status as one of the biggest surprises of the…",
-   "image": "https://assets.goal.com/images/v3/getty-2312525358/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3A====/GettyImages-2312525358.jpg",
+   "text": "A fake Ronaldo and a depleted Al-Nassr: how did Al-Hilal become winter champions in the Roshn Saudi League?. In a start to the new calendar year of 2027 that Al-Hilal fans could only have dreamed of, their team became winter champions of the Roshn Saudi League at the expense of neighbours, traditional rivals and defending…",
+   "image": "https://assets.goal.com/images/v3/getty-2311904540/crop/MM5DINRTGI5DENRQGY5G433XMU5DAORSGQYQ====/GettyImages-2311904540.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/leeds-continue-to-impress-and-climb-to-fourth-in-the-premier-league/bltf969f26135a1eb62",
-   "time": "2027-01-01T22:46:36.761Z"
+   "url": "https://www.goal.com/en/news/a-fake-ronaldo-and-a-depleted-al-nassr-how-did-al-hilal-become-winter-champions-in-the-roshn-saudi-league/blt32412efbbd424433",
+   "time": "2027-01-01T23:28:39.697Z"
+  },
+  {
+   "id": "skysports-x2xezq",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "PL Predictions: How will your team fare this weekend?. Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
+   "image": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13629103/premier-league-predictions-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football",
+   "time": "2027-01-01T23:20:00.000Z"
+  },
+  {
+   "id": "bbc-ihsgg8",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Key man Rice is Arsenal's 'thermostat', says Arteta. Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9757/live/74a17f60-0520-11f2-8926-5b8e201ee494.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo",
+   "time": "2027-01-01T23:17:56.000Z"
   },
   {
    "id": "bbc-wnt8n4",
@@ -78,7 +98,47 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg",
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no",
-   "time": "2027-01-01T22:44:00.000Z"
+   "time": "2027-01-01T23:00:55.000Z"
+  },
+  {
+   "id": "goal-gewrh0",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Talks advance: surprise club pounce on Hamza and close in on deal. The future of Barcelona striker Hamza Abdelkarim has entered a new phase, with three European clubs competing for his services in the winter transfer window amid growing interest in a loan move. A temporary departure from the Catalan club has emerged as the most…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1086825976/crop/MM5DGMBVGU5DCNZRHA5G433XMU5DAORZGE======/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ZUMA Press Wire",
+   "url": "https://www.goal.com/en/news/talks-advance-surprise-club-pounce-on-hamza-and-close-in-on-deal/blt5de19d48c15ca4c9",
+   "time": "2027-01-01T22:59:52.756Z"
+  },
+  {
+   "id": "bbc-1tyi8wg",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Everton have been in more difficult positions before - Moyes. Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the past.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4841/live/3f9ef790-0636-11f2-857b-116d6e26972c.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o",
+   "time": "2027-01-01T22:55:23.000Z"
+  },
+  {
+   "id": "bbc-lflfz6",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "I'm happy to have Calvert-Lewin - Farke. Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8bbc/live/1a5702d0-0635-11f2-83aa-1be806eb3ef7.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o",
+   "time": "2027-01-01T22:46:49.000Z"
+  },
+  {
+   "id": "goal-1pf5yla",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Leeds continue to impress and climb to fourth in the Premier League. Leeds United continued their strong showings in the Premier League with a deserved 3-1 win over Everton in the opening match of the 19th round, moving up to fourth place for now with 33 points and confirming their status as one of the biggest surprises of the…",
+   "image": "https://assets.goal.com/images/v3/getty-2312525358/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3A====/GettyImages-2312525358.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/leeds-continue-to-impress-and-climb-to-fourth-in-the-premier-league/bltf969f26135a1eb62",
+   "time": "2027-01-01T22:46:36.761Z"
   },
   {
    "id": "bbc-1i7oytm",
@@ -94,7 +154,7 @@
    "id": "skysports-1e5d78g",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Leeds latest: Redknapp calls CL hopes 'a reality' but where will Leeds finish?.",
+   "text": "Leeds latest: Champions League hopes 'a reality' - but where will Leeds finish?.",
    "image": "https://e0.365dm.com/26/08/1920x1080/skysports-leeds-club-blog_7326700.jpg?20260820165402",
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
@@ -161,6 +221,16 @@
    "time": "2027-01-01T22:18:06.120Z"
   },
   {
+   "id": "skysports-mryxgv",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Calvert-Lewin: Scoring against Everton was about more than football. Leeds striker Dominic Calvert-Lewin said his goal against former club Everton was about \"more than football\" after revealing the emotional toll of receiving death threats in the wake of his Toffees' exit.",
+   "image": "https://e1.365dm.com/27/01/1920x1080/skysports-calvert-lewin-everton_7445988.jpg?20270101223511",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
+   "time": "2027-01-01T22:17:00.000Z"
+  },
+  {
    "id": "goal-nwvhys",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -201,16 +271,6 @@
    "time": "2027-01-01T22:05:11.869Z"
   },
   {
-   "id": "goal-1b4z4r9",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Leeds United keep Champions League dream alive with win over struggling Everton.",
-   "image": "https://assets.goal.com/images/v3/bltbbc99d62e594fbdc/crop/MM5DGMRZGY5DCOBVGQ5G433XMU5DAORQ/GettyImages-2311906862.jpg",
-   "credit": "الصورة: Getty",
-   "url": "https://www.goal.com/en/news/leeds-united-keep-champions-league-dream-alive-with-win-over-struggling-everton/blt3a74f48a042d930b",
-   "time": "2027-01-01T22:04:30.712Z"
-  },
-  {
    "id": "skysports-west48",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -229,36 +289,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/leeds-united-vs-everton/report/559629",
    "time": "2027-01-01T22:00:00.000Z"
-  },
-  {
-   "id": "skysports-wstbwe",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Chelsea latest: Alonso explains FPL ban for staff and players.",
-   "image": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2027-01-01T22:00:00.000Z"
-  },
-  {
-   "id": "skysports-1m3oypn",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Villa latest: 'Roma in talks to sign Garnacho with loan set to be cut short'.",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2027-01-01T22:00:00.000Z"
-  },
-  {
-   "id": "goal-pkjjvz",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Serie A transfer news and deals for 1 January. A round-up of the main transfer stories on the first day of 2027",
-   "image": "https://assets.goal.com/images/v3/getty-2291659693/crop/MM5DGNZSHA5DEMBZG45G433XMU5DIORQ/GettyImages-2291659693.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/serie-a-transfer-news-and-deals-today-1-january-diallo-and-stones-in-manchester-milan-moves-parma-signings/blt7cefdcb2a395cd7a",
-   "time": "2027-01-01T21:51:10.804Z"
   },
   {
    "id": "bbc-ycvz9u",
@@ -311,16 +341,6 @@
    "time": "2027-01-01T16:52:59.000Z"
   },
   {
-   "id": "bbc-kpj93g",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Now not the time for Shaw and Maguire contract talks - Pochettino. Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo",
-   "time": "2027-01-01T15:44:39.000Z"
-  },
-  {
    "id": "fourfourtwo-419pub",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -341,16 +361,6 @@
    "time": "2027-01-01T15:00:00.000Z"
   },
   {
-   "id": "bbc-udrf5d",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Charlton sign former Brighton winger March. Charlton Athletic sign former Brighton winger Solly March on a short-term deal.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c5cd/live/423a66c0-05e5-11f2-a858-81abf425c28e.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo",
-   "time": "2027-01-01T13:16:30.000Z"
-  },
-  {
    "id": "fourfourtwo-rd0dq7",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -359,16 +369,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/coaches-managers/i-was-only-relegated-once-in-my-final-year-at-burnley-when-i-didnt-make-a-league-appearance-phil-bardsley-looks-back-on-over-10-years-in-the-top-flight-and-the-wembley-final-he-wishes-he-could-have-played-in",
    "time": "2027-01-01T13:00:00.000Z"
-  },
-  {
-   "id": "bbc-9jv65j",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "We discussed following legends - Maresca on Moyes chat. Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/19b4/live/065c36b0-05db-11f2-8a05-a59d269f810f.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o",
-   "time": "2027-01-01T12:50:54.000Z"
   },
   {
    "id": "fourfourtwo-o3wh5v",

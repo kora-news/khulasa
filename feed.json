@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2027-01-01T20:44:15.617Z",
+ "updated_at": "2027-01-01T21:45:30.021Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,66 @@
  ],
  "posts": [
   {
+   "id": "goal-10qbtcp",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "€100m deal? Yildiz reportedly pushes for move to European giant. The race for Juventus' Kenan Yildiz is heating up. According to fussballtransfers.com, the 21-year-old attacker has turned down Arsenal and favours a move to Paris Saint-Germain.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087212295/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Jonathan Moscrop",
+   "url": "https://www.goal.com/en/news/eur100m-winter-blockbuster-kenan-yildiz-reportedly-snubs-arsenal-and-pushes-for-move-to-another-giant/blt601d0732790b2b1f",
+   "time": "2027-01-01T21:26:30.990Z"
+  },
+  {
+   "id": "goal-1yldgy8",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Lukaku back in Serie A? Where he could go.",
+   "image": "https://assets.goal.com/images/v3/bltbd7fb502f183fc8f/GOAL%20-%20Blank%20WEB%20-%20Facebook%20-%202026-10-22T082915.664.png",
+   "credit": "الصورة: Getty",
+   "url": "https://www.goal.com/en/news/sportmediaset-lukaku-dreams-of-italy-return-in-january-but-who-could-sign-him/blt9ca3509d9192a57b",
+   "time": "2027-01-01T21:14:36.684Z"
+  },
+  {
+   "id": "goal-xtyfuz",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "AS Roma push for fourth Dutchman and Alejandro Garnacho.",
+   "image": "https://assets.goal.com/images/v3/bltd8d4355b1500af17/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORQ/GettyImages-2293660537.jpg",
+   "credit": "الصورة: Getty",
+   "url": "https://www.goal.com/en/news/as-roma-push-for-fourth-dutchman-and-alejandro-garnacho/bltcf624ffc87ae3c83",
+   "time": "2027-01-01T21:09:54.367Z"
+  },
+  {
+   "id": "goal-1p0l6a8",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Yildiz reportedly rejects Arsenal as PSG move takes shape. Kenan Yildiz has reportedly turned down the chance to join Arsenal as the Juventus star prioritises a move to Paris Saint-Germain. The Turkey international is said to be keen to play under Luis Enrique and to have already held talks with the PSG boss, although he does…",
+   "image": "https://assets.goal.com/images/v3/getty-2291800223/crop/MM5DGNJUGM5DCOJZGM5G433XMU5DAORRGU3Q====/GettyImages-2291800223.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/kenan-yildiz-turns-down-arsenal-juventus-star-psg-move-luis-enrique/blt97a5aabf2da361af",
+   "time": "2027-01-01T21:03:21.012Z"
+  },
+  {
+   "id": "goal-z1jhjc",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Benatia reveals the inside story of the famous Real Madrid clash: Buffon said we'd do it like Roma against Barcelona. Former Moroccan defender Mehdi Benatia has revealed the inside story of his fallout with Massimiliano Allegri, Juventus' former head coach, which ended with Benatia leaving the Italian club. He also recounted…",
+   "image": "https://assets.goal.com/images/v3/getty-944888082/crop/MM5DINRWHA5DENRSGY5G433XMU5DAORSGQZQ====/GettyImages-944888082.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/benatia-reveals-the-inside-story-of-the-famous-real-madrid-clash-buffon-said-we-d-do-it-like-roma-against-barcelona/blt422b9ec63a602fd6",
+   "time": "2027-01-01T21:02:38.914Z"
+  },
+  {
+   "id": "goal-n3y5sm",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Postecoglou: We deserved to score, I take full responsibility and we have not lost the league. Al Nassr head coach Ange Postecoglou, the Australian, expressed his frustration after his side's defeat to neighbours and arch-rivals Al Hilal in the Riyadh derby in the Saudi Pro League.",
+   "image": "https://assets.goal.com/images/v3/getty-2311890910/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORQ/GettyImages-2311890910.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/postecoglou-we-deserved-to-score-i-take-full-responsibility-and-we-have-not-lost-the-league/blt645dbcc0a60bd965",
+   "time": "2027-01-01T20:52:32.565Z"
+  },
+  {
    "id": "goal-1bl3pht",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -81,6 +141,16 @@
    "time": "2027-01-01T20:34:52.896Z"
   },
   {
+   "id": "skysports-gcngtp",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Longstaff STUNNER doubles Leeds' lead over Everton. Sean Longstaff's beauty doubles Leeds' advantage over Everton in the Premier League.",
+   "image": "https://e2.365dm.com/27/01/1920x1080/skysports-premier-league-leeds_7445926.jpg?20270101203809",
+   "credit": "",
+   "url": "https://www.skysports.com/watch/video/13629221/goal-s-longstaff-24-leeds-2-0-everton",
+   "time": "2027-01-01T20:33:00.000Z"
+  },
+  {
    "id": "goal-1dwjk9w",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -89,36 +159,6 @@
    "credit": "الصورة: Imago",
    "url": "https://www.goal.com/en/news/that-s-the-most-valuable-deal-jordi-cruijff-can-strike-this-month/blt276ede5b435a599c",
    "time": "2027-01-01T20:31:58.633Z"
-  },
-  {
-   "id": "goal-7uwrz9",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Injury nightmare unsettles Real Madrid: fresh blow for Mourinho. Real Madrid head coach Jose Mourinho has been dealt a fresh blow ahead of the clash with Getafe, after it was confirmed that Trent Alexander-Arnold is struggling to make the game because of a strain in his right calf. Dean Huijsen also remains sidelined as he…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087645388/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / SOPA Images",
-   "url": "https://www.goal.com/en/news/injury-nightmare-unsettles-real-madrid-fresh-blow-for-mourinho/blt5a1f13640c30377b",
-   "time": "2027-01-01T20:31:01.575Z"
-  },
-  {
-   "id": "goal-fovowq",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Coventry owner Doug King takes swipe at Everton fans. Coventry City owner Doug King has taken a swipe at Everton supporters in his New Year message to the club's fans. The Sky Blues' executive chairman said he was disappointed to see many Everton fans leave early and boo their team during their defeat to Sunderland, as he urged…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087196302/crop/MM5DGNBQG45DCOJRGY5G433XMU5DAORRG43Q====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Every Second Media",
-   "url": "https://www.goal.com/en/news/coventry-owner-doug-king-swipe-everton-fans-booing-leaving-early-sunderland/blt49665d0d5a585055",
-   "time": "2027-01-01T20:28:42.152Z"
-  },
-  {
-   "id": "goal-byqtgd",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Juventus contact Raum's agents. Juventus have made an official move for the left-back, whose contract expires at the end of the season.",
-   "image": "https://assets.goal.com/images/v3/blt62ebbb806bbee9e5/2.jpg",
-   "credit": "",
-   "url": "https://www.goal.com/en/news/juventus-make-contact-with-raum-s-agents/bltf150afc09cecbf02",
-   "time": "2027-01-01T20:27:27.167Z"
   },
   {
    "id": "bbc-ycvz9u",
@@ -131,36 +171,6 @@
    "time": "2027-01-01T20:17:58.000Z"
   },
   {
-   "id": "goal-avkr3o",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Man Utd recall Chido Obi after zero starts at Willem II. Manchester United have recalled young striker Chido Obi from his loan spell at Willem II after he failed to start a single game for the Eredivisie club. The 19-year-old made just seven appearances, all of them from the substitutes' bench, following his move to the…",
-   "image": "https://assets.goal.com/images/v3/getty-2271838789/crop/MM5DGNZZGI5DEMJTGM5G433XMU5DKNBXHI2TS===/GettyImages-2271838789.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/man-utd-recall-chido-obi-willem-ii-loan-teenage-striker-fails-start/blt2f28c2dbcb83775c",
-   "time": "2027-01-01T20:16:11.900Z"
-  },
-  {
-   "id": "skysports-1qulqr3",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Okafor sends Elland Road wild with early opener against Everton. Noah Okafor tucks home an early opener for Leeds against Everton in the Premier League.",
-   "image": "https://e0.365dm.com/27/01/1920x1080/skysports-premier-league-everton_7445913.jpg?20270101201816",
-   "credit": "",
-   "url": "https://www.skysports.com/watch/video/13629217/goal-n-okafor-9-leeds-1-0-everton",
-   "time": "2027-01-01T20:15:00.000Z"
-  },
-  {
-   "id": "goal-19z2ll9",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Who is he? Casillas says Barcelona have an exceptional talent even better than Yamal. Former Real Madrid and Spain goalkeeper Iker Casillas has revealed that there is an exceptional talent at Barcelona's La Masia academy who has yet to get a chance with the first team. He said Xavi Hernandez had previously alerted him to Lamine…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1073686514/crop/MM5DIOJSHA5DENZXGI5G433XMU5DAORSGU2A====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / aal.photo",
-   "url": "https://www.goal.com/en/news/who-is-he-casillas-says-barcelona-have-an-exceptional-talent-even-better-than-yamal/blta088f59bc50934aa",
-   "time": "2027-01-01T20:13:46.640Z"
-  },
-  {
    "id": "skysports-1o731i6",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -169,16 +179,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "time": "2027-01-01T20:00:00.000Z"
-  },
-  {
-   "id": "goal-1exz8q4",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Brighton boss surprises Manchester United with comments ahead of Saturday clash. Brighton head coach Fabian Hurzeler has insisted that Manchester United's position in the Premier League table does not reflect the team's true level, with the former giants struggling this season and fighting to stay clear of the relegation zone.",
-   "image": "https://assets.goal.com/images/v3/getty-2311779758/crop/MM5DGNZUGQ5DEMJQGY5G433XMU5DMMJZHIYTENI=/GettyImages-2311779758.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/brighton-boss-surprises-manchester-united-with-comments-ahead-of-saturday-clash/blt15c730a542a6c29b",
-   "time": "2027-01-01T19:58:15.447Z"
   },
   {
    "id": "skysports-wstbwe",
@@ -254,7 +254,7 @@
    "id": "skysports-1fboqpy",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Leeds rampant against Everton as Longstaff doubles lead with beauty LIVE!.",
+   "text": "Sorry Everton pull one back at Leeds LIVE!.",
    "image": "https://e0.365dm.com/27/01/1920x1080/skysports-leeds-everton_7445922.jpg?20270101202948",
    "credit": "",
    "url": "https://www.skysports.com/football/leeds-united-vs-everton/live/559629",

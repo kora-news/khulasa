@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2027-01-01T21:45:30.021Z",
+ "updated_at": "2027-01-01T22:46:42.842Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,104 +61,204 @@
  ],
  "posts": [
   {
-   "id": "goal-10qbtcp",
+   "id": "goal-1pf5yla",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "€100m deal? Yildiz reportedly pushes for move to European giant. The race for Juventus' Kenan Yildiz is heating up. According to fussballtransfers.com, the 21-year-old attacker has turned down Arsenal and favours a move to Paris Saint-Germain.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087212295/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Jonathan Moscrop",
-   "url": "https://www.goal.com/en/news/eur100m-winter-blockbuster-kenan-yildiz-reportedly-snubs-arsenal-and-pushes-for-move-to-another-giant/blt601d0732790b2b1f",
-   "time": "2027-01-01T21:26:30.990Z"
-  },
-  {
-   "id": "goal-1yldgy8",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Lukaku back in Serie A? Where he could go.",
-   "image": "https://assets.goal.com/images/v3/bltbd7fb502f183fc8f/GOAL%20-%20Blank%20WEB%20-%20Facebook%20-%202026-10-22T082915.664.png",
-   "credit": "الصورة: Getty",
-   "url": "https://www.goal.com/en/news/sportmediaset-lukaku-dreams-of-italy-return-in-january-but-who-could-sign-him/blt9ca3509d9192a57b",
-   "time": "2027-01-01T21:14:36.684Z"
-  },
-  {
-   "id": "goal-xtyfuz",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "AS Roma push for fourth Dutchman and Alejandro Garnacho.",
-   "image": "https://assets.goal.com/images/v3/bltd8d4355b1500af17/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORQ/GettyImages-2293660537.jpg",
-   "credit": "الصورة: Getty",
-   "url": "https://www.goal.com/en/news/as-roma-push-for-fourth-dutchman-and-alejandro-garnacho/bltcf624ffc87ae3c83",
-   "time": "2027-01-01T21:09:54.367Z"
-  },
-  {
-   "id": "goal-1p0l6a8",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Yildiz reportedly rejects Arsenal as PSG move takes shape. Kenan Yildiz has reportedly turned down the chance to join Arsenal as the Juventus star prioritises a move to Paris Saint-Germain. The Turkey international is said to be keen to play under Luis Enrique and to have already held talks with the PSG boss, although he does…",
-   "image": "https://assets.goal.com/images/v3/getty-2291800223/crop/MM5DGNJUGM5DCOJZGM5G433XMU5DAORRGU3Q====/GettyImages-2291800223.jpg",
+   "text": "Leeds continue to impress and climb to fourth in the Premier League. Leeds United continued their strong showings in the Premier League with a deserved 3-1 win over Everton in the opening match of the 19th round, moving up to fourth place for now with 33 points and confirming their status as one of the biggest surprises of the…",
+   "image": "https://assets.goal.com/images/v3/getty-2312525358/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3A====/GettyImages-2312525358.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/kenan-yildiz-turns-down-arsenal-juventus-star-psg-move-luis-enrique/blt97a5aabf2da361af",
-   "time": "2027-01-01T21:03:21.012Z"
+   "url": "https://www.goal.com/en/news/leeds-continue-to-impress-and-climb-to-fourth-in-the-premier-league/bltf969f26135a1eb62",
+   "time": "2027-01-01T22:46:36.761Z"
   },
   {
-   "id": "goal-z1jhjc",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Benatia reveals the inside story of the famous Real Madrid clash: Buffon said we'd do it like Roma against Barcelona. Former Moroccan defender Mehdi Benatia has revealed the inside story of his fallout with Massimiliano Allegri, Juventus' former head coach, which ended with Benatia leaving the Italian club. He also recounted…",
-   "image": "https://assets.goal.com/images/v3/getty-944888082/crop/MM5DINRWHA5DENRSGY5G433XMU5DAORSGQZQ====/GettyImages-944888082.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/benatia-reveals-the-inside-story-of-the-famous-real-madrid-clash-buffon-said-we-d-do-it-like-roma-against-barcelona/blt422b9ec63a602fd6",
-   "time": "2027-01-01T21:02:38.914Z"
+   "id": "bbc-wnt8n4",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "My family received death threats - Calvert-Lewin. Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no",
+   "time": "2027-01-01T22:44:00.000Z"
   },
   {
-   "id": "goal-n3y5sm",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Postecoglou: We deserved to score, I take full responsibility and we have not lost the league. Al Nassr head coach Ange Postecoglou, the Australian, expressed his frustration after his side's defeat to neighbours and arch-rivals Al Hilal in the Riyadh derby in the Saudi Pro League.",
-   "image": "https://assets.goal.com/images/v3/getty-2311890910/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORQ/GettyImages-2311890910.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/postecoglou-we-deserved-to-score-i-take-full-responsibility-and-we-have-not-lost-the-league/blt645dbcc0a60bd965",
-   "time": "2027-01-01T20:52:32.565Z"
+   "id": "bbc-1i7oytm",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Leeds beat struggling Everton to jump into top four. Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a17e/live/f021dff0-0632-11f2-b462-6bbda1ac84cb.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o",
+   "time": "2027-01-01T22:39:12.000Z"
   },
   {
-   "id": "goal-1bl3pht",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Milan open talks with United to make up for failed Endrick deal. Italian side Milan have shown interest in signing Ivorian Amad Diallo, the Manchester United winger, during the current winter transfer window, in a move that could reunite the player with his former coach Ruben Amorim, now the head coach of the Italian club.",
-   "image": "https://assets.goal.com/images/v3/getty-2302931351/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DSMJVHIYTAMA=/GettyImages-2302931351.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/milan-open-talks-with-united-to-make-up-for-failed-endrick-deal/bltf7cf40030ffa53ac",
-   "time": "2027-01-01T20:41:13.686Z"
-  },
-  {
-   "id": "goal-5tqw8d",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "New target: Rashford's form pushes Manchester United towards Netherlands star. Manchester United have placed the son of a football legend among the top targets on their list of signings for the winter transfer window, according to a report, in a move that takes on particular significance given the developments over Marcus…",
-   "image": "https://assets.goal.com/images/v3/getty-2312473756/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DINBQHIYA====/GettyImages-2312473756.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/new-target-rashford-s-form-pushes-manchester-united-towards-netherlands-star/blt8c57df9a19f23462",
-   "time": "2027-01-01T20:34:52.896Z"
-  },
-  {
-   "id": "skysports-gcngtp",
+   "id": "skysports-1e5d78g",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Longstaff STUNNER doubles Leeds' lead over Everton. Sean Longstaff's beauty doubles Leeds' advantage over Everton in the Premier League.",
-   "image": "https://e2.365dm.com/27/01/1920x1080/skysports-premier-league-leeds_7445926.jpg?20270101203809",
+   "text": "Leeds latest: Redknapp calls CL hopes 'a reality' but where will Leeds finish?.",
+   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-leeds-club-blog_7326700.jpg?20260820165402",
    "credit": "",
-   "url": "https://www.skysports.com/watch/video/13629221/goal-s-longstaff-24-leeds-2-0-everton",
-   "time": "2027-01-01T20:33:00.000Z"
+   "url": "https://www.skysports.com/football/live-blog/11095/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2027-01-01T22:30:00.000Z"
   },
   {
-   "id": "goal-1dwjk9w",
+   "id": "skysports-16z1f8e",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Arteta: Saka closing in on Arsenal return against Ipswich. Arsenal forward Bukayo Saka could return from injury when the Gunners face Ipswich on Saturday, according to manager Mikel Arteta.",
+   "image": "https://e1.365dm.com/26/10/1920x1080/skysports-premier-league-arsenal_7380052.jpg?20261018171440",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday",
+   "time": "2027-01-01T22:30:00.000Z"
+  },
+  {
+   "id": "skysports-58tzmx",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Arsenal latest: 'He changes the temperature' - Rice is our thermostat, says Arteta.",
+   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2027-01-01T22:30:00.000Z"
+  },
+  {
+   "id": "goal-4vgxzd",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "'That's the most valuable deal Jordi Cruijff can strike this month'.",
-   "image": "https://assets.goal.com/images/v3/bltde54cffefb6c0e1f/crop/MM5DGNJTGY5DCOJYHE5G433XMU5DAORQ/imago1087412105h.jpg",
-   "credit": "الصورة: Imago",
-   "url": "https://www.goal.com/en/news/that-s-the-most-valuable-deal-jordi-cruijff-can-strike-this-month/blt276ede5b435a599c",
-   "time": "2027-01-01T20:31:58.633Z"
+   "text": "Al-Ahli's history shattered and Al-Nassr's world-beating run ended: records adorn Al-Hilal's Riyadh derby win. Records adorned the important win Al-Hilal claimed over their neighbours and traditional rivals Al-Nassr in the derby of the Saudi capital, Riyadh, in the Roshn Saudi League.",
+   "image": "https://assets.goal.com/images/v3/getty-2311899595/crop/MM5DINZXGY5DENRYG45G433XMU5DAORSGUYA====/GettyImages-2311899595.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/al-ahli-s-history-shattered-and-al-nassr-s-world-beating-run-ended-records-adorn-al-hilal-s-riyadh-derby-win/bltcbed402e38f6ff37",
+   "time": "2027-01-01T22:27:39.343Z"
+  },
+  {
+   "id": "skysports-1frz04o",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Everton latest: Redknapp concerned after 'abysmal' performance at Leeds.",
+   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "time": "2027-01-01T22:20:00.000Z"
+  },
+  {
+   "id": "goal-l2sj8i",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Lampard eyes Chelsea reunion with Tammy Abraham at Coventry. Frank Lampard reportedly wants to be reunited with Tammy Abraham at Coventry City, with Aston Villa having told the striker he is free to leave in the January transfer window. The pair enjoyed a fruitful partnership at Chelsea, and the Sky Blues boss will hope Abraham…",
+   "image": "https://assets.goal.com/images/v3/getty-2306802949/crop/MM5DIMRRGU5DEMZXGE5G433XMU5DAORSGIYQ====/GettyImages-2306802949.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/frank-lampard-chelsea-reunion-tammy-abraham-coventry-aston-villa-striker/blt20d728a1e4bdf173",
+   "time": "2027-01-01T22:18:45.924Z"
+  },
+  {
+   "id": "goal-2a7vic",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Icardi says no to River and China says yes: Maurito to marry. After dismissing rumours of a return to playing in Argentina, Maurito has taken a step towards putting his private life in order.",
+   "image": "https://assets.goal.com/images/v3/blt8afb1e453bee73ee/GOAL%20-%20Multiple%20Images%20-%202%20Split%20-%20Facebook%20-%202025-05-14T091838.318.jpg",
+   "credit": "الصورة: Getty/GOAL",
+   "url": "https://www.goal.com/en/news/icardi-says-no-to-river-and-china-says-yes-maurito-to-marry/blt7c1e318f736a1f93",
+   "time": "2027-01-01T22:18:06.120Z"
+  },
+  {
+   "id": "goal-nwvhys",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"Our page is clean\": Espanyol stoke Barcelona clash with fiery video recalling Negreira case. Espanyol have stoked the atmosphere ahead of the Catalan derby against Barcelona by releasing a promotional video packed with mocking messages aimed at their traditional rivals. It revisits controversial moments from the history of the…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087590036/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ZUMA Press Wire",
+   "url": "https://www.goal.com/en/news/our-page-is-clean-espanyol-stoke-barcelona-clash-with-fiery-video-recalling-negreira-case/blt7a52f22842c0ecfc",
+   "time": "2027-01-01T22:15:32.374Z"
+  },
+  {
+   "id": "skysports-n0t89u",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Papers: Man Utd open talks for defender amid PSG interest. The top stories and transfer rumours from Saturday's newspapers...",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13629206/man-utd-open-talks-with-paris-fc-to-sign-defender-mohamed-sylla-with-psg-also-interested-paper-talk",
+   "time": "2027-01-01T22:15:00.000Z"
+  },
+  {
+   "id": "goal-124jj4p",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Calvert-Lewin haunts former club as Leeds beat Everton 3-1. Dominic Calvert-Lewin came back to haunt his former club as Leeds United beat Everton 3-1 at Elland Road on New Year's Day to move into the Premier League top four. Noah Okafor and Sean Longstaff struck before Calvert-Lewin added a third on the stroke of half-time, and…",
+   "image": "https://assets.goal.com/images/v3/getty-2312529779/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2312529779.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/dominic-calvert-lewin-haunts-former-club-leeds-everton-premier-league-top-four/blta3cf4fc5fd562493",
+   "time": "2027-01-01T22:12:21.245Z"
+  },
+  {
+   "id": "goal-1ydzoo0",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Benatia: PSG game exposed Rayan Cherki, and Zidane persists with the same mistake. Former Morocco star Medhi Benatia has praised the technical qualities of Manchester City's French player Rayan Cherki, describing him as currently the best playmaker at the English club and in the France national team. However, he voiced…",
+   "image": "https://assets.goal.com/images/v3/getty-2273588925/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORRHAZQ====/GettyImages-2273588925.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/benatia-psg-game-exposed-rayan-cherki-and-zidane-persists-with-the-same-mistake/blt95e5b9a705675125",
+   "time": "2027-01-01T22:05:11.869Z"
+  },
+  {
+   "id": "goal-1b4z4r9",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Leeds United keep Champions League dream alive with win over struggling Everton.",
+   "image": "https://assets.goal.com/images/v3/bltbbc99d62e594fbdc/crop/MM5DGMRZGY5DCOBVGQ5G433XMU5DAORQ/GettyImages-2311906862.jpg",
+   "credit": "الصورة: Getty",
+   "url": "https://www.goal.com/en/news/leeds-united-keep-champions-league-dream-alive-with-win-over-struggling-everton/blt3a74f48a042d930b",
+   "time": "2027-01-01T22:04:30.712Z"
+  },
+  {
+   "id": "skysports-west48",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Leeds dominate Everton as Calvert-Lewin haunts former side. FREE TO WATCH: Highlights from the Premier League match between Leeds and Everton.",
+   "image": "https://e1.365dm.com/27/01/1920x1080/skysports-premier-league-everton_7445967.jpg?20270101220629",
+   "credit": "",
+   "url": "https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights",
+   "time": "2027-01-01T22:04:00.000Z"
+  },
+  {
+   "id": "skysports-wzhbuy",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford. Dominic Calvert-Lewin shone against his former club as Leeds comfortably beat Everton 3-1 on a night when Jordan Pickford showed why he is behind England team-mate James Trafford in the goalkeeper pecking order.",
+   "image": "https://e1.365dm.com/27/01/1920x1080/skysports-leeds-everton_7445961.jpg?20270101214811",
+   "credit": "",
+   "url": "https://www.skysports.com/football/leeds-united-vs-everton/report/559629",
+   "time": "2027-01-01T22:00:00.000Z"
+  },
+  {
+   "id": "skysports-wstbwe",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Chelsea latest: Alonso explains FPL ban for staff and players.",
+   "image": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2027-01-01T22:00:00.000Z"
+  },
+  {
+   "id": "skysports-1m3oypn",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Villa latest: 'Roma in talks to sign Garnacho with loan set to be cut short'.",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2027-01-01T22:00:00.000Z"
+  },
+  {
+   "id": "goal-pkjjvz",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Serie A transfer news and deals for 1 January. A round-up of the main transfer stories on the first day of 2027",
+   "image": "https://assets.goal.com/images/v3/getty-2291659693/crop/MM5DGNZSHA5DEMBZG45G433XMU5DIORQ/GettyImages-2291659693.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/serie-a-transfer-news-and-deals-today-1-january-diallo-and-stones-in-manchester-milan-moves-parma-signings/blt7cefdcb2a395cd7a",
+   "time": "2027-01-01T21:51:10.804Z"
   },
   {
    "id": "bbc-ycvz9u",
@@ -171,46 +271,6 @@
    "time": "2027-01-01T20:17:58.000Z"
   },
   {
-   "id": "skysports-1o731i6",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Man Utd latest: Would you sell Amad to AC Milan? Have your say!.",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2027-01-01T20:00:00.000Z"
-  },
-  {
-   "id": "skysports-wstbwe",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Chelsea latest: 'Roma in talks to sign Garnacho'.",
-   "image": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2027-01-01T19:28:00.000Z"
-  },
-  {
-   "id": "skysports-fy9vdc",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "What a turnaround! Burnley come from two down to beat Sheff Utd. Highlights of the Sky Bet Championship match between Burnley and Sheffield United.",
-   "image": "https://e1.365dm.com/27/01/1920x1080/skysports-football-burnley_7445887.jpg?20270101193559",
-   "credit": "",
-   "url": "https://www.skysports.com/watch/video/13629207/burnley-4-2-sheffield-united-championship-highlights",
-   "time": "2027-01-01T19:27:00.000Z"
-  },
-  {
-   "id": "skysports-ytmbcd",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Burnley match 2026 home win total with New Year's Day fightback. Burnley began the new year with a dramatic comeback from two goals down to beat Sheffield United 4-2.",
-   "image": "https://e2.365dm.com/27/01/1920x1080/skysports-burnley-sheffield-united_7445896.jpg?20270101194651",
-   "credit": "",
-   "url": "https://www.skysports.com/football/burnley-vs-sheffield-united/report/560788",
-   "time": "2027-01-01T19:20:00.000Z"
-  },
-  {
    "id": "bbc-v7ddj7",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -219,46 +279,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no",
    "time": "2027-01-01T19:08:26.000Z"
-  },
-  {
-   "id": "skysports-yfdceq",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Forest latest: 'Offer rejected for Premier League defender'.",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-nottingham-forest_7331923.jpg?20260826154014",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "time": "2027-01-01T18:42:00.000Z"
-  },
-  {
-   "id": "skysports-11ikk0m",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "West Ham latest: 'Cardiff reject approach from Hammers for Moylan'.",
-   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-efl-championship_7395604.jpg?20261103095817",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news",
-   "time": "2027-01-01T18:40:00.000Z"
-  },
-  {
-   "id": "skysports-17j25vr",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Transfer Centre LIVE! AC Milan approach Man Utd for Amad.",
-   "image": "https://e1.365dm.com/27/01/1920x1080/skysports-amad-diallo-man-utd_7445858.jpg?20270101183127",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "time": "2027-01-01T18:30:00.000Z"
-  },
-  {
-   "id": "skysports-1fboqpy",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Sorry Everton pull one back at Leeds LIVE!.",
-   "image": "https://e0.365dm.com/27/01/1920x1080/skysports-leeds-everton_7445922.jpg?20270101202948",
-   "credit": "",
-   "url": "https://www.skysports.com/football/leeds-united-vs-everton/live/559629",
-   "time": "2027-01-01T18:28:00.000Z"
   },
   {
    "id": "fourfourtwo-dghf8q",
@@ -349,26 +369,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o",
    "time": "2027-01-01T12:50:54.000Z"
-  },
-  {
-   "id": "bbc-1pg820m",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "All done deals from January 2027. Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/aec0/live/fd14b290-e25e-11ef-a819-277e390a7a08.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwm225yv557eo",
-   "time": "2027-01-01T11:35:03.000Z"
-  },
-  {
-   "id": "bbc-uluaxx",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "The surprise contenders in Europe's top leagues. Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/495c/live/2f60e130-051f-11f2-8926-5b8e201ee494.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o",
-   "time": "2027-01-01T09:50:10.000Z"
   },
   {
    "id": "fourfourtwo-o3wh5v",

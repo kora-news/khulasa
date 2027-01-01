@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2027-01-01T10:01:13.114Z",
+ "updated_at": "2027-01-01T11:02:26.800Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,86 @@
  ],
  "posts": [
   {
+   "id": "goal-1ev0xl8",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Sanchez's £3m contract terminated as ex-Arsenal star hits new career low. Alexis Sanchez has hit a new career low after reportedly seeing his lucrative contract with MLS outfit CF Montreal terminated with immediate effect. The former Arsenal and Barcelona forward, who was once the most feared attacker in the Premier League, now…",
+   "image": "https://assets.goal.com/images/v3/getty-2291230529/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/GettyImages-2291230529.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/alexis-sanchez-montreal-contract-terminated-arsenal-man-utd-mls/bltd7794fbe04dfc327",
+   "time": "2027-01-01T10:50:06.895Z"
+  },
+  {
+   "id": "goal-1r4qfwx",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Hoeneß hits back at critics: \"A run of bad luck unlike anything I've ever experienced\". Uli Hoeneß believes Bayern Munich's performances in autumn 2026 came under far too much criticism. The Bayern supremo has now hit back at the critics in typically forthright fashion.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1083396094/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Sven Simon",
+   "url": "https://www.goal.com/en/news/then-we-d-have-to-stop-playing-in-the-bundesliga-uli-hoeness-hits-back-at-bayern-munich-critics/blt9b9a00a58ffb37ba",
+   "time": "2027-01-01T10:49:34.227Z"
+  },
+  {
+   "id": "bbc-1pg820m",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "All done deals from January 2027. Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/aec0/live/fd14b290-e25e-11ef-a819-277e390a7a08.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwm225yv557eo",
+   "time": "2027-01-01T10:33:06.000Z"
+  },
+  {
+   "id": "goal-50m1ue",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Night owl Brandt makes unusual revelation: 'It's nice to do that at night'.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087235323/crop/MM5DGOBYG45DEMJYGY5G433XMU5DAORSGAZA====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ANP",
+   "url": "https://www.goal.com/en/news/night-owl-julian-brandt-makes-unusual-revelation-it-s-nice-to-do-that-at-night/blt222c819886696dbe",
+   "time": "2027-01-01T10:30:00.000Z"
+  },
+  {
+   "id": "goal-2w3yic",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Joao Pedro sends blunt message to Estevao after Chelsea squad snub. Joao Pedro has called on his Chelsea teammate Estevao Willian to remain calm and wait for his breakthrough moment under Xabi Alonso. The Brazilian wonderkid has found himself on the fringes of the first team recently, sparking questions about his long-term…",
+   "image": "https://assets.goal.com/images/v3/getty-2307918048/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3A====/GettyImages-2307918048.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/joao-pedro-estevao-willian-chelsea-xabi-alonso-squad/bltb9930a2c0029227f",
+   "time": "2027-01-01T10:27:46.662Z"
+  },
+  {
+   "id": "goal-tsa6z",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Despite the historic rivalry, Liverpool star refuses to gloat over Manchester United's woes. As Manchester United endure one of the toughest spells in their history and battle to escape the threat of relegation from the Premier League, unexpected comments from one of the stars of their rivals Liverpool have sparked debate.",
+   "image": "https://assets.goal.com/images/v3/getty-2310880517/crop/MM5DIMRXGI5DENBQGM5G433XMU5DINJQHIYTKMQ=/GettyImages-2310880517.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/despite-the-historic-rivalry-liverpool-star-refuses-to-gloat-over-manchester-united-s-woes/bltdc310bafc71d3171",
+   "time": "2027-01-01T10:18:56.032Z"
+  },
+  {
+   "id": "goal-b3jr2j",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Boniface open to Eredivisie move amid bleak situation.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1085191324/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Sven Simon",
+   "url": "https://www.goal.com/en/news/victor-boniface-open-to-eredivisie-move-amid-bleak-situation/blt6db7859dd5a4b280",
+   "time": "2027-01-01T10:02:40.980Z"
+  },
+  {
+   "id": "goal-k327c9",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Frank admits Palace 'need help' in January despite backing strikers. Crystal Palace boss Thomas Frank has admitted his side \"need some help\" in the January transfer window, though he insists signing a new striker is not a priority. The Eagles sit 19th in the Premier League after Wednesday's 2-0 home defeat to Bournemouth, with…",
+   "image": "https://assets.goal.com/images/v3/getty-2312315111/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2312315111.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/thomas-frank-crystal-palace-need-help-january-happy-striker-options/blt7dffcc8a8d1fa15f",
+   "time": "2027-01-01T10:00:05.729Z"
+  },
+  {
    "id": "goal-78zhtc",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -81,64 +161,14 @@
    "time": "2027-01-01T09:58:47.585Z"
   },
   {
-   "id": "goal-agwl1v",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Heroes, villains and scandals: 2026 reveals football's craziest side. 2026 brought plenty of extraordinary events in the world of football, from historic achievements and stunning upsets to comic moments, along with controversies that left question marks over the future of some clubs and stars.",
-   "image": "https://assets.goal.com/images/v3/getty-2286273109/crop/MM5DIMRUGM5DEMZYG45G433XMU5DAORSGIYQ====/GettyImages-2286273109.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/heroes-villains-and-scandals-2026-reveals-football-s-craziest-side/bltf447a6b1f8228ecb",
-   "time": "2027-01-01T09:54:54.799Z"
-  },
-  {
    "id": "bbc-uluaxx",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
-   "text": "Europe's overperformers - who will last the pace?. Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?",
+   "text": "The surprise contenders in Europe's top leagues. Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?",
    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/495c/live/2f60e130-051f-11f2-8926-5b8e201ee494.jpg",
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o",
    "time": "2027-01-01T09:50:10.000Z"
-  },
-  {
-   "id": "goal-1f91g9g",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Madrid dealt huge New Year blow as Courtois suffers ankle injury. Real Madrid have been hit with a significant injury setback heading into the New Year after Thibaut Courtois was forced to withdraw from an open first-team training session. The Belgian goalkeeper suffered a sprained right ankle during a drill at the Alfredo di…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087639374/crop/MM5DGNRQGA5DEMBSGU5G433XMU5DQNJSHI4TMNI=/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Alberto Gardin",
-   "url": "https://www.goal.com/en/news/real-madrid-thibaut-courtois-ankle-injury/blt7248e071c84ffea3",
-   "time": "2027-01-01T09:33:20.523Z"
-  },
-  {
-   "id": "goal-jaelgj",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Koumas savours first Premier League goal for Liverpool. Lewis Koumas has described scoring his first Premier League goal for Liverpool as an \"unbelievable\" moment after coming off the bench in the 5-2 win at Aston Villa. The 21-year-old also revealed Andoni Iraola's simple touchline instruction and explained why close-range…",
-   "image": "https://assets.goal.com/images/v3/getty-2312403011/crop/MM5DGMJTGY5DCNZWGQ5G433XMU5DAORW/GettyImages-2312403011.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/liverpool-lewis-koumas-first-premier-league-goal-aston-villa/blt6fb5896ad48944c0",
-   "time": "2027-01-01T09:30:48.707Z"
-  },
-  {
-   "id": "goal-1qfnye2",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "The magic words behind Mourinho's change of heart over the January transfer window. Real Madrid officials convinced José Mourinho of the need to sign JJ Gabriel, having judged that landing the Manchester United talent was an opportunity that could not be missed, and made the deal the club's top priority from the very first…",
-   "image": "https://assets.goal.com/images/v3/getty-2310898798/crop/MM5DINBRGY5DENBYGQ5G433XMU5DAORRHAYA====/GettyImages-2310898798.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/the-magic-words-behind-mourinho-s-change-of-heart-over-the-january-transfer-window/bltcb1fb6589588f47f",
-   "time": "2027-01-01T09:30:35.524Z"
-  },
-  {
-   "id": "goal-1xojaf1",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Everton approach Paderborn over €20m striker as Fernandez backup. Everton have approached Paderborn over a potential January move for €20m-rated striker Stefano Marino as David Moyes searches for attacking reinforcements. The 22-year-old Bundesliga forward, who is also being courted by the Italian Football Federation, has…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087103715/crop/MM5DIMJUGY5DEMZTGI5G433XMU5DAORSGE3A====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / STEINSIEK.CH",
-   "url": "https://www.goal.com/en/news/everton-approach-paderborn-stefano-marino-roberto-fernandez-backup/blt198f873832d0b932",
-   "time": "2027-01-01T09:30:05.953Z"
   },
   {
    "id": "skysports-1jqjd7z",
@@ -149,26 +179,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
    "time": "2027-01-01T09:30:00.000Z"
-  },
-  {
-   "id": "goal-ez2u3r",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Possible return complicates Real Madrid's plans in the winter transfer window. Real Madrid and their coach José Mourinho enter the winter transfer window with a range of different issues to resolve within the squad.",
-   "image": "https://assets.goal.com/images/v3/getty-2307365439/crop/MM5DEMBYGA5DCMJXGA5G433XMU5DKNJZHI3TO===/GettyImages-2307365439.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/possible-return-complicates-real-madrid-s-plans-in-the-winter-transfer-window/blt3c11abdeec8d84bf",
-   "time": "2027-01-01T09:29:14.950Z"
-  },
-  {
-   "id": "goal-veuqqa",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Bosz thinks he knows when he will stop coaching PSV: 'I think that's very likely'.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087261947/crop/MM5DIOJWGQ5DENZZGI5G433XMU5DAORSGU4A====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ANP",
-   "url": "https://www.goal.com/en/news/bosz-thinks-he-knows-when-he-will-stop-coaching-psv-i-think-that-s-very-likely/bltda3d80b6255fdd6c",
-   "time": "2027-01-01T09:22:01.893Z"
   },
   {
    "id": "fourfourtwo-o3wh5v",
@@ -299,16 +309,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
    "time": "2026-12-31T17:10:00.000Z"
-  },
-  {
-   "id": "bbc-3rybu4",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Everton aiming to have new owners by summer 2027. Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d34f/live/e6d10740-0539-11f2-857b-116d6e26972c.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo",
-   "time": "2026-12-31T17:01:59.000Z"
   },
   {
    "id": "skysports-17j25vr",

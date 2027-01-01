@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2027-01-01T08:59:47.074Z",
+ "updated_at": "2027-01-01T09:15:15.396Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -60,6 +60,56 @@
   }
  ],
  "posts": [
+  {
+   "id": "goal-764tiq",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "From the Premier League: English storm threatens Ronaldo in Riyadh derby. Portugal's Cristiano Ronaldo, the Al-Nassr captain, and England's Ollie Watkins, the Al-Hilal striker, renew their rivalry in Friday's eagerly awaited Riyadh derby at Al-Awwal Park. This time, though, the meeting has a special backstory that goes back to…",
+   "image": "https://assets.goal.com/images/v3/getty-2310618617/crop/MM5DIOBVHA5DENZTGM5G433XMU5DAORSGUZQ====/GettyImages-2310618617.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/from-the-premier-league-english-storm-threatens-ronaldo-in-riyadh-derby/blta304ab0e36b667c2",
+   "time": "2027-01-01T09:13:04.077Z"
+  },
+  {
+   "id": "goal-yq1rua",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "JJ Gabriel breaks his silence after Real Madrid move. JJ Gabriel has already spoken as a Real Madrid player, with the 16-year-old English striker sending a message to the club's fans after his move was completed.",
+   "image": "https://assets.goal.com/images/v3/getty-2290294064/crop/MM5DGNRWGQ5DEMBWGE5G433XMU5DMNJQHIYTSMA=/GettyImages-2290294064.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/jj-gabriel-breaks-his-silence-after-real-madrid-move/blt6fed9338750ed25f",
+   "time": "2027-01-01T09:07:00.656Z"
+  },
+  {
+   "id": "goal-19yii0a",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Esposito praises Chivu and rejects Yamal hype. Inter Milan and Italy forward Pio Esposito has downplayed comparisons to global wonderkids while crediting Cristian Chivu for launching his top-flight career. The 21-year-old also issued a candid critique of why young Italian players struggle for first-team trust in Serie A.",
+   "image": "https://assets.goal.com/images/v3/getty-2308463179/crop/MM5DEOBTGI5DCNJZGM5G433XMU5DGNJUHIYA====/GettyImages-2308463179.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/pio-esposito-chivu-lamine-yamal-italy-youth/blt912474c799af0e1f",
+   "time": "2027-01-01T09:00:27.079Z"
+  },
+  {
+   "id": "fourfourtwo-o3wh5v",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "David Luiz reveals the extraordinary mix-up in his Chelsea transfer.",
+   "image": "https://cdn.mos.cms.futurecdn.net/DAZxhhKmDSmPYt9LiuUTPP-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/chelsea-sent-my-agent-fernando-torres-contract-by-mistake-david-luiz-on-his-chaotic-deadline-day-move-to-chelsea",
+   "time": "2027-01-01T09:00:00.000Z"
+  },
+  {
+   "id": "goal-k7o1o7",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Ancelotti convinced €13m Napoli signing Andre to pick Serie A over England. Brazil boss Carlo Ancelotti convinced €13m Napoli signing Andre to prioritise Serie A over English football and turn down rival offers, according to the midfielder's agent. The 20-year-old completed his permanent switch from Corinthians on Thursday…",
+   "image": "https://assets.goal.com/images/v3/getty-2306353493/crop/MM5DIMRQGY5DEMZWGY5G433XMU5DAORSGE4Q====/GettyImages-2306353493.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/carlo-ancelotti-convinced-napoli-signing-andre-snub-england-serie-a/bltdf26d4ce62182a31",
+   "time": "2027-01-01T08:55:33.939Z"
+  },
   {
    "id": "goal-yibhy6",
    "page_id": "goal",
@@ -121,16 +171,6 @@
    "time": "2027-01-01T08:26:05.080Z"
   },
   {
-   "id": "goal-xwerzu",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Arsenal face battle to keep frustrated Lewis-Skelly as rivals circle. Arsenal face a fight to keep Myles Lewis-Skelly after the 20-year-old grew \"hugely frustrated\" by his lack of minutes under Mikel Arteta. Chelsea, Manchester United, Liverpool and Manchester City are all monitoring the England international, who has been left…",
-   "image": "https://assets.goal.com/images/v3/getty-2306700066/crop/MM5DGNRWGE5DEMBVHE5G433XMU5DAORRHEYQ====/GettyImages-2306700066.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/arsenal-battle-keep-myles-lewis-skelly-premier-league-rivals/blt2bb921f7589deb71",
-   "time": "2027-01-01T08:25:47.812Z"
-  },
-  {
    "id": "bbc-9fp5lu",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -141,16 +181,6 @@
    "time": "2027-01-01T08:25:39.000Z"
   },
   {
-   "id": "goal-d4lvym",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Catalan star turns his back on Saudi league money. Roger Hinojo has become one of the names tipped to make a big impression in the winter transfer market, after the young left-back caught the eye with his impressive performances for Espanyol.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1084646374/crop/MM5DEOJRGI5DCNRTHA5G433XMU5DMNRUHIYTIMY=/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Pressinphoto",
-   "url": "https://www.goal.com/en/news/catalan-star-turns-his-back-on-saudi-league-money/blt5acc6e51a2b957d3",
-   "time": "2027-01-01T08:21:28.014Z"
-  },
-  {
    "id": "fabrizioromano-uv7c9a",
    "page_id": "fabrizioromano",
    "page_name": "Fabrizio Romano",
@@ -159,26 +189,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/talks-held-as-liverpool-star-could",
    "time": "2027-01-01T08:16:06.000Z"
-  },
-  {
-   "id": "goal-1l62il4",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Will they pay the price? Barcelona fear a frightening spectre in 2027. Concern is growing within the Barcelona board over delays to the redevelopment work at the Spotify Camp Nou, amid the possibility that the team will have to play most of their matches next season, 2027-2028, and perhaps the entire season, at Montjuic.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1086994196/crop/MM5DENRVGY5DCNBZGQ5G433XMU5DMNR2GI4TG===/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ZUMA Press Wire",
-   "url": "https://www.goal.com/en/news/will-they-pay-the-price-barcelona-fear-a-frightening-spectre-in-2027/bltf6a51850816b9b72",
-   "time": "2027-01-01T08:13:46.980Z"
-  },
-  {
-   "id": "goal-fc9w1k",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Hurzeler defends 15th-placed Man Utd and praises Pochettino. Brighton boss Fabian Hurzeler has defended 15th-placed Manchester United ahead of Saturday's clash at the Amex Stadium, insisting their league position does not reflect their underlying stats. The German also praised Mauricio Pochettino's early impact at Old Trafford…",
-   "image": "https://assets.goal.com/images/v3/getty-2310789171/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORQ/GettyImages-2310789171.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/fabian-hurzeler-defends-man-utd-praises-mauricio-pochettino-brighton/bltc4d8b9ce8957a92f",
-   "time": "2027-01-01T08:10:10.280Z"
   },
   {
    "id": "fourfourtwo-tt96jb",
@@ -429,16 +439,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/excl-liverpool-and-man-united-are",
    "time": "2026-12-31T09:32:56.000Z"
-  },
-  {
-   "id": "fourfourtwo-ku03v0",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Bubista reveals how Cape Verde handled Vozinha's sudden fame.",
-   "image": "https://cdn.mos.cms.futurecdn.net/HUNuogQQccUuuWp5k89Mpe-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/person/vozinha-became-a-global-phenomenon-bubista-on-the-extraordinary-attention-cape-verdes-goalkeeper-attracted-at-the-world-cup",
-   "time": "2026-12-31T09:00:00.000Z"
   },
   {
    "id": "fabrizioromano-1r493kk",

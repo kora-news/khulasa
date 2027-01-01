@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2027-01-01T09:15:15.396Z",
+ "updated_at": "2027-01-01T10:01:13.114Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,34 +61,114 @@
  ],
  "posts": [
   {
-   "id": "goal-764tiq",
+   "id": "goal-78zhtc",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "From the Premier League: English storm threatens Ronaldo in Riyadh derby. Portugal's Cristiano Ronaldo, the Al-Nassr captain, and England's Ollie Watkins, the Al-Hilal striker, renew their rivalry in Friday's eagerly awaited Riyadh derby at Al-Awwal Park. This time, though, the meeting has a special backstory that goes back to…",
-   "image": "https://assets.goal.com/images/v3/getty-2310618617/crop/MM5DIOBVHA5DENZTGM5G433XMU5DAORSGUZQ====/GettyImages-2310618617.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/from-the-premier-league-english-storm-threatens-ronaldo-in-riyadh-derby/blta304ab0e36b667c2",
-   "time": "2027-01-01T09:13:04.077Z"
+   "text": "Al-Nassr face a historic chance to draw level with Al-Hilal in eagerly awaited derby. Al-Hilal go into Friday's derby against arch-rivals Al-Nassr at Al-Awwal Park in Riyadh with history on their side in meetings between the two sides on a Friday in the Saudi Pro League. They have won three of those eight matches, with Al-Nassr…",
+   "image": "https://assets.goal.com/images/v3/getty-2275862811/crop/MM5DGNJQGM5DCOJXGA5G433XMU5DAORRHAZA====/GettyImages-2275862811.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/al-nassr-face-a-historic-chance-to-draw-level-with-al-hilal-in-eagerly-awaited-derby/blt7f70b3ae8f1989c3",
+   "time": "2027-01-01T09:58:54.700Z"
   },
   {
-   "id": "goal-yq1rua",
+   "id": "goal-e29g65",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "JJ Gabriel breaks his silence after Real Madrid move. JJ Gabriel has already spoken as a Real Madrid player, with the 16-year-old English striker sending a message to the club's fans after his move was completed.",
-   "image": "https://assets.goal.com/images/v3/getty-2290294064/crop/MM5DGNRWGQ5DEMBWGE5G433XMU5DMNJQHIYTSMA=/GettyImages-2290294064.jpg",
+   "text": "Milan launch move for Man Utd star as Endrick injury forces Amorim into transfer pivot. AC Milan have shifted their sights toward Manchester United winger Amad Diallo as they scramble to adjust their January recruitment strategy. The Italian giants were deep in negotiations for Real Madrid's Endrick before a devastating injury…",
+   "image": "https://assets.goal.com/images/v3/getty-2310707214/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORWGY======/GettyImages-2310707214.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/jj-gabriel-breaks-his-silence-after-real-madrid-move/blt6fed9338750ed25f",
-   "time": "2027-01-01T09:07:00.656Z"
+   "url": "https://www.goal.com/en/news/ac-milan-manchester-united-amad-diallo-endrick-injury-ruben-amorim-transfer/blt74380c24cc4a30aa",
+   "time": "2027-01-01T09:58:47.585Z"
   },
   {
-   "id": "goal-19yii0a",
+   "id": "goal-agwl1v",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Esposito praises Chivu and rejects Yamal hype. Inter Milan and Italy forward Pio Esposito has downplayed comparisons to global wonderkids while crediting Cristian Chivu for launching his top-flight career. The 21-year-old also issued a candid critique of why young Italian players struggle for first-team trust in Serie A.",
-   "image": "https://assets.goal.com/images/v3/getty-2308463179/crop/MM5DEOBTGI5DCNJZGM5G433XMU5DGNJUHIYA====/GettyImages-2308463179.jpg",
+   "text": "Heroes, villains and scandals: 2026 reveals football's craziest side. 2026 brought plenty of extraordinary events in the world of football, from historic achievements and stunning upsets to comic moments, along with controversies that left question marks over the future of some clubs and stars.",
+   "image": "https://assets.goal.com/images/v3/getty-2286273109/crop/MM5DIMRUGM5DEMZYG45G433XMU5DAORSGIYQ====/GettyImages-2286273109.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/pio-esposito-chivu-lamine-yamal-italy-youth/blt912474c799af0e1f",
-   "time": "2027-01-01T09:00:27.079Z"
+   "url": "https://www.goal.com/en/news/heroes-villains-and-scandals-2026-reveals-football-s-craziest-side/bltf447a6b1f8228ecb",
+   "time": "2027-01-01T09:54:54.799Z"
+  },
+  {
+   "id": "bbc-uluaxx",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Europe's overperformers - who will last the pace?. Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/495c/live/2f60e130-051f-11f2-8926-5b8e201ee494.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o",
+   "time": "2027-01-01T09:50:10.000Z"
+  },
+  {
+   "id": "goal-1f91g9g",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Madrid dealt huge New Year blow as Courtois suffers ankle injury. Real Madrid have been hit with a significant injury setback heading into the New Year after Thibaut Courtois was forced to withdraw from an open first-team training session. The Belgian goalkeeper suffered a sprained right ankle during a drill at the Alfredo di…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087639374/crop/MM5DGNRQGA5DEMBSGU5G433XMU5DQNJSHI4TMNI=/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Alberto Gardin",
+   "url": "https://www.goal.com/en/news/real-madrid-thibaut-courtois-ankle-injury/blt7248e071c84ffea3",
+   "time": "2027-01-01T09:33:20.523Z"
+  },
+  {
+   "id": "goal-jaelgj",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Koumas savours first Premier League goal for Liverpool. Lewis Koumas has described scoring his first Premier League goal for Liverpool as an \"unbelievable\" moment after coming off the bench in the 5-2 win at Aston Villa. The 21-year-old also revealed Andoni Iraola's simple touchline instruction and explained why close-range…",
+   "image": "https://assets.goal.com/images/v3/getty-2312403011/crop/MM5DGMJTGY5DCNZWGQ5G433XMU5DAORW/GettyImages-2312403011.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/liverpool-lewis-koumas-first-premier-league-goal-aston-villa/blt6fb5896ad48944c0",
+   "time": "2027-01-01T09:30:48.707Z"
+  },
+  {
+   "id": "goal-1qfnye2",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "The magic words behind Mourinho's change of heart over the January transfer window. Real Madrid officials convinced José Mourinho of the need to sign JJ Gabriel, having judged that landing the Manchester United talent was an opportunity that could not be missed, and made the deal the club's top priority from the very first…",
+   "image": "https://assets.goal.com/images/v3/getty-2310898798/crop/MM5DINBRGY5DENBYGQ5G433XMU5DAORRHAYA====/GettyImages-2310898798.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/the-magic-words-behind-mourinho-s-change-of-heart-over-the-january-transfer-window/bltcb1fb6589588f47f",
+   "time": "2027-01-01T09:30:35.524Z"
+  },
+  {
+   "id": "goal-1xojaf1",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Everton approach Paderborn over €20m striker as Fernandez backup. Everton have approached Paderborn over a potential January move for €20m-rated striker Stefano Marino as David Moyes searches for attacking reinforcements. The 22-year-old Bundesliga forward, who is also being courted by the Italian Football Federation, has…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087103715/crop/MM5DIMJUGY5DEMZTGI5G433XMU5DAORSGE3A====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / STEINSIEK.CH",
+   "url": "https://www.goal.com/en/news/everton-approach-paderborn-stefano-marino-roberto-fernandez-backup/blt198f873832d0b932",
+   "time": "2027-01-01T09:30:05.953Z"
+  },
+  {
+   "id": "skysports-1jqjd7z",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Premier League predictor - play and see how the table could look!.",
+   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-predictor_7408710.jpg?20261117135327",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
+   "time": "2027-01-01T09:30:00.000Z"
+  },
+  {
+   "id": "goal-ez2u3r",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Possible return complicates Real Madrid's plans in the winter transfer window. Real Madrid and their coach José Mourinho enter the winter transfer window with a range of different issues to resolve within the squad.",
+   "image": "https://assets.goal.com/images/v3/getty-2307365439/crop/MM5DEMBYGA5DCMJXGA5G433XMU5DKNJZHI3TO===/GettyImages-2307365439.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/possible-return-complicates-real-madrid-s-plans-in-the-winter-transfer-window/blt3c11abdeec8d84bf",
+   "time": "2027-01-01T09:29:14.950Z"
+  },
+  {
+   "id": "goal-veuqqa",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Bosz thinks he knows when he will stop coaching PSV: 'I think that's very likely'.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087261947/crop/MM5DIOJWGQ5DENZZGI5G433XMU5DAORSGU4A====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ANP",
+   "url": "https://www.goal.com/en/news/bosz-thinks-he-knows-when-he-will-stop-coaching-psv-i-think-that-s-very-likely/bltda3d80b6255fdd6c",
+   "time": "2027-01-01T09:22:01.893Z"
   },
   {
    "id": "fourfourtwo-o3wh5v",
@@ -101,26 +181,6 @@
    "time": "2027-01-01T09:00:00.000Z"
   },
   {
-   "id": "goal-k7o1o7",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Ancelotti convinced €13m Napoli signing Andre to pick Serie A over England. Brazil boss Carlo Ancelotti convinced €13m Napoli signing Andre to prioritise Serie A over English football and turn down rival offers, according to the midfielder's agent. The 20-year-old completed his permanent switch from Corinthians on Thursday…",
-   "image": "https://assets.goal.com/images/v3/getty-2306353493/crop/MM5DIMRQGY5DEMZWGY5G433XMU5DAORSGE4Q====/GettyImages-2306353493.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/carlo-ancelotti-convinced-napoli-signing-andre-snub-england-serie-a/bltdf26d4ce62182a31",
-   "time": "2027-01-01T08:55:33.939Z"
-  },
-  {
-   "id": "goal-yibhy6",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Unlike Griezmann and Lewandowski: abject failure engulfs former Barcelona star. After a disappointing spell in MLS, the career of former Barcelona star Alexis Sanchez appears to be heading towards a new turning point that could take the Chilean back to where it all began.",
-   "image": "https://assets.goal.com/images/v3/getty-2300222812/crop/MM5DEMBWGQ5DCMJWGE5G433XMU5DOMJSHIZDO===/GettyImages-2300222812.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/unlike-griezmann-and-lewandowski-abject-failure-engulfs-former-barcelona-star/bltc77007f3db179630",
-   "time": "2027-01-01T08:50:40.510Z"
-  },
-  {
    "id": "bbc-1ybu4ja",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -129,46 +189,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo",
    "time": "2027-01-01T08:50:27.000Z"
-  },
-  {
-   "id": "goal-1dkoi7w",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Tah hails Cubarsi, Upamecano and Pacho as world's best. Bayern Munich defender Jonathan Tah has named Barcelona teenager Pau Cubarsi alongside team-mate Dayot Upamecano and Paris Saint-Germain's Willian Pacho as the best centre-backs in world football. The 30-year-old Germany international also tipped three Premier League…",
-   "image": "https://assets.goal.com/images/v3/getty-2250305079/crop/MM5DEMZQGM5DCMRZGU5G433XMU5DAORQ/GettyImages-2250305079.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/jonathan-tah-hails-pau-cubarsi-dayot-upamecano-willian-pacho/blt41e12b6b67d73bd4",
-   "time": "2027-01-01T08:40:31.300Z"
-  },
-  {
-   "id": "goal-jodvst",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "A different challenge: Barcelona bank on Flick's record and Raphinha's threat to win the derby. Barcelona star Raphinha has shown he can start a new year by scoring in a Barcelona shirt. He found the net in the Catalan side's first match of 2023, which gives him a notable precedent before the team begin their 2027 campaign.",
-   "image": "https://assets.goal.com/images/v3/getty-2300655852/crop/MM5DCNBSGQ5DQMBRHJXG653FHI2DCMR2GQ3Q====/GettyImages-2300655852.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/a-different-challenge-barcelona-bank-on-flick-s-record-and-raphinha-s-threat-to-win-the-derby/blt078513961b514c24",
-   "time": "2027-01-01T08:39:50.960Z"
-  },
-  {
-   "id": "goal-1rmws1h",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "'Hadj Moussa deal could help Ajax sign an attacker'.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1086545002/crop/MM5DKMBTGA5DEOBSHE5G433XMU5DAORSGQ2Q====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / DeFodi Images",
-   "url": "https://www.goal.com/en/news/hadj-moussa-deal-could-help-ajax-sign-an-attacker/blt1f57e1ff28dd83fd",
-   "time": "2027-01-01T08:26:32.161Z"
-  },
-  {
-   "id": "goal-pgqhps",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Alonso hails set-piece routines after Ipswich win. Xabi Alonso has hailed the patience behind Chelsea's dead-ball threat after three of their four goals at Ipswich Town came from set pieces. The manager also singled out Moises Caicedo's volley as proof that his coaching staff's drills are finally clicking.",
-   "image": "https://assets.goal.com/images/v3/getty-2312316704/crop/MM5DGNZVGQ5DEMJRGI5G433XMU5DAORQ/GettyImages-2312316704.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/chelsea-xabi-alonso-set-pieces-ipswich-town/blt28d42d7a06127ed5",
-   "time": "2027-01-01T08:26:05.080Z"
   },
   {
    "id": "bbc-9fp5lu",
@@ -295,7 +315,7 @@
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
    "text": "Transfer Centre LIVE! English window open as JJ Gabriel speaks on Real move.",
-   "image": "https://e2.365dm.com/26/09/1920x1080/skysports-transfer-centre-transfers_7337273.jpg?20260901100536",
+   "image": "https://e2.365dm.com/27/01/1920x1080/skysports-transfer-centre-tc_7445539.jpg?20270101091024",
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
    "time": "2026-12-31T17:00:00.000Z"
@@ -341,16 +361,6 @@
    "time": "2026-12-31T16:57:00.000Z"
   },
   {
-   "id": "bbc-1wq2u5l",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Real Madrid agree to sign Gabriel, 16, on three-year deal. Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/cfab/live/fcd5d2a0-052f-11f2-857b-116d6e26972c.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro",
-   "time": "2026-12-31T16:28:02.000Z"
-  },
-  {
    "id": "skysports-13g36lm",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -359,16 +369,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
    "time": "2026-12-31T16:21:00.000Z"
-  },
-  {
-   "id": "skysports-1ksn14k",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel. Real Madrid have agreed a deal with Manchester United to sign 16-year-old JJ Gabriel.",
-   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-laliga_7396670.jpg?20261104095651",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
-   "time": "2026-12-31T16:14:00.000Z"
   },
   {
    "id": "fourfourtwo-kzblb6",

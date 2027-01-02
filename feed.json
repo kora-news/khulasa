@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2027-01-02T10:00:46.939Z",
+ "updated_at": "2027-01-02T10:19:13.956Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -60,6 +60,46 @@
   }
  ],
  "posts": [
+  {
+   "id": "goal-spr5ob",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"I don't know much about him\": Mourinho on Real Madrid signing. Real Madrid appear to have beaten off strong competition for JJ Gabriel. Coach Jose Mourinho has now spoken for the first time about the 16-year-old from Manchester United.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087668865/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ZUMA Press Wire",
+   "url": "https://www.goal.com/en/news/if-he-s-better-than-diomande-and-vinicius-he-ll-play-jose-mourinho-on-real-madrid-signing-jj-gabriel/blt602044b0e2a89a24",
+   "time": "2027-01-02T10:18:41.357Z"
+  },
+  {
+   "id": "goal-11gn6wc",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Secret agreement and a surprise in the making: Inter look to exploit Donnarumma crisis. Gianluigi Donnarumma's return to Italian football may be closer than expected, with his future at Manchester City raising plenty of questions as his standing in the coaching staff's plans declines.",
+   "image": "https://assets.goal.com/images/v3/getty-2312162280/crop/MM5DGNBSGQ5DCOJSGY5G433XMU5DAORQ/GettyImages-2312162280.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/secret-agreement-and-a-surprise-in-the-making-inter-look-to-exploit-donnarumma-crisis/blt78ad943c71c9168b",
+   "time": "2027-01-02T10:12:07.354Z"
+  },
+  {
+   "id": "goal-1hgpw4w",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Van Dijk out as Iraola updates on Barcola and Gakpo. Liverpool boss Andoni Iraola has delivered a mixed fitness update ahead of Saturday's Premier League clash with Coventry City at Anfield. While Bradley Barcola appears to have avoided serious injury at Aston Villa, captain Virgil van Dijk remains sidelined as a frustrating…",
+   "image": "https://assets.goal.com/images/v3/getty-2308416282/crop/MM5DEMBWGQ5DCMJWGE5G433XMU5DEOBSHI2TM===/GettyImages-2308416282.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/liverpool-virgil-van-dijk-andoni-iraola-bradley-barcola-coventry-city/blt9a2672cee5f03b8e",
+   "time": "2027-01-02T10:03:42.320Z"
+  },
+  {
+   "id": "goal-13ehfbc",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Liverpool outcast Elliott set for Premier League return as club open loan talks. Harvey Elliott is edging closer to a return to English football as Hull City ramp up negotiations with Liverpool over a mid-season move. The creative midfielder has struggled to find his rhythm during a disappointing stint in La Liga with Valencia…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1084437950/crop/MM5DGMZUGQ5DCOBYGE5G433XMU5DGMBWHIYTAMA=/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / NurPhoto",
+   "url": "https://www.goal.com/en/news/liverpool-harvey-elliott-premier-league-return-hull-city-loan/blt629e756635e90bc5",
+   "time": "2027-01-02T10:00:31.907Z"
+  },
   {
    "id": "goal-j7zama",
    "page_id": "goal",
@@ -141,36 +181,6 @@
    "time": "2027-01-02T09:25:16.000Z"
   },
   {
-   "id": "goal-1vgumfk",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Alonso explains Chelsea's Fantasy Premier League ban. Xabi Alonso has addressed Chelsea's decision to ban players and staff from Fantasy Premier League ahead of facing Newcastle United. The December 30 ruling followed two team-news leaks involving Joao Pedro's fitness, with Alonso insisting the club cannot hand rivals any edge.",
-   "image": "https://assets.goal.com/images/v3/getty-2310886087/crop/MM5DIMBVHE5DEMRYGM5G433XMU5DAORQ/GettyImages-2310886087.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/chelsea-fpl-ban-xabi-alonso-joao-pedro-leaks/bltb68db114190ff64c",
-   "time": "2027-01-02T09:24:08.749Z"
-  },
-  {
-   "id": "goal-7apzzw",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Enrique's dream collides with Juventus greed: Kenan Yildiz rejects Arsenal and holds out for Paris Saint-Germain. Kenan Yildiz's move to Paris Saint-Germain is no longer a matter of mutual interest or an attempt to explore whether a deal can be done. The French club have become the preferred option for the Turkish star, who…",
-   "image": "https://assets.goal.com/images/v3/getty-2300670409/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORQ/GettyImages-2300670409.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/enrique-s-dream-collides-with-juventus-greed-kenan-yildiz-rejects-arsenal-and-holds-out-for-paris-saint-germain/bltbbfc81a379fab6d1",
-   "time": "2027-01-02T09:21:46.361Z"
-  },
-  {
-   "id": "goal-1621vug",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "PSG ready to pay €100 million for dream rival to Mika Godts.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087108679/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ABACAPRESS",
-   "url": "https://www.goal.com/en/news/psg-ready-to-pay-eur100-million-for-dream-rival-to-mika-godts/blt8360db1437d3bf46",
-   "time": "2027-01-02T09:07:50.715Z"
-  },
-  {
    "id": "fourfourtwo-1d9kdpy",
    "page_id": "fourfourtwo",
    "page_name": "FourFourTwo",
@@ -189,16 +199,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/team/against-all-odds-the-30-most-unlikely-league-champions-in-football-history",
    "time": "2027-01-02T09:00:00.000Z"
-  },
-  {
-   "id": "goal-bvwhnj",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Sarabia challenges Barcelona ahead of derby: 'We will play with courage and we can beat them!'. All eyes are on the eagerly awaited Catalan derby between Espanyol and Barcelona this Saturday evening at the Stage Front stadium in Matchday 18 of La Liga. It is a clash full of complex calculations and big ambitions, and Espanyol…",
-   "image": "https://assets.goal.com/images/v3/getty-2310705115/crop/MM5DGNJVGI5DCOJZHA5G433XMU5DGMRTHI3DO===/GettyImages-2310705115.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/sarabia-challenges-barcelona-ahead-of-derby-we-will-play-with-courage-and-we-can-beat-them/blt547805450e25d2c5",
-   "time": "2027-01-02T08:56:30.642Z"
   },
   {
    "id": "fabrizioromano-1rjlf6i",
@@ -229,6 +229,16 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o",
    "time": "2027-01-02T06:33:31.000Z"
+  },
+  {
+   "id": "bbc-hdo6yz",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Cesc Fabregas: Arsenal, Chelsea & his managerial ambitions. How was it leaving La Masia for London at 16, and where did he play his best football?",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvfhmv.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sounds/play/p0pvfhf4",
+   "time": "2027-01-02T00:00:00.000Z"
   },
   {
    "id": "bbc-127pef0",
@@ -289,16 +299,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o",
    "time": "2027-01-01T22:46:49.000Z"
-  },
-  {
-   "id": "bbc-1i7oytm",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Leeds beat struggling Everton to jump into top four. Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a17e/live/f021dff0-0632-11f2-b462-6bbda1ac84cb.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o",
-   "time": "2027-01-01T22:39:12.000Z"
   },
   {
    "id": "skysports-16z1f8e",

@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2027-01-02T02:51:39.506Z",
+ "updated_at": "2027-01-02T05:55:24.566Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -60,6 +60,36 @@
   }
  ],
  "posts": [
+  {
+   "id": "goal-hazt67",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Arteta hails Rice as Arsenal's thermostat. Mikel Arteta has delivered a glowing verdict on Declan Rice's influence, describing the midfielder as a \"thermostat\" capable of dictating Arsenal's energy. The manager also addressed Rice's physical load after substituting him late in the win at Fulham.",
+   "image": "https://assets.goal.com/images/v3/getty-2306737677/crop/MM5DINRQGA5DENJYHA5G433XMU5DAORVHE======/GettyImages-2306737677.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/arsenal-mikel-arteta-declan-rice-thermostat-ipswich-town/bltc37647f05b7b31d6",
+   "time": "2027-01-02T05:26:32.354Z"
+  },
+  {
+   "id": "goal-23uqdr",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Flick updates on Yamal, Garcia and Balde. Hansi Flick has delivered key squad updates ahead of Barcelona's derby at Espanyol, confirming Lamine Yamal's return and Joan Garcia's availability in a protective mask. The German also addressed Alejandro Balde's commitment while praising academy left-back Jordi Pesquer.",
+   "image": "https://assets.goal.com/images/v3/getty-2260399104/crop/MM5DGNJQGQ5DCOJXGE5G433XMU5DMNJXHIYTCMQ=/GettyImages-2260399104.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/barcelona-hansi-flick-lamine-yamal-joan-garcia-balde-espanyol/blt25a9303193afcffe",
+   "time": "2027-01-02T05:12:24.938Z"
+  },
+  {
+   "id": "goal-1s4atmz",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Flick and Sarabia trade derby assessments. Hansi Flick and Eder Sarabia enter Saturday's Catalan derby with contrasting league positions but shared respect for the tactical battle ahead. Both coaches highlighted ball control, discipline and adaptation as decisive factors.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1068690153/crop/MM5DINJUGQ5DENJVGY5G433XMU5DIMJUHIYA====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Sergio Ros",
+   "url": "https://www.goal.com/en/news/espanyol-barcelona-hansi-flick-eder-sarabia-derby-quotes/blt5514b625414a5642",
+   "time": "2027-01-02T05:01:15.353Z"
+  },
   {
    "id": "goal-tr4lxs",
    "page_id": "goal",
@@ -181,16 +211,6 @@
    "time": "2027-01-01T22:46:49.000Z"
   },
   {
-   "id": "goal-1pf5yla",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Leeds continue to impress and climb to fourth in the Premier League. Leeds United continued their strong showings in the Premier League with a deserved 3-1 win over Everton in the opening match of the 19th round, moving up to fourth place for now with 33 points and confirming their status as one of the biggest surprises of the…",
-   "image": "https://assets.goal.com/images/v3/getty-2312525358/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU3A====/GettyImages-2312525358.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/leeds-continue-to-impress-and-climb-to-fourth-in-the-premier-league/bltf969f26135a1eb62",
-   "time": "2027-01-01T22:46:36.761Z"
-  },
-  {
    "id": "bbc-1i7oytm",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -231,16 +251,6 @@
    "time": "2027-01-01T22:30:00.000Z"
   },
   {
-   "id": "goal-4vgxzd",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Al-Ahli's history shattered and Al-Nassr's world-beating run ended: records adorn Al-Hilal's Riyadh derby win. Records adorned the important win Al-Hilal claimed over their neighbours and traditional rivals Al-Nassr in the derby of the Saudi capital, Riyadh, in the Roshn Saudi League.",
-   "image": "https://assets.goal.com/images/v3/getty-2311899595/crop/MM5DINZXGY5DENRYG45G433XMU5DAORSGUYA====/GettyImages-2311899595.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/al-ahli-s-history-shattered-and-al-nassr-s-world-beating-run-ended-records-adorn-al-hilal-s-riyadh-derby-win/bltcbed402e38f6ff37",
-   "time": "2027-01-01T22:27:39.343Z"
-  },
-  {
    "id": "skysports-1frz04o",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -249,16 +259,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
    "time": "2027-01-01T22:20:00.000Z"
-  },
-  {
-   "id": "goal-l2sj8i",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Lampard eyes Chelsea reunion with Tammy Abraham at Coventry. Frank Lampard reportedly wants to be reunited with Tammy Abraham at Coventry City, with Aston Villa having told the striker he is free to leave in the January transfer window. The pair enjoyed a fruitful partnership at Chelsea, and the Sky Blues boss will hope Abraham…",
-   "image": "https://assets.goal.com/images/v3/getty-2306802949/crop/MM5DIMRRGU5DEMZXGE5G433XMU5DAORSGIYQ====/GettyImages-2306802949.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/frank-lampard-chelsea-reunion-tammy-abraham-coventry-aston-villa-striker/blt20d728a1e4bdf173",
-   "time": "2027-01-01T22:18:45.924Z"
   },
   {
    "id": "skysports-mryxgv",

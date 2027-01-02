@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2027-01-01T23:48:15.730Z",
+ "updated_at": "2027-01-02T00:49:08.722Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -60,6 +60,36 @@
   }
  ],
  "posts": [
+  {
+   "id": "goal-18ry6d9",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Former Liverpool star on Balde: this type of player is a worry in the Premier League. Former Liverpool player Jermaine Pennant has questioned whether Barcelona full-back Alejandro Balde is suited to English football, arguing that a move to the Premier League could be a risk for any club looking to sign him.",
+   "image": "https://assets.goal.com/images/v3/getty-2254517993/crop/MM5DGMZRGI5DCOBWGM5G433XMU5DIMZWHIYA====/GettyImages-2254517993.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/former-liverpool-star-on-balde-this-type-of-player-is-a-worry-in-the-premier-league/blt801191b7e5211efb",
+   "time": "2027-01-02T00:29:11.103Z"
+  },
+  {
+   "id": "goal-1ddik1p",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Samir Nasri: Manchester United's signings are very poor, and Bouaddi is the answer to Cherki's problem. Former Manchester City player Samir Nasri has criticised Manchester United's sporting strategy, arguing that the club do not make enough use of their former greats when deciding on signings.",
+   "image": "https://assets.goal.com/images/v3/getty-2282390789/crop/MM5DIMRVGY5DEMZZGQ5G433XMU5DAORSGE4Q====/GettyImages-2282390789.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/samir-nasri-manchester-united-s-signings-are-very-poor-and-bouaddi-is-the-answer-to-cherki-s-problem/blt3e8e33e914539bf4",
+   "time": "2027-01-02T00:04:16.608Z"
+  },
+  {
+   "id": "bbc-127pef0",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "Moyes 'knows Everton DNA' - but can he stop their slump?. Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8e3b/live/d973e8d0-0627-11f2-9eb8-877b30e7c4ae.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o",
+   "time": "2027-01-01T23:51:39.000Z"
+  },
   {
    "id": "goal-1vyuaoy",
    "page_id": "goal",
@@ -251,26 +281,6 @@
    "time": "2027-01-01T22:15:00.000Z"
   },
   {
-   "id": "goal-124jj4p",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Calvert-Lewin haunts former club as Leeds beat Everton 3-1. Dominic Calvert-Lewin came back to haunt his former club as Leeds United beat Everton 3-1 at Elland Road on New Year's Day to move into the Premier League top four. Noah Okafor and Sean Longstaff struck before Calvert-Lewin added a third on the stroke of half-time, and…",
-   "image": "https://assets.goal.com/images/v3/getty-2312529779/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2312529779.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/dominic-calvert-lewin-haunts-former-club-leeds-everton-premier-league-top-four/blta3cf4fc5fd562493",
-   "time": "2027-01-01T22:12:21.245Z"
-  },
-  {
-   "id": "goal-1ydzoo0",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Benatia: PSG game exposed Rayan Cherki, and Zidane persists with the same mistake. Former Morocco star Medhi Benatia has praised the technical qualities of Manchester City's French player Rayan Cherki, describing him as currently the best playmaker at the English club and in the France national team. However, he voiced…",
-   "image": "https://assets.goal.com/images/v3/getty-2273588925/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORRHAZQ====/GettyImages-2273588925.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/benatia-psg-game-exposed-rayan-cherki-and-zidane-persists-with-the-same-mistake/blt95e5b9a705675125",
-   "time": "2027-01-01T22:05:11.869Z"
-  },
-  {
    "id": "skysports-west48",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -449,16 +459,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/liverpools-attacking-performance",
    "time": "2026-12-31T00:46:25.000Z"
-  },
-  {
-   "id": "fabrizioromano-1folvh5",
-   "page_id": "fabrizioromano",
-   "page_name": "Fabrizio Romano",
-   "text": "Two tackles, five duels won: Manchester United star produces masterclass vs Sunderland. A sensational display against Sunderland has strengthened the case for keeping the England international beyond January.",
-   "image": "https://substackcdn.com/image/fetch/$s_!6ANt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd7fc93f2-7c8e-4d55-98f4-9b1fa5a17165_2353x1652.png",
-   "credit": "",
-   "url": "https://thedailybriefing.io/p/marcus-rashford-sunderland-stats-gary-neville-man-united-transfer",
-   "time": "2026-12-30T22:52:29.000Z"
   }
  ]
 }

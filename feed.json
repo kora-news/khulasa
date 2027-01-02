@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2027-01-02T00:49:08.722Z",
+ "updated_at": "2027-01-02T02:51:39.506Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -60,6 +60,26 @@
   }
  ],
  "posts": [
+  {
+   "id": "goal-tr4lxs",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Former Premier League star warns over City punishment: mass exodus of players and we will become like Germany. Troy Deeney, the former English footballer turned pundit, has warned of the potential consequences of the punishment Manchester City could face in the financial breaches case.",
+   "image": "https://assets.goal.com/images/v3/getty-2312175967/crop/MM5DIMZWHE5DENBVHA5G433XMU5DAORSGI4A====/GettyImages-2312175967.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/former-premier-league-star-warns-over-city-punishment-mass-exodus-of-players-and-we-will-become-like-germany/blt7f8beafbc177e32e",
+   "time": "2027-01-02T02:10:09.535Z"
+  },
+  {
+   "id": "goal-1x6j2qo",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Luis Enrique lifts the lid: why I changed Barcelona's training after the treble. Paris Saint-Germain coach Luis Enrique has spoken about his time at Barcelona, revealing the behind-the-scenes work that led the team to Champions League glory and the treble in 2015. He also set out his coaching philosophy and stressed the…",
+   "image": "https://assets.goal.com/images/v3/getty-2310016118/crop/MM5DEMZSGY5DCMZQHA5G433XMU5DAORRGIYQ====/GettyImages-2310016118.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/luis-enrique-lifts-the-lid-why-i-changed-barcelona-s-training-after-the-treble/blt4208abf733d6c71a",
+   "time": "2027-01-02T01:49:18.316Z"
+  },
   {
    "id": "goal-18ry6d9",
    "page_id": "goal",
@@ -241,16 +261,6 @@
    "time": "2027-01-01T22:18:45.924Z"
   },
   {
-   "id": "goal-2a7vic",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Icardi says no to River and China says yes: Maurito to marry. After dismissing rumours of a return to playing in Argentina, Maurito has taken a step towards putting his private life in order.",
-   "image": "https://assets.goal.com/images/v3/blt8afb1e453bee73ee/GOAL%20-%20Multiple%20Images%20-%202%20Split%20-%20Facebook%20-%202025-05-14T091838.318.jpg",
-   "credit": "الصورة: Getty/GOAL",
-   "url": "https://www.goal.com/en/news/icardi-says-no-to-river-and-china-says-yes-maurito-to-marry/blt7c1e318f736a1f93",
-   "time": "2027-01-01T22:18:06.120Z"
-  },
-  {
    "id": "skysports-mryxgv",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -259,16 +269,6 @@
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
    "time": "2027-01-01T22:17:00.000Z"
-  },
-  {
-   "id": "goal-nwvhys",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"Our page is clean\": Espanyol stoke Barcelona clash with fiery video recalling Negreira case. Espanyol have stoked the atmosphere ahead of the Catalan derby against Barcelona by releasing a promotional video packed with mocking messages aimed at their traditional rivals. It revisits controversial moments from the history of the…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087590036/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ZUMA Press Wire",
-   "url": "https://www.goal.com/en/news/our-page-is-clean-espanyol-stoke-barcelona-clash-with-fiery-video-recalling-negreira-case/blt7a52f22842c0ecfc",
-   "time": "2027-01-01T22:15:32.374Z"
   },
   {
    "id": "skysports-n0t89u",

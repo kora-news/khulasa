@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2027-01-02T13:04:28.147Z",
+ "updated_at": "2027-01-02T14:05:37.948Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,34 +61,164 @@
  ],
  "posts": [
   {
-   "id": "goal-1748xhs",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Surprise setback puts Real Madrid's firefighter back in the spotlight. Thibaut Courtois's injury opens the door for Andriy Lunin to return in goal for Real Madrid. The Belgian goalkeeper has suffered a severe sprain to his right ankle, giving the Ukrainian a fresh opportunity to guard the Madrid goal during January.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1085106700/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORRGU2A====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / IPA Sport",
-   "url": "https://www.goal.com/en/news/surprise-setback-puts-real-madrid-s-firefighter-back-in-the-spotlight/bltd7d891a45ae5d386",
-   "time": "2027-01-02T13:00:38.571Z"
+   "id": "bbc-1dvrrbt",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "With 'big players missing', can Celtic halt in-form Rangers?. Celtic manager Martin O'Neill admits he is going into the third Old Firm derby of the season with \"some big players missing\", but says his depleted side will put their \"absolute heart and soul\" into trying to end Rangers' unbeaten run.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a1fd/live/9a347800-06af-11f2-83aa-1be806eb3ef7.png",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck3008yn90g8o",
+   "time": "2027-01-02T13:59:47.000Z"
   },
   {
-   "id": "goal-nbc393",
+   "id": "goal-1nps6g6",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "After planned exodus, Regragui knocks on Germany's door to strengthen Rennes. Walid Regragui has begun shaping his new project at Stade Rennais, and the Moroccan coach has wasted little time in setting his transfer-market priorities. While the French club's hierarchy look to offload several players to ease a crowded squad, an…",
-   "image": "https://assets.goal.com/images/v3/getty-2309384377/crop/MM5DINZWHA5DENRYGI5G433XMU5DAORQ/GettyImages-2309384377.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/after-planned-exodus-regragui-knocks-on-germany-s-door-to-strengthen-rennes/blt7bc409a9420bc90f",
-   "time": "2027-01-02T13:00:21.025Z"
+   "text": "\"Very sad\": Mourinho hits out at press over Endrick. Jose Mourinho has sharply criticised persistent transfer rumours from Italy after Endrick fractured a metatarsal. The Real Madrid coach says the Brazilian's season is probably over.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1084747312/crop/MM5DCOJSGA5DCMBYGA5G433XMU5DSMBWHIZDCMI=/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ZUMA Press Wire",
+   "url": "https://www.goal.com/en/news/he-is-very-sad-jose-mourinho-blasts-italian-press-after-injury-shock-for-real-madrid-s-endrick/blt9c8c521abc9d2662",
+   "time": "2027-01-02T13:50:24.639Z"
   },
   {
-   "id": "goal-1mpmt5n",
+   "id": "goal-1k8wozo",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Hurzeler embraces Brighton's UCL push. Fabian Hurzeler has opened up on Brighton's historic push for a first-ever Champions League spot after entering 2027 third in the Premier League. With key injured stars set to return and an identity built on relentless intensity, the Seagulls boss insists he is ready to embrace Europe's…",
-   "image": "https://assets.goal.com/images/v3/getty-2311802786/crop/MM5DINJUGQ5DENJVGY5G433XMU5DAORRGY3A====/GettyImages-2311802786.jpg",
+   "text": "Notable return boosts Barcelona squad for Catalan derby. Barcelona coach Hansi Flick, the German, has named his squad for the clash with Espanyol, scheduled for today, Saturday, at the RCDE Stadium in the 18th round of La Liga.",
+   "image": "https://assets.goal.com/images/v3/getty-2307392864/crop/MM5DINZZGY5DENRZHA5G433XMU5DAORSGUYA====/GettyImages-2307392864.jpg",
    "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/fabian-hurzeler-brighton-champions-league-seagulls-2027/bltbe875ff25312a5f1",
-   "time": "2027-01-02T12:54:31.450Z"
+   "url": "https://www.goal.com/en/news/notable-return-boosts-barcelona-squad-for-catalan-derby/bltd04c7b7313247b28",
+   "time": "2027-01-02T13:47:16.823Z"
+  },
+  {
+   "id": "skysports-1qw4zck",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "'It's a real shock' - Merse 'flabbergasted' by Benitez's Ipswich appointment. Paul Merson was left “flabbergasted” by Ipswich’s shock appointment of Rafael Benitez as their new manager.",
+   "image": "https://e2.365dm.com/27/01/1920x1080/skysports-merson-says-rafa-benitez_7446248.jpg?20270102133751",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13629344/rafael-benitez-ipswichs-appointment-of-spaniard-leaves-paul-merson-flabbergasted-in-real-shock",
+   "time": "2027-01-02T13:45:00.000Z"
+  },
+  {
+   "id": "goal-1heda8t",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Mourinho cools Rodrygo return talk at Madrid. Real Madrid manager Jose Mourinho has warned supporters that Rodrygo Goes is still some distance away from making a competitive return to the pitch. Despite the Brazilian returning to group training recently, the Portuguese tactician is unwilling to rush the winger back into action…",
+   "image": "https://assets.goal.com/images/v3/getty-2264614295/crop/MM5DINZZGY5DENRZHA5G433XMU5DAORQ/GettyImages-2264614295.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/jose-mourinho-rodrygo-goes-real-madrid-endrick-injury/blt5ef27388e8dfce20",
+   "time": "2027-01-02T13:36:31.018Z"
+  },
+  {
+   "id": "goal-3qe8x4",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "What signings have Real Madrid made in the 2027 winter transfer window?. Everything you need to know about Real Madrid's business in the January 2027 winter transfer window",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1078330113/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ZUMA Press Wire",
+   "url": "https://www.goal.com/en/news/what-signings-have-real-madrid-made-in-the-january-2027-winter-transfer-window/blt9e284ad2efbd9d41",
+   "time": "2027-01-02T13:33:27.959Z"
+  },
+  {
+   "id": "goal-z8j64w",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Luis Enrique leaves the door open to €130 million deal. Kenan Yildiz's move to Paris Saint-Germain is no longer mere speculation in the winter transfer window, after fresh signs emerged of the French club's interest in securing the services of the Turkish talent, amid reports of direct contact between the player and Luis…",
+   "image": "https://assets.goal.com/images/v3/getty-2308965726/crop/MM5DEMBTGI5DCMJUGM5G433XMU5DOMZ2GA======/GettyImages-2308965726.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/luis-enrique-leaves-the-door-open-to-eur130-million-deal/blta315e6414adbb737",
+   "time": "2027-01-02T13:32:01.029Z"
+  },
+  {
+   "id": "goal-1pywgi",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Official statement: Real Madrid announce their star has suffered a muscle injury. Real Madrid announced on Saturday that one of their leading defenders has suffered a muscle injury.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087247880/crop/MM5DGNBXGI5DCOJVGM5G433XMU5DCMZ2GA======/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Anadolu Agency",
+   "url": "https://www.goal.com/en/news/official-statement-real-madrid-announce-their-star-has-suffered-a-muscle-injury/bltfc3fbb96c7f0ec55",
+   "time": "2027-01-02T13:31:28.891Z"
+  },
+  {
+   "id": "skysports-1py8m18",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Nottingham Forest vs Fulham team news LIVE!.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-morgan-gibbs-white_7444657.jpg?20261230210535",
+   "credit": "",
+   "url": "https://www.skysports.com/football/nottingham-forest-vs-fulham/live/559632",
+   "time": "2027-01-02T13:30:00.000Z"
+  },
+  {
+   "id": "skysports-2zj5ki",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Outtara comes in for Brentford as Palace change four LIVE!.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-dango-ouattara-igor-thiago_7437182.jpg?20261219124048",
+   "credit": "",
+   "url": "https://www.skysports.com/football/brentford-vs-crystal-palace/live/559626",
+   "time": "2027-01-02T13:30:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-1pbu7y3",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "How to watch Arsenal vs Ipswich Town: Live Streams.",
+   "image": "https://cdn.mos.cms.futurecdn.net/sGBfDzBvwGBC2CxcMrW3L9-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-arsenal-vs-ipswich-town-free-premier-league-2026-27",
+   "time": "2027-01-02T13:30:00.000Z"
+  },
+  {
+   "id": "goal-1kuioxh",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Juventus, Douglas Luiz set to leave: club unhappy with him on and off the pitch.",
+   "image": "https://assets.goal.com/images/v3/getty-2302012272/crop/MM5DGNJUGM5DCOJZGM5G433XMU5DAORRHA2A====/GettyImages-2302012272.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/douglas-luiz-could-leave-juventus-in-january-monaco-and-premier-league-clubs-interested-as-club-grow-unhappy/blta5bcf64be3520ed0",
+   "time": "2027-01-02T13:26:33.751Z"
+  },
+  {
+   "id": "goal-1mlhmf6",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "'Ajax get fantastic news in pursuit of Ernest Poku'.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087041579/crop/MM5DGMJWGE5DCNZXHA5G433XMU5DAORSGMYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / DeFodi Images",
+   "url": "https://www.goal.com/en/news/ajax-get-fantastic-news-in-pursuit-of-ernest-poku/blt9af8baf67efda08c",
+   "time": "2027-01-02T13:11:52.564Z"
+  },
+  {
+   "id": "goal-7l4qwe",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Video: Worst in Europe as Brighton inflict unwanted record on Manchester United. Brighton inflicted a disastrous unwanted record on Manchester United across Europe's top five leagues after finding the net against them in their match on Saturday.",
+   "image": "https://assets.goal.com/images/v3/getty-2312585260/crop/MM5DINZUG45DENRXGA5G433XMU5DAORSGQ3Q====/GettyImages-2312585260.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/video-worst-in-europe-as-brighton-inflict-unwanted-record-on-manchester-united/blta81afbf0e3566d37",
+   "time": "2027-01-02T13:10:16.909Z"
+  },
+  {
+   "id": "fourfourtwo-1522ekn",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "How to watch Sunderland vs Hull City: Full broadcast details for Premier League 3pm kick-off.",
+   "image": "https://cdn.mos.cms.futurecdn.net/rzb7d87vNkz3jYginpcecJ-1920-80.png",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-sunderland-vs-hull-city-premier-league-2026-27",
+   "time": "2027-01-02T13:00:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-13yx10p",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Harry Kane’s former team-mate on the England legends' early days.",
+   "image": "https://cdn.mos.cms.futurecdn.net/XRdLVCPgTiYRqWcDaSzcs3-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/person/player/when-youre-in-league-one-for-leyton-orient-you-dont-expect-one-of-your-team-mates-to-go-on-and-win-the-ballon-dor-harry-kanes-former-team-mate-on-the-england-legends-early-days",
+   "time": "2027-01-02T13:00:00.000Z"
   },
   {
    "id": "bbc-12nz5z2",
@@ -111,46 +241,6 @@
    "time": "2027-01-02T12:41:36.000Z"
   },
   {
-   "id": "goal-1gdf3kt",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Martinez repeat? Arab offer threatens to cost Algeria Leonardo Jardim. The Algerian Football Federation's bid to appoint Portuguese coach Leonardo Jardim is at risk of stalling after administrative and organisational delays slowed the completion of the agreement between the two parties. The Qatar Football Association are…",
-   "image": "https://assets.goal.com/images/v3/getty-2305243072/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DGMRQHIYA====/GettyImages-2305243072.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/martinez-repeat-arab-offer-threatens-to-cost-algeria-leonardo-jardim/blte50fb2832bf94f62",
-   "time": "2027-01-02T12:40:24.718Z"
-  },
-  {
-   "id": "goal-19ocyu2",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Revealed: Why Shaw is missing from Man Utd squad amid contract standoff. Manchester United have been dealt a fresh blow ahead of their meeting with Brighton as Luke Shaw has been ruled out of the matchday squad. The England international, who has been a vital utility player for the Red Devils lately, adds to a growing list of…",
-   "image": "https://assets.goal.com/images/v3/getty-2312473634/crop/MM5DGNRVG45DEMBVG45G433XMU5DAORRHEYA====/GettyImages-2312473634.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/why-luke-shaw-out-manchester-united-squad-brighton/blt1519919b53ab626b",
-   "time": "2027-01-02T12:38:32.103Z"
-  },
-  {
-   "id": "goal-qbi3wx",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Fiorentina vs Lazio LIVE. Live coverage of the match.",
-   "image": "https://assets.goal.com/images/v3/blt5a0b642b0d78bf2d/GOAL%20-%20Blank%20WEB%20-%20Facebook%20-%202026-05-04T201821.382.jpg",
-   "credit": "الصورة: Getty Images",
-   "url": "https://www.goal.com/en/news/fiorentina-vs-lazio-live/blt2bfe53e825954dcd",
-   "time": "2027-01-02T12:31:17.148Z"
-  },
-  {
-   "id": "goal-i91ix4",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Video: Al-Deayea says Al-Hilal would have won the derby by four goals had circumstances been different!. Mohamed Al-Deayea, the Al-Hilal and former Saudi Arabia national team legend, praised Al-Hilal's display against Al-Nassr in the Riyadh derby. He insisted they were the better side throughout the match and that their Italian…",
-   "image": "https://assets.goal.com/images/v3/getty-2311899685/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORSGA4Q====/GettyImages-2311899685.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/video-al-deayea-says-al-hilal-would-have-won-the-derby-by-four-goals-had-circumstances-been-different/blte8e9062744c260a9",
-   "time": "2027-01-02T12:30:41.385Z"
-  },
-  {
    "id": "bbc-vpursk",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -169,26 +259,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/competition/watch-nottingham-forest-vs-fulham-premier-league-2026-27",
    "time": "2027-01-02T12:25:00.000Z"
-  },
-  {
-   "id": "goal-1fjrxbu",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Fabregas opens up on Como rise and coaching mindset. Cesc Fabregas has revealed the unexpected origins of his coaching journey and the hidden self-doubt he carries despite guiding Como into the Champions League. Speaking to BBC Sport, the Spaniard also credited Arsene Wenger and Jose Mourinho for shaping his relentless…",
-   "image": "https://assets.goal.com/images/v3/getty-2309089689/crop/MM5DCNJSHA5DQNRQHJXG653FHIYDUMRY/GettyImages-2309089689.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/cesc-fabregas-como-coaching-rise-wenger-mourinho-mindset/blt98f09f25ae554a3f",
-   "time": "2027-01-02T12:22:08.304Z"
-  },
-  {
-   "id": "goal-1j9acvq",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "A return amid anger: Espanyol deny Garcia special protection in the derby. Barcelona goalkeeper Joan Garcia will make his second return to the ground of his former club Espanyol without any special protective measures, after the club decided not to put up additional nets around both goals, as they did last season, over fears of…",
-   "image": "https://assets.goal.com/images/v3/getty-2308509961/crop/MM5DIMZWHA5DENBVG45G433XMU5DCMJ2GA======/GettyImages-2308509961.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/a-return-amid-anger-espanyol-deny-garcia-special-protection-in-the-derby/blt540658d7d2c8d9ea",
-   "time": "2027-01-02T12:21:54.605Z"
   },
   {
    "id": "fourfourtwo-apcgbt",
@@ -219,6 +289,16 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/competition/brentford-vs-crystal-palace-premier-league-2026-27",
    "time": "2027-01-02T12:10:00.000Z"
+  },
+  {
+   "id": "skysports-e6bo2j",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Sutton: First time in recent memory I feel Rangers will beat Celtic. Sky Sports’ Chris Sutton admits it is the first time in recent years that he believes Rangers will beat Celtic – and feels striker Camilo Duran would be the only Hoops player to make it into a combined XI.",
+   "image": "https://e2.365dm.com/26/09/1920x1080/skysports-mcinnes-oneill-celtic_7354497.jpg?20260917120053",
+   "credit": "",
+   "url": "https://www.skysports.com/football/news/11095/13629324/rangers-vs-celtic-chris-sutton-and-kris-boyd-preview-sundays-old-firm-clash-at-ibrox-live-on-sky-sports",
+   "time": "2027-01-02T12:00:00.000Z"
   },
   {
    "id": "skysports-1o731i6",
@@ -254,8 +334,8 @@
    "id": "skysports-14sozla",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "De Cuyper gives Brighton early lead vs Man Utd LIVE!.",
-   "image": "https://e2.365dm.com/27/01/1920x1080/skysports-maxim-de-cuyper-brighton_7446228.jpg?20270102124243",
+   "text": "Gomez arrows Brighton back in front after Man Utd comeback LIVE!.",
+   "image": "https://e0.365dm.com/27/01/1920x1080/skysports-diego-gomez-brighton_7446279.jpg?20270102140237",
    "credit": "",
    "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-manchester-united/live/559627",
    "time": "2027-01-02T11:00:00.000Z"
@@ -279,16 +359,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/player/i-sat-on-the-wembley-bench-praying-fabio-capello-would-call-me-over-making-my-england-debut-was-my-proudest-career-moment-bobby-zamora-on-his-three-lions-bow",
    "time": "2027-01-02T11:00:00.000Z"
-  },
-  {
-   "id": "skysports-1wshnce",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Liverpool vs Coventry team news LIVE!.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-trey-nyoni-liverpool_7444677.jpg?20261230211943",
-   "credit": "",
-   "url": "https://www.skysports.com/football/liverpool-vs-coventry-city/live/559630",
-   "time": "2027-01-02T10:00:00.000Z"
   },
   {
    "id": "bbc-m7x2tc",
@@ -321,16 +391,6 @@
    "time": "2027-01-02T09:00:00.000Z"
   },
   {
-   "id": "fourfourtwo-1d9kdpy",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Watch Brighton vs Manchester United for FREE: Live streams.",
-   "image": "https://cdn.mos.cms.futurecdn.net/iegrbbVrW92skCAY5bhNwk-1920-80.png",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/watch-brighton-vs-manchester-united-free-premier-league-2026-27",
-   "time": "2027-01-02T09:00:00.000Z"
-  },
-  {
    "id": "fabrizioromano-1rjlf6i",
    "page_id": "fabrizioromano",
    "page_name": "Fabrizio Romano",
@@ -339,16 +399,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/man-utd-contract-talks-on-hold-arsenal",
    "time": "2027-01-02T08:05:55.000Z"
-  },
-  {
-   "id": "fourfourtwo-dvrodm",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "We’ve never had it better with transfer news, even if you miss the magic of Ceefax.",
-   "image": "https://cdn.mos.cms.futurecdn.net/tL3phnfNt7b3eFvQdFcRqU-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/person/weve-never-had-it-better-with-transfer-news-even-if-you-miss-the-magic-of-ceefax",
-   "time": "2027-01-02T07:00:00.000Z"
   },
   {
    "id": "bbc-16vu95g",
@@ -379,56 +429,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o",
    "time": "2027-01-01T23:51:39.000Z"
-  },
-  {
-   "id": "skysports-x2xezq",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "PL Predictions: How will your team fare this weekend?. Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
-   "image": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13629103/premier-league-predictions-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football",
-   "time": "2027-01-01T23:20:00.000Z"
-  },
-  {
-   "id": "bbc-ihsgg8",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Key man Rice is Arsenal's 'thermostat', says Arteta. Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9757/live/74a17f60-0520-11f2-8926-5b8e201ee494.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo",
-   "time": "2027-01-01T23:17:56.000Z"
-  },
-  {
-   "id": "skysports-16z1f8e",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Arteta: Saka closing in on Arsenal return against Ipswich. Arsenal forward Bukayo Saka could return from injury when the Gunners face Ipswich on Saturday, according to manager Mikel Arteta.",
-   "image": "https://e1.365dm.com/26/10/1920x1080/skysports-premier-league-arsenal_7380052.jpg?20261018171440",
-   "credit": "",
-   "url": "https://www.skysports.com/football/news/11095/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday",
-   "time": "2027-01-01T22:30:00.000Z"
-  },
-  {
-   "id": "skysports-58tzmx",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Arsenal latest: 'He changes the temperature' - Rice is our thermostat, says Arteta.",
-   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2027-01-01T22:30:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-dghf8q",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "Watch Leeds United vs Everton: FREE streams and TV channels.",
-   "image": "https://cdn.mos.cms.futurecdn.net/WtpTnutvBuXndaLAYja2TV-1920-80.png",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/competition/watch-leeds-united-vs-everton-premier-league-2026-27",
-   "time": "2027-01-01T17:00:00.000Z"
   },
   {
    "id": "fabrizioromano-uv7c9a",

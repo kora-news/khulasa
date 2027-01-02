@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2027-01-02T07:58:16.910Z",
+ "updated_at": "2027-01-02T08:59:23.431Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,44 +61,104 @@
  ],
  "posts": [
   {
-   "id": "goal-19r8rhp",
+   "id": "goal-bvwhnj",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Kraaijeveld: 'Van Bronckhorst stepping down says it all'.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1086339801/crop/MM5DGMZTGY5DCOBXG45G433XMU5DAORUGE======/imago-image.jpeg",
+   "text": "Sarabia challenges Barcelona ahead of derby: 'We will play with courage and we can beat them!'. All eyes are on the eagerly awaited Catalan derby between Espanyol and Barcelona this Saturday evening at the Stage Front stadium in Matchday 18 of La Liga. It is a clash full of complex calculations and big ambitions, and Espanyol…",
+   "image": "https://assets.goal.com/images/v3/getty-2310705115/crop/MM5DGNJVGI5DCOJZHA5G433XMU5DGMRTHI3DO===/GettyImages-2310705115.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/sarabia-challenges-barcelona-ahead-of-derby-we-will-play-with-courage-and-we-can-beat-them/blt547805450e25d2c5",
+   "time": "2027-01-02T08:56:30.642Z"
+  },
+  {
+   "id": "goal-vo548m",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Can he keep it up? Flick thrashes Mourinho in 2026 wins tally. Barcelona head coach Hansi Flick has established himself at the top of the list of coaches with the most wins in 2026, reaching 48 victories in 57 matches, 13 more than Real Madrid coach Jose Mourinho, despite losing to the Portuguese coach in the only head-to-head…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1085127980/crop/MM5DINBQGA5DENBXGU5G433XMU5DSNB2GA======/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / NurPhoto",
+   "url": "https://www.goal.com/en/news/can-he-keep-it-up-flick-thrashes-mourinho-in-2026-wins-tally/bltdb914c3f1ea9047a",
+   "time": "2027-01-02T08:41:35.366Z"
+  },
+  {
+   "id": "goal-16maves",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Streppel reveals why Willem II axed Man Utd loanee Obi. Willem II boss Jurgen Streppel revealed why Manchester United loanee Chido Obi saw his Eredivisie spell cut short, citing a failure to follow team ground rules. After managing just seven scoreless appearances without a single league start, the 19-year-old striker is back…",
+   "image": "https://assets.goal.com/images/v3/getty-2276438220/crop/MM5DEMZSGA5DCMZQGU5G433XMU5DQNZXHIYTQOA=/GettyImages-2276438220.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/man-utd-chido-obi-willem-ii-loan-jurgen-streppel-disciplinary-breach/blt71d725802eb129a5",
+   "time": "2027-01-02T08:40:59.705Z"
+  },
+  {
+   "id": "goal-iblcrs",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "A long-awaited return and a Barcelona selection dilemma: how is Flick approaching the derby?. Barcelona prepare for the Catalan derby against Espanyol on Saturday evening with star man Lamine Yamal back after around a month out. Hansi Flick still has some key starting line-up calls to make, particularly at left-back and in…",
+   "image": "https://assets.goal.com/images/v3/getty-2306348926/crop/MM5DEMBRGY5DCMJTGQ5G433XMU5DMNBQHI2TO===/GettyImages-2306348926.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/a-long-awaited-return-and-a-barcelona-selection-dilemma-how-is-flick-approaching-the-derby/bltac842b815780a27b",
+   "time": "2027-01-02T08:40:56.637Z"
+  },
+  {
+   "id": "goal-1x8tlk8",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Como gem sparks battle between Real Madrid and Premier League trio. His move to Serie A was only the beginning of a remarkable rise. In record time, he went from a young defender looking for a chance to prove himself to one of the standout defenders in Italian football, having established himself as a cornerstone of Como's…",
+   "image": "https://assets.goal.com/images/v3/getty-2301447340/crop/MM5DGNBZHA5DCOJWHA5G433XMU5DAORTGYYA====/GettyImages-2301447340.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/como-gem-sparks-battle-between-real-madrid-and-premier-league-trio/blt204cbbc2a3ed870e",
+   "time": "2027-01-02T08:36:13.057Z"
+  },
+  {
+   "id": "goal-81dvr0",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"Preferably in the Bundesliga\": Lucas Scholl sets sights high as coach. Lucas Scholl, a former Bayern Munich prospect and son of club legend Mehmet Scholl, wants to make a name for himself as a coach after the end of his playing career.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-47043037/crop/MM5DENBQGA5DCMZVGA5G433XMU5DGMRQHI3DK===/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / foto2press",
+   "url": "https://www.goal.com/en/news/preferably-in-the-bundesliga-bayern-legend-mehmet-scholl-s-son-targets-coaching-career-and-could-soon-play-for-delay-sports/blta6e26feb44ec766d",
+   "time": "2027-01-02T08:24:59.096Z"
+  },
+  {
+   "id": "goal-11okul2",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Jordi Cruijff hits out: 'Those strange rules are leaving the Netherlands behind!'.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1085542212/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
    "credit": "الصورة: IMAGO / ANP",
-   "url": "https://www.goal.com/en/news/thijs-kraaijeveld-giovanni-van-bronckhorst-stepping-down-at-feyenoord-says-it-all/blt7986e4298a6f707e",
-   "time": "2027-01-02T07:40:00.000Z"
+   "url": "https://www.goal.com/en/news/jordi-cruijff-hits-out-those-strange-rules-are-leaving-the-netherlands-behind/blta4e0095ed32b3ae5",
+   "time": "2027-01-02T08:21:36.451Z"
   },
   {
-   "id": "goal-dq9epp",
+   "id": "goal-1y3aeot",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Schouten closing in on PSV return: 'I do have a date in mind, yes'.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1079588026/crop/MM5DGNJUGM5DCOJZGM5G433XMU5DAORRHA2Q====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Pro Shots",
-   "url": "https://www.goal.com/en/news/jerdy-schouten-closing-in-on-psv-return-i-do-have-a-date-in-mind-yes/blt35e5bfe3e8088cf6",
-   "time": "2027-01-02T07:12:19.882Z"
+   "text": "Not playing, not retiring: Karim Benzema stuck in a mysterious endgame. Karim Benzema is no longer a presence on the football pitch. A lengthy absence has raised questions about his future, an unusual situation for a star of the French striker's stature, who has always been used to life in the spotlight.",
+   "image": "https://assets.goal.com/images/v3/getty-2273032747/crop/MM5DGMZTGY5DCOBXG45G433XMU5DAORRGM4DI===/GettyImages-2273032747.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/not-playing-not-retiring-karim-benzema-stuck-in-a-mysterious-endgame/blt5dc658950064d909",
+   "time": "2027-01-02T08:16:13.797Z"
   },
   {
-   "id": "goal-kk5ikf",
+   "id": "goal-1r73t8y",
    "page_id": "goal",
    "page_name": "GOAL",
-   "text": "Brits Abroad: My life as a professional footballer in Spain. In the latest instalment of GOAL’s ‘Brits Abroad’ series, a man that swapped the EFL ranks for superstar showdowns in La Liga talks important mental health initiatives, getting a taste for paella and what to do in Spain",
-   "image": "https://assets.goal.com/images/v3/blt1c8862849a3d62ce/Brits%20Abroad%20-%20Tyrhys%20Dolan.jpg",
-   "credit": "الصورة: GOAL",
-   "url": "https://www.goal.com/en/originals/tyrhys-dolan-manchester-espanyol-life-professional-footballer-spain/blt0cb36fc6c7572526",
-   "time": "2027-01-02T07:00:06.883Z"
+   "text": "Sarabia backs Fernandez and previews Barcelona derby. Eder Sarabia has addressed Premier League interest in Roberto Fernandez while preparing Espanyol for Saturday's derby against Barcelona. The coach insisted his striker wants to stay and urged his unbeaten side to attack the occasion with conviction.",
+   "image": "https://assets.goal.com/images/v3/getty-2290747873/crop/MM5DEMZSGA5DCMZQGU5G433XMU5DMOJUHIYTCOI=/GettyImages-2290747873.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/espanyol-eder-sarabia-roberto-fernandez-barcelona-derby/blt4c094a00420335ca",
+   "time": "2027-01-02T08:15:04.836Z"
   },
   {
-   "id": "goal-1yk4xvz",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "REBELS: Cristiano Lucarelli - the left-wing Livorno legend who divided Italy. Serie A's top scorer in the 2004-05 season, the former forward was reportedly shunned by certain coaches and clubs because of the values bestowed upon him by his hometown",
-   "image": "https://assets.goal.com/images/v3/bltd591b4a7716b16ca/REBELS%20-%20Cristiano%20Lucarelli.jpg",
-   "credit": "الصورة: Getty/GOAL",
-   "url": "https://www.goal.com/en/originals/rebels-cristiano-lucarelli-left-wing-livorno-legend-divided-italy-political-beliefs/bltb890a14e11568236",
-   "time": "2027-01-02T07:00:00.000Z"
+   "id": "fabrizioromano-1rjlf6i",
+   "page_id": "fabrizioromano",
+   "page_name": "Fabrizio Romano",
+   "text": "🚨 Man Utd contract talks on HOLD, Arsenal given new Vini Jr hope, Barca enquire about Spurs star, Schlotterbeck availability latest, & more. Today’s round-up of the biggest transfer stories...",
+   "image": "https://substackcdn.com/image/fetch/$s_!6p6i!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d407e1d-1a27-4f82-a373-474fa4fe4988_1200x799.jpeg",
+   "credit": "",
+   "url": "https://thedailybriefing.io/p/man-utd-contract-talks-on-hold-arsenal",
+   "time": "2027-01-02T08:05:55.000Z"
   },
   {
    "id": "fourfourtwo-dvrodm",
@@ -111,16 +171,6 @@
    "time": "2027-01-02T07:00:00.000Z"
   },
   {
-   "id": "goal-igo26n",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Jordi Cruijff: 'Ajax would have been top with him'.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087411102/crop/MM5DGNBSGQ5DCOJSGY5G433XMU5DIMRZHIZDE===/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ANP",
-   "url": "https://www.goal.com/en/news/jordi-cruijff-ajax-would-have-been-top-with-him/blt5e01e5ee8bf2b2aa",
-   "time": "2027-01-02T06:33:55.714Z"
-  },
-  {
    "id": "bbc-16vu95g",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
@@ -129,46 +179,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o",
    "time": "2027-01-02T06:33:31.000Z"
-  },
-  {
-   "id": "goal-40gjs5",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Ngumoha details Iraola shift and 2027 goal. Rio Ngumoha has explained how Andoni Iraola wants him to attack defenders immediately after a breakout 2026 with Liverpool. The 18-year-old also set his sights on silverware in 2027 while transfer noise persists.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087631153/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Propaganda Photo",
-   "url": "https://www.goal.com/en/news/liverpool-rio-ngumoha-andoni-iraola-tactics-2027-trophy/blt641d03447b8f0af9",
-   "time": "2027-01-02T06:31:39.591Z"
-  },
-  {
-   "id": "goal-1bnl71v",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Ngumoha hails fearless team-mate Trey Nyoni. Liverpool winger Rio Ngumoha has lavished praise on Trey Nyoni after the 19-year-old sparked their midweek comeback at Aston Villa. Speaking to Liverpoolfc.com, Ngumoha revealed why their shared fearlessness is earning respect across the dressing room.",
-   "image": "https://assets.goal.com/images/v3/getty-2308490252/crop/MM5DCOBSGQ5DCMBSGY5G433XMU5DGNZXHI3DMNA=/GettyImages-2308490252.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/liverpool-rio-ngumoha-praises-trey-nyoni-aston-villa/blt1b41909a3fd7767b",
-   "time": "2027-01-02T06:20:15.607Z"
-  },
-  {
-   "id": "goal-1wg3jjl",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Hoeneß raises prospect of surprise contract extension. Uli Hoeneß remains delighted with coach Vincent Kompany despite the team's on-field struggles in recent weeks. CEO Jan-Christian Dreesen wants Bayern Munich to act with financial prudence in the transfer market. Here is the latest Bayern news and rumours.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1083388043/crop/MM5DIMBQGI5DEMRVGE5G433XMU5DAORSGA4A====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / Eibner",
-   "url": "https://www.goal.com/en/news/uli-hoeness-raises-prospect-of-surprise-contract-extension-bayern-munich-news-and-rumours/bltce47be8fdd0ec964",
-   "time": "2027-01-02T06:16:04.148Z"
-  },
-  {
-   "id": "goal-1tzx0g8",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"Plenty of room to improve\": Reus on BVB's play. Borussia Dortmund legend Marco Reus believes the team can still improve their play. Meanwhile, the club have reportedly been rebuffed in their pursuit of a defender. BVB news and rumours.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1083862353/crop/MM5DGMBXGI5DCNZSHA5G433XMU5DAORSGAYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ZUMA Press Wire",
-   "url": "https://www.goal.com/en/news/we-can-still-improve-considerably-in-our-play-reus-sees-room-for-improvement-at-bvb-borussia-dortmund-news-and-rumours/blt192a71a1ffa1d87f",
-   "time": "2027-01-02T06:13:14.120Z"
   },
   {
    "id": "bbc-127pef0",
@@ -329,16 +339,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po",
    "time": "2027-01-01T20:17:58.000Z"
-  },
-  {
-   "id": "bbc-v7ddj7",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Brazilian striker Sales, 24, dies after suffering head injury in training. Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no",
-   "time": "2027-01-01T19:08:26.000Z"
   },
   {
    "id": "fourfourtwo-dghf8q",

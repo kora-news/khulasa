@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2027-01-02T10:19:13.956Z",
+ "updated_at": "2027-01-02T11:01:56.466Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,66 @@
  ],
  "posts": [
   {
+   "id": "goal-164yvmz",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Tough predicament: Mourinho gambles with Real Madrid's future. Under Jose Mourinho, Real Madrid look like a team with every ingredient for success. The Portuguese coach has built a cohesive group, imposed a clear order in the dressing room and defined his players' roles precisely. But behind this ideal picture, a silent crisis…",
+   "image": "https://assets.goal.com/images/v3/getty-2309883537/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2309883537.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/tough-predicament-mourinho-gambles-with-real-madrid-s-future/blt89421e02f0197088",
+   "time": "2027-01-02T10:51:47.784Z"
+  },
+  {
+   "id": "goal-1kmbhrx",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Simeone issues Atleti transfer warning. Diego Simeone has sent a firm message to the Atletico Madrid hierarchy regarding their January transfer strategy following high-level discussions with Mateu Alemany. The Argentine strategist is determined to ensure that any mid-season arrivals truly enhance his squad rather than simply…",
+   "image": "https://assets.goal.com/images/v3/getty-2309563151/crop/MM5DENRVGQ5DCNBZGM5G433XMU5DAORWGY======/GettyImages-2309563151.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/diego-simeone-january-transfer-atletico-madrid-mateu-alemany/blt305b9fa57bebd5e2",
+   "time": "2027-01-02T10:44:19.646Z"
+  },
+  {
+   "id": "goal-10qsasd",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Mourinho backtracks: I was not happy with my words about the referees. Real Madrid coach Jose Mourinho has blamed his team's defeats on mistakes by the referee and VAR, insisting he was not happy with the \"hidden hand\" expression he used previously and that he is trying to replace it with an objective phrase.",
+   "image": "https://assets.goal.com/images/v3/getty-2309060450/crop/MM5DINJZGI5DENJYGM5G433XMU5DAORQ/GettyImages-2309060450.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/mourinho-backtracks-i-was-not-happy-with-my-words-about-the-referees/blt3d44153e4d86538e",
+   "time": "2027-01-02T10:35:52.782Z"
+  },
+  {
+   "id": "goal-1lq1gvp",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Former Frankfurt man captains Atlantic island side chasing Champions League place. CD Santa Clara of the Azores are flying high in Portugal's top flight, helped by a host of Brazilians and captain Goncalo Paciencia.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1082221865/crop/MM5DKMBQGM5DEOBRGQ5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Ball Raw Images",
+   "url": "https://www.goal.com/en/news/frankfurt-europa-league-winner-captains-atlantic-island-s-surprise-package-as-champions-league-beckons/blt1f0889de46f8802c",
+   "time": "2027-01-02T10:34:27.260Z"
+  },
+  {
+   "id": "goal-1c9ujwv",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Calvert-Lewin reveals family death threats prior to Everton exit. Leeds striker Dominic Calvert-Lewin has broken his silence on the harrowing circumstances that surrounded his departure from Everton, revealing that his family were targeted with death threats. The striker’s wife, Sandra, shared the disturbing details of the…",
+   "image": "https://assets.goal.com/images/v3/getty-2312520047/crop/MM5DIOJYGQ5DEOBQGQ5G433XMU5DAORSGYYA====/GettyImages-2312520047.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/dominic-calvert-lewin-death-threats-everton-leeds/blt295fe34eef6c364b",
+   "time": "2027-01-02T10:30:57.680Z"
+  },
+  {
+   "id": "goal-16j8ozb",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Read joins Hadj Moussa in demand as Feyenoord set a very different asking price from last summer.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087398650/crop/MM5DKMBQGY5DEOBRGY5G433XMU5DAORRGI4A====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Box to Box Pictures",
+   "url": "https://www.goal.com/en/news/read-joins-hadj-moussa-in-demand-as-feyenoord-set-a-very-different-asking-price-from-last-summer/blt62281d9ce65258ee",
+   "time": "2027-01-02T10:22:02.417Z"
+  },
+  {
    "id": "goal-spr5ob",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -89,66 +149,6 @@
    "credit": "الصورة: Getty Images Sport",
    "url": "https://www.goal.com/en/news/liverpool-virgil-van-dijk-andoni-iraola-bradley-barcola-coventry-city/blt9a2672cee5f03b8e",
    "time": "2027-01-02T10:03:42.320Z"
-  },
-  {
-   "id": "goal-13ehfbc",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Liverpool outcast Elliott set for Premier League return as club open loan talks. Harvey Elliott is edging closer to a return to English football as Hull City ramp up negotiations with Liverpool over a mid-season move. The creative midfielder has struggled to find his rhythm during a disappointing stint in La Liga with Valencia…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1084437950/crop/MM5DGMZUGQ5DCOBYGE5G433XMU5DGMBWHIYTAMA=/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / NurPhoto",
-   "url": "https://www.goal.com/en/news/liverpool-harvey-elliott-premier-league-return-hull-city-loan/blt629e756635e90bc5",
-   "time": "2027-01-02T10:00:31.907Z"
-  },
-  {
-   "id": "goal-j7zama",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Mourinho backs JJ Gabriel and Cestero's progress. Jose Mourinho has welcomed Real Madrid's agreement to bring Manchester United academy forward JJ Gabriel to Valdebebas while outlining Jorge Cestero's path. The Portuguese boss stressed that potential and character matter more than age in Madrid's youth setup.",
-   "image": "https://assets.goal.com/images/v3/getty-2271833130/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORQ/GettyImages-2271833130.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/real-madrid-jose-mourinho-jj-gabriel-jorge-cestero/blt5f2dac3bc35e2dd3",
-   "time": "2027-01-02T09:52:03.363Z"
-  },
-  {
-   "id": "goal-9xhlaz",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Mourinho: Real Madrid player is 'devastated' and this is our stance on the winter transfer window. Real Madrid coach Jose Mourinho has made clear the club's position on bringing in new players during the winter transfer window, following the injuries that have recently hit the squad, most notably a long absence for Brazilian…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087668835/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ZUMA Press Wire",
-   "url": "https://www.goal.com/en/news/mourinho-real-madrid-player-is-devastated-and-this-is-our-stance-on-the-winter-transfer-window/blt8cf17387e1d19720",
-   "time": "2027-01-02T09:50:42.307Z"
-  },
-  {
-   "id": "goal-12nvdwa",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Noa Vahle shocks with surprising move: 'John de Mol won't be happy...'.",
-   "image": "https://assets.goal.com/images/v3/bltb5f435803a735805/crop/MM5DGNJTGY5DCOJYHE5G433XMU5DOORQ/imago1066916332.jpg",
-   "credit": "الصورة: IMAGO",
-   "url": "https://www.goal.com/en/news/noa-vahle-shocks-with-surprising-move-john-de-mol-won-t-be-happy/blt389744b85fcd1a4a",
-   "time": "2027-01-02T09:50:22.083Z"
-  },
-  {
-   "id": "goal-165e17g",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Ahead of the derby: Joan Garcia looks back on an exceptional year and names his biggest dream with Barcelona. Barcelona goalkeeper Joan Garcia has insisted the club's supporters will enjoy watching their team in 2027, stressing that the Blaugrana will keep showing their familiar personality, with the same passion and strength…",
-   "image": "https://assets.goal.com/images/v3/getty-2308882054/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2308882054.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/ahead-of-the-derby-joan-garcia-looks-back-on-an-exceptional-year-and-names-his-biggest-dream-with-barcelona/blt564082e3fdaa7801",
-   "time": "2027-01-02T09:49:45.658Z"
-  },
-  {
-   "id": "goal-i1h2fh",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Pochettino makes blunt Man Utd contract admission as Maguire & Shaw face exits. Manchester United manager Mauricio Pochettino has effectively put contract negotiations on hold for defensive stalwarts Harry Maguire and Luke Shaw. Despite the pair playing a pivotal role in the club’s recent resurgence on the pitch, their…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1087631434/crop/MM5DENBTGI5DCMZWHA5G433XMU5DCNBRHIYTI===/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / News Images",
-   "url": "https://www.goal.com/en/news/mauricio-pochettino-manchester-united-contract-harry-maguire-luke-shaw/blt181bec0d92243ab4",
-   "time": "2027-01-02T09:37:47.786Z"
   },
   {
    "id": "skysports-gi68gu",
@@ -321,20 +321,10 @@
    "time": "2027-01-01T22:30:00.000Z"
   },
   {
-   "id": "skysports-1e5d78g",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Leeds latest: Champions League hopes 'a reality' - but where will Leeds finish?.",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-leeds-club-blog_7326700.jpg?20260820165402",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2027-01-01T22:30:00.000Z"
-  },
-  {
    "id": "skysports-1frz04o",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Everton latest: Redknapp concerned after 'abysmal' performance at Leeds.",
+   "text": "Everton latest: O'Hara fears 'no encouraging signs' for Toffees.",
    "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259",
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
@@ -344,7 +334,7 @@
    "id": "skysports-mryxgv",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
-   "text": "Calvert-Lewin: Scoring against Everton was about more than football. Leeds striker Dominic Calvert-Lewin said his goal against former club Everton was about \"more than football\" after revealing the emotional toll of receiving death threats in the wake of his Toffees' exit.",
+   "text": "Calvert-Lewin: My family received death threats after Everton exit. Leeds striker Dominic Calvert-Lewin said his goal against former club Everton was about \"more than football\" after revealing the emotional toll of receiving death threats in the wake of his Toffees' exit.",
    "image": "https://e1.365dm.com/27/01/1920x1080/skysports-calvert-lewin-everton_7445988.jpg?20270101223511",
    "credit": "",
    "url": "https://www.skysports.com/football/news/11095/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
@@ -369,6 +359,16 @@
    "credit": "",
    "url": "https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights",
    "time": "2027-01-01T22:04:00.000Z"
+  },
+  {
+   "id": "skysports-wstbwe",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Chelsea latest: Alonso explains FPL ban for staff and players.",
+   "image": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2027-01-01T22:00:00.000Z"
   },
   {
    "id": "fourfourtwo-dghf8q",

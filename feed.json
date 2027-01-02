@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2027-01-02T08:59:23.431Z",
+ "updated_at": "2027-01-02T10:00:46.939Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,136 @@
  ],
  "posts": [
   {
+   "id": "goal-j7zama",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Mourinho backs JJ Gabriel and Cestero's progress. Jose Mourinho has welcomed Real Madrid's agreement to bring Manchester United academy forward JJ Gabriel to Valdebebas while outlining Jorge Cestero's path. The Portuguese boss stressed that potential and character matter more than age in Madrid's youth setup.",
+   "image": "https://assets.goal.com/images/v3/getty-2271833130/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORQ/GettyImages-2271833130.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/real-madrid-jose-mourinho-jj-gabriel-jorge-cestero/blt5f2dac3bc35e2dd3",
+   "time": "2027-01-02T09:52:03.363Z"
+  },
+  {
+   "id": "goal-9xhlaz",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Mourinho: Real Madrid player is 'devastated' and this is our stance on the winter transfer window. Real Madrid coach Jose Mourinho has made clear the club's position on bringing in new players during the winter transfer window, following the injuries that have recently hit the squad, most notably a long absence for Brazilian…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087668835/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ZUMA Press Wire",
+   "url": "https://www.goal.com/en/news/mourinho-real-madrid-player-is-devastated-and-this-is-our-stance-on-the-winter-transfer-window/blt8cf17387e1d19720",
+   "time": "2027-01-02T09:50:42.307Z"
+  },
+  {
+   "id": "goal-12nvdwa",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Noa Vahle shocks with surprising move: 'John de Mol won't be happy...'.",
+   "image": "https://assets.goal.com/images/v3/bltb5f435803a735805/crop/MM5DGNJTGY5DCOJYHE5G433XMU5DOORQ/imago1066916332.jpg",
+   "credit": "الصورة: IMAGO",
+   "url": "https://www.goal.com/en/news/noa-vahle-shocks-with-surprising-move-john-de-mol-won-t-be-happy/blt389744b85fcd1a4a",
+   "time": "2027-01-02T09:50:22.083Z"
+  },
+  {
+   "id": "goal-165e17g",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Ahead of the derby: Joan Garcia looks back on an exceptional year and names his biggest dream with Barcelona. Barcelona goalkeeper Joan Garcia has insisted the club's supporters will enjoy watching their team in 2027, stressing that the Blaugrana will keep showing their familiar personality, with the same passion and strength…",
+   "image": "https://assets.goal.com/images/v3/getty-2308882054/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2308882054.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/ahead-of-the-derby-joan-garcia-looks-back-on-an-exceptional-year-and-names-his-biggest-dream-with-barcelona/blt564082e3fdaa7801",
+   "time": "2027-01-02T09:49:45.658Z"
+  },
+  {
+   "id": "goal-i1h2fh",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Pochettino makes blunt Man Utd contract admission as Maguire & Shaw face exits. Manchester United manager Mauricio Pochettino has effectively put contract negotiations on hold for defensive stalwarts Harry Maguire and Luke Shaw. Despite the pair playing a pivotal role in the club’s recent resurgence on the pitch, their…",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087631434/crop/MM5DENBTGI5DCMZWHA5G433XMU5DCNBRHIYTI===/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / News Images",
+   "url": "https://www.goal.com/en/news/mauricio-pochettino-manchester-united-contract-harry-maguire-luke-shaw/blt181bec0d92243ab4",
+   "time": "2027-01-02T09:37:47.786Z"
+  },
+  {
+   "id": "skysports-gi68gu",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Newcastle latest: 'Bamba needs time to adjust,' says Jaissle.",
+   "image": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2027-01-02T09:29:00.000Z"
+  },
+  {
+   "id": "bbc-m7x2tc",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "'He is encouraged to ask to leave' - the disruption when clubs target your star player. Tony Pulis explains how everyone is unsettled at your club when other teams target your key players in January, even if you don't want to sell.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5abd/live/9def4000-0494-11f2-8bf9-a13e02a7407b.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o",
+   "time": "2027-01-02T09:26:07.000Z"
+  },
+  {
+   "id": "fabrizioromano-s1s496",
+   "page_id": "fabrizioromano",
+   "page_name": "Fabrizio Romano",
+   "text": "🚨 EXCL: Chelsea open to midfielder offers as three Euro giants explore deal. He could be on his way out of Chelsea already!",
+   "image": "https://substackcdn.com/image/fetch/$s_!5LTo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F56e7d2a8-7cc5-4d30-88ca-643196d93c6e_1495x900.jpeg",
+   "credit": "",
+   "url": "https://thedailybriefing.io/p/chelsea-valentin-barco-transfer-stance",
+   "time": "2027-01-02T09:25:16.000Z"
+  },
+  {
+   "id": "goal-1vgumfk",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Alonso explains Chelsea's Fantasy Premier League ban. Xabi Alonso has addressed Chelsea's decision to ban players and staff from Fantasy Premier League ahead of facing Newcastle United. The December 30 ruling followed two team-news leaks involving Joao Pedro's fitness, with Alonso insisting the club cannot hand rivals any edge.",
+   "image": "https://assets.goal.com/images/v3/getty-2310886087/crop/MM5DIMBVHE5DEMRYGM5G433XMU5DAORQ/GettyImages-2310886087.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/chelsea-fpl-ban-xabi-alonso-joao-pedro-leaks/bltb68db114190ff64c",
+   "time": "2027-01-02T09:24:08.749Z"
+  },
+  {
+   "id": "goal-7apzzw",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Enrique's dream collides with Juventus greed: Kenan Yildiz rejects Arsenal and holds out for Paris Saint-Germain. Kenan Yildiz's move to Paris Saint-Germain is no longer a matter of mutual interest or an attempt to explore whether a deal can be done. The French club have become the preferred option for the Turkish star, who…",
+   "image": "https://assets.goal.com/images/v3/getty-2300670409/crop/MM5DGMBQGA5DCNRYHA5G433XMU5DAORQ/GettyImages-2300670409.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/enrique-s-dream-collides-with-juventus-greed-kenan-yildiz-rejects-arsenal-and-holds-out-for-paris-saint-germain/bltbbfc81a379fab6d1",
+   "time": "2027-01-02T09:21:46.361Z"
+  },
+  {
+   "id": "goal-1621vug",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "PSG ready to pay €100 million for dream rival to Mika Godts.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087108679/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ABACAPRESS",
+   "url": "https://www.goal.com/en/news/psg-ready-to-pay-eur100-million-for-dream-rival-to-mika-godts/blt8360db1437d3bf46",
+   "time": "2027-01-02T09:07:50.715Z"
+  },
+  {
+   "id": "fourfourtwo-1d9kdpy",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "Watch Brighton vs Manchester United for FREE: Live streams.",
+   "image": "https://cdn.mos.cms.futurecdn.net/iegrbbVrW92skCAY5bhNwk-1920-80.png",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/competition/watch-brighton-vs-manchester-united-free-premier-league-2026-27",
+   "time": "2027-01-02T09:00:00.000Z"
+  },
+  {
+   "id": "fourfourtwo-gdfi2r",
+   "page_id": "fourfourtwo",
+   "page_name": "FourFourTwo",
+   "text": "The 30 most unlikely league champions in football history.",
+   "image": "https://cdn.mos.cms.futurecdn.net/JqF5ZHGeATxpMqdiRtUPPW-1920-80.jpg",
+   "credit": "",
+   "url": "https://www.fourfourtwo.com/team/against-all-odds-the-30-most-unlikely-league-champions-in-football-history",
+   "time": "2027-01-02T09:00:00.000Z"
+  },
+  {
    "id": "goal-bvwhnj",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -69,86 +199,6 @@
    "credit": "الصورة: Getty Images Sport",
    "url": "https://www.goal.com/en/news/sarabia-challenges-barcelona-ahead-of-derby-we-will-play-with-courage-and-we-can-beat-them/blt547805450e25d2c5",
    "time": "2027-01-02T08:56:30.642Z"
-  },
-  {
-   "id": "goal-vo548m",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Can he keep it up? Flick thrashes Mourinho in 2026 wins tally. Barcelona head coach Hansi Flick has established himself at the top of the list of coaches with the most wins in 2026, reaching 48 victories in 57 matches, 13 more than Real Madrid coach Jose Mourinho, despite losing to the Portuguese coach in the only head-to-head…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1085127980/crop/MM5DINBQGA5DENBXGU5G433XMU5DSNB2GA======/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / NurPhoto",
-   "url": "https://www.goal.com/en/news/can-he-keep-it-up-flick-thrashes-mourinho-in-2026-wins-tally/bltdb914c3f1ea9047a",
-   "time": "2027-01-02T08:41:35.366Z"
-  },
-  {
-   "id": "goal-16maves",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Streppel reveals why Willem II axed Man Utd loanee Obi. Willem II boss Jurgen Streppel revealed why Manchester United loanee Chido Obi saw his Eredivisie spell cut short, citing a failure to follow team ground rules. After managing just seven scoreless appearances without a single league start, the 19-year-old striker is back…",
-   "image": "https://assets.goal.com/images/v3/getty-2276438220/crop/MM5DEMZSGA5DCMZQGU5G433XMU5DQNZXHIYTQOA=/GettyImages-2276438220.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/man-utd-chido-obi-willem-ii-loan-jurgen-streppel-disciplinary-breach/blt71d725802eb129a5",
-   "time": "2027-01-02T08:40:59.705Z"
-  },
-  {
-   "id": "goal-iblcrs",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "A long-awaited return and a Barcelona selection dilemma: how is Flick approaching the derby?. Barcelona prepare for the Catalan derby against Espanyol on Saturday evening with star man Lamine Yamal back after around a month out. Hansi Flick still has some key starting line-up calls to make, particularly at left-back and in…",
-   "image": "https://assets.goal.com/images/v3/getty-2306348926/crop/MM5DEMBRGY5DCMJTGQ5G433XMU5DMNBQHI2TO===/GettyImages-2306348926.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/a-long-awaited-return-and-a-barcelona-selection-dilemma-how-is-flick-approaching-the-derby/bltac842b815780a27b",
-   "time": "2027-01-02T08:40:56.637Z"
-  },
-  {
-   "id": "goal-1x8tlk8",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Como gem sparks battle between Real Madrid and Premier League trio. His move to Serie A was only the beginning of a remarkable rise. In record time, he went from a young defender looking for a chance to prove himself to one of the standout defenders in Italian football, having established himself as a cornerstone of Como's…",
-   "image": "https://assets.goal.com/images/v3/getty-2301447340/crop/MM5DGNBZHA5DCOJWHA5G433XMU5DAORTGYYA====/GettyImages-2301447340.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/como-gem-sparks-battle-between-real-madrid-and-premier-league-trio/blt204cbbc2a3ed870e",
-   "time": "2027-01-02T08:36:13.057Z"
-  },
-  {
-   "id": "goal-81dvr0",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "\"Preferably in the Bundesliga\": Lucas Scholl sets sights high as coach. Lucas Scholl, a former Bayern Munich prospect and son of club legend Mehmet Scholl, wants to make a name for himself as a coach after the end of his playing career.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-47043037/crop/MM5DENBQGA5DCMZVGA5G433XMU5DGMRQHI3DK===/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / foto2press",
-   "url": "https://www.goal.com/en/news/preferably-in-the-bundesliga-bayern-legend-mehmet-scholl-s-son-targets-coaching-career-and-could-soon-play-for-delay-sports/blta6e26feb44ec766d",
-   "time": "2027-01-02T08:24:59.096Z"
-  },
-  {
-   "id": "goal-11okul2",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Jordi Cruijff hits out: 'Those strange rules are leaving the Netherlands behind!'.",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1085542212/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ANP",
-   "url": "https://www.goal.com/en/news/jordi-cruijff-hits-out-those-strange-rules-are-leaving-the-netherlands-behind/blta4e0095ed32b3ae5",
-   "time": "2027-01-02T08:21:36.451Z"
-  },
-  {
-   "id": "goal-1y3aeot",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Not playing, not retiring: Karim Benzema stuck in a mysterious endgame. Karim Benzema is no longer a presence on the football pitch. A lengthy absence has raised questions about his future, an unusual situation for a star of the French striker's stature, who has always been used to life in the spotlight.",
-   "image": "https://assets.goal.com/images/v3/getty-2273032747/crop/MM5DGMZTGY5DCOBXG45G433XMU5DAORRGM4DI===/GettyImages-2273032747.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/not-playing-not-retiring-karim-benzema-stuck-in-a-mysterious-endgame/blt5dc658950064d909",
-   "time": "2027-01-02T08:16:13.797Z"
-  },
-  {
-   "id": "goal-1r73t8y",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Sarabia backs Fernandez and previews Barcelona derby. Eder Sarabia has addressed Premier League interest in Roberto Fernandez while preparing Espanyol for Saturday's derby against Barcelona. The coach insisted his striker wants to stay and urged his unbeaten side to attack the occasion with conviction.",
-   "image": "https://assets.goal.com/images/v3/getty-2290747873/crop/MM5DEMZSGA5DCMZQGU5G433XMU5DMOJUHIYTCOI=/GettyImages-2290747873.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/espanyol-eder-sarabia-roberto-fernandez-barcelona-derby/blt4c094a00420335ca",
-   "time": "2027-01-02T08:15:04.836Z"
   },
   {
    "id": "fabrizioromano-1rjlf6i",
@@ -251,16 +301,6 @@
    "time": "2027-01-01T22:39:12.000Z"
   },
   {
-   "id": "skysports-1e5d78g",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Leeds latest: Champions League hopes 'a reality' - but where will Leeds finish?.",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-leeds-club-blog_7326700.jpg?20260820165402",
-   "credit": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "time": "2027-01-01T22:30:00.000Z"
-  },
-  {
    "id": "skysports-16z1f8e",
    "page_id": "skysports",
    "page_name": "Sky Sports Football",
@@ -278,6 +318,16 @@
    "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959",
    "credit": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "time": "2027-01-01T22:30:00.000Z"
+  },
+  {
+   "id": "skysports-1e5d78g",
+   "page_id": "skysports",
+   "page_name": "Sky Sports Football",
+   "text": "Leeds latest: Champions League hopes 'a reality' - but where will Leeds finish?.",
+   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-leeds-club-blog_7326700.jpg?20260820165402",
+   "credit": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "time": "2027-01-01T22:30:00.000Z"
   },
   {
@@ -319,26 +369,6 @@
    "credit": "",
    "url": "https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights",
    "time": "2027-01-01T22:04:00.000Z"
-  },
-  {
-   "id": "skysports-wzhbuy",
-   "page_id": "skysports",
-   "page_name": "Sky Sports Football",
-   "text": "Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford. Dominic Calvert-Lewin shone against his former club as Leeds comfortably beat Everton 3-1 on a night when Jordan Pickford showed why he is behind England team-mate James Trafford in the goalkeeper pecking order.",
-   "image": "https://e1.365dm.com/27/01/1920x1080/skysports-leeds-everton_7445961.jpg?20270101214811",
-   "credit": "",
-   "url": "https://www.skysports.com/football/leeds-united-vs-everton/report/559629",
-   "time": "2027-01-01T22:00:00.000Z"
-  },
-  {
-   "id": "bbc-ycvz9u",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Man Utd's Quansah interest dismissed - Saturday's gossip. England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/608c/live/5814fcf0-061f-11f2-857b-116d6e26972c.png",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po",
-   "time": "2027-01-01T20:17:58.000Z"
   },
   {
    "id": "fourfourtwo-dghf8q",
@@ -411,26 +441,6 @@
    "time": "2027-01-01T08:16:06.000Z"
   },
   {
-   "id": "fourfourtwo-tt96jb",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "One thing every Premier League club desperately needs this January.",
-   "image": "https://cdn.mos.cms.futurecdn.net/HSAQzxMyAf3jHpaf6ar5KE-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/team/one-thing-every-premier-league-club-desperately-needs-this-january",
-   "time": "2027-01-01T07:00:00.000Z"
-  },
-  {
-   "id": "fourfourtwo-11kyjy6",
-   "page_id": "fourfourtwo",
-   "page_name": "FourFourTwo",
-   "text": "“I grabbed that youth coach by the collar and said: ‘We don’t do things like that as long as I’m here’” Guus Hiddink recalls the shocking moment he had to intervene on the training pitch.",
-   "image": "https://cdn.mos.cms.futurecdn.net/UaokqRTtoPXGzZkh6mqPbg-1920-80.jpg",
-   "credit": "",
-   "url": "https://www.fourfourtwo.com/team/i-grabbed-that-youth-coach-by-the-collar-and-said-we-dont-do-things-like-that-as-long-as-im-here-guus-hiddink-recalls-the-shocking-moment-he-had-to-intervene-on-the-training-pitch",
-   "time": "2026-12-31T17:00:00.000Z"
-  },
-  {
    "id": "fabrizioromano-8ebv6r",
    "page_id": "fabrizioromano",
    "page_name": "Fabrizio Romano",
@@ -449,16 +459,6 @@
    "credit": "",
    "url": "https://thedailybriefing.io/p/arsenal-face-100m-transfer-hurdle",
    "time": "2026-12-31T07:21:21.000Z"
-  },
-  {
-   "id": "fabrizioromano-1p90ze1",
-   "page_id": "fabrizioromano",
-   "page_name": "Fabrizio Romano",
-   "text": "Liverpool's attacking performance against Aston Villa offers an exciting glimpse of their potential under Andoni Iraola. Five different goalscorers and five contrasting attacking patterns offered an exciting glimpse into what Andoni Iraola is building at Anfield.",
-   "image": "https://substackcdn.com/image/fetch/$s_!UqnR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c486f65-8721-4dab-be89-576a5efeb0a6_2367x1578.png",
-   "credit": "",
-   "url": "https://thedailybriefing.io/p/liverpools-attacking-performance",
-   "time": "2026-12-31T00:46:25.000Z"
   }
  ]
 }

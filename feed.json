@@ -1,6 +1,6 @@
 {
  "demo": false,
- "updated_at": "2027-01-02T05:55:24.566Z",
+ "updated_at": "2027-01-02T06:56:38.984Z",
  "note": "بوستات حقيقية من المصادر الرسمية (GOAL، Fabrizio Romano، Sky Sports Football، BBC Sport، FourFourTwo). البوست لوحده، من غير تعليقات ولا أرقام تفاعل، ومعه اسم المصدر ووقت النشر ولينك الأصل.",
  "pages": [
   {
@@ -61,6 +61,76 @@
  ],
  "posts": [
   {
+   "id": "goal-igo26n",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Jordi Cruijff: 'Ajax would have been top with him'.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087411102/crop/MM5DGNBSGQ5DCOJSGY5G433XMU5DIMRZHIZDE===/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ANP",
+   "url": "https://www.goal.com/en/news/jordi-cruijff-ajax-would-have-been-top-with-him/blt5e01e5ee8bf2b2aa",
+   "time": "2027-01-02T06:33:55.714Z"
+  },
+  {
+   "id": "bbc-16vu95g",
+   "page_id": "bbc",
+   "page_name": "BBC Sport Football",
+   "text": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach. Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/210a/live/9a54d460-0506-11f2-b979-8da7a3a83feb.jpg",
+   "credit": "",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o",
+   "time": "2027-01-02T06:33:31.000Z"
+  },
+  {
+   "id": "goal-40gjs5",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Ngumoha details Iraola shift and 2027 goal. Rio Ngumoha has explained how Andoni Iraola wants him to attack defenders immediately after a breakout 2026 with Liverpool. The 18-year-old also set his sights on silverware in 2027 while transfer noise persists.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1087631153/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Propaganda Photo",
+   "url": "https://www.goal.com/en/news/liverpool-rio-ngumoha-andoni-iraola-tactics-2027-trophy/blt641d03447b8f0af9",
+   "time": "2027-01-02T06:31:39.591Z"
+  },
+  {
+   "id": "goal-1bnl71v",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Ngumoha hails fearless team-mate Trey Nyoni. Liverpool winger Rio Ngumoha has lavished praise on Trey Nyoni after the 19-year-old sparked their midweek comeback at Aston Villa. Speaking to Liverpoolfc.com, Ngumoha revealed why their shared fearlessness is earning respect across the dressing room.",
+   "image": "https://assets.goal.com/images/v3/getty-2308490252/crop/MM5DCOBSGQ5DCMBSGY5G433XMU5DGNZXHI3DMNA=/GettyImages-2308490252.jpg",
+   "credit": "الصورة: AFP",
+   "url": "https://www.goal.com/en/news/liverpool-rio-ngumoha-praises-trey-nyoni-aston-villa/blt1b41909a3fd7767b",
+   "time": "2027-01-02T06:20:15.607Z"
+  },
+  {
+   "id": "goal-1wg3jjl",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Hoeneß raises prospect of surprise contract extension. Uli Hoeneß remains delighted with coach Vincent Kompany despite the team's on-field struggles in recent weeks. CEO Jan-Christian Dreesen wants Bayern Munich to act with financial prudence in the transfer market. Here is the latest Bayern news and rumours.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1083388043/crop/MM5DIMBQGI5DEMRVGE5G433XMU5DAORSGA4A====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / Eibner",
+   "url": "https://www.goal.com/en/news/uli-hoeness-raises-prospect-of-surprise-contract-extension-bayern-munich-news-and-rumours/bltce47be8fdd0ec964",
+   "time": "2027-01-02T06:16:04.148Z"
+  },
+  {
+   "id": "goal-1tzx0g8",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "\"Plenty of room to improve\": Reus on BVB's play. Borussia Dortmund legend Marco Reus believes the team can still improve their play. Meanwhile, the club have reportedly been rebuffed in their pursuit of a defender. BVB news and rumours.",
+   "image": "https://assets.goal.com/images/v3/imago-sport-1083862353/crop/MM5DGMBXGI5DCNZSHA5G433XMU5DAORSGAYQ====/imago-image.jpeg",
+   "credit": "الصورة: IMAGO / ZUMA Press Wire",
+   "url": "https://www.goal.com/en/news/we-can-still-improve-considerably-in-our-play-reus-sees-room-for-improvement-at-bvb-borussia-dortmund-news-and-rumours/blt192a71a1ffa1d87f",
+   "time": "2027-01-02T06:13:14.120Z"
+  },
+  {
+   "id": "goal-twg2be",
+   "page_id": "goal",
+   "page_name": "GOAL",
+   "text": "Iraola addresses Liverpool's Italian duo Chiesa and Leoni. Liverpool head coach Andoni Iraola has opened up on the contrasting fortunes of Italian duo Federico Chiesa and Giovanni Leoni after Wednesday's 5-2 win at Aston Villa. While Chiesa's January future hangs in the balance, Leoni has finally returned from a devastating ACL…",
+   "image": "https://assets.goal.com/images/v3/getty-2312319787/crop/MM5DGOJYGQ5DEMRUGE5G433XMU5DIOBWHI3Q====/GettyImages-2312319787.jpg",
+   "credit": "الصورة: Getty Images Sport",
+   "url": "https://www.goal.com/en/news/liverpool-andoni-iraola-italian-duo-chiesa-leoni/bltd2eb605eccf5cfe2",
+   "time": "2027-01-02T06:11:07.305Z"
+  },
+  {
    "id": "goal-hazt67",
    "page_id": "goal",
    "page_name": "GOAL",
@@ -91,64 +161,14 @@
    "time": "2027-01-02T05:01:15.353Z"
   },
   {
-   "id": "goal-tr4lxs",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Former Premier League star warns over City punishment: mass exodus of players and we will become like Germany. Troy Deeney, the former English footballer turned pundit, has warned of the potential consequences of the punishment Manchester City could face in the financial breaches case.",
-   "image": "https://assets.goal.com/images/v3/getty-2312175967/crop/MM5DIMZWHE5DENBVHA5G433XMU5DAORSGI4A====/GettyImages-2312175967.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/former-premier-league-star-warns-over-city-punishment-mass-exodus-of-players-and-we-will-become-like-germany/blt7f8beafbc177e32e",
-   "time": "2027-01-02T02:10:09.535Z"
-  },
-  {
-   "id": "goal-1x6j2qo",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Luis Enrique lifts the lid: why I changed Barcelona's training after the treble. Paris Saint-Germain coach Luis Enrique has spoken about his time at Barcelona, revealing the behind-the-scenes work that led the team to Champions League glory and the treble in 2015. He also set out his coaching philosophy and stressed the…",
-   "image": "https://assets.goal.com/images/v3/getty-2310016118/crop/MM5DEMZSGY5DCMZQHA5G433XMU5DAORRGIYQ====/GettyImages-2310016118.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/luis-enrique-lifts-the-lid-why-i-changed-barcelona-s-training-after-the-treble/blt4208abf733d6c71a",
-   "time": "2027-01-02T01:49:18.316Z"
-  },
-  {
-   "id": "goal-18ry6d9",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Former Liverpool star on Balde: this type of player is a worry in the Premier League. Former Liverpool player Jermaine Pennant has questioned whether Barcelona full-back Alejandro Balde is suited to English football, arguing that a move to the Premier League could be a risk for any club looking to sign him.",
-   "image": "https://assets.goal.com/images/v3/getty-2254517993/crop/MM5DGMZRGI5DCOBWGM5G433XMU5DIMZWHIYA====/GettyImages-2254517993.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/former-liverpool-star-on-balde-this-type-of-player-is-a-worry-in-the-premier-league/blt801191b7e5211efb",
-   "time": "2027-01-02T00:29:11.103Z"
-  },
-  {
-   "id": "goal-1ddik1p",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Samir Nasri: Manchester United's signings are very poor, and Bouaddi is the answer to Cherki's problem. Former Manchester City player Samir Nasri has criticised Manchester United's sporting strategy, arguing that the club do not make enough use of their former greats when deciding on signings.",
-   "image": "https://assets.goal.com/images/v3/getty-2282390789/crop/MM5DIMRVGY5DEMZZGQ5G433XMU5DAORSGE4Q====/GettyImages-2282390789.jpg",
-   "credit": "الصورة: AFP",
-   "url": "https://www.goal.com/en/news/samir-nasri-manchester-united-s-signings-are-very-poor-and-bouaddi-is-the-answer-to-cherki-s-problem/blt3e8e33e914539bf4",
-   "time": "2027-01-02T00:04:16.608Z"
-  },
-  {
    "id": "bbc-127pef0",
    "page_id": "bbc",
    "page_name": "BBC Sport Football",
-   "text": "Moyes 'knows Everton DNA' - but can he stop their slump?. Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+   "text": "Moyes 'knows Everton DNA' - but can he stop their slump?. Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8e3b/live/d973e8d0-0627-11f2-9eb8-877b30e7c4ae.jpg",
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o",
    "time": "2027-01-01T23:51:39.000Z"
-  },
-  {
-   "id": "goal-1vyuaoy",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "A fake Ronaldo and a depleted Al-Nassr: how did Al-Hilal become winter champions in the Roshn Saudi League?. In a start to the new calendar year of 2027 that Al-Hilal fans could only have dreamed of, their team became winter champions of the Roshn Saudi League at the expense of neighbours, traditional rivals and defending…",
-   "image": "https://assets.goal.com/images/v3/getty-2311904540/crop/MM5DINRTGI5DENRQGY5G433XMU5DAORSGQYQ====/GettyImages-2311904540.jpg",
-   "credit": "الصورة: Getty Images Sport",
-   "url": "https://www.goal.com/en/news/a-fake-ronaldo-and-a-depleted-al-nassr-how-did-al-hilal-become-winter-champions-in-the-roshn-saudi-league/blt32412efbbd424433",
-   "time": "2027-01-01T23:28:39.697Z"
   },
   {
    "id": "skysports-x2xezq",
@@ -179,16 +199,6 @@
    "credit": "",
    "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no",
    "time": "2027-01-01T23:00:55.000Z"
-  },
-  {
-   "id": "goal-gewrh0",
-   "page_id": "goal",
-   "page_name": "GOAL",
-   "text": "Talks advance: surprise club pounce on Hamza and close in on deal. The future of Barcelona striker Hamza Abdelkarim has entered a new phase, with three European clubs competing for his services in the winter transfer window amid growing interest in a loan move. A temporary departure from the Catalan club has emerged as the most…",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1086825976/crop/MM5DGMBVGU5DCNZRHA5G433XMU5DAORZGE======/imago-image.jpeg",
-   "credit": "الصورة: IMAGO / ZUMA Press Wire",
-   "url": "https://www.goal.com/en/news/talks-advance-surprise-club-pounce-on-hamza-and-close-in-on-deal/blt5de19d48c15ca4c9",
-   "time": "2027-01-01T22:59:52.756Z"
   },
   {
    "id": "bbc-1tyi8wg",
@@ -339,16 +349,6 @@
    "credit": "",
    "url": "https://www.fourfourtwo.com/person/player/i-arrived-in-newcastle-at-17-and-walked-through-the-turnstiles-with-the-fans-seeing-them-win-the-league-cup-was-special-tim-krul-on-his-geordie-connection-and-proving-the-doubters-wrong-at-norwich",
    "time": "2027-01-01T17:00:00.000Z"
-  },
-  {
-   "id": "bbc-rjsjil",
-   "page_id": "bbc",
-   "page_name": "BBC Sport Football",
-   "text": "Eyeing top six & facing relegation at same time - the Premiership paradox. New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/341d/live/b9138740-0603-11f2-9482-1fe8b740ebf2.jpg",
-   "credit": "",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o",
-   "time": "2027-01-01T16:52:59.000Z"
   },
   {
    "id": "fourfourtwo-419pub",
